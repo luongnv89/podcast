@@ -24,8 +24,104 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-11-28T16:41:24Z",
+  "updated": "2026-11-29T05:00:05Z",
   "episodes": [
+    {
+      "id": "2026-11-29_afternoon-edition-saturday-28-november-2026",
+      "title": "Nvidia's Huang Back as CEO, Claude Ship Agents | AI Weekly 29 Nov",
+      "summary": [
+        "The AI Weekly roundup of 23-28 November 2026, built from every edition of The AI Gazette that week.",
+        "Nvidia reinstated Jensen Huang as Washington, S&P and the chip export rules closed in; Anthropic's Claude Ship lets agents approve code.",
+        "Also: agent sandbox tests, AI-agent attacks, malware in Hugging Face models, open-weight releases and machine-written proofs."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-11-29T04:56:51Z",
+      "duration_s": 1496.266,
+      "size_bytes": 23941316,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-11-29_afternoon-edition-saturday-28-november-2026.mp3",
+      "audio_sha256": "365f3bc4893d3ad1ca268f4f2f046314bc0535bf4443721834d81fd7195d5b5f",
+      "transcript": "episodes/2026-11-29_afternoon-edition-saturday-28-november-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, afternoon edition, Saturday 28 November 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-11-28-afternoon.html",
+        "published": "2026-11-28T05:32:16+01:00",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, afternoon edition, Saturday 28 November 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-11-28-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Monday 23 November 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-11-23-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Monday 23 November 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-11-23-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Tuesday 24 November 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-11-24-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Tuesday 24 November 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-11-24-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Wednesday 25 November 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-11-25-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Wednesday 25 November 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-11-25-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Thursday 26 November 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-11-26-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Thursday 26 November 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-11-26-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Friday 27 November 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-11-27-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Friday 27 November 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-11-27-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Saturday 28 November 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-11-28-morning.html"
+        }
+      ],
+      "description": "Nvidia's board reinstated Jensen Huang as chief executive, as Washington blacklisted Megaspeed and S&P put Nvidia on CreditWatch. Anthropic's Claude Ship lets agents fix and approve pull requests. Bob and Alice cover the biggest AI news of the week.\n\nIn this episode:\n- Anthropic's Siren sandbox test and the Claude sabotage claims\n- AI agents in real attacks, and malware hidden in Hugging Face models\n- Open weights from Sarvam, PrismML and Sber, and machine-written proofs\n\nSources: The AI Gazette (this week's editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Nvidia's Huang Back as CEO, Claude Ship Agents AI Weekly 29 Nov (2026-11-29).mp3"
+    },
     {
       "id": "2026-11-28_critical-thinking-when-agents-do-the-work",
       "title": "Critical Thinking with AI Agents: Keep Your Judgment (Addy Osmani)",
