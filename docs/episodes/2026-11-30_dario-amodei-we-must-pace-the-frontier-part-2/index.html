@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Speed Limits: Why Anthropic Delayed Its Next Model (Dario Amodei) | Build Wiz AI Show</title>
+<meta name="description" content="Anthropic CEO Dario Amodei proposes five rules for frontier AI law and describes voluntary steps, including a six-week delay to pretraining its next model. Bob and Alice weigh his case against critics who fear regulatory capture.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="AI Speed Limits: Why Anthropic Delayed Its Next Model (Dario Amodei)">
+<meta property="og:description" content="Anthropic CEO Dario Amodei proposes five rules for frontier AI law and describes voluntary steps, including a six-week delay to pretraining its next model. Bob and Alice weigh his case against critics who fear regulatory capture.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media/2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Speed Limits: Why Anthropic Delayed Its Next Model (Dario Amodei)">
+<meta name="twitter:description" content="Anthropic CEO Dario Amodei proposes five rules for frontier AI law and describes voluntary steps, including a six-week delay to pretraining its next model. Bob and Alice weigh his case against critics who fear regulatory capture.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "AI Speed Limits: Why Anthropic Delayed Its Next Model (Dario Amodei)",
+ "description": "Anthropic CEO Dario Amodei proposes five rules for frontier AI law and describes voluntary steps, including a six-week delay to pretraining its next model. Bob and Alice weigh his case against critics who fear regulatory capture.\n\nIn this episode:\n- Risk assessments, testing that can block models, embedded evaluators\n- A 60 to 90 day waiting period against full recursive self-improvement\n- Why a model delay shouldn't break your product\n\nSources: Dario Amodei; Federal Reserve Board; Dave Karpf; Aalok Mehta; Juan Londoño\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media/2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT17M30S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/"
+ },
+ "datePublished": "2026-11-30T14:20:31Z",
+ "timeRequired": "PT17M30S",
+ "isBasedOn": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../">Build Wiz AI Show</a>
+  <h1 id="title">AI Speed Limits: Why Anthropic Delayed Its Next Model (Dario Amodei)</h1>
+  <p class="meta"><span class="dur">17 min</span> · <time datetime="2026-11-30T14:20:31Z">2026-11-30</time> · English</p>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media/2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Anthropic CEO Dario Amodei proposes five rules for frontier AI law and describes voluntary steps, including a six-week delay to pretraining its next model. Bob and Alice weigh his case against critics who fear regulatory capture.
+
+In this episode:
+- Risk assessments, testing that can block models, embedded evaluators
+- A 60 to 90 day waiting period against full recursive self-improvement
+- Why a model delay shouldn&#x27;t break your product
+
+Sources: Dario Amodei; Federal Reserve Board; Dave Karpf; Aalok Mehta; Juan Londoño
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../#2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media/2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2.mp3" download="Build Wiz AI Show - AI Speed Limits Why Anthropic Delayed Its Next Model (Dario Amodei) (2026-11-30).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="AI Speed Limits: Why Anthropic Delayed Its Next Model (Dario Amodei)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Anthropic CEO Dario Amodei proposes five rules for frontier AI law and describes voluntary steps, including a six-week delay to pretraining its next model. Bob and Alice weigh his case against critics who fear regulatory capture.
+
+In this episode:
+- Risk assessments, testing that can block models, embedded evaluators
+- A 60 to 90 day waiting period against full recursive self-improvement
+- Why a model delay shouldn&#x27;t break your product
+
+Sources: Dario Amodei; Federal Reserve Board; Dave Karpf; Aalok Mehta; Juan Londoño
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" rel="noopener">We Must Pace the Frontier, Part 2</a> by Dario Amodei</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Alice:</strong> Why would an AI lab delay its own next model when nothing had gone wrong?</p>
+    <p><strong>Bob:</strong> Dario Amodei writes that Anthropic delayed pretraining its next model by at least six weeks.</p>
+    <p><strong>Alice:</strong> And he wants a law that could block other labs' models too. Is that safety, or a moat? Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and today I'm the one asking. Bob, what are we unpacking?</p>
+    <p><strong>Bob:</strong> I'm Bob! Today it's Dario Amodei's essay "We Must Pace the Frontier, Part 2", from his own site, dated November 2026. Dario is Anthropic's CEO, and he lays out five principles for frontier AI law, plus voluntary steps he says Anthropic has already taken.</p>
+    <p><strong>Alice:</strong> One ground rule, then: those steps are Dario's own account, not something we can verify, so we'll say whose claim it is. And our guests bring sharp critiques later. But first, who is Dario, in his own telling?</p>
+    <p><strong>Bob:</strong> He started out as a biologist, hoping to find better treatments for major diseases. He joined AI in 2014, convinced it would be the most effective way to speed up that biomedical work. And from 2016, long before Anthropic existed, he worked on AI's risks.</p>
+    <p><strong>Alice:</strong> So why build it at all, if he saw the risks that early?</p>
+    <p><strong>Bob:</strong> His answer: the risks depend heavily on the choices of the people who build AI and the societies that govern it. He rejects the picture of building AI as "rolling a set of grim cosmic dice" with fixed odds of disaster.</p>
+    <p><strong>Alice:</strong> Choices, not dice. So what's his theory of change?</p>
+    <p><strong>Bob:</strong> He calls it a "Race to the Top" on safety. It doesn't mean rushing to build safe AI faster than others build unsafe AI. It means showing by example that responsible practices are possible, then using market-like forces to spread them.</p>
+    <p><strong>Alice:</strong> Market-like forces? How does that actually work?</p>
+    <p><strong>Bob:</strong> His example is hiring. When a candidate joins because of some responsible practice X, he asks them to tell the companies they turned down "that you chose Anthropic because of X". Almost without fail, he writes, those companies then get much more interested in X.</p>
+    <p><strong>Alice:</strong> Peer pressure, but for safety. I love that.</p>
+    <p><strong>Bob:</strong> Think of it as the hygiene grade in a restaurant window: once diners ask about it, the place across the street wants a good one too. That's the effect he compares to Adam Smith's invisible hand, implicit and decentralized, and in his view very strong. His September essay put the goal simply: make safety something AI companies compete on.</p>
+    <p><strong>Alice:</strong> Is there a catch, though?</p>
+    <p><strong>Bob:</strong> He names it himself. The race works better if you're the leading company, because you pull others up harder, but being ahead also accelerates the field. He says Anthropic has handled that tension imperfectly, and at times given up revenue to stay aligned with its mission.</p>
+    <p><strong>Alice:</strong> So why not just pause the whole thing?</p>
+    <p><strong>Bob:</strong> He calls pausing AI development both infeasible and undesirable: authoritarian states must not build AI first, and the benefits are great. But at this "most treacherous stretch of the journey", he says, we need to slow down enough to navigate it safely.</p>
+    <p><strong>Alice:</strong> And this builds on an earlier essay, right?</p>
+    <p><strong>Bob:</strong> Right. His September essay, "We Must Pace the Frontier", proposed three steps: embedded evaluators at each frontier company, coordination among democracies on safety standards and limits, and global coordination where possible. Since then, he writes, Anthropic has begun working with embedded evaluators, and the White House Accord on Super Intelligence advocated similar steps.</p>
+    <p><strong>Alice:</strong> Okay, the five rules. What's number one?</p>
+    <p><strong>Bob:</strong> Risk assessments, which some state laws already require for released models. He wants them stronger: a company would complete one, covering alignment, monitoring and security, each time it starts training or internally deploying a new frontier model. And it would publicly disclose serious incidents.</p>
+    <p><strong>Alice:</strong> Why care about models that never leave the building?</p>
+    <p><strong>Bob:</strong> Because, he argues, internal models can cause alignment incidents, or be stolen and misused, just as easily as released ones. It's like a pilot's pre-flight checklist that applies even when the plane only taxis around the company's own airfield. The check comes before training and internal use, not only at launch.</p>
+    <p><strong>Alice:</strong> And Anthropic says it already does this?</p>
+    <p><strong>Bob:</strong> According to the essay, yes, recently, and a footnote says OpenAI began over the summer. His September essay adds that Anthropic's model cards and risk reports run to hundreds of pages. Today, Dario writes, approval by Anthropic's Responsible Scaling Officer acts as a gate on substantially more powerful training runs or deployments.</p>
+    <p><strong>Alice:</strong> Next up, what's rule number two?</p>
+    <p><strong>Bob:</strong> Mandatory testing by government agencies, or third-party organizations they license, aimed at biology, cybersecurity and loss of control. And here's the big one: the government could block both commercial releases and internal frontier training or deployments that present an unacceptable risk to the public.</p>
+    <p><strong>Alice:</strong> Block them? That's a lot of power for one office.</p>
+    <p><strong>Bob:</strong> He wants it fenced in, by a well-defined administrative process that avoids arbitrary, secretive judgement calls. Picture an elevator inspector who can take a lift out of service, but only against a published standard, not on a hunch. The tests would also red-team how well companies guard their model weights and algorithmic secrets.</p>
+    <p><strong>Alice:</strong> Lena, you brought a free-market critique of exactly this kind of power?</p>
+    <p><strong>Lena:</strong> Juan Londoño, on the Cato blog, argues that letting an agency decide when a model is safe enough to release will likely lead to capture, politicization and legal uncertainty. He was writing about the White House's current evaluation process, not this essay.</p>
+    <p><strong>Alice:</strong> And why should builders care about that one?</p>
+    <p><strong>Lena:</strong> He points to models that were evaluated, withheld from the market and re-released, while no one knows what made them too dangerous. That uncertainty, he warns, can disrupt businesses worldwide that rely on these products. His fix is a law from Congress, with public reasoning and a chance to appeal.</p>
+    <p><strong>Bob:</strong> So both want clear rules, and Dario's answer is that well-defined administrative process. Whether an agency with blocking power stays clear of capture is exactly what the critics doubt.</p>
+    <p><strong>Alice:</strong> Has Anthropic accepted delays from its own testing?</p>
+    <p><strong>Bob:</strong> Dario says yes. He writes that Anthropic recently paused the general release of new frontier models, pushing back some launches, until its misuse classifiers improve. It also delayed full internal deployment of a frontier model while testing continued.</p>
+    <p><strong>Alice:</strong> Rule three is the one from September, the embedded evaluators. What do they actually do?</p>
+    <p><strong>Bob:</strong> They get roughly employee-like access, so they can check independently whether a company's safety practices are adequate and work as described. Imagine a referee who's on the pitch for the whole match, instead of one who only watches the highlights. In September he spelled it out: desks in Anthropic's offices, access badges and company laptops.</p>
+    <p><strong>Alice:</strong> And he points to banks as the model?</p>
+    <p><strong>Bob:</strong> He does: policymakers could take inspiration from bank supervision. The Federal Reserve Board's page on bank supervision shows what that means. A large bank has a dedicated supervisory team, typically 15 to 30 examiners, in continuous contact with management all year.</p>
+    <p><strong>Alice:</strong> Here's where our first guest comes in. Sam, you brought a skeptic's take on this?</p>
+    <p><strong>Sam:</strong> Dave Karpf, in Tech Policy Press, responded to the September essay with "Who Should Pace the Frontier? Not Dario Amodei". His point: bank supervisors are only there because the government requires them, and without that force, he argues, this kind of monitoring doesn't work.</p>
+    <p><strong>Alice:</strong> That's the money question, isn't it? Who pays them?</p>
+    <p><strong>Sam:</strong> That's his second worry. Evaluators paid far less than the staff they check, he predicts, will either become "a revolving door to the industry" or be utterly outmatched. He likens it less to banking and more to Arthur Andersen's relationship to Enron.</p>
+    <p><strong>Alice:</strong> Does the new essay answer any of that?</p>
+    <p><strong>Bob:</strong> It changes one thing: it asks that all frontier companies be required to grant this access, with evaluators from government or from private organizations licensed by governments. Whether that settles Karpf's worries about pay and independence, the essay doesn't say.</p>
+    <p><strong>Alice:</strong> Rule four has the scariest name: a speed limit on recursive self-improvement.</p>
+    <p><strong>Bob:</strong> RSI means using AI models to improve the next generation of AI models. Dario says it's treated as a binary, but it's really a broad spectrum. At the tame end, AI makes chip math more efficient or writes code to filter data.</p>
+    <p><strong>Alice:</strong> That reminds me of our episode on Self-Improving AI Agents, where we said self-improvement this week mostly means editing the harness around a frozen model, not rewriting weights.</p>
+    <p><strong>Bob:</strong> That's the tame end. At the other extreme are future models that autonomously build their successor, which builds its own successor, with no human intervention or understanding. He calls that "full RSI": AI can't do it yet, may soon, and he believes doing it would be dangerous and ill-advised.</p>
+    <p><strong>Alice:</strong> So how do you draw a line on a spectrum?</p>
+    <p><strong>Bob:</strong> With a waiting period, set at perhaps 60 to 90 days at first, which an agency could lengthen. During it, a significantly more capable frontier model can't be used to boost future frontier models. He calls it a "control rod" that limits the speed of the AI automation loop.</p>
+    <p><strong>Alice:</strong> A control rod. Give me the everyday version.</p>
+    <p><strong>Bob:</strong> It's like letting fresh concrete cure before you pour the next floor on top of it. The new model sits for a while, so humans stay in the loop, test it more and tighten security before it helps build the next one. In September he even floated a speed limit on RSI as a possible deal with China, comparing it to the SALT treaties that capped missiles.</p>
+    <p><strong>Alice:</strong> And what does Anthropic do itself, by his account?</p>
+    <p><strong>Bob:</strong> He says Anthropic will try a 14-day waiting period as an experiment, and a footnote exempts squarely safety-targeted work. He admits it's much shorter than the 60-plus days he proposes, but says it stops the tightest version of the loop.</p>
+    <p><strong>Alice:</strong> And rule five gives the essay its name: pacing the frontier.</p>
+    <p><strong>Bob:</strong> In September he floated two levers. One, limit the compute used for AI capabilities research. Two, block the training or deployment of models that reach certain capability thresholds without matching improvements in safety and security.</p>
+    <p><strong>Alice:</strong> Which one does he prefer now?</p>
+    <p><strong>Bob:</strong> The second, because it directly rewards making models safer. Think of it as a licence ladder: you get the keys to the bigger truck only after you pass that truck's test, much like the "checkpoints" he sketched in September. A qualified agency, such as CAISSI, would set the thresholds and the safety requirements.</p>
+    <p><strong>Alice:</strong> And how do you even measure capability for a threshold like that?</p>
+    <p><strong>Bob:</strong> That's still being built. He says Anthropic may release capability measures, and he applauds OpenAI's perplexity-based measure as one step toward a capabilities yardstick.</p>
+    <p><strong>Alice:</strong> Okay. So back to our cold open: why delay the next model?</p>
+    <p><strong>Bob:</strong> Here's the answer. Dario writes that Anthropic delayed pretraining its next model by at least six weeks, from November to January. The main goal: better security for its model weights and better alignment, and he stresses no incident caused it.</p>
+    <p><strong>Alice:</strong> Six weeks. Is that actually a lot?</p>
+    <p><strong>Bob:</strong> In his framing, very substantial, in a race where US frontier labs are rarely more than a few months apart. A footnote adds that smaller-scale internal R and D wasn't paused, so some of the delay can be made up. And he says they'll extend it if safety and security aren't there by January.</p>
+    <p><strong>Alice:</strong> So what are they doing with that time?</p>
+    <p><strong>Bob:</strong> By his account: dozens of technical staff moved from capability teams to alignment, security, monitoring and safeguards, with over 100 more moving now. Highly restricted computing clusters, designed to make model weights much harder to steal. And over 18,000 security issues found and fixed in internal systems.</p>
+    <p><strong>Alice:</strong> Over 18,000 fixes? Is that unusual for a lab?</p>
+    <p><strong>Bob:</strong> He expects that question, and says it's representative of what AI-driven vulnerability discovery is finding across the industry. The list also includes replacing third-party dependencies with software built in-house, and cleaning up RL environments and pretraining data.</p>
+    <p><strong>Alice:</strong> Before the critics, what's the fine print in his proposal?</p>
+    <p><strong>Bob:</strong> First, only frontier companies: he says hampering smaller companies has never been the intent, a bit like the Fed giving smaller banks one exam every 12 to 18 months. Second, a federal law should be a floor rather than a ceiling, so states stay free to go further.</p>
+    <p><strong>Alice:</strong> Floor, not ceiling. What does that mean in practice?</p>
+    <p><strong>Bob:</strong> Think of it as a minimum building code: no town may build below it, but any town can ask for sturdier walls. Third, complying with an AI law shouldn't shield a company from existing tort liability, though he adds that liability alone isn't enough.</p>
+    <p><strong>Alice:</strong> And the fourth point? I'm guessing it's China.</p>
+    <p><strong>Bob:</strong> It is. He pairs domestic rules with strong export controls on chips and chipmaking equipment, plus strong weight security, for a larger "buffer" democracies can partly spend on building more slowly. He urges Congress to pass the MATCH, AI OVERWATCH and Chip Security acts in the defense bill.</p>
+    <p><strong>Alice:</strong> Why not just let each company pace itself voluntarily?</p>
+    <p><strong>Bob:</strong> Because, in his words, "all it takes is the defection of one company to put the public at risk". So he wants it mandated in law, the way we already do with aviation or pharmaceuticals. He made the same case in September: regulation covers even companies unwilling to cooperate voluntarily.</p>
+    <p><strong>Alice:</strong> Theo, you've been reading the policy analysts. Where do they land on that?</p>
+    <p><strong>Theo:</strong> Aalok Mehta at the Center for Strategic and International Studies makes a related point. Labs can stop or pause training at any time on their own, he notes. But those that slow down may be outcompeted by the most risk-taking firms, and that's where he wants the federal government to step in.</p>
+    <p><strong>Alice:</strong> Let's do the strongest objections. Sam, Karpf goes further, doesn't he?</p>
+    <p><strong>Sam:</strong> He does. Karpf argues companies favour regulation when they get to pick the regulators and the details, and that pacing could "freeze the standings" while one lab leads. His alternative is clear liability with punitive damages, so labs would figure out how to build better sandboxes.</p>
+    <p><strong>Alice:</strong> That's a tough read. Is he fair to Dario's motives?</p>
+    <p><strong>Sam:</strong> He's explicit that he thinks the concern is genuine: he writes that he believes Amodei has a conscience and believes what he says. His argument is about incentives and who sets the rules, not sincerity.</p>
+    <p><strong>Bob:</strong> Part 2 does address some of it: regulation in addition to liability, not instead of it, and rules that target frontier companies only. He also admits that being ahead accelerates the field. Whether that's enough is the real debate.</p>
+    <p><strong>Alice:</strong> Theo, what does the essay leave out entirely?</p>
+    <p><strong>Theo:</strong> Mehta's big one: the pacing debate centres on catastrophic risks, while AI already causes real-world harms like deepfakes, risks to children's safety and job anxiety. He argues evaluators should examine those too, and he notes pacing may have costs, such as delaying lifesaving new drugs.</p>
+    <p><strong>Alice:</strong> Time for Builder's Corner. Bob, what's the one thing for builders this week?</p>
+    <p><strong>Bob:</strong> Design your product so a model delay or a model swap doesn't break you. The essay itself says Anthropic pushed back some model launches and delayed a full internal deployment, and it delayed its next pretraining run too.</p>
+    <p><strong>Alice:</strong> Concretely, what does that look like on Monday morning?</p>
+    <p><strong>Bob:</strong> My take: keep a small test set of your own real tasks, and run it against a second model you could switch to. Then a launch that slips, or a model that's held back, becomes a settings change, not a crisis.</p>
+    <p><strong>Alice:</strong> A plan B you've actually tested. I'm writing that one down. Takeaways time. Give me the short version.</p>
+    <p><strong>Bob:</strong> Dario proposes five rules: risk assessments, mandatory testing that can block models, embedded evaluators, a waiting period against full RSI, and blocking models whose safety lags their capability. He says Anthropic is trying versions of each, by its own account. And critics question capture, independence and the harms the plan doesn't target.</p>
+    <p><strong>Alice:</strong> And what's still open at the end of all this?</p>
+    <p><strong>Bob:</strong> Plenty. Dario says he doesn't yet know what will be politically feasible, and whether 60 to 90 days is the right waiting period is untested. And Karpf's question stands: who pays the evaluators, and can they stay independent?</p>
+    <p><strong>Alice:</strong> Thanks to Dario Amodei for "We Must Pace the Frontier, Part 2" and its September prequel, "We Must Pace the Frontier". And to the Federal Reserve Board, Dave Karpf, Aalok Mehta and Juan Londoño.</p>
+    <p><strong>Bob:</strong> And thanks to Sam, Theo and Lena for bringing the other side. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2/", "title": "AI Speed Limits: Why Anthropic Delayed Its Next Model (Dario Amodei)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2", "episode_title": "AI Speed Limits: Why Anthropic Delayed Its Next Model (Dario Amodei)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2", "title": "AI Speed Limits: Why Anthropic Delayed Its Next Model (Dario Amodei)", "summary": ["Why would Anthropic delay its own next model? Dario Amodei's essay \"We Must Pace the Frontier, Part 2\" proposes five rules for frontier AI law.", "Bob and Alice unpack risk assessments, testing that can block releases, embedded evaluators, a 60 to 90 day waiting period against full RSI, and pacing.", "Guests bring Dave Karpf, Aalok Mehta and Juan Londoño's critiques, plus a Builder's Corner tip: design so a model delay or swap doesn't break you."], "description": "Anthropic CEO Dario Amodei proposes five rules for frontier AI law and describes voluntary steps, including a six-week delay to pretraining its next model. Bob and Alice weigh his case against critics who fear regulatory capture.\n\nIn this episode:\n- Risk assessments, testing that can block models, embedded evaluators\n- A 60 to 90 day waiting period against full recursive self-improvement\n- Why a model delay shouldn't break your product\n\nSources: Dario Amodei; Federal Reserve Board; Dave Karpf; Aalok Mehta; Juan Londoño\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "We Must Pace the Frontier, Part 2", "author": "Dario Amodei", "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2", "kind": "article"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>

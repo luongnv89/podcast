@@ -24,8 +24,94 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-11-30T08:07:58Z",
+  "updated": "2026-11-30T14:23:45Z",
   "episodes": [
+    {
+      "id": "2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2",
+      "title": "AI Speed Limits: Why Anthropic Delayed Its Next Model (Dario Amodei)",
+      "summary": [
+        "Why would Anthropic delay its own next model? Dario Amodei's essay \"We Must Pace the Frontier, Part 2\" proposes five rules for frontier AI law.",
+        "Bob and Alice unpack risk assessments, testing that can block releases, embedded evaluators, a 60 to 90 day waiting period against full RSI, and pacing.",
+        "Guests bring Dave Karpf, Aalok Mehta and Juan Londoño's critiques, plus a Builder's Corner tip: design so a model delay or swap doesn't break you."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-11-30T14:20:31Z",
+      "duration_s": 1049.848,
+      "size_bytes": 16798814,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2.mp3",
+      "audio_sha256": "22dae78e1d51ed82fa25395c60a1fc4a0e02e2a31cd915dc2e497cd6e185fc27",
+      "transcript": "episodes/2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "We Must Pace the Frontier, Part 2",
+        "author": "Dario Amodei",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "published": "2026-11-30",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "We Must Pace the Frontier, Part 2",
+          "author": "Dario Amodei",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "title": "We Must Pace the Frontier",
+          "author": "Dario Amodei",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier"
+        },
+        {
+          "title": "Approaches to Bank Supervision",
+          "author": "Federal Reserve Board",
+          "url": "https://www.federalreserve.gov/supervisionreg/approaches-to-bank-supervision.htm"
+        },
+        {
+          "title": "Who Should Pace the Frontier? Not Dario Amodei",
+          "author": "Dave Karpf",
+          "url": "https://www.techpolicy.press/who-should-pace-the-frontier-not-dario-amodei/"
+        },
+        {
+          "title": "The AI Industry Is Coalescing on “Pacing the Frontier.” Will It Actually Change Anything?",
+          "author": "Aalok Mehta",
+          "url": "https://www.csis.org/analysis/ai-industry-coalescing-pacing-frontier-will-it-actually-change-anything"
+        },
+        {
+          "title": "The White House’s Approach to Frontier AI Might Be Worse Than an “FDA For AI”",
+          "author": "Juan Londoño",
+          "url": "https://www.cato.org/blog/white-houses-approach-frontier-ai-might-be-worse-fda-ai"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Sam",
+          "presents": [
+            "Who Should Pace the Frontier? Not Dario Amodei"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "The AI Industry Is Coalescing on “Pacing the Frontier.” Will It Actually Change Anything?"
+          ]
+        },
+        {
+          "name": "Lena",
+          "presents": [
+            "The White House’s Approach to Frontier AI Might Be Worse Than an “FDA For AI”"
+          ]
+        }
+      ],
+      "description": "Anthropic CEO Dario Amodei proposes five rules for frontier AI law and describes voluntary steps, including a six-week delay to pretraining its next model. Bob and Alice weigh his case against critics who fear regulatory capture.\n\nIn this episode:\n- Risk assessments, testing that can block models, embedded evaluators\n- A 60 to 90 day waiting period against full recursive self-improvement\n- Why a model delay shouldn't break your product\n\nSources: Dario Amodei; Federal Reserve Board; Dave Karpf; Aalok Mehta; Juan Londoño\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI Speed Limits Why Anthropic Delayed Its Next Model (Dario Amodei) (2026-11-30).mp3"
+    },
     {
       "id": "2026-11-30_a-masterclass-on-the-psychology-behind-addictive",
       "title": "Viral Video Storytelling: 5 Steps from Psychology (Tuan Le)",

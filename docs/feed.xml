@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Mon, 30 Nov 2026 08:07:58 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 14:23:45 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2</guid>
+    <title>AI Speed Limits: Why Anthropic Delayed Its Next Model (Dario Amodei)</title>
+    <link>https://luongnv.com/podcast/#2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2</link>
+    <description>Why would Anthropic delay its own next model? Dario Amodei's essay "We Must Pace the Frontier, Part 2" proposes five rules for frontier AI law.
+
+Bob and Alice unpack risk assessments, testing that can block releases, embedded evaluators, a 60 to 90 day waiting period against full RSI, and pacing.
+
+Guests bring Dave Karpf, Aalok Mehta and Juan Londoño's critiques, plus a Builder's Corner tip: design so a model delay or swap doesn't break you.
+
+Sources:
+- We Must Pace the Frontier, Part 2, Dario Amodei (https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
+- We Must Pace the Frontier, Dario Amodei (https://darioamodei.com/post/we-must-pace-the-frontier)
+- Approaches to Bank Supervision, Federal Reserve Board (https://www.federalreserve.gov/supervisionreg/approaches-to-bank-supervision.htm)
+- Who Should Pace the Frontier? Not Dario Amodei, Dave Karpf (https://www.techpolicy.press/who-should-pace-the-frontier-not-dario-amodei/)
+- The AI Industry Is Coalescing on “Pacing the Frontier.” Will It Actually Change Anything?, Aalok Mehta (https://www.csis.org/analysis/ai-industry-coalescing-pacing-frontier-will-it-actually-change-anything)
+- The White House’s Approach to Frontier AI Might Be Worse Than an “FDA For AI”, Juan Londoño (https://www.cato.org/blog/white-houses-approach-frontier-ai-might-be-worse-fda-ai)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Why would Anthropic delay its own next model? Dario Amodei's essay "We Must Pace the Frontier, Part 2" proposes five rules for frontier AI law.</p><p>Bob and Alice unpack risk assessments, testing that can block releases, embedded evaluators, a 60 to 90 day waiting period against full RSI, and pacing.</p><p>Guests bring Dave Karpf, Aalok Mehta and Juan Londoño's critiques, plus a Builder's Corner tip: design so a model delay or swap doesn't break you.</p><p>Sources:</p><ul><li>We Must Pace the Frontier, Part 2, Dario Amodei: <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">https://darioamodei.com/post/we-must-pace-the-frontier-part-2</a></li><li>We Must Pace the Frontier, Dario Amodei: <a href="https://darioamodei.com/post/we-must-pace-the-frontier">https://darioamodei.com/post/we-must-pace-the-frontier</a></li><li>Approaches to Bank Supervision, Federal Reserve Board: <a href="https://www.federalreserve.gov/supervisionreg/approaches-to-bank-supervision.htm">https://www.federalreserve.gov/supervisionreg/approaches-to-bank-supervision.htm</a></li><li>Who Should Pace the Frontier? Not Dario Amodei, Dave Karpf: <a href="https://www.techpolicy.press/who-should-pace-the-frontier-not-dario-amodei/">https://www.techpolicy.press/who-should-pace-the-frontier-not-dario-amodei/</a></li><li>The AI Industry Is Coalescing on “Pacing the Frontier.” Will It Actually Change Anything?, Aalok Mehta: <a href="https://www.csis.org/analysis/ai-industry-coalescing-pacing-frontier-will-it-actually-change-anything">https://www.csis.org/analysis/ai-industry-coalescing-pacing-frontier-will-it-actually-change-anything</a></li><li>The White House’s Approach to Frontier AI Might Be Worse Than an “FDA For AI”, Juan Londoño: <a href="https://www.cato.org/blog/white-houses-approach-frontier-ai-might-be-worse-fda-ai">https://www.cato.org/blog/white-houses-approach-frontier-ai-might-be-worse-fda-ai</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Mon, 30 Nov 2026 14:20:31 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media/2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2.mp3?v=22dae78e" length="16798814" type="audio/mpeg"/>
+    <itunes:duration>1050</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-11-30_a-masterclass-on-the-psychology-behind-addictive</guid>
     <title>Viral Video Storytelling: 5 Steps from Psychology (Tuan Le)</title>
