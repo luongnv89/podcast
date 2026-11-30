@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anthropic&#x27;s Quantum Lattice Attack, Explained (Part 1 of 4) | Build Wiz AI Show</title>
+<meta name="description" content="Anthropic&#x27;s paper &quot;Galactic quasi-polynomial quantum algorithms for integral and module lattices&quot; claims a quantum attack on the module lattices behind ML-KEM and ML-DSA. Part one of our four-part series: Bob and Alice unpack why it is galactic and what is and isn&#x27;t affected.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-11-30_galactic-quasi-polynomial-quantum-algorithms-for/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-11-30_galactic-quasi-polynomial-quantum-algorithms-for/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="Anthropic&#x27;s Quantum Lattice Attack, Explained (Part 1 of 4)">
+<meta property="og:description" content="Anthropic&#x27;s paper &quot;Galactic quasi-polynomial quantum algorithms for integral and module lattices&quot; claims a quantum attack on the module lattices behind ML-KEM and ML-DSA. Part one of our four-part series: Bob and Alice unpack why it is galactic and what is and isn&#x27;t affected.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-11-30_galactic-quasi-polynomial-quantum-algorithms-for/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media/2026-11-30_galactic-quasi-polynomial-quantum-algorithms-for.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Anthropic&#x27;s Quantum Lattice Attack, Explained (Part 1 of 4)">
+<meta name="twitter:description" content="Anthropic&#x27;s paper &quot;Galactic quasi-polynomial quantum algorithms for integral and module lattices&quot; claims a quantum attack on the module lattices behind ML-KEM and ML-DSA. Part one of our four-part series: Bob and Alice unpack why it is galactic and what is and isn&#x27;t affected.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "Anthropic's Quantum Lattice Attack, Explained (Part 1 of 4)",
+ "description": "Anthropic's paper \"Galactic quasi-polynomial quantum algorithms for integral and module lattices\" claims a quantum attack on the module lattices behind ML-KEM and ML-DSA. Part one of our four-part series: Bob and Alice unpack why it is galactic and what is and isn't affected.\n\nIn this episode:\n- Lattices, LWE and quasi-polynomial time, from zero\n- Why the ring degree, not the rank, drives the speedup\n- What to check in your TLS setup this week\n\nSources: Anthropic; Cryptography Incident Review Group; Scott Aaronson; Bas Westerbaan\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-11-30_galactic-quasi-polynomial-quantum-algorithms-for/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media/2026-11-30_galactic-quasi-polynomial-quantum-algorithms-for.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT16M28S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/"
+ },
+ "datePublished": "2026-11-30T23:42:03Z",
+ "timeRequired": "PT16M28S"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../">Build Wiz AI Show</a>
+  <h1 id="title">Anthropic&#x27;s Quantum Lattice Attack, Explained (Part 1 of 4)</h1>
+  <p class="meta"><span class="dur">16 min</span> · <time datetime="2026-11-30T23:42:03Z">2026-11-30</time> · English</p>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media/2026-11-30_galactic-quasi-polynomial-quantum-algorithms-for.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Anthropic&#x27;s paper &quot;Galactic quasi-polynomial quantum algorithms for integral and module lattices&quot; claims a quantum attack on the module lattices behind ML-KEM and ML-DSA. Part one of our four-part series: Bob and Alice unpack why it is galactic and what is and isn&#x27;t affected.
+
+In this episode:
+- Lattices, LWE and quasi-polynomial time, from zero
+- Why the ring degree, not the rank, drives the speedup
+- What to check in your TLS setup this week
+
+Sources: Anthropic; Cryptography Incident Review Group; Scott Aaronson; Bas Westerbaan
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../#2026-11-30_galactic-quasi-polynomial-quantum-algorithms-for">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media/2026-11-30_galactic-quasi-polynomial-quantum-algorithms-for.mp3" download="Build Wiz AI Show - Anthropic&#x27;s Quantum Lattice Attack, Explained (Part 1 of 4) (2026-12-01).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="Anthropic&#x27;s Quantum Lattice Attack, Explained (Part 1 of 4)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Anthropic&#x27;s paper &quot;Galactic quasi-polynomial quantum algorithms for integral and module lattices&quot; claims a quantum attack on the module lattices behind ML-KEM and ML-DSA. Part one of our four-part series: Bob and Alice unpack why it is galactic and what is and isn&#x27;t affected.
+
+In this episode:
+- Lattices, LWE and quasi-polynomial time, from zero
+- Why the ring degree, not the rank, drives the speedup
+- What to check in your TLS setup this week
+
+Sources: Anthropic; Cryptography Incident Review Group; Scott Aaronson; Bas Westerbaan
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Alice:</strong> Did an AI model just break the encryption that browsers started rolling out against quantum computers?</p>
+    <p><strong>Bob:</strong> An internal Claude research model found a quantum attack on the structured lattices behind the new post-quantum standards.</p>
+    <p><strong>Alice:</strong> So why are cryptographers telling everyone to keep switching to them anyway? Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and this is part one of our four-part mini series on Anthropic's lattice papers, one paper per episode.</p>
+    <p><strong>Bob:</strong> And I'm Bob, and today it's the headline paper, "Galactic quasi-polynomial quantum algorithms for integral and module lattices", by Anthropic. Its claim: quantum algorithms that attack structured module lattices, the kind behind the standards ML-KEM and ML-DSA, in quasi-polynomial time. The catch is in the title: they're galactic, far too slow at the sizes those standards actually use.</p>
+    <p><strong>Alice:</strong> Before we dive in, give us the one-line map of all four papers.</p>
+    <p><strong>Bob:</strong> This paper is the quantum attack. Part two reduces approximate search SVP to SIS and, quantumly, to LWE; part three is a converse of the dual attack; part four builds public-key encryption from GapSVP, classically. And Anthropic's README says the results were discovered by an internal research Claude model, and the Lean 4 formalization was written by AI models.</p>
+    <p><strong>Alice:</strong> One ground rule from me: this is a brand-new paper, released with no journal peer review that I know of, so I think we treat every result as a claim.</p>
+    <p><strong>Bob:</strong> First, why it matters for shipping software: lattice cryptography is a leading kind of post-quantum cryptography, the term for cryptosystems meant to be secure against attacks by future quantum computers. A family called module lattices is the basis of several NIST standards, and ML-KEM, the module-lattice key-encapsulation standard, is the one NIST picked for key agreement.</p>
+    <p><strong>Alice:</strong> Okay, from zero. What actually is a lattice?</p>
+    <p><strong>Bob:</strong> Picture an orchard planted in a perfect grid, except the grid lives in far more than three dimensions and its rows run at skewed angles. That's a lattice: the paper's definition is a discrete grid of points that spans the whole space. The classic hard puzzle is the shortest vector problem, SVP: find the tree nearest the gate.</p>
+    <p><strong>Alice:</strong> And why should finding the nearest tree be hard?</p>
+    <p><strong>Bob:</strong> The paper says the security of ML-KEM and ML-DSA is supported by the conjectured hardness of finding short vectors in module lattices. Conjectured is the key word: it's a belief, not a proof. And this paper puts that belief to a test.</p>
+    <p><strong>Alice:</strong> Then where does LWE come in?</p>
+    <p><strong>Bob:</strong> Imagine a baker who hands you a stack of cakes and tells you roughly how much sugar is in each, every answer off by a pinch. Now find the exact recipe. That's learning with errors, LWE: given a matrix and the matrix times a secret plus a small error, compute the secret and the error, which have small integer coefficients.</p>
+    <p><strong>Alice:</strong> So the pinch of noise is what makes it hard?</p>
+    <p><strong>Bob:</strong> That's the bet. The search and decision versions of Module-LWE underlie ML-KEM, and together with a variant of a related problem, Module-SIS, they underlie ML-DSA, the signature standard.</p>
+    <p><strong>Alice:</strong> And what makes a module lattice structured?</p>
+    <p><strong>Bob:</strong> Think of a tiled floor: one tile's pattern repeats across the room, so describing one tile describes the floor. A module lattice is built the same way, from k blocks over a ring of degree n, called the rank and the ring degree. The trade-off, says CIRG, is that unstructured lattices are less efficient but may offer fewer avenues for attack.</p>
+    <p><strong>Alice:</strong> So structure buys speed, and might cost some safety. What exactly does the paper claim it can do?</p>
+    <p><strong>Bob:</strong> Its main tool is a quantum sampler: picture throwing darts at that orchard so they land in a bell-shaped spread around a point. The paper samples these discrete Gaussians on the dual of any integral lattice. Everything else is built on that sampler and its method.</p>
+    <p><strong>Alice:</strong> And what does it build with those darts?</p>
+    <p><strong>Bob:</strong> For module lattices of polylogarithmic rank over power-of-two cyclotomic rings, it approximates SVP and its cousins, SIVP and CVP, within a factor linear in the dimension. It solves random instances of search Module-LWE with short secret and error, for suitable moduli. And for NTRU lattices, it finds the densest rank-one submodule, which contains the key.</p>
+    <p><strong>Alice:</strong> Random instances. Is that different from the hard cases?</p>
+    <p><strong>Bob:</strong> Think of a lock shop: the worst case is the toughest lock in the shop, the average case is any lock pulled off the shelf at random. Cryptography lives on random instances, and the paper also claims the worst-case problem that Langlois and Stehlé reduce to search Module-LWE.</p>
+    <p><strong>Alice:</strong> Translate polylogarithmic rank for me, please.</p>
+    <p><strong>Bob:</strong> The rank, the number of blocks, must stay small next to the ring degree: at most a power of its logarithm. The paper says the bounds are quasi-polynomial in n if and only if the rank stays in that range. ML-KEM-512, for instance, has rank two.</p>
+    <p><strong>Alice:</strong> And how does it get from darts to secrets?</p>
+    <p><strong>Bob:</strong> Through something called the canonical filtration. It's like sifting a lattice through finer and finer sieves, sorting its layers from densest to loosest. The paper reduces Module-LWE to computing that filtration, and computes it with a quantum algorithm.</p>
+    <p><strong>Alice:</strong> Sieves and darts, I'm keeping up, barely. Now the big word in the title: what does quasi-polynomial mean?</p>
+    <p><strong>Bob:</strong> Think of it as cooking for a party: polynomial means doubling the guests multiplies the time by a fixed amount, exponential means every extra guest doubles it. Quasi-polynomial sits in between, much closer to the friendly end. In the paper, the running time is quasi-polynomial in n, the ring degree, and polynomial in the bit length of the input.</p>
+    <p><strong>Alice:</strong> Wait, what about plain lattices with no structure at all?</p>
+    <p><strong>Bob:</strong> Here's the key point. For lattices without a module structure, the paper says its bounds give no sub-exponential bound for LWE and SIS. The speedup lives in the structure.</p>
+    <p><strong>Alice:</strong> And quantum versus classical, where does that line fall?</p>
+    <p><strong>Bob:</strong> Classical means ordinary computers; this attack is quantum only. CIRG says Anthropic found no improvement in classical attacks on any mainstream lattice cryptosystems of either flavor, or in quantum attacks on the unstructured ones.</p>
+    <p><strong>Alice:</strong> Okay, galactic. Why would a paper call its own algorithms that?</p>
+    <p><strong>Bob:</strong> The paper defines it: asymptotically fast, but too slow for inputs of realistic size, and not practical for the parameter sets of cryptographic standards. Imagine a delivery van whose fuel economy beats every other van as routes get longer, but just starting its engine burns more fuel than any trip you'll ever take.</p>
+    <p><strong>Alice:</strong> How big is that engine-start cost for ML-KEM?</p>
+    <p><strong>Bob:</strong> The paper gives one figure for ML-KEM-512, the smallest set: some of its sampling steps run on lattices of rank greater than 2 to the power 10,400. CIRG used AI models to help estimate the attack's cost, and says even a huge budget of quantum operations, picked for scale, would be far below it.</p>
+    <p><strong>Alice:</strong> That's not a number anymore, that's a galaxy.</p>
+    <p><strong>Bob:</strong> Fair. CIRG adds that the earlier attacks were already far beyond practical reach. And this one needs large-scale quantum computation, far more costly than classical computation of comparable scale.</p>
+    <p><strong>Alice:</strong> Then why does anyone care, if it's that slow?</p>
+    <p><strong>Bob:</strong> Because its significance is asymptotic. CIRG says that if these standards were scaled up in a certain way, their quantum security would increase much more slowly than previously believed.</p>
+    <p><strong>Alice:</strong> Scaled up in which way, exactly?</p>
+    <p><strong>Bob:</strong> Picture an apartment block. You can make it bigger by adding floors, or by making every floor wider. ML-KEM and ML-DSA add floors: they reach higher security by increasing the rank k, while keeping the ring degree n fixed at 256.</p>
+    <p><strong>Alice:</strong> And the attack likes wider floors?</p>
+    <p><strong>Bob:</strong> Exactly: CIRG says the speedup applies as the degree n of each structured component grows. The paper even defines hypothetical families that extend ML-KEM and ML-DSA to growing n, and stresses that they're not part of the standards.</p>
+    <p><strong>Alice:</strong> So did the standards pick the shape this attack likes least?</p>
+    <p><strong>Bob:</strong> My take: growing the rank at a fixed ring degree isn't where this speedup shows up, since its bounds stay quasi-polynomial only while the rank is small. And the paper is candid about scope: it treats search Module-LWE only, not ML-DSA's Module-SIS parameters, and not Falcon's keys.</p>
+    <p><strong>Alice:</strong> So the threat is to a scaling path, not today's settings. Let's bring in our guests: Maya, you read the independent assessment.</p>
+    <p><strong>Maya:</strong> I did. The Cryptography Incident Review Group published “Initial Assessment of Anthropic’s Findings on Lattice Cryptography”. They write that Anthropic shared the results with several of them on November 16th, and they welcome this kind of research by frontier AI labs, with responsible disclosure.</p>
+    <p><strong>Alice:</strong> So what's their bottom line on ML-KEM and ML-DSA?</p>
+    <p><strong>Maya:</strong> It's like an inspector finding a new kind of crack that only grows in towers far taller than any we've built. Applied to ML-KEM and ML-DSA, the attack requires vastly more computation than the best previously known attacks. At present, they write, it falls far short of compromising the current NIST standards.</p>
+    <p><strong>Alice:</strong> And what isn't affected at all?</p>
+    <p><strong>Maya:</strong> Unstructured lattices, mostly. Other findings in the report strengthen the theoretical foundation for cryptography based on unstructured lattices. The group calls that meaningful evidence in support of the post-quantum security of mainstream unstructured-lattice systems.</p>
+    <p><strong>Alice:</strong> So a headline saying encryption is broken would be wrong?</p>
+    <p><strong>Maya:</strong> Wrong today, and they say keep going: they recommend continuing the transition to post-quantum cryptography. Delaying it would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires.</p>
+    <p><strong>Alice:</strong> Sam, you brought a sharper take on all this.</p>
+    <p><strong>Sam:</strong> Scott Aaronson, a quantum computing theorist, wrote "Now It Can Be Told" on his blog Shtetl-Optimized, just before the paper came out. Assuming the claimed result is correct, he writes that the structured lattice problems called RingLWE and ModuleLWE "can no longer be considered quantumly hard".</p>
+    <p><strong>Alice:</strong> That sounds a lot scarier than the review group.</p>
+    <p><strong>Sam:</strong> Same facts, different worry. It's like a lock-picker spotting a technique that's painfully slow today. Aaronson says its constants are apparently bad enough to render it impractical, but constants can be and very often are improved.</p>
+    <p><strong>Alice:</strong> Does he think anyone is in danger right now?</p>
+    <p><strong>Sam:</strong> No: he calls it a huge development in cryptanalysis, but not an imminent danger to current encryption. It needs a quantum computer, the constants are huge, and these systems apparently aren't used in isolation. His older complaint is the choice itself: why "dance on the ledge" instead of accepting larger key sizes?</p>
+    <p><strong>Alice:</strong> Lena, you build things. How deployed is all this already?</p>
+    <p><strong>Lena:</strong> Very. Bas Westerbaan wrote on the Cloudflare Blog in October 2025 that the majority of human-initiated traffic with Cloudflare used post-quantum encryption, against harvest-now, decrypt-later. Picture a burglar photographing your safe today to open it once better tools exist: encrypted traffic can be harvested today, and decrypted later.</p>
+    <p><strong>Alice:</strong> A burglar with a camera, lovely. So what runs inside those connections?</p>
+    <p><strong>Lena:</strong> A hybrid key agreement that combines the classic X25519 with ML-KEM-768. It's like a door with two locks from two different locksmiths: a thief has to beat both. Westerbaan calls the deliberate mismatch in security levels a hedge against improvements in cryptanalysis in lattice-based cryptography.</p>
+    <p><strong>Alice:</strong> So someone saw this kind of risk coming?</p>
+    <p><strong>Lena:</strong> He wrote that we have a lot of eggs in the lattices basket. He also recalled April 2024, when Yilei Chen published a preprint claiming a new quantum algorithm for certain lattice problems. That algorithm turned out to be flawed.</p>
+    <p><strong>Alice:</strong> Huh, so a quantum lattice attack has collapsed before. Still, let me push back: isn't galactic just comforting? Constants improve.</p>
+    <p><strong>Bob:</strong> Fair, and CIRG agrees it is reasonable to expect the attack will be improved in the near future. Their key question is whether such improvements will actually reduce the cost of breaking the NIST standards or other practical structured-lattice systems. The sources leave that open.</p>
+    <p><strong>Alice:</strong> Second objection: this huge paper came from an AI model. Why trust any of it?</p>
+    <p><strong>Bob:</strong> Not blindly. The Lean formalization's main theorems assume no conjecture and no published theorem: the cited results the proofs use are formalized too. But the README itself says that whether the statements say what the papers say is for the reader to judge.</p>
+    <p><strong>Alice:</strong> Lena, does the Chen story change how you read this one?</p>
+    <p><strong>Lena:</strong> It's a reason for patience, not panic. Westerbaan's anecdote from that chaotic week: if ML-KEM had been affected, a backup called HQC was briefly considered, but an adjusted variant of ML-KEM would still be much more performant.</p>
+    <p><strong>Alice:</strong> Third objection: shouldn't we just ditch structured lattices right now?</p>
+    <p><strong>Bob:</strong> CIRG says keep migrating, because today's systems fall to far fewer quantum resources. What they do ask is that NIST and other bodies prioritize standardizing additional public-key cryptosystems based on diverse designs, even at some cost in efficiency.</p>
+    <p><strong>Alice:</strong> Time for Builder's Corner. Bob, what's one concrete thing to do this week?</p>
+    <p><strong>Bob:</strong> Check that your TLS connections really negotiate the hybrid of X25519 and ML-KEM-768. Westerbaan notes that recent versions of all major browsers, OpenSSL, Go and recent Apple systems enable it by default, and Cloudflare Radar can tell you whether your browser supports it.</p>
+    <p><strong>Alice:</strong> And on the server side, where we own the config?</p>
+    <p><strong>Bob:</strong> Follow CIRG: choose the highest security level each application can support, keep hybrids that combine different mathematical foundations, and design agile systems so one scheme can be replaced quickly. My take: make the key exchange a setting you can change, not something baked into your code.</p>
+    <p><strong>Alice:</strong> Let's wrap up. What should people remember from this one?</p>
+    <p><strong>Bob:</strong> First, the paper claims a quasi-polynomial quantum attack on module lattices, but it's galactic and not practical for ML-KEM and ML-DSA. Second, its significance is asymptotic, as the ring degree grows, while the standards fix that degree at 256. Third, unstructured lattices come out stronger, so keep migrating, with hybrids and room to swap schemes.</p>
+    <p><strong>Alice:</strong> Big theory news, no reason to panic, every reason to stay agile.</p>
+    <p><strong>Bob:</strong> Plenty stays open. Will the attack improve enough to touch real parameters, as CIRG asks? And how does it actually work, which Aaronson says he cares about most as a quantum computing theorist?</p>
+    <p><strong>Alice:</strong> And whether the Lean statements really match the paper?</p>
+    <p><strong>Bob:</strong> That one is on readers, the README says. And CIRG asks AI labs to share what they tried, which systems resisted attack, and how much effort they devoted to each.</p>
+    <p><strong>Alice:</strong> Thanks to Anthropic for the paper and its Lean formalization, to the Cryptography Incident Review Group, Scott Aaronson and Bas Westerbaan, and to Maya, Sam and Lena.</p>
+    <p><strong>Bob:</strong> Next time, in part two: "Approximate search SVP reduces to SIS and SIVP and, quantumly, to LWE and GapSVP". That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-11-30_galactic-quasi-polynomial-quantum-algorithms-for/", "title": "Anthropic's Quantum Lattice Attack, Explained (Part 1 of 4)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-11-30_galactic-quasi-polynomial-quantum-algorithms-for", "episode_title": "Anthropic's Quantum Lattice Attack, Explained (Part 1 of 4)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-11-30_galactic-quasi-polynomial-quantum-algorithms-for", "title": "Anthropic's Quantum Lattice Attack, Explained (Part 1 of 4)", "summary": ["Did an AI just break post-quantum crypto? Anthropic's \"Galactic quasi-polynomial quantum algorithms for integral and module lattices\" claims a quantum attack on ML-KEM's lattices.", "It is galactic: far too slow for ML-KEM and ML-DSA as deployed. Its significance is asymptotic, as the ring degree grows, while the standards fix that degree at 256.", "Part 1 of 4, with the CIRG assessment, Scott Aaronson and Cloudflare: keep migrating, use hybrid X25519 plus ML-KEM-768 key exchange, and design for agility."], "description": "Anthropic's paper \"Galactic quasi-polynomial quantum algorithms for integral and module lattices\" claims a quantum attack on the module lattices behind ML-KEM and ML-DSA. Part one of our four-part series: Bob and Alice unpack why it is galactic and what is and isn't affected.\n\nIn this episode:\n- Lattices, LWE and quasi-polynomial time, from zero\n- Why the ring degree, not the rank, drives the speedup\n- What to check in your TLS setup this week\n\nSources: Anthropic; Cryptography Incident Review Group; Scott Aaronson; Bas Westerbaan\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices", "author": "Anthropic", "kind": "pdf"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>

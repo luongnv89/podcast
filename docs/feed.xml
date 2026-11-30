@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Mon, 30 Nov 2026 20:33:53 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 23:45:18 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,32 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-11-30_galactic-quasi-polynomial-quantum-algorithms-for</guid>
+    <title>Anthropic's Quantum Lattice Attack, Explained (Part 1 of 4)</title>
+    <link>https://luongnv.com/podcast/#2026-11-30_galactic-quasi-polynomial-quantum-algorithms-for</link>
+    <description>Did an AI just break post-quantum crypto? Anthropic's "Galactic quasi-polynomial quantum algorithms for integral and module lattices" claims a quantum attack on ML-KEM's lattices.
+
+It is galactic: far too slow for ML-KEM and ML-DSA as deployed. Its significance is asymptotic, as the ring degree grows, while the standards fix that degree at 256.
+
+Part 1 of 4, with the CIRG assessment, Scott Aaronson and Cloudflare: keep migrating, use hybrid X25519 plus ML-KEM-768 key exchange, and design for agility.
+
+Sources:
+- Galactic quasi-polynomial quantum algorithms for integral and module lattices, Anthropic
+- Initial Assessment of Anthropic’s Findings on Lattice Cryptography, Cryptography Incident Review Group (https://cirg.org/statements/1/)
+- Now It Can Be Told, Scott Aaronson (https://scottaaronson.blog/?p=10405)
+- State of the post-quantum Internet in 2025, Bas Westerbaan (https://blog.cloudflare.com/pq-2025/)
+- formal-math/lattices at main · anthropics/formal-math, Anthropic (https://github.com/anthropics/formal-math/tree/main/lattices)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Did an AI just break post-quantum crypto? Anthropic's "Galactic quasi-polynomial quantum algorithms for integral and module lattices" claims a quantum attack on ML-KEM's lattices.</p><p>It is galactic: far too slow for ML-KEM and ML-DSA as deployed. Its significance is asymptotic, as the ring degree grows, while the standards fix that degree at 256.</p><p>Part 1 of 4, with the CIRG assessment, Scott Aaronson and Cloudflare: keep migrating, use hybrid X25519 plus ML-KEM-768 key exchange, and design for agility.</p><p>Sources:</p><ul><li>Galactic quasi-polynomial quantum algorithms for integral and module lattices, Anthropic</li><li>Initial Assessment of Anthropic’s Findings on Lattice Cryptography, Cryptography Incident Review Group: <a href="https://cirg.org/statements/1/">https://cirg.org/statements/1/</a></li><li>Now It Can Be Told, Scott Aaronson: <a href="https://scottaaronson.blog/?p=10405">https://scottaaronson.blog/?p=10405</a></li><li>State of the post-quantum Internet in 2025, Bas Westerbaan: <a href="https://blog.cloudflare.com/pq-2025/">https://blog.cloudflare.com/pq-2025/</a></li><li>formal-math/lattices at main · anthropics/formal-math, Anthropic: <a href="https://github.com/anthropics/formal-math/tree/main/lattices">https://github.com/anthropics/formal-math/tree/main/lattices</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Mon, 30 Nov 2026 23:42:03 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media/2026-11-30_galactic-quasi-polynomial-quantum-algorithms-for.mp3?v=2b260faa" length="15802808" type="audio/mpeg"/>
+    <itunes:duration>988</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-11-30_galactic-quasi-polynomial-quantum-algorithms-for/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-11-30_how-to-grow-on-x-so-fast-it-feels-illegal-full</guid>
     <title>Grow on X: Why 40 Likes Beat 4,000, and the 5S Method (Jay Yang)</title>
