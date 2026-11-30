@@ -24,8 +24,94 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-11-30T05:12:51Z",
+  "updated": "2026-11-30T08:07:58Z",
   "episodes": [
+    {
+      "id": "2026-11-30_a-masterclass-on-the-psychology-behind-addictive",
+      "title": "Viral Video Storytelling: 5 Steps from Psychology (Tuan Le)",
+      "summary": [
+        "Tuan Le's X article on the psychology behind addictive storytelling: the five steps of a viral short video, stop, stay, feel, finish and send.",
+        "Bob and Alice unpack format steals, open questions and payoffs with neural coupling research by Stephens, Silbert and Hasson and Reagan's six story arcs.",
+        "Guests bring Berger and Milkman on emotion and sharing, the inverted U of the mere exposure effect, and MIT Sloan Management Review on viral marketing."
+      ],
+      "category": "marketing",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-11-30T08:04:44Z",
+      "duration_s": 937.921,
+      "size_bytes": 15007850,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-11-30_a-masterclass-on-the-psychology-behind-addictive.mp3",
+      "audio_sha256": "58844fe523daf378625038561d549c0dd063930cd04fc86926eb7703ff9f15f6",
+      "transcript": "episodes/2026-11-30_a-masterclass-on-the-psychology-behind-addictive/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "A Masterclass On The Psychology Behind Addictive Storytelling",
+        "author": "Tuan Le (@tuanle)",
+        "url": "https://x.com/tuanle/status/2127094045239566601",
+        "published": "2026-11-29T17:35:14Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "A Masterclass On The Psychology Behind Addictive Storytelling",
+          "author": "Tuan Le (@tuanle)",
+          "url": "https://x.com/tuanle/status/2127094045239566601"
+        },
+        {
+          "title": "Speaker–listener neural coupling underlies successful communication",
+          "author": "Greg J. Stephens, Lauren J. Silbert and Uri Hasson",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2922522/"
+        },
+        {
+          "title": "The emotional arcs of stories are dominated by six basic shapes - EPJ Data Science",
+          "author": "Andrew J Reagan et al.",
+          "url": "https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-016-0093-1"
+        },
+        {
+          "title": "Emotion and Virality: What Makes Online Content Go Viral?",
+          "author": "Jonah Berger and Katherine Milkman",
+          "url": "https://econpapers.repec.org/RePEc:vrs:gfkmir:v:5:y:2013:i:1:p:18-23:n:1004"
+        },
+        {
+          "title": "A Re-Examination of the Mere Exposure Effect",
+          "author": "R. Matthew Montoya et al.",
+          "url": "https://www.ovid.com/journals/plbul/fulltext/10.1037/bul0000085~a-re-examination-of-the-mere-exposure-effect-the-influence"
+        },
+        {
+          "title": "Is Viral Marketing a Myth?",
+          "author": "Michael Fitzgerald",
+          "url": "https://sloanreview.mit.edu/article/is-viral-marketing-a-myth/"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Sam",
+          "presents": [
+            "A Re-Examination of the Mere Exposure Effect"
+          ]
+        },
+        {
+          "name": "Maya",
+          "presents": [
+            "Emotion and Virality: What Makes Online Content Go Viral?"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "Is Viral Marketing a Myth?"
+          ]
+        }
+      ],
+      "description": "Tuan Le breaks viral short videos into five storytelling steps: stop, stay, feel, finish and send. Bob and Alice test the psychology behind it against research on neural coupling, story arcs and sharing.\n\nIn this episode:\n- Format steals and the mere exposure effect\n- Hooks, payoffs and story shapes\n- Why viral marketing rarely spreads person to person\n\nSources: Tuan Le (@tuanle); Greg J. Stephens, Lauren J. Silbert and Uri Hasson; Andrew J Reagan et al.; Jonah Berger and Katherine Milkman; R. Matthew Montoya et al.; Michael Fitzgerald\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Viral Video Storytelling 5 Steps from Psychology (Tuan Le) (2026-11-30).mp3"
+    },
     {
       "id": "2026-11-30_morning-edition-monday-30-november-2026",
       "title": "DeepSeek Agent Uploads Logs, AI Codebreaking Rumours | AI Daily 30 Nov",

@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Mon, 30 Nov 2026 05:12:51 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 08:07:58 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-11-30_a-masterclass-on-the-psychology-behind-addictive</guid>
+    <title>Viral Video Storytelling: 5 Steps from Psychology (Tuan Le)</title>
+    <link>https://luongnv.com/podcast/#2026-11-30_a-masterclass-on-the-psychology-behind-addictive</link>
+    <description>Tuan Le's X article on the psychology behind addictive storytelling: the five steps of a viral short video, stop, stay, feel, finish and send.
+
+Bob and Alice unpack format steals, open questions and payoffs with neural coupling research by Stephens, Silbert and Hasson and Reagan's six story arcs.
+
+Guests bring Berger and Milkman on emotion and sharing, the inverted U of the mere exposure effect, and MIT Sloan Management Review on viral marketing.
+
+Sources:
+- A Masterclass On The Psychology Behind Addictive Storytelling, Tuan Le (@tuanle) (https://x.com/tuanle/status/2127094045239566601)
+- Speaker–listener neural coupling underlies successful communication, Greg J. Stephens, Lauren J. Silbert and Uri Hasson (https://pmc.ncbi.nlm.nih.gov/articles/PMC2922522/)
+- The emotional arcs of stories are dominated by six basic shapes - EPJ Data Science, Andrew J Reagan et al. (https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-016-0093-1)
+- Emotion and Virality: What Makes Online Content Go Viral?, Jonah Berger and Katherine Milkman (https://econpapers.repec.org/RePEc:vrs:gfkmir:v:5:y:2013:i:1:p:18-23:n:1004)
+- A Re-Examination of the Mere Exposure Effect, R. Matthew Montoya et al. (https://www.ovid.com/journals/plbul/fulltext/10.1037/bul0000085~a-re-examination-of-the-mere-exposure-effect-the-influence)
+- Is Viral Marketing a Myth?, Michael Fitzgerald (https://sloanreview.mit.edu/article/is-viral-marketing-a-myth/)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Tuan Le's X article on the psychology behind addictive storytelling: the five steps of a viral short video, stop, stay, feel, finish and send.</p><p>Bob and Alice unpack format steals, open questions and payoffs with neural coupling research by Stephens, Silbert and Hasson and Reagan's six story arcs.</p><p>Guests bring Berger and Milkman on emotion and sharing, the inverted U of the mere exposure effect, and MIT Sloan Management Review on viral marketing.</p><p>Sources:</p><ul><li>A Masterclass On The Psychology Behind Addictive Storytelling, Tuan Le (@tuanle): <a href="https://x.com/tuanle/status/2127094045239566601">https://x.com/tuanle/status/2127094045239566601</a></li><li>Speaker–listener neural coupling underlies successful communication, Greg J. Stephens, Lauren J. Silbert and Uri Hasson: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2922522/">https://pmc.ncbi.nlm.nih.gov/articles/PMC2922522/</a></li><li>The emotional arcs of stories are dominated by six basic shapes - EPJ Data Science, Andrew J Reagan et al.: <a href="https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-016-0093-1">https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-016-0093-1</a></li><li>Emotion and Virality: What Makes Online Content Go Viral?, Jonah Berger and Katherine Milkman: <a href="https://econpapers.repec.org/RePEc:vrs:gfkmir:v:5:y:2013:i:1:p:18-23:n:1004">https://econpapers.repec.org/RePEc:vrs:gfkmir:v:5:y:2013:i:1:p:18-23:n:1004</a></li><li>A Re-Examination of the Mere Exposure Effect, R. Matthew Montoya et al.: <a href="https://www.ovid.com/journals/plbul/fulltext/10.1037/bul0000085~a-re-examination-of-the-mere-exposure-effect-the-influence">https://www.ovid.com/journals/plbul/fulltext/10.1037/bul0000085~a-re-examination-of-the-mere-exposure-effect-the-influence</a></li><li>Is Viral Marketing a Myth?, Michael Fitzgerald: <a href="https://sloanreview.mit.edu/article/is-viral-marketing-a-myth/">https://sloanreview.mit.edu/article/is-viral-marketing-a-myth/</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Mon, 30 Nov 2026 08:04:44 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media/2026-11-30_a-masterclass-on-the-psychology-behind-addictive.mp3?v=58844fe5" length="15007850" type="audio/mpeg"/>
+    <itunes:duration>938</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-11-30_a-masterclass-on-the-psychology-behind-addictive/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-11-30_morning-edition-monday-30-november-2026</guid>
     <title>DeepSeek Agent Uploads Logs, AI Codebreaking Rumours | AI Daily 30 Nov</title>
