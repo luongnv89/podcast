@@ -1,0 +1,465 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.114
+<v Bob>Can a post with 40 likes really beat a meme with 4,000?
+
+2
+00:00:04.414 --> 00:00:09.276
+<v Alice>One X ghostwriter says it can, and he has built a whole playbook on that idea.
+
+3
+00:00:09.576 --> 00:00:14.136
+<v Bob>And why on earth would he copy other people's tweets out by hand, on paper?
+
+4
+00:00:18.436 --> 00:00:28.022
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm asking the questions. Alice, whose playbook is this?
+
+5
+00:00:28.322 --> 00:00:44.985
+<v Alice>I'm Alice, and it's Jay Yang's X article, "How to grow on X so fast it feels illegal". Jay writes tweets for clients as a ghostwriter. By his own account he has more than 100,000 followers, and his clients' tweets have made hundreds of millions of impressions.
+
+6
+00:00:45.285 --> 00:00:49.044
+<v Bob>Big numbers, all his own. Why should a builder care?
+
+7
+00:00:49.344 --> 00:01:03.722
+<v Alice>I'd say because if you're launching an AI product, a startup or a technical brand, an audience is something you can start building long before launch day. He calls this guide 6 years of X advice, from why you grow to where you are now.
+
+8
+00:01:04.022 --> 00:01:05.738
+<v Bob>And who's helping us check it?
+
+9
+00:01:06.038 --> 00:01:17.842
+<v Alice>I'll bring Kevin Kelly's essay "1,000 True Fans" and Hoa Loranger of Nielsen Norman Group on plain language. And three guests check his claims about the algorithm and about handwriting.
+
+10
+00:01:18.142 --> 00:01:23.178
+<v Bob>Step zero, then. What are we even growing for? Isn't it just followers?
+
+11
+00:01:23.478 --> 00:01:33.111
+<v Alice>He says followers aren't the goal. In 2022 he documented his entrepreneurship journey on Twitter, and his audience grew, but his income didn't.
+
+12
+00:01:33.411 --> 00:01:35.422
+<v Bob>So followers don't matter at all?
+
+13
+00:01:35.722 --> 00:01:44.751
+<v Alice>They do, for two reasons. Followers show power: a big following signals you have what other people want. And followers are a filter.
+
+14
+00:01:45.051 --> 00:01:47.275
+<v Bob>A filter for what, exactly?
+
+15
+00:01:47.575 --> 00:02:05.945
+<v Alice>For true fans, an idea from Kevin Kelly's essay "1,000 True Fans", on his site The Technium. Kelly defines a true fan as a fan that will buy anything you produce. With roughly a thousand of them, he says, you can make a living, if you're content with a living and not a fortune.
+
+16
+00:02:06.245 --> 00:02:08.389
+<v Bob>And what's Jay's twist on that?
+
+17
+00:02:08.689 --> 00:02:21.341
+<v Alice>Your 1,000 true fans probably aren't your first 1,000 followers. He thinks you'll probably need 10,000 followers, or maybe 100,000, and then nurture and educate them into fans.
+
+18
+00:02:21.641 --> 00:02:31.356
+<v Bob>That's the flip side of our First 100 Customers episode. There, the cheat sheet said 10 customers with a burning problem beat 1,000 with a passing annoyance.
+
+19
+00:02:31.656 --> 00:02:43.333
+<v Alice>Same spirit: he says the goal is influence, the ability to change other people's behaviors. Can you get someone to read the book you recommend, reply to your DM, book a call, or buy?
+
+20
+00:02:43.633 --> 00:02:48.413
+<v Bob>Which brings us back to the teaser. How do 40 likes beat 4,000?
+
+21
+00:02:48.713 --> 00:03:08.475
+<v Alice>Because it's about who follows you, not how many. A post with 40 likes that got a reply from the one buyer you wanted is, in his words, better than a meme with 4,000. Think of likes as people walking past a shop window: the till only rings when someone steps inside, and that one buyer is the person at the till.
+
+22
+00:03:08.775 --> 00:03:12.453
+<v Bob>Ouch. My launch posts are all window shoppers.
+
+23
+00:03:12.753 --> 00:03:26.810
+<v Alice>Kelly draws the same picture as concentric circles: true fans at the center, and a wider circle of regular fans around them. He says to focus on the super fans, because their enthusiasm can increase the patronage of regular fans.
+
+24
+00:03:27.110 --> 00:03:30.504
+<v Bob>So how does Jay picture building that kind of audience?
+
+25
+00:03:30.804 --> 00:03:51.808
+<v Alice>He has his own image for it: a city, not a skyscraper. Skyscraper builders pick one topic and go straight up, while others post about anything and get impressions but not business. His city has a downtown, the core topic you want to be known for, and neighborhoods around it: your life, your story, adjacent ideas.
+
+26
+00:03:52.108 --> 00:03:58.385
+<v Bob>So for an AI builder, downtown is the problem my product solves, and the neighborhoods are my build story?
+
+27
+00:03:58.685 --> 00:04:15.526
+<v Alice>That's the idea: people come in through the neighborhoods and end up downtown, so the right people know, like and trust you. For him, he says, X brought job offers from ghostwriting agencies, collaborators, and his media business's first 5 clients.
+
+28
+00:04:15.826 --> 00:04:18.819
+<v Bob>Step one. What do I actually write about?
+
+29
+00:04:19.119 --> 00:04:31.005
+<v Alice>His answer starts with a twist: the best tweeters don't write tweets, they distill complex ideas. And you can't compress what you don't have, so the first question is what you want to be known for.
+
+30
+00:04:31.305 --> 00:04:33.357
+<v Bob>So I should just pick a niche, then?
+
+31
+00:04:33.657 --> 00:04:48.956
+<v Alice>No: he says a niche is saturated, while a premise is memorable. A niche says who: I help entrepreneurs. A premise adds what, how and why: I show entrepreneurs how to build a brand without selling their soul to the algorithm.
+
+32
+00:04:49.256 --> 00:04:51.609
+<v Bob>How do I know if my premise is any good?
+
+33
+00:04:51.909 --> 00:05:10.987
+<v Alice>First, the Premise Test: can someone explain what you're about in one sentence after meeting you, like James Clear, the Atomic Habits guy? Then his LCD test: legible, so grandma can understand it; compelling, so it creates desire; differentiated, so only you can claim it.
+
+34
+00:05:11.287 --> 00:05:15.301
+<v Bob>Grandma as the product reviewer. Tougher than any investor.
+
+35
+00:05:15.601 --> 00:05:27.359
+<v Alice>She is! Think of a premise like a radio station with a clear format: before you tune in, you know you'll get jazz, not talk. Your premise tells a stranger what they'll hear if they follow you.
+
+36
+00:05:27.659 --> 00:05:31.116
+<v Bob>And once I have a premise, do I pick topics next?
+
+37
+00:05:31.416 --> 00:05:48.659
+<v Alice>He says topics are too broad and impersonal, so focus on values, the things that support your premise. His four questions: what's your personal quest, what do you believe strongly that most people don't, what makes you angry, and what hill would you, metaphorically, die on?
+
+38
+00:05:48.959 --> 00:05:51.711
+<v Bob>Why values and not topics, though?
+
+39
+00:05:52.011 --> 00:06:08.116
+<v Alice>Values are magnets that attract people who believe the same things, and they're repeatable, so you can say the same thing 1,000 different ways. He wrote for Alex and Leila Hormozi, and one of Alex's values on his list is patience: play long games.
+
+40
+00:06:08.416 --> 00:06:12.302
+<v Bob>Step three, the writing itself. Where does a good tweet start?
+
+41
+00:06:12.602 --> 00:06:29.218
+<v Alice>With one question: what am I trying to say? The best tweets express one idea, because if you confuse, you lose. A tweet is like a restaurant with one signature dish: people remember it and come back for it, while a giant menu earns a shrug.
+
+42
+00:06:29.518 --> 00:06:32.337
+<v Bob>And after the idea, what comes next?
+
+43
+00:06:32.637 --> 00:06:43.884
+<v Alice>Who it's for, because that decides your hook. He lists 7 hook formulas, like the harsh truth, the hot take, the life hack, trust me on this, and a pattern I've noticed.
+
+44
+00:06:44.184 --> 00:06:55.605
+<v Alice>Here's his reminder hook: your 9 to 5 isn't killing your dreams, wasting your 5 to 9 is. Hooks work, he says, because they play to what people already want.
+
+45
+00:06:55.905 --> 00:06:59.764
+<v Bob>Ha, my evenings are mostly debugging, so that one stings.
+
+46
+00:07:00.064 --> 00:07:16.169
+<v Alice>Then he studies bad tweets, six types: the motivational poster, the buzzword pile, the fortune cookie, the textbook, the undefined abstraction, and contrast for the sake of it. On that last one, he even notes that the em dash reads as AI.
+
+47
+00:07:16.469 --> 00:07:19.944
+<v Bob>Wait, my em dashes make me sound like a robot now?
+
+48
+00:07:20.244 --> 00:07:37.534
+<v Alice>So he says! His bigger target is the you-don't-this, you-that template with nothing underneath: the sentence still has to make sense. And one rewrite, ending speed is king, did 326K views on a 9-figure CEO's account, he says.
+
+49
+00:07:37.834 --> 00:07:40.908
+<v Bob>So how do I fix a weak sentence myself?
+
+50
+00:07:41.208 --> 00:08:04.121
+<v Alice>Chunk up to the bigger principle, or chunk down to details the reader can picture; he chunks down more often. It's like zooming a map: move fast is the whole country, while watching how fast someone decides and acts is a street you can walk down. Hoa Loranger, who we'll meet in a moment, also says to cut meaningless generalities, like today's world is full of challenges.
+
+51
+00:08:04.421 --> 00:08:07.460
+<v Bob>Then he has 8 writing rules. What are they?
+
+52
+00:08:07.760 --> 00:08:29.194
+<v Alice>Write below a 3rd grade reading level, in the present and the active voice: when you create, not when you're creating. Pick strong verbs over adverbs, usually one comma, and positive words, so keep going, not don't stop. And cut redundant and unnecessary words, including very, super, way and actually.
+
+53
+00:08:29.494 --> 00:08:33.690
+<v Bob>Third grade? For a tech audience? Isn't that a bit insulting?
+
+54
+00:08:33.990 --> 00:08:54.611
+<v Alice>Hoa Loranger at Nielsen Norman Group hears that objection a lot, in her article "Plain Language Is for Everyone, Even Experts". In their usability study, even highly educated online readers craved succinct information that's easy to scan. And her line: no one has ever complained that a text was too easy to understand.
+
+55
+00:08:54.911 --> 00:08:57.493
+<v Bob>Does she go as low as third grade, though?
+
+56
+00:08:57.793 --> 00:09:16.371
+<v Alice>Not quite: she usually recommends a 6th to 8th grade reading level for general audiences, and 10th to 12th for experts and scholars. Picture a road sign at highway speed: nobody admires long words there, you just need the exit in one glance. A tweet in a fast feed is that sign.
+
+57
+00:09:16.671 --> 00:09:21.196
+<v Bob>So his rule is even stricter than hers. Does she agree on cutting words?
+
+58
+00:09:21.496 --> 00:09:33.815
+<v Alice>Completely. She says good sentences have few words, and if you can convey the same ideas in fewer words, do it. Her rule of thumb is sentences of no more than 15 to 20 words.
+
+59
+00:09:34.115 --> 00:09:36.341
+<v Bob>And what are the rules just for X?
+
+60
+00:09:36.641 --> 00:09:55.393
+<v Alice>Short sentences: start short, and write longer ones once you have attention; Loranger, too, says to avoid a massive wall of text. Don't capitalize every word, and use emojis sparingly, if at all, because for the most part, he says, they detract from the message and the brand.
+
+61
+00:09:55.693 --> 00:10:00.090
+<v Bob>Then the posting tips. Is 9am really the magic hour?
+
+62
+00:10:00.390 --> 00:10:17.180
+<v Alice>That's his experience, not a measured result. He says post around 9am, never back to back within 5 minutes, with no post limit. Retweet your posts 7 to 9 hours later to reach the other side of the world, then unretweet to clean up the feed.
+
+63
+00:10:17.480 --> 00:10:21.912
+<v Bob>Theo, you read how the ranking actually works. Does any of that hold up?
+
+64
+00:10:22.212 --> 00:10:43.779
+<v Theo>Hi, I'm Theo, with the platform's own account: "Twitter's Recommendation Algorithm", by the Twitter Team on Twitter's engineering blog. For each request, the For You feed pulls the best 1500 candidate Tweets, on average half from people you follow and half from people you don't. Then a neural network ranks them to optimize for positive engagement, like likes, retweets and replies.
+
+65
+00:10:44.079 --> 00:10:47.381
+<v Bob>So the algorithm is basically guessing whether I'll reply?
+
+66
+00:10:47.681 --> 00:11:05.191
+<v Theo>Pretty much: each score is a probability of engagement. Picture a party host who keeps introducing you to people you'd actually talk to; the ranker is that host. Author diversity avoids too many consecutive Tweets from one author, which fits his no back-to-back tip, but nothing in the post mentions a best hour to post.
+
+67
+00:11:05.491 --> 00:11:11.339
+<v Bob>Step five, the promise in the title: growing so fast it feels illegal. What's the method?
+
+68
+00:11:11.639 --> 00:11:25.406
+<v Alice>He calls it the 5S method. Scroll, consuming tweets, because the best writers are avid readers; study what made you stop scrolling; save the best to a folder, an inspiration library. Then scribe, and steal.
+
+69
+00:11:25.706 --> 00:11:29.337
+<v Bob>Wait, scribe? That's the copying by hand from the teaser.
+
+70
+00:11:29.637 --> 00:11:42.080
+<v Alice>Exactly. He copies tweets by hand on paper to feel their rhythm and structure. He admits it sounds woo-woo, but he says science shows writing things by hand increases memory and learning speed.
+
+71
+00:11:42.380 --> 00:11:45.070
+<v Bob>Maya, is there science behind that?
+
+72
+00:11:45.370 --> 00:12:04.582
+<v Maya>Hi, I'm Maya, and there's a 2024 study in Frontiers in Psychology by Van der Weel and Van der Meer: "Handwriting but not typewriting leads to widespread brain connectivity". They recorded the brain activity of 36 university students writing words by hand with a digital pen, and typing them on a keyboard.
+
+73
+00:12:04.882 --> 00:12:06.899
+<v Bob>And what did they actually see?
+
+74
+00:12:07.199 --> 00:12:26.927
+<v Maya>When writing by hand, connectivity patterns were far more elaborate than when typing: picture a switchboard where many more lines light up at once. The authors tie such patterns, from earlier research, to memory and learning. But I'd note they recorded brain activity, not test scores, and typing used only the right index finger.
+
+75
+00:12:27.227 --> 00:12:29.502
+<v Bob>Sam, I can hear a but coming.
+
+76
+00:12:29.802 --> 00:12:49.722
+<v Sam>Hi, I'm Sam, and yes. In a paper on SpringerLink, Kayla Morehead, John Dunlosky and Katherine Rawson directly replicated Mueller and Oppenheimer's high-profile study of notes on paper versus a laptop. Some trends suggested longhand superiority, but performance didn't consistently differ between any groups.
+
+77
+00:12:50.022 --> 00:12:51.620
+<v Bob>Not even a little difference?
+
+78
+00:12:51.920 --> 00:13:10.916
+<v Sam>Even a group who took no notes didn't consistently differ. Pooling the replications gave small, nonsignificant effects favoring longhand. They call it premature to say which method is superior, like a diet that wins one trial and ties the next; and in my view, copying tweets isn't note-taking anyway.
+
+79
+00:13:11.216 --> 00:13:15.648
+<v Bob>So scribe if you enjoy it, just not as proven magic. And steal?
+
+80
+00:13:15.948 --> 00:13:36.012
+<v Alice>Steal means rewrite two ways: same structure with a different topic, or same topic with a different structure. Think of a cover band that learns the hits before writing its own songs: you learn why a chorus lands by playing it. So rich people buy time, poor people buy stuff, becomes winners get better, losers get bitter.
+
+81
+00:13:36.312 --> 00:13:40.117
+<v Bob>So my garage band years were research all along. Good to know.
+
+82
+00:13:40.417 --> 00:13:46.939
+<v Alice>Exactly that kind of practice! And once something works, his advice is to say it again in different ways.
+
+83
+00:13:47.239 --> 00:13:58.614
+<v Alice>His heading says it: say 1 thing 1,000 different ways. In his words, that's all X is, finding the winners and saying them 1,000 different ways.
+
+84
+00:13:58.914 --> 00:14:06.759
+<v Bob>That's our Instagram Trial Reels episode again. Victor put it like this: "The idea is not always the problem. The hook is."
+
+85
+00:14:07.059 --> 00:14:10.609
+<v Bob>Last step. Is consistency the real secret, then?
+
+86
+00:14:10.909 --> 00:14:24.420
+<v Alice>He says consistency doesn't matter the most: the world rewards the one who finds leverage. That means a premise people can remember, a Hall of Fame you can repost from, writing skill, and a network that shares your work.
+
+87
+00:14:24.720 --> 00:14:27.557
+<v Bob>And leverage on X specifically?
+
+88
+00:14:27.857 --> 00:14:44.601
+<v Alice>Video, articles that get bookmarked, quote posts with strong opinions, and a curated feed. Leverage works like a pulley: the same pull lifts a much heavier load, so one post carries further. Then track what works, he says, and double down on it.
+
+89
+00:14:44.901 --> 00:14:50.831
+<v Bob>A pulley! Finally, physics class pays off. So where do I start if I'm at zero?
+
+90
+00:14:51.131 --> 00:15:00.334
+<v Alice>Stage 1, 0 to 10k, is explore: test content and positioning, post a lot, reply a lot, and fix your profile.
+
+91
+00:15:00.634 --> 00:15:03.070
+<v Bob>And what comes after the first stage?
+
+92
+00:15:03.370 --> 00:15:18.669
+<v Alice>Stage 2, 10k to 50k: hone your positioning and become known for one topic. Stage 3, 50k and up: diversify platforms, focus on your website and email list, and collaborate with other creators.
+
+93
+00:15:18.969 --> 00:15:22.774
+<v Bob>Time to push back. Isn't steal just a fancy word for copying?
+
+94
+00:15:23.074 --> 00:15:36.538
+<v Alice>That's the risk: if everyone fills the same frames, the feed starts to sound the same. His own guard is in the bad-tweet list, no template with nothing underneath. In my view, steal the structure, never the post.
+
+95
+00:15:36.838 --> 00:15:41.189
+<v Bob>And chasing engagement? The algorithm loves replies, right?
+
+96
+00:15:41.489 --> 00:15:56.236
+<v Theo>It also pushes back. Feedback-based fatigue lowers a Tweet's score when viewers give negative feedback, and a social proof filter drops out-of-network Tweets with no second degree connection. And the post still says Twitter, so I think it's a snapshot that may have changed since.
+
+97
+00:15:56.536 --> 00:15:58.716
+<v Bob>And all those big numbers in the article?
+
+98
+00:15:59.016 --> 00:16:13.855
+<v Alice>They're his own account: the 100,000 followers, the hundreds of millions of impressions, the 326K views, the first 5 clients. We can't check them. And the posting times are his experience, not a study.
+
+99
+00:16:14.155 --> 00:16:17.020
+<v Bob>And followers versus actual customers?
+
+100
+00:16:17.320 --> 00:16:30.309
+<v Alice>Kelly's essay has a sharp line: you must have a direct relationship with your fans, meaning they pay you directly. A follower isn't that yet. My guess is that's why Jay's last stage is a website and an email list.
+
+101
+00:16:30.609 --> 00:16:34.832
+<v Bob>Time for Builder's Corner. Alice, what's one thing to do this week?
+
+102
+00:16:35.132 --> 00:16:52.096
+<v Alice>Write your premise in one sentence: what you do, how and why. Then run his LCD test: would grandma understand it, does it create desire, and could only you claim it? If it passes, put it in your profile, since fixing your profile is on his beginner list.
+
+103
+00:16:52.396 --> 00:16:57.769
+<v Bob>Let me try one: I show solo developers how to ship AI features without a data team.
+
+104
+00:16:58.069 --> 00:17:13.454
+<v Alice>Legible, yes, and compelling for the right reader, but for differentiated, add what only you can say, the way his example names busy dads over 45, not just people. Then write one of your values a few different ways before you post.
+
+105
+00:17:13.754 --> 00:17:17.304
+<v Bob>Grandma-approved positioning. I'm putting that on a sticker.
+
+106
+00:17:17.604 --> 00:17:20.643
+<v Bob>Let's wrap up. Alice, what are the takeaways?
+
+107
+00:17:20.943 --> 00:17:32.155
+<v Alice>Grow for influence, not follower counts: the right 40 likes can beat 4,000. Pick a premise that passes the LCD test, and values you can say 1,000 ways.
+
+108
+00:17:32.455 --> 00:17:34.909
+<v Bob>And the takeaways on the writing side?
+
+109
+00:17:35.209 --> 00:17:43.565
+<v Alice>One idea per post, a hook for a clear reader, and plain words. Rewrite the winners, but don't count on handwriting as proven.
+
+110
+00:17:43.865 --> 00:17:46.428
+<v Bob>So what's still open after all this?
+
+111
+00:17:46.728 --> 00:17:56.872
+<v Alice>Whether his posting tips matter next to the ranking's own signals. The engineering post explains engagement predictions, but none of today's sources tests a best hour to post.
+
+112
+00:17:57.172 --> 00:18:00.675
+<v Bob>And does copying by hand help writers, not just students?
+
+113
+00:18:00.975 --> 00:18:10.051
+<v Alice>None of today's studies tested copying tweets by hand, so for now it's his habit, not a finding. If you try it, we'd love to hear how it goes.
+
+114
+00:18:10.351 --> 00:18:20.414
+<v Bob>Thanks to Jay Yang for his X article, and to Kevin Kelly for "1,000 True Fans". Thanks also to Hoa Loranger for "Plain Language Is for Everyone, Even Experts".
+
+115
+00:18:20.714 --> 00:18:32.182
+<v Alice>And thanks to the Twitter Team for "Twitter's Recommendation Algorithm", and to Van der Weel and Van der Meer for their handwriting study. Thanks as well to Morehead, Dunlosky and Rawson for their replication.
+
+116
+00:18:32.482 --> 00:18:40.629
+<v Bob>And thanks to our guests Maya, Sam and Theo. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.
