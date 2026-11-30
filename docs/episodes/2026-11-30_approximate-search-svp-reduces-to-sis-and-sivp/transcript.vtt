@@ -1,0 +1,377 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.087
+<v Bob>Why would a paper full of reductions matter to anyone shipping post-quantum encryption?
+
+2
+00:00:05.387 --> 00:00:16.808
+<v Alice>While everyone talks about a quantum attack on structured lattices, this paper answers an old question: can cryptography rest on the worst-case hardness of searching for a short vector?
+
+3
+00:00:21.108 --> 00:00:29.848
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm the one asking the questions.
+
+4
+00:00:30.148 --> 00:00:44.843
+<v Alice>And I'm Alice. This is part two of our four-part mini series on Anthropic's lattice papers, one paper per episode. In one line, the series runs from a headline quantum attack on structured lattices down to the theory underneath.
+
+5
+00:00:45.143 --> 00:00:48.310
+<v Bob>And today we're underneath. Which paper is it?
+
+6
+00:00:48.610 --> 00:01:05.650
+<v Alice>Anthropic's paper "Approximate search SVP reduces to SIS and SIVP and, quantumly, to LWE and GapSVP", dated November 2026. Yes, the title is alphabet soup, and we'll decode every letter.
+
+7
+00:01:05.950 --> 00:01:09.070
+<v Bob>Give me the core idea in plain words first.
+
+8
+00:01:09.370 --> 00:01:25.685
+<v Alice>Here it is. If someone could solve certain random lattice puzzles on average, the paper shows how to use them to find fairly short vectors in any lattice, even the worst one. That part is classical for one kind of puzzle, and quantum for the puzzle behind encryption.
+
+9
+00:01:25.985 --> 00:01:28.338
+<v Bob>And one ground rule before we start?
+
+10
+00:01:28.638 --> 00:01:42.700
+<v Alice>Yes. These are claims in a brand-new paper, and my take is to treat them that way. A group of outside cryptographers, the Cryptography Incident Review Group, got these results from Anthropic on November 16th, and we'll hear their view.
+
+11
+00:01:43.000 --> 00:01:46.248
+<v Bob>Quick context first. Why lattices at all?
+
+12
+00:01:46.548 --> 00:02:06.659
+<v Alice>Lattice cryptography is a leading kind of post-quantum cryptography, meaning systems meant to stay secure against future quantum computers. It comes in two flavors: structured lattices, like the module lattices behind several NIST standards, and unstructured ones, which are less efficient but may offer fewer avenues for attack.
+
+13
+00:02:06.959 --> 00:02:09.522
+<v Bob>And today's paper lives on which side?
+
+14
+00:02:09.822 --> 00:02:19.072
+<v Alice>Mostly general lattices, the unstructured side. It even says plainly that it gets no results for Module-LWE, the structured problem.
+
+15
+00:02:19.372 --> 00:02:23.595
+<v Bob>Okay, so what is a lattice, for someone who never took the math?
+
+16
+00:02:23.895 --> 00:02:40.395
+<v Alice>Picture an endless orchard where the trees stand on a perfectly regular, slightly slanted grid, in hundreds of dimensions instead of two. That's a lattice: every point you can reach by adding up a few basic steps, forwards or backwards, as many times as you like.
+
+17
+00:02:40.695 --> 00:02:44.662
+<v Bob>And the shortest vector problem is the shortest hop between two trees?
+
+18
+00:02:44.962 --> 00:02:58.555
+<v Alice>Exactly that. SVP asks for a nonzero lattice vector that's as short as possible, and the approximate version accepts one within some factor of the shortest. Search means you have to hand over the vector itself.
+
+19
+00:02:58.855 --> 00:03:01.627
+<v Bob>In two dimensions I'd just grab a ruler.
+
+20
+00:03:01.927 --> 00:03:12.044
+<v Alice>And you'd be right! The paper notes that in a fixed rank these problems can be solved exactly in polynomial time. The pain comes as the number of dimensions grows.
+
+21
+00:03:12.344 --> 00:03:18.448
+<v Bob>The title says search SVP reduces to SIS. What does reduces mean here?
+
+22
+00:03:18.748 --> 00:03:36.815
+<v Alice>Imagine a friend who can solve any sudoku, and a recipe that turns your crossword into sudokus so their answers crack your crossword. The recipe is the reduction, and the friend is what the paper calls an oracle: an algorithm, classical or quantum, with no limit on its running time.
+
+23
+00:03:37.115 --> 00:03:39.934
+<v Bob>So if you can solve B, you can solve A?
+
+24
+00:03:40.234 --> 00:03:57.105
+<v Alice>Right, so B is at least as hard as A. Here A is finding short vectors in any lattice, which people believe is hard, and B is the puzzle your crypto actually uses, like SIS or LWE. Breaking the crypto would mean solving the lattice problem.
+
+25
+00:03:57.405 --> 00:04:05.652
+<v Bob>So the crypto borrows the lattice problem's hardness. And worst-case to average-case? That phrase sounds like insurance fine print.
+
+26
+00:04:05.952 --> 00:04:21.675
+<v Alice>It's like an exam where the teacher draws questions at random, plus a guarantee that anyone who aces the random questions could also answer the hardest one on the syllabus. In crypto, keys and instances are random, so the average case is what an attacker faces.
+
+27
+00:04:21.975 --> 00:04:24.812
+<v Bob>And the worst case is the one people trust?
+
+28
+00:04:25.112 --> 00:04:41.303
+<v Alice>It's the one people can study and believe is hard. This paper extends two classic bridges between them: Ajtai's reduction to the short integer solution problem, SIS, and Regev's reduction to learning with errors, LWE. Maya dug into where those came from.
+
+29
+00:04:41.603 --> 00:05:00.442
+<v Maya>Natalie Wolchover told this history in Quanta Magazine, in "A Tricky Path to Quantum-Safe Encryption". In 1997, IBM researchers Miklós Ajtai and Cynthia Dwork built the first lattice-based crypto scheme provably as hard to break as the underlying lattice problem is hard to solve.
+
+30
+00:05:00.742 --> 00:05:02.403
+<v Bob>And where does Regev come in?
+
+31
+00:05:02.703 --> 00:05:17.504
+<v Maya>In 2005, Oded Regev proved that schemes based on learning with errors are secure against quantum computers. The condition: finding the nearest point in a generic lattice is hard for quantum computers, "as most researchers presume".
+
+32
+00:05:17.804 --> 00:05:20.704
+<v Bob>So what does learning with errors actually look like?
+
+33
+00:05:21.004 --> 00:05:39.438
+<v Maya>Think of it as a teacher hiding a secret number and handing out lots of clues about it, each one nudged by a small random error. Wolchover's toy version: pick a secret odd number, multiply it by any other number, and add a small even number, many times over. Those noisy copies are the public key.
+
+34
+00:05:39.738 --> 00:05:43.294
+<v Bob>Noisy clues about a secret. Okay, I can picture that.
+
+35
+00:05:43.594 --> 00:05:52.078
+<v Alice>And the paper's version is the same idea with vectors: each LWE sample hides a secret vector behind a small Gaussian error.
+
+36
+00:05:52.378 --> 00:05:56.648
+<v Bob>The title also says search and decision. What's the difference?
+
+37
+00:05:56.948 --> 00:06:13.748
+<v Alice>A decision problem is like a metal detector: it only beeps yes or no, while a search problem makes you dig up the coin. GapSVP is the beeper version of SVP: given a length, it answers yes when the shortest vector is that short, and no when it's much longer.
+
+38
+00:06:14.048 --> 00:06:17.070
+<v Bob>And LWE comes in both versions too?
+
+39
+00:06:17.370 --> 00:06:30.150
+<v Alice>Yes. A solver finds the secret, while a distinguisher only tells real LWE samples apart from uniform random ones. The paper's quantum reduction works from either one, so even the beeper is enough.
+
+40
+00:06:30.450 --> 00:06:34.469
+<v Bob>Wait, a yes-or-no gadget can dig up the actual vector?
+
+41
+00:06:34.769 --> 00:06:47.595
+<v Alice>With a quantum computer, yes. A GapSVP solver yields a distinguisher for LWE, so the paper gets a quantum search-to-decision reduction for approximate SVP, something earlier work had asked for.
+
+42
+00:06:47.895 --> 00:06:52.931
+<v Bob>So why couldn't Ajtai's and Regev's methods already find short vectors?
+
+43
+00:06:53.231 --> 00:07:11.083
+<v Alice>Picture the grid hidden under fog. The old methods blur random points so heavily that each query looks like a fresh random puzzle, then shrink the blur step by step. But they stop at a point called the smoothing parameter, where the fog thins and the queries no longer look random.
+
+44
+00:07:11.383 --> 00:07:13.946
+<v Bob>And stopping early costs you what?
+
+45
+00:07:14.246 --> 00:07:26.387
+<v Alice>Precision. They find a full set of fairly short vectors, but not necessarily one vector within a polynomial factor of the very shortest. That gap was only closed for special kinds of lattices.
+
+46
+00:07:26.687 --> 00:07:30.492
+<v Bob>So the new idea is just: keep walking into the thin fog?
+
+47
+00:07:30.792 --> 00:07:49.196
+<v Alice>Yes, and that's the bold part, because down there, the paper says, the oracle may behave arbitrarily. So it watches how often the helper succeeds as the blur shrinks, and when that rate drops, the drop points to a direction. Then it stretches the lattice by a factor of 2 along that direction.
+
+48
+00:07:49.496 --> 00:07:53.429
+<v Bob>Stretching the lattice on purpose. That's oddly physical.
+
+49
+00:07:53.729 --> 00:08:06.764
+<v Alice>It's like a detective who learns from a witness's bad days: when the helper suddenly does worse, the failure itself is the clue. The paper shows only polynomially many stretches can happen, so the process ends.
+
+50
+00:08:07.064 --> 00:08:11.333
+<v Bob>Okay, give me the scoreboard. What exactly does the paper prove?
+
+51
+00:08:11.633 --> 00:08:29.944
+<v Alice>Think of it as three bridges into the same city. Bridge one, classical: approximate search SVP reduces to SIS, the short integer solution problem. You get a random matrix and must find a short, nonzero integer vector that it sends to zero, modulo a number.
+
+52
+00:08:30.244 --> 00:08:32.884
+<v Bob>No quantum computer needed for that one?
+
+53
+00:08:33.184 --> 00:08:47.832
+<v Alice>None. Bridge two is classical too: in the same number of dimensions, search SVP reduces to SIVP, the shortest independent vectors problem. It wants a whole set of short vectors pointing in independent directions.
+
+54
+00:08:48.132 --> 00:08:50.869
+<v Bob>And bridge three is the quantum one?
+
+55
+00:08:51.169 --> 00:09:03.311
+<v Alice>Yes: search SVP reduces quantumly to search and decision LWE, with the parameters of Regev's theorem. Quantumly, it also reduces to its own decision version, GapSVP.
+
+56
+00:09:03.611 --> 00:09:06.382
+<v Bob>That's a lot of letters landing in one place.
+
+57
+00:09:06.682 --> 00:09:18.696
+<v Alice>And with earlier work, the paper says the approximate search problems SVP, SIVP, CVP and two cousins all reduce to each other classically, changing the rank by at most one.
+
+58
+00:09:18.996 --> 00:09:25.773
+<v Bob>So it's one puzzle wearing five different hats. Lena, you read the outside reviewers. Why does this matter beyond the math?
+
+59
+00:09:26.073 --> 00:09:41.976
+<v Lena>The Cryptography Incident Review Group's statement, "Initial Assessment of Anthropic’s Findings on Lattice Cryptography", is clear on this. It says other findings in Anthropic's report strengthen the theoretical foundation for cryptography based on unstructured lattices.
+
+60
+00:09:42.276 --> 00:09:44.986
+<v Bob>Strengthen how much, in their words?
+
+61
+00:09:45.286 --> 00:10:00.374
+<v Lena>They call it meaningful evidence in support of the post-quantum security of mainstream unstructured-lattice systems. It's like an inspector who finds extra steel in the foundation of the plainer building next door, the one built on unstructured lattices.
+
+62
+00:10:00.674 --> 00:10:04.003
+<v Bob>And the attack side? Anything new against those systems?
+
+63
+00:10:04.303 --> 00:10:21.530
+<v Lena>The group says Anthropic found no improvement in classical attacks on any mainstream lattice cryptosystem, or in quantum attacks on unstructured ones. For NIST's structured standards, ML-KEM and ML-DSA, it calls the scale of the new quantum attack galactic.
+
+64
+00:10:21.830 --> 00:10:29.165
+<v Bob>Galactic. I'm using that word for my inbox from now on. Sam, you brought a sharper take on structured lattices.
+
+65
+00:10:29.465 --> 00:10:43.614
+<v Sam>Scott Aaronson, on his blog Shtetl-Optimized, assumes the headline result is correct and writes that "the structured lattice problems called RingLWE and ModuleLWE can no longer be considered quantumly hard".
+
+66
+00:10:43.914 --> 00:10:48.439
+<v Bob>That's stronger than the reviewers' wording. Where does it leave plain LWE?
+
+67
+00:10:48.739 --> 00:11:05.738
+<v Sam>He expects the field to fall back on generic LWE and lattice problems, which he calls "apparently still standing", though practical people dislike their larger key sizes. Think of it as moving from a sleek glass house to a brick one: heavier, but harder to find a shortcut through the walls.
+
+68
+00:11:06.038 --> 00:11:09.333
+<v Bob>So today's paper is adding bricks to that brick house?
+
+69
+00:11:09.633 --> 00:11:19.500
+<v Alice>In a sense, yes. It ties plain LWE to the worst-case hardness of search SVP, through a quantum reduction, with Regev's own parameters.
+
+70
+00:11:19.800 --> 00:11:23.385
+<v Bob>Let me push back. Does this prove lattice crypto is secure?
+
+71
+00:11:23.685 --> 00:11:33.880
+<v Alice>No, and that's important. A reduction moves the question: it says the crypto puzzle is as hard as finding short vectors, not that finding short vectors is hard.
+
+72
+00:11:34.180 --> 00:11:48.343
+<v Maya>Wolchover's piece is blunt about that: there's no proof that quantum computers can't find their way around lattices. Chris Peikert told her, "It could be that all these problems are actually easy." He added that it seems unlikely, given what we know.
+
+73
+00:11:48.643 --> 00:11:52.321
+<v Bob>Second objection: does any of this tell me what key size to pick?
+
+74
+00:11:52.621 --> 00:12:06.294
+<v Alice>It doesn't, and the paper says so itself: the running times are polynomial, in most cases of large degree, and the reductions give no meaningful bounds for concrete parameters. This is about foundations, not key sizes.
+
+75
+00:12:06.594 --> 00:12:12.141
+<v Bob>Third: the encryption result needs a quantum reduction. Isn't that a strange foundation?
+
+76
+00:12:12.441 --> 00:12:26.289
+<v Alice>It's the same deal as Regev's theorem, which is quantum too. The paper doesn't get a classical reduction from search SVP to LWE, so the encryption link only says LWE is as hard as search SVP is for quantum algorithms.
+
+77
+00:12:26.589 --> 00:12:29.453
+<v Bob>And the structured standards people actually deploy?
+
+78
+00:12:29.753 --> 00:12:37.935
+<v Alice>This paper doesn't rescue them. The SIS result does carry over to module lattices, but there are no results for Module-LWE.
+
+79
+00:12:38.235 --> 00:12:47.996
+<v Sam>And one practical note from Aaronson's post: he says these ModuleLWE-based systems apparently aren't used in isolation, even where they're deployed today.
+
+80
+00:12:48.296 --> 00:12:54.482
+<v Bob>Time for Builder's Corner. Alice, what's one thing a builder can do this week with a theory paper like this?
+
+81
+00:12:54.782 --> 00:13:10.202
+<v Alice>Check your key exchange. The review group recommends continuing the move to post-quantum cryptography, using hybrids that combine schemes with different mathematical foundations, and designing agile systems so one scheme can be replaced quickly.
+
+82
+00:13:10.502 --> 00:13:13.448
+<v Bob>So concretely, what do I look for?
+
+83
+00:13:13.748 --> 00:13:29.180
+<v Alice>My take: find where your TLS library or load balancer picks its key exchange, confirm you're on a hybrid post-quantum option, and make the algorithm a setting rather than hard-coded. And pick the highest security level each application can support.
+
+84
+00:13:29.480 --> 00:13:36.338
+<v Bob>Let me recap. A reduction means if you can solve B, you can solve A, so B is at least as hard as A.
+
+85
+00:13:36.638 --> 00:13:50.277
+<v Alice>And this paper links the worst case of search SVP to random SIS classically and to LWE quantumly. Per the review group, findings like these strengthen the foundation of unstructured-lattice cryptography.
+
+86
+00:13:50.577 --> 00:13:55.694
+<v Bob>But it's theory: no concrete key sizes, and nothing for Module-LWE.
+
+87
+00:13:55.994 --> 00:14:03.073
+<v Alice>Right. So the action item stays the same: keep migrating, go hybrid, and keep your crypto swappable.
+
+88
+00:14:03.373 --> 00:14:05.297
+<v Bob>What does the paper leave open?
+
+89
+00:14:05.597 --> 00:14:21.192
+<v Alice>A classical reduction from search SVP to LWE or to decision problems is still missing. And its SVP to SIVP reduction is randomized and doesn't preserve the approximation factor, so a deterministic, factor-preserving one is still open.
+
+90
+00:14:21.492 --> 00:14:24.329
+<v Bob>And the structured side, where the standards live?
+
+91
+00:14:24.629 --> 00:14:34.599
+<v Alice>The reviewers name the key question there: whether improvements to the new attack will actually reduce the cost of breaking the NIST standards or other practical structured-lattice systems.
+
+92
+00:14:34.899 --> 00:14:45.809
+<v Bob>Next time, in part three, we take on the companion paper, "A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates".
+
+93
+00:14:46.109 --> 00:15:11.206
+<v Alice>This episode is based on Anthropic's paper "Approximate search SVP reduces to SIS and SIVP and, quantumly, to LWE and GapSVP". Thanks to the Cryptography Incident Review Group for their initial assessment. And thanks to Scott Aaronson for "Now It Can Be Told" on Shtetl-Optimized, and to Natalie Wolchover for "A Tricky Path to Quantum-Safe Encryption" in Quanta Magazine.
+
+94
+00:15:11.506 --> 00:15:16.286
+<v Bob>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.
