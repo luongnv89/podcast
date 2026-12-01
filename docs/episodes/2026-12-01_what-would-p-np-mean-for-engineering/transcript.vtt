@@ -1,0 +1,433 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.432
+<v Bob>Have we spent generations engineering around the limits of our own intelligence?
+
+2
+00:00:04.732 --> 00:00:13.382
+<v Alice>One engineer argues that most of modern engineering exists to make hard problems tractable, and that the math underneath is now moving.
+
+3
+00:00:13.682 --> 00:00:17.487
+<v Bob>So which of three possible worlds are we actually living in?
+
+4
+00:00:21.787 --> 00:00:30.225
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm the one asking the questions.
+
+5
+00:00:30.525 --> 00:00:43.261
+<v Alice>And I'm Alice. Today's source is an X article by tarunyaa asking what P equals NP would mean for engineering. She writes as an engineer curious about what these results mean for how we build things.
+
+6
+00:00:43.561 --> 00:00:46.763
+<v Bob>Before we dive in, are there any ground rules for today?
+
+7
+00:00:47.063 --> 00:00:56.360
+<v Alice>Two. Her views are her own, not her employer's, she says. And for each big result she cites, we'll say who reports it and what we checked.
+
+8
+00:00:56.660 --> 00:01:00.801
+<v Bob>Okay, from zero. What are P and NP?
+
+9
+00:01:01.101 --> 00:01:13.598
+<v Alice>P is the class of problems you can solve in polynomial time, so the work grows like n to some fixed power k. NP is the class of problems whose solutions you can verify in polynomial time.
+
+10
+00:01:13.898 --> 00:01:18.376
+<v Bob>Solving versus checking. Why does that difference matter so much?
+
+11
+00:01:18.676 --> 00:01:36.488
+<v Alice>Picture a jigsaw puzzle: checking a finished one takes a glance, but building it can eat your weekend. Her classic case is SAT: with n yes-or-no variables there are two to the n possible assignments, finding a satisfying one can be incredibly difficult, and checking one is easy.
+
+12
+00:01:36.788 --> 00:01:38.968
+<v Bob>And where do her three worlds come in?
+
+13
+00:01:39.268 --> 00:02:00.017
+<v Alice>Here's her catch: k can be anything. In world one, P isn't equal to NP, and no polynomial-time algorithm exists for NP-complete problems. In world two, P equals NP but impractically, something like n to the thousandth power: technically polynomial, practically slower than brute force.
+
+14
+00:02:00.317 --> 00:02:05.097
+<v Bob>Slower than brute force. That's a very expensive way to be technically right.
+
+15
+00:02:05.397 --> 00:02:20.834
+<v Alice>Exactly! And in world three, P equals NP and it's practical, so we discover efficient algorithms for problems we've treated as intractable for decades. It's like learning that the maze you've walked for years always had a door in the wall you never tried.
+
+16
+00:02:21.134 --> 00:02:25.485
+<v Bob>Why do people get so excited about NP-complete problems in particular?
+
+17
+00:02:25.785 --> 00:02:42.283
+<v Alice>She calls them master keys: a polynomial-time algorithm for any one of them gives polynomial-time algorithms for every problem in NP. The SAT survey notes SAT was the first, shown NP-complete by Cook and Levin in the 1970s.
+
+18
+00:02:42.583 --> 00:02:46.087
+<v Bob>So why write this now? What actually changed?
+
+19
+00:02:46.387 --> 00:03:02.062
+<v Alice>Two triggers, she says. On November 25, Scott Aaronson wrote that a proof that P isn't equal to NP might be close, and there are rumors of cryptographic breakthroughs at frontier labs. Computational complexity is having a moment.
+
+20
+00:03:02.362 --> 00:03:05.784
+<v Bob>And she sorts the new results along two axes, right?
+
+21
+00:03:06.084 --> 00:03:20.652
+<v Alice>Yes. Think of it as two teams on a mountain: one finds faster trails up, the other proves how deep the bedrock goes. Her first axis is better algorithms for hard problems, and her second is fundamental bounds on algorithms.
+
+22
+00:03:20.952 --> 00:03:27.009
+<v Bob>Trail runners and geologists, I can work with that. So start with the trails: what happened with three-SAT?
+
+23
+00:03:27.309 --> 00:03:46.874
+<v Alice>Three-SAT is SAT where each clause has at most three literals, and it's NP-complete. The Exponential Time Hypothesis, ETH, conjectures that it needs exponential time in the worst case. She reports that OpenAI and Anthropic have both reported sub-exponential algorithms for it.
+
+24
+00:03:47.174 --> 00:03:50.550
+<v Bob>That's her report. Did we check any of it ourselves?
+
+25
+00:03:50.850 --> 00:04:06.700
+<v Alice>We read Anthropic's own repository. Its README says a deterministic algorithm solves three-SAT in time two to the little-o of n, refuting ETH, and that an internal research Claude model discovered it. OpenAI's version we didn't read at its source.
+
+26
+00:04:07.000 --> 00:04:10.972
+<v Bob>So is three-SAT easy now? Did P just equal NP?
+
+27
+00:04:11.272 --> 00:04:31.035
+<v Alice>No: escaping exponential scaling doesn't mean polynomial scaling, she says, though it signals more structure than we assumed. The README calls the result purely asymptotic, saying nothing about practice. She adds that it lowered Aaronson's confidence in world one; his post we read doesn't discuss it, so that's her account.
+
+28
+00:04:31.335 --> 00:04:35.941
+<v Bob>Now the bedrock team. What is VP versus VNP?
+
+29
+00:04:36.241 --> 00:04:54.174
+<v Alice>It's her algebraic cousin of P versus NP, with arithmetic circuits. Lance Fortnow explains it on his blog with two matrix functions. The determinant is computable in polynomial time; the permanent is the same formula minus its sign term, which makes a big difference in complexity.
+
+30
+00:04:54.474 --> 00:04:56.654
+<v Bob>And what did the labs claim about it?
+
+31
+00:04:56.954 --> 00:05:19.376
+<v Alice>She says both labs reported proofs that VP isn't equal to VNP: the permanent can't be computed by polynomial-size arithmetic circuits the way the determinant can. Fortnow calls Anthropic's Lean-verified proof, for now, the most important computational complexity result of the year. And per her, this nudged Aaronson back toward world one.
+
+32
+00:05:19.676 --> 00:05:23.307
+<v Bob>And the third result was about matrix multiplication?
+
+33
+00:05:23.607 --> 00:05:38.384
+<v Alice>Right. The obvious algorithm takes n cubed arithmetic operations, and in 1969 Strassen brought the exponent below three. She reports that OpenAI has since reported matching upper and lower bounds of nine quarters.
+
+34
+00:05:38.684 --> 00:05:44.184
+<v Bob>Maya, you read the blog post that set all this off. What did Aaronson actually write?
+
+35
+00:05:44.484 --> 00:06:02.853
+<v Maya>Scott Aaronson posted it on his blog Shtetl-Optimized on November 25th. He says OpenAI claims to prove the matrix multiplication exponent is exactly nine quarters, a lower bound matching its earlier upper bound. To him, the bigger shock is that AI could prove any lower bound above two.
+
+36
+00:06:03.153 --> 00:06:06.831
+<v Bob>Whoa. And what about P versus NP itself?
+
+37
+00:06:07.131 --> 00:06:26.173
+<v Maya>He now feels "in my bones, for the first time ever," that a proof that P isn't equal to NP isn't far. AI, he writes, is climbing the mountain that leads there. And his working assumption: any proof coming directly from OpenAI or Anthropic is correct, barring information to the contrary.
+
+38
+00:06:26.473 --> 00:06:29.849
+<v Bob>And the crypto rumors she mentioned? Does he touch those?
+
+39
+00:06:30.149 --> 00:06:45.123
+<v Maya>He does. He's virtually certain, from multiple reliable sources, that the labs are sitting on one or more bombshells there. But he's much less confident about their specific nature, and doesn't wish to be responsible for spreading unverified rumors.
+
+40
+00:06:45.423 --> 00:07:02.678
+<v Alice>Yesterday, in part one of Anthropic's Quantum Lattice Attack, Explained, we covered a different, public paper. Its review group wrote that the attack falls far short of compromising the current NIST standards. Today's sources don't say what these rumors are, so we won't guess.
+
+41
+00:07:02.978 --> 00:07:06.737
+<v Bob>Does any of this connect back to everyday encryption like RSA?
+
+42
+00:07:07.037 --> 00:07:20.966
+<v Alice>Her appendix is careful: integer factoring, which underpins RSA, isn't known to be NP-complete. So practical P equals NP would break RSA, but breaking RSA wouldn't imply P equals NP.
+
+43
+00:07:21.266 --> 00:07:24.003
+<v Bob>So where does she land, personally?
+
+44
+00:07:24.303 --> 00:07:39.440
+<v Alice>She says everything remains open so far. Her personal belief is that P isn't equal to NP, because she believes the world is explosive in its non-deterministic and arbitrary nature. But she recognizes that the algorithmic frontier is moving.
+
+45
+00:07:39.740 --> 00:07:44.427
+<v Bob>Let's get practical. Where does complexity actually show up in engineering?
+
+46
+00:07:44.727 --> 00:08:02.962
+<v Alice>In her view, two places. Type one is combinatorial optimization: given an enormous space of possible designs, which one best satisfies our constraints and objectives? Chip design, drug discovery, aerospace and robotics all have NP-hard formulations.
+
+47
+00:08:03.262 --> 00:08:06.382
+<v Bob>Chip design sounds like the poster child for that.
+
+48
+00:08:06.682 --> 00:08:24.796
+<v Alice>It is: billions of component locations, wire paths and routing layers. Since exhaustive search is impossible, engineers built workarounds, starting with decomposition: split chip design into synthesis, floorplanning, placement and routing, and optimize each piece.
+
+49
+00:08:25.096 --> 00:08:27.577
+<v Bob>What's the catch with splitting it up like that?
+
+50
+00:08:27.877 --> 00:08:45.515
+<v Alice>Imagine a wedding planned by committee: venue, food and band each nail their own job, and the band is still too loud for the room. That's her warning. The divisions are manmade, each subproblem affects the others, and locally optimal decisions might not produce a globally optimal design.
+
+51
+00:08:45.815 --> 00:08:48.715
+<v Bob>Ha, I think I've been to that exact wedding.
+
+52
+00:08:49.015 --> 00:09:02.816
+<v Alice>The second workaround is relaxation, and her image is lovely: search with shades of grey before producing a black-and-white design. That enables gradient-based optimization, but the relaxed optimum might not match the discrete one.
+
+53
+00:09:03.116 --> 00:09:05.261
+<v Bob>And what's the third workaround?
+
+54
+00:09:05.561 --> 00:09:23.326
+<v Alice>Heuristics: intuition and baked-in rules decide which regions of the search space deserve attention. The risk is overlooking a better move that looks unpromising at first, like move 37. All three make intractable problems manageable, but at an unknown cost to optimality.
+
+55
+00:09:23.626 --> 00:09:26.572
+<v Bob>That covers type one. So what is type two?
+
+56
+00:09:26.872 --> 00:09:42.488
+<v Alice>Correctness: does any input or operating condition violate our specification? Unlike optimization, verification can't settle for good enough, because searching a billion possibilities without finding a counterexample isn't proof that one doesn't exist.
+
+57
+00:09:42.788 --> 00:09:50.095
+<v Bob>So my favourite excuse, I didn't find a bug, isn't a proof. Then how do chip engineers prove two circuits match?
+
+58
+00:09:50.395 --> 00:10:05.601
+<v Alice>Picture a pair of drawings on a light box: wherever the lines differ, light shines through. Engineers XOR the outputs of two circuit implementations and hand that to a SAT solver: SAT means a counterexample, UNSAT proves equivalence.
+
+59
+00:10:05.901 --> 00:10:10.863
+<v Bob>But SAT is NP-complete. How does that ever finish on a real chip?
+
+60
+00:10:11.163 --> 00:10:24.929
+<v Alice>Her answer: we haven't solved NP-completeness. We build systems hierarchically, with modularity and clean interfaces, and tools exploit that structure to prune the search tree. Lena, you brought the solver side.
+
+61
+00:10:25.229 --> 00:10:44.109
+<v Lena>I did: "The Silent (R)evolution of SAT" by Johannes Fichte and colleagues in Communications of the ACM. SAT remained the embodiment of theoretical worst-case hardness, they write, yet became a central target for solving a wide variety of problems, from hardware and software verification to planning.
+
+62
+00:10:44.409 --> 00:10:48.841
+<v Bob>How did solvers get so good, if the theory says SAT is hard?
+
+63
+00:10:49.141 --> 00:11:07.499
+<v Lena>A breakthrough around the millennium catapulted practical SAT solving ahead by orders of magnitude: conflict driven clause learning, CDCL. Think of a hiker in a maze who nails up a sign at every dead end: never take this combination of turns again. Those signs are the learned clauses.
+
+64
+00:11:07.799 --> 00:11:11.193
+<v Bob>And why does it work so well on industrial problems?
+
+65
+00:11:11.493 --> 00:11:25.864
+<v Lena>The standard view, they write, is that industrial instances contain a hidden structure that the solver manages to use implicitly. There's a flip side, though: solvers still perform poorly on certain random and cryptographic instances.
+
+66
+00:11:26.164 --> 00:11:30.480
+<v Bob>So here's the big question: how does engineering change in each world?
+
+67
+00:11:30.780 --> 00:11:49.405
+<v Alice>World one, where P isn't equal to NP: we stay inside human-decomposed methods, but AI-assisted search speeds them up dramatically, with agent swarms exploring thousands of branches in parallel. If parallelism gets cheap and fast enough, we can even reshape the decompositions.
+
+68
+00:11:49.705 --> 00:11:53.800
+<v Bob>A swarm of agents loose in my maze. I like world one already.
+
+69
+00:11:54.100 --> 00:12:14.055
+<v Alice>Imagine a crowd of interns, each sent down a different corridor at once, shouting back what they find. That's the swarm: far more iterations across the same decompositions, no magic shortcut. And the SAT survey adds a caution: SAT solving hasn't yet benefited from massive parallelization.
+
+70
+00:12:14.355 --> 00:12:18.934
+<v Bob>And world two, where P equals NP but it's uselessly slow?
+
+71
+00:12:19.234 --> 00:12:32.826
+<v Alice>Even an unusable algorithm brings bounds and structural insights. For generations, engineers tweaked heuristics inside a black box, comparing tools without knowing how far either is from the best possible runtime.
+
+72
+00:12:33.126 --> 00:12:36.118
+<v Bob>That's the matrix multiplication point again, isn't it?
+
+73
+00:12:36.418 --> 00:12:53.418
+<v Alice>It's like finally learning the world record for the mile: you stop guessing how good your time is. She says establishing the bound lets engineers see how close today's methods are to the best possible. Aaronson calls it finally knowing the right answer to a central mystery of algorithms.
+
+74
+00:12:53.718 --> 00:12:56.757
+<v Bob>And world three, the dream where it's practical?
+
+75
+00:12:57.057 --> 00:13:14.102
+<v Alice>Three levels. Level one keeps today's stages but finds better solutions faster, like a faster SAT solver. Level two is joint optimization: instead of choosing a chip's netlist first and then placing and routing, optimize everything simultaneously.
+
+76
+00:13:14.402 --> 00:13:19.775
+<v Bob>So the wedding committee finally sits at one table! What excites her most about world three?
+
+77
+00:13:20.075 --> 00:13:35.720
+<v Alice>Joining type one and type two. Today we optimize an implementation and separately verify it; she asks whether we could find optimized designs that are correct by construction. A third level even revisits the rules we fixed just to keep the search manageable.
+
+78
+00:13:36.020 --> 00:13:40.627
+<v Bob>Back to the question we opened with. Have we been engineering around our own limits?
+
+79
+00:13:40.927 --> 00:13:55.423
+<v Alice>In whichever world we live in, she says, we can soon measure the extent of our intelligence by seeing how far today's designs were from the optimum. Maybe our tools are great, or maybe we've spent generations engineering around our own limitations.
+
+80
+00:13:55.723 --> 00:13:59.205
+<v Bob>So a perfect solver would hand us perfect designs?
+
+81
+00:13:59.505 --> 00:14:15.282
+<v Alice>Not quite, and here's the bittersweet part. An exact solver only solves the problem we gave it, so we're still limited by how well we model physics. Then comes physics itself: heat doesn't disappear, and signals don't propagate infinitely fast.
+
+82
+00:14:15.582 --> 00:14:18.481
+<v Bob>That's three layers, all tangled together.
+
+83
+00:14:18.781 --> 00:14:36.734
+<v Alice>Think of it as a baker who finally gets a perfect oven: now she can tell if a flat cake was the oven's fault, the recipe's, or the flour's. The oven is computation, the recipe is our model of physics, the flour is physics itself: three things she hopes we can finally pull apart.
+
+84
+00:14:37.034 --> 00:14:40.265
+<v Bob>So my flat cakes might be the flour's fault after all.
+
+85
+00:14:40.565 --> 00:14:53.984
+<v Alice>Maybe! She writes that we may discover how much of the engineered world reflects physical reality, and how much reflects the intelligence that built it. And then, simply: "I both want and don't want to know."
+
+86
+00:14:54.284 --> 00:15:00.295
+<v Bob>Honestly, same here. Counterpoints time: Sam, you brought someone who disagrees with her on the big one.
+
+87
+00:15:00.595 --> 00:15:18.407
+<v Sam>I did. Emanuele Viola, a computer science professor at Northeastern, wrote "What Happened in Fall 2026: AI and P vs NP" on the Communications of the ACM blog. He says the new findings support his iconoclastic belief that P equals NP.
+
+88
+00:15:18.707 --> 00:15:22.082
+<v Bob>The exact opposite of her bet! What's his reasoning?
+
+89
+00:15:22.382 --> 00:15:42.017
+<v Sam>History. He lists examples showing researchers have consistently underestimated the power of efficient computation, so he believes the only reasonable direction is toward P equals NP. He writes that on October 26, OpenAI proved the Exponential Time Hypothesis false, and expects more conjectures to fall soon.
+
+90
+00:15:42.317 --> 00:15:45.774
+<v Bob>So is a proof really close, or not?
+
+91
+00:15:46.074 --> 00:16:04.001
+<v Alice>Lance Fortnow is far more cautious: algebraic circuits could be much weaker than traditional ones, so VP not equal to VNP doesn't imply the Boolean separation. For now, he writes, settling P versus NP remains far out of reach for man or machine.
+
+92
+00:16:04.301 --> 00:16:09.639
+<v Bob>Next objection: these proofs came from AI models. Why should anyone trust them?
+
+93
+00:16:09.939 --> 00:16:25.069
+<v Alice>Aaronson leans on the Lean certificates the companies back their claims with. But Anthropic's README adds a caveat: Lean checks the proofs, yet no machine checks that the statement file says what the paper says. A human reader has to check that part.
+
+94
+00:16:25.369 --> 00:16:29.929
+<v Bob>And for builders: does a faster three-SAT algorithm speed up my solver tomorrow?
+
+95
+00:16:30.229 --> 00:16:42.307
+<v Lena>Not from what the survey says. There's no single best solver in practice: performance depends on the class of benchmarks and on each solver's heuristics. So measure on your own problems, whatever the asymptotics say.
+
+96
+00:16:42.607 --> 00:16:47.597
+<v Bob>Time for Builder's Corner. Alice, what's one concrete thing to try this week?
+
+97
+00:16:47.897 --> 00:17:03.405
+<v Alice>Run her equivalence trick on something small. Take two versions of the same logic, say an old rule and its refactor, and XOR their outputs. Hand that to a SAT solver: SAT gives you a counterexample input, UNSAT proves they match.
+
+98
+00:17:03.705 --> 00:17:07.638
+<v Bob>And if it says UNSAT, how do I trust that answer?
+
+99
+00:17:07.938 --> 00:17:25.575
+<v Alice>Ask for a proof: the SAT survey says modern solvers emit compact proofs that third-party tools check efficiently. The free solver MiniSat or its offspring Glucose make a good start. And from her world two: measure your heuristic against a known bound, not just another tool.
+
+100
+00:17:25.875 --> 00:17:29.042
+<v Bob>Let's wrap up. What should people remember from this one?
+
+101
+00:17:29.342 --> 00:17:50.857
+<v Alice>First, there are three practical worlds, because k can be anything. Second, the frontier is moving, with reported lab results, Aaronson feeling a proof is near and Fortnow calling it far out of reach. Third, engineering already lives with hardness through decomposition, relaxation, heuristics and structure.
+
+102
+00:17:51.157 --> 00:17:53.767
+<v Bob>So what's still open, honestly?
+
+103
+00:17:54.067 --> 00:18:09.187
+<v Alice>Almost everything, by her own account: which world we live in, and how long humans need to understand these proofs, which Aaronson says might take years. And what those crypto bombshells are, which even he won't specify without details.
+
+104
+00:18:09.487 --> 00:18:12.909
+<v Bob>And her deepest question is still hanging there, right?
+
+105
+00:18:13.209 --> 00:18:19.777
+<v Alice>Yes: how much of our engineering reflects physics, and how much reflects the intelligence that built it.
+
+106
+00:18:20.077 --> 00:18:25.194
+<v Bob>Thanks to tarunyaa for her X article on what P equals NP would mean for engineering.
+
+107
+00:18:25.494 --> 00:18:45.848
+<v Alice>And thanks to Scott Aaronson on Shtetl-Optimized, Lance Fortnow for his post on VP versus VNP, and Anthropic for its three-SAT repository. Thanks also to Emanuele Viola on the Communications of the ACM blog, Fichte and colleagues for "The Silent (R)evolution of SAT", and to Maya, Lena and Sam.
+
+108
+00:18:46.148 --> 00:18:50.929
+<v Bob>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

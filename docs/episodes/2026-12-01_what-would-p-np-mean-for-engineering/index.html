@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P vs NP for Engineers: Three Worlds, and the Math Is Moving (tarunyaa) | Build Wiz AI Show</title>
+<meta name="description" content="tarunyaa&#x27;s X article asks what P vs NP would mean for engineering, as OpenAI and Anthropic report AI-assisted results on three-SAT, VP vs VNP and matrix multiplication. Scott Aaronson feels a proof is not far; Lance Fortnow says it is far out of reach.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-01_what-would-p-np-mean-for-engineering/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-01_what-would-p-np-mean-for-engineering/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="P vs NP for Engineers: Three Worlds, and the Math Is Moving (tarunyaa)">
+<meta property="og:description" content="tarunyaa&#x27;s X article asks what P vs NP would mean for engineering, as OpenAI and Anthropic report AI-assisted results on three-SAT, VP vs VNP and matrix multiplication. Scott Aaronson feels a proof is not far; Lance Fortnow says it is far out of reach.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-01_what-would-p-np-mean-for-engineering/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media/2026-12-01_what-would-p-np-mean-for-engineering.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="P vs NP for Engineers: Three Worlds, and the Math Is Moving (tarunyaa)">
+<meta name="twitter:description" content="tarunyaa&#x27;s X article asks what P vs NP would mean for engineering, as OpenAI and Anthropic report AI-assisted results on three-SAT, VP vs VNP and matrix multiplication. Scott Aaronson feels a proof is not far; Lance Fortnow says it is far out of reach.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "P vs NP for Engineers: Three Worlds, and the Math Is Moving (tarunyaa)",
+ "description": "tarunyaa's X article asks what P vs NP would mean for engineering, as OpenAI and Anthropic report AI-assisted results on three-SAT, VP vs VNP and matrix multiplication. Scott Aaronson feels a proof is not far; Lance Fortnow says it is far out of reach.\n\nIn this episode:\n- Three worlds, from P not equal to NP to practical P = NP\n- How SAT solvers tame hard problems today\n- A SAT-based equivalence check to try this week\n\nSources: tarunyaa (@tarunyaa_); Scott Aaronson; Lance Fortnow; Anthropic; Johannes K. Fichte et al.; Emanuele Viola\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-01_what-would-p-np-mean-for-engineering/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media/2026-12-01_what-would-p-np-mean-for-engineering.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT18M58S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/"
+ },
+ "datePublished": "2026-12-01T08:33:49Z",
+ "timeRequired": "PT18M58S",
+ "isBasedOn": "https://x.com/tarunyaa_/status/2127466258744365467"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../">Build Wiz AI Show</a>
+  <h1 id="title">P vs NP for Engineers: Three Worlds, and the Math Is Moving (tarunyaa)</h1>
+  <p class="meta"><span class="dur">19 min</span> · <time datetime="2026-12-01T08:33:49Z">2026-12-01</time> · English</p>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media/2026-12-01_what-would-p-np-mean-for-engineering.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">tarunyaa&#x27;s X article asks what P vs NP would mean for engineering, as OpenAI and Anthropic report AI-assisted results on three-SAT, VP vs VNP and matrix multiplication. Scott Aaronson feels a proof is not far; Lance Fortnow says it is far out of reach.
+
+In this episode:
+- Three worlds, from P not equal to NP to practical P = NP
+- How SAT solvers tame hard problems today
+- A SAT-based equivalence check to try this week
+
+Sources: tarunyaa (@tarunyaa_); Scott Aaronson; Lance Fortnow; Anthropic; Johannes K. Fichte et al.; Emanuele Viola
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../#2026-12-01_what-would-p-np-mean-for-engineering">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media/2026-12-01_what-would-p-np-mean-for-engineering.mp3" download="Build Wiz AI Show - P vs NP for Engineers Three Worlds, and the Math Is Moving (tarunyaa) (2026-12-01).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="P vs NP for Engineers: Three Worlds, and the Math Is Moving (tarunyaa)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="tarunyaa&#x27;s X article asks what P vs NP would mean for engineering, as OpenAI and Anthropic report AI-assisted results on three-SAT, VP vs VNP and matrix multiplication. Scott Aaronson feels a proof is not far; Lance Fortnow says it is far out of reach.
+
+In this episode:
+- Three worlds, from P not equal to NP to practical P = NP
+- How SAT solvers tame hard problems today
+- A SAT-based equivalence check to try this week
+
+Sources: tarunyaa (@tarunyaa_); Scott Aaronson; Lance Fortnow; Anthropic; Johannes K. Fichte et al.; Emanuele Viola
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://x.com/tarunyaa_/status/2127466258744365467" rel="noopener">What would P=NP mean for engineering?</a> by tarunyaa (@tarunyaa_)</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Bob:</strong> Have we spent generations engineering around the limits of our own intelligence?</p>
+    <p><strong>Alice:</strong> One engineer argues that most of modern engineering exists to make hard problems tractable, and that the math underneath is now moving.</p>
+    <p><strong>Bob:</strong> So which of three possible worlds are we actually living in? Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm the one asking the questions.</p>
+    <p><strong>Alice:</strong> And I'm Alice. Today's source is an X article by tarunyaa asking what P equals NP would mean for engineering. She writes as an engineer curious about what these results mean for how we build things.</p>
+    <p><strong>Bob:</strong> Before we dive in, are there any ground rules for today?</p>
+    <p><strong>Alice:</strong> Two. Her views are her own, not her employer's, she says. And for each big result she cites, we'll say who reports it and what we checked.</p>
+    <p><strong>Bob:</strong> Okay, from zero. What are P and NP?</p>
+    <p><strong>Alice:</strong> P is the class of problems you can solve in polynomial time, so the work grows like n to some fixed power k. NP is the class of problems whose solutions you can verify in polynomial time.</p>
+    <p><strong>Bob:</strong> Solving versus checking. Why does that difference matter so much?</p>
+    <p><strong>Alice:</strong> Picture a jigsaw puzzle: checking a finished one takes a glance, but building it can eat your weekend. Her classic case is SAT: with n yes-or-no variables there are two to the n possible assignments, finding a satisfying one can be incredibly difficult, and checking one is easy.</p>
+    <p><strong>Bob:</strong> And where do her three worlds come in?</p>
+    <p><strong>Alice:</strong> Here's her catch: k can be anything. In world one, P isn't equal to NP, and no polynomial-time algorithm exists for NP-complete problems. In world two, P equals NP but impractically, something like n to the thousandth power: technically polynomial, practically slower than brute force.</p>
+    <p><strong>Bob:</strong> Slower than brute force. That's a very expensive way to be technically right.</p>
+    <p><strong>Alice:</strong> Exactly! And in world three, P equals NP and it's practical, so we discover efficient algorithms for problems we've treated as intractable for decades. It's like learning that the maze you've walked for years always had a door in the wall you never tried.</p>
+    <p><strong>Bob:</strong> Why do people get so excited about NP-complete problems in particular?</p>
+    <p><strong>Alice:</strong> She calls them master keys: a polynomial-time algorithm for any one of them gives polynomial-time algorithms for every problem in NP. The SAT survey notes SAT was the first, shown NP-complete by Cook and Levin in the 1970s.</p>
+    <p><strong>Bob:</strong> So why write this now? What actually changed?</p>
+    <p><strong>Alice:</strong> Two triggers, she says. On November 25, Scott Aaronson wrote that a proof that P isn't equal to NP might be close, and there are rumors of cryptographic breakthroughs at frontier labs. Computational complexity is having a moment.</p>
+    <p><strong>Bob:</strong> And she sorts the new results along two axes, right?</p>
+    <p><strong>Alice:</strong> Yes. Think of it as two teams on a mountain: one finds faster trails up, the other proves how deep the bedrock goes. Her first axis is better algorithms for hard problems, and her second is fundamental bounds on algorithms.</p>
+    <p><strong>Bob:</strong> Trail runners and geologists, I can work with that. So start with the trails: what happened with three-SAT?</p>
+    <p><strong>Alice:</strong> Three-SAT is SAT where each clause has at most three literals, and it's NP-complete. The Exponential Time Hypothesis, ETH, conjectures that it needs exponential time in the worst case. She reports that OpenAI and Anthropic have both reported sub-exponential algorithms for it.</p>
+    <p><strong>Bob:</strong> That's her report. Did we check any of it ourselves?</p>
+    <p><strong>Alice:</strong> We read Anthropic's own repository. Its README says a deterministic algorithm solves three-SAT in time two to the little-o of n, refuting ETH, and that an internal research Claude model discovered it. OpenAI's version we didn't read at its source.</p>
+    <p><strong>Bob:</strong> So is three-SAT easy now? Did P just equal NP?</p>
+    <p><strong>Alice:</strong> No: escaping exponential scaling doesn't mean polynomial scaling, she says, though it signals more structure than we assumed. The README calls the result purely asymptotic, saying nothing about practice. She adds that it lowered Aaronson's confidence in world one; his post we read doesn't discuss it, so that's her account.</p>
+    <p><strong>Bob:</strong> Now the bedrock team. What is VP versus VNP?</p>
+    <p><strong>Alice:</strong> It's her algebraic cousin of P versus NP, with arithmetic circuits. Lance Fortnow explains it on his blog with two matrix functions. The determinant is computable in polynomial time; the permanent is the same formula minus its sign term, which makes a big difference in complexity.</p>
+    <p><strong>Bob:</strong> And what did the labs claim about it?</p>
+    <p><strong>Alice:</strong> She says both labs reported proofs that VP isn't equal to VNP: the permanent can't be computed by polynomial-size arithmetic circuits the way the determinant can. Fortnow calls Anthropic's Lean-verified proof, for now, the most important computational complexity result of the year. And per her, this nudged Aaronson back toward world one.</p>
+    <p><strong>Bob:</strong> And the third result was about matrix multiplication?</p>
+    <p><strong>Alice:</strong> Right. The obvious algorithm takes n cubed arithmetic operations, and in 1969 Strassen brought the exponent below three. She reports that OpenAI has since reported matching upper and lower bounds of nine quarters.</p>
+    <p><strong>Bob:</strong> Maya, you read the blog post that set all this off. What did Aaronson actually write?</p>
+    <p><strong>Maya:</strong> Scott Aaronson posted it on his blog Shtetl-Optimized on November 25th. He says OpenAI claims to prove the matrix multiplication exponent is exactly nine quarters, a lower bound matching its earlier upper bound. To him, the bigger shock is that AI could prove any lower bound above two.</p>
+    <p><strong>Bob:</strong> Whoa. And what about P versus NP itself?</p>
+    <p><strong>Maya:</strong> He now feels "in my bones, for the first time ever," that a proof that P isn't equal to NP isn't far. AI, he writes, is climbing the mountain that leads there. And his working assumption: any proof coming directly from OpenAI or Anthropic is correct, barring information to the contrary.</p>
+    <p><strong>Bob:</strong> And the crypto rumors she mentioned? Does he touch those?</p>
+    <p><strong>Maya:</strong> He does. He's virtually certain, from multiple reliable sources, that the labs are sitting on one or more bombshells there. But he's much less confident about their specific nature, and doesn't wish to be responsible for spreading unverified rumors.</p>
+    <p><strong>Alice:</strong> Yesterday, in part one of Anthropic's Quantum Lattice Attack, Explained, we covered a different, public paper. Its review group wrote that the attack falls far short of compromising the current NIST standards. Today's sources don't say what these rumors are, so we won't guess.</p>
+    <p><strong>Bob:</strong> Does any of this connect back to everyday encryption like RSA?</p>
+    <p><strong>Alice:</strong> Her appendix is careful: integer factoring, which underpins RSA, isn't known to be NP-complete. So practical P equals NP would break RSA, but breaking RSA wouldn't imply P equals NP.</p>
+    <p><strong>Bob:</strong> So where does she land, personally?</p>
+    <p><strong>Alice:</strong> She says everything remains open so far. Her personal belief is that P isn't equal to NP, because she believes the world is explosive in its non-deterministic and arbitrary nature. But she recognizes that the algorithmic frontier is moving.</p>
+    <p><strong>Bob:</strong> Let's get practical. Where does complexity actually show up in engineering?</p>
+    <p><strong>Alice:</strong> In her view, two places. Type one is combinatorial optimization: given an enormous space of possible designs, which one best satisfies our constraints and objectives? Chip design, drug discovery, aerospace and robotics all have NP-hard formulations.</p>
+    <p><strong>Bob:</strong> Chip design sounds like the poster child for that.</p>
+    <p><strong>Alice:</strong> It is: billions of component locations, wire paths and routing layers. Since exhaustive search is impossible, engineers built workarounds, starting with decomposition: split chip design into synthesis, floorplanning, placement and routing, and optimize each piece.</p>
+    <p><strong>Bob:</strong> What's the catch with splitting it up like that?</p>
+    <p><strong>Alice:</strong> Imagine a wedding planned by committee: venue, food and band each nail their own job, and the band is still too loud for the room. That's her warning. The divisions are manmade, each subproblem affects the others, and locally optimal decisions might not produce a globally optimal design.</p>
+    <p><strong>Bob:</strong> Ha, I think I've been to that exact wedding.</p>
+    <p><strong>Alice:</strong> The second workaround is relaxation, and her image is lovely: search with shades of grey before producing a black-and-white design. That enables gradient-based optimization, but the relaxed optimum might not match the discrete one.</p>
+    <p><strong>Bob:</strong> And what's the third workaround?</p>
+    <p><strong>Alice:</strong> Heuristics: intuition and baked-in rules decide which regions of the search space deserve attention. The risk is overlooking a better move that looks unpromising at first, like move 37. All three make intractable problems manageable, but at an unknown cost to optimality.</p>
+    <p><strong>Bob:</strong> That covers type one. So what is type two?</p>
+    <p><strong>Alice:</strong> Correctness: does any input or operating condition violate our specification? Unlike optimization, verification can't settle for good enough, because searching a billion possibilities without finding a counterexample isn't proof that one doesn't exist.</p>
+    <p><strong>Bob:</strong> So my favourite excuse, I didn't find a bug, isn't a proof. Then how do chip engineers prove two circuits match?</p>
+    <p><strong>Alice:</strong> Picture a pair of drawings on a light box: wherever the lines differ, light shines through. Engineers XOR the outputs of two circuit implementations and hand that to a SAT solver: SAT means a counterexample, UNSAT proves equivalence.</p>
+    <p><strong>Bob:</strong> But SAT is NP-complete. How does that ever finish on a real chip?</p>
+    <p><strong>Alice:</strong> Her answer: we haven't solved NP-completeness. We build systems hierarchically, with modularity and clean interfaces, and tools exploit that structure to prune the search tree. Lena, you brought the solver side.</p>
+    <p><strong>Lena:</strong> I did: "The Silent (R)evolution of SAT" by Johannes Fichte and colleagues in Communications of the ACM. SAT remained the embodiment of theoretical worst-case hardness, they write, yet became a central target for solving a wide variety of problems, from hardware and software verification to planning.</p>
+    <p><strong>Bob:</strong> How did solvers get so good, if the theory says SAT is hard?</p>
+    <p><strong>Lena:</strong> A breakthrough around the millennium catapulted practical SAT solving ahead by orders of magnitude: conflict driven clause learning, CDCL. Think of a hiker in a maze who nails up a sign at every dead end: never take this combination of turns again. Those signs are the learned clauses.</p>
+    <p><strong>Bob:</strong> And why does it work so well on industrial problems?</p>
+    <p><strong>Lena:</strong> The standard view, they write, is that industrial instances contain a hidden structure that the solver manages to use implicitly. There's a flip side, though: solvers still perform poorly on certain random and cryptographic instances.</p>
+    <p><strong>Bob:</strong> So here's the big question: how does engineering change in each world?</p>
+    <p><strong>Alice:</strong> World one, where P isn't equal to NP: we stay inside human-decomposed methods, but AI-assisted search speeds them up dramatically, with agent swarms exploring thousands of branches in parallel. If parallelism gets cheap and fast enough, we can even reshape the decompositions.</p>
+    <p><strong>Bob:</strong> A swarm of agents loose in my maze. I like world one already.</p>
+    <p><strong>Alice:</strong> Imagine a crowd of interns, each sent down a different corridor at once, shouting back what they find. That's the swarm: far more iterations across the same decompositions, no magic shortcut. And the SAT survey adds a caution: SAT solving hasn't yet benefited from massive parallelization.</p>
+    <p><strong>Bob:</strong> And world two, where P equals NP but it's uselessly slow?</p>
+    <p><strong>Alice:</strong> Even an unusable algorithm brings bounds and structural insights. For generations, engineers tweaked heuristics inside a black box, comparing tools without knowing how far either is from the best possible runtime.</p>
+    <p><strong>Bob:</strong> That's the matrix multiplication point again, isn't it?</p>
+    <p><strong>Alice:</strong> It's like finally learning the world record for the mile: you stop guessing how good your time is. She says establishing the bound lets engineers see how close today's methods are to the best possible. Aaronson calls it finally knowing the right answer to a central mystery of algorithms.</p>
+    <p><strong>Bob:</strong> And world three, the dream where it's practical?</p>
+    <p><strong>Alice:</strong> Three levels. Level one keeps today's stages but finds better solutions faster, like a faster SAT solver. Level two is joint optimization: instead of choosing a chip's netlist first and then placing and routing, optimize everything simultaneously.</p>
+    <p><strong>Bob:</strong> So the wedding committee finally sits at one table! What excites her most about world three?</p>
+    <p><strong>Alice:</strong> Joining type one and type two. Today we optimize an implementation and separately verify it; she asks whether we could find optimized designs that are correct by construction. A third level even revisits the rules we fixed just to keep the search manageable.</p>
+    <p><strong>Bob:</strong> Back to the question we opened with. Have we been engineering around our own limits?</p>
+    <p><strong>Alice:</strong> In whichever world we live in, she says, we can soon measure the extent of our intelligence by seeing how far today's designs were from the optimum. Maybe our tools are great, or maybe we've spent generations engineering around our own limitations.</p>
+    <p><strong>Bob:</strong> So a perfect solver would hand us perfect designs?</p>
+    <p><strong>Alice:</strong> Not quite, and here's the bittersweet part. An exact solver only solves the problem we gave it, so we're still limited by how well we model physics. Then comes physics itself: heat doesn't disappear, and signals don't propagate infinitely fast.</p>
+    <p><strong>Bob:</strong> That's three layers, all tangled together.</p>
+    <p><strong>Alice:</strong> Think of it as a baker who finally gets a perfect oven: now she can tell if a flat cake was the oven's fault, the recipe's, or the flour's. The oven is computation, the recipe is our model of physics, the flour is physics itself: three things she hopes we can finally pull apart.</p>
+    <p><strong>Bob:</strong> So my flat cakes might be the flour's fault after all.</p>
+    <p><strong>Alice:</strong> Maybe! She writes that we may discover how much of the engineered world reflects physical reality, and how much reflects the intelligence that built it. And then, simply: "I both want and don't want to know."</p>
+    <p><strong>Bob:</strong> Honestly, same here. Counterpoints time: Sam, you brought someone who disagrees with her on the big one.</p>
+    <p><strong>Sam:</strong> I did. Emanuele Viola, a computer science professor at Northeastern, wrote "What Happened in Fall 2026: AI and P vs NP" on the Communications of the ACM blog. He says the new findings support his iconoclastic belief that P equals NP.</p>
+    <p><strong>Bob:</strong> The exact opposite of her bet! What's his reasoning?</p>
+    <p><strong>Sam:</strong> History. He lists examples showing researchers have consistently underestimated the power of efficient computation, so he believes the only reasonable direction is toward P equals NP. He writes that on October 26, OpenAI proved the Exponential Time Hypothesis false, and expects more conjectures to fall soon.</p>
+    <p><strong>Bob:</strong> So is a proof really close, or not?</p>
+    <p><strong>Alice:</strong> Lance Fortnow is far more cautious: algebraic circuits could be much weaker than traditional ones, so VP not equal to VNP doesn't imply the Boolean separation. For now, he writes, settling P versus NP remains far out of reach for man or machine.</p>
+    <p><strong>Bob:</strong> Next objection: these proofs came from AI models. Why should anyone trust them?</p>
+    <p><strong>Alice:</strong> Aaronson leans on the Lean certificates the companies back their claims with. But Anthropic's README adds a caveat: Lean checks the proofs, yet no machine checks that the statement file says what the paper says. A human reader has to check that part.</p>
+    <p><strong>Bob:</strong> And for builders: does a faster three-SAT algorithm speed up my solver tomorrow?</p>
+    <p><strong>Lena:</strong> Not from what the survey says. There's no single best solver in practice: performance depends on the class of benchmarks and on each solver's heuristics. So measure on your own problems, whatever the asymptotics say.</p>
+    <p><strong>Bob:</strong> Time for Builder's Corner. Alice, what's one concrete thing to try this week?</p>
+    <p><strong>Alice:</strong> Run her equivalence trick on something small. Take two versions of the same logic, say an old rule and its refactor, and XOR their outputs. Hand that to a SAT solver: SAT gives you a counterexample input, UNSAT proves they match.</p>
+    <p><strong>Bob:</strong> And if it says UNSAT, how do I trust that answer?</p>
+    <p><strong>Alice:</strong> Ask for a proof: the SAT survey says modern solvers emit compact proofs that third-party tools check efficiently. The free solver MiniSat or its offspring Glucose make a good start. And from her world two: measure your heuristic against a known bound, not just another tool.</p>
+    <p><strong>Bob:</strong> Let's wrap up. What should people remember from this one?</p>
+    <p><strong>Alice:</strong> First, there are three practical worlds, because k can be anything. Second, the frontier is moving, with reported lab results, Aaronson feeling a proof is near and Fortnow calling it far out of reach. Third, engineering already lives with hardness through decomposition, relaxation, heuristics and structure.</p>
+    <p><strong>Bob:</strong> So what's still open, honestly?</p>
+    <p><strong>Alice:</strong> Almost everything, by her own account: which world we live in, and how long humans need to understand these proofs, which Aaronson says might take years. And what those crypto bombshells are, which even he won't specify without details.</p>
+    <p><strong>Bob:</strong> And her deepest question is still hanging there, right?</p>
+    <p><strong>Alice:</strong> Yes: how much of our engineering reflects physics, and how much reflects the intelligence that built it.</p>
+    <p><strong>Bob:</strong> Thanks to tarunyaa for her X article on what P equals NP would mean for engineering.</p>
+    <p><strong>Alice:</strong> And thanks to Scott Aaronson on Shtetl-Optimized, Lance Fortnow for his post on VP versus VNP, and Anthropic for its three-SAT repository. Thanks also to Emanuele Viola on the Communications of the ACM blog, Fichte and colleagues for "The Silent (R)evolution of SAT", and to Maya, Lena and Sam.</p>
+    <p><strong>Bob:</strong> That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-01_what-would-p-np-mean-for-engineering/", "title": "P vs NP for Engineers: Three Worlds, and the Math Is Moving (tarunyaa)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-01_what-would-p-np-mean-for-engineering", "episode_title": "P vs NP for Engineers: Three Worlds, and the Math Is Moving (tarunyaa)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-12-01_what-would-p-np-mean-for-engineering", "title": "P vs NP for Engineers: Three Worlds, and the Math Is Moving (tarunyaa)", "summary": ["What if the hard problems got easy? tarunyaa's X article maps three P vs NP worlds for engineers, as labs report AI-assisted results on three-SAT and VP vs VNP.", "Scott Aaronson now feels a proof that P differs from NP is not far; Lance Fortnow says it remains far out of reach; Emanuele Viola bets P equals NP.", "For builders: how SAT solvers and decomposition already tame NP-hard design problems, why known bounds matter, and an equivalence check to try."], "description": "tarunyaa's X article asks what P vs NP would mean for engineering, as OpenAI and Anthropic report AI-assisted results on three-SAT, VP vs VNP and matrix multiplication. Scott Aaronson feels a proof is not far; Lance Fortnow says it is far out of reach.\n\nIn this episode:\n- Three worlds, from P not equal to NP to practical P = NP\n- How SAT solvers tame hard problems today\n- A SAT-based equivalence check to try this week\n\nSources: tarunyaa (@tarunyaa_); Scott Aaronson; Lance Fortnow; Anthropic; Johannes K. Fichte et al.; Emanuele Viola\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "What would P=NP mean for engineering?", "author": "tarunyaa (@tarunyaa_)", "url": "https://x.com/tarunyaa_/status/2127466258744365467", "kind": "x"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>

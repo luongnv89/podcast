@@ -24,8 +24,94 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-01T05:12:46Z",
+  "updated": "2026-12-01T08:37:05Z",
   "episodes": [
+    {
+      "id": "2026-12-01_what-would-p-np-mean-for-engineering",
+      "title": "P vs NP for Engineers: Three Worlds, and the Math Is Moving (tarunyaa)",
+      "summary": [
+        "What if the hard problems got easy? tarunyaa's X article maps three P vs NP worlds for engineers, as labs report AI-assisted results on three-SAT and VP vs VNP.",
+        "Scott Aaronson now feels a proof that P differs from NP is not far; Lance Fortnow says it remains far out of reach; Emanuele Viola bets P equals NP.",
+        "For builders: how SAT solvers and decomposition already tame NP-hard design problems, why known bounds matter, and an equivalence check to try."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-01T08:33:49Z",
+      "duration_s": 1137.529,
+      "size_bytes": 18201905,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-01_what-would-p-np-mean-for-engineering.mp3",
+      "audio_sha256": "6f7703fb7afec40b2d4d4185073e6578d60ca33600dc0dd444d10aedc2c8df6a",
+      "transcript": "episodes/2026-12-01_what-would-p-np-mean-for-engineering/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "What would P=NP mean for engineering?",
+        "author": "tarunyaa (@tarunyaa_)",
+        "url": "https://x.com/tarunyaa_/status/2127466258744365467",
+        "published": "2026-11-30T18:14:17Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "What would P=NP mean for engineering?",
+          "author": "tarunyaa (@tarunyaa_)",
+          "url": "https://x.com/tarunyaa_/status/2127466258744365467"
+        },
+        {
+          "title": "HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT",
+          "author": "Scott Aaronson",
+          "url": "https://scottaaronson.blog/?p=10379"
+        },
+        {
+          "title": "VP ≠ VNP",
+          "author": "Lance Fortnow",
+          "url": "https://blog.computationalcomplexity.org/2026/11/vp-vnp.html"
+        },
+        {
+          "title": "formal-math/eth/README.md at main · anthropics/formal-math",
+          "author": "Anthropic",
+          "url": "https://github.com/anthropics/formal-math/blob/main/eth/README.md"
+        },
+        {
+          "title": "The Silent (R)evolution of SAT",
+          "author": "Johannes K. Fichte et al.",
+          "url": "https://dl.acm.org/doi/fullHtml/10.1145/3560469"
+        },
+        {
+          "title": "What Happened in Fall 2026: AI and P vs NP",
+          "author": "Emanuele Viola",
+          "url": "https://cacm.acm.org/blogcacm/what-happened-in-fall-2026-ai-and-p-vs-np"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT"
+          ]
+        },
+        {
+          "name": "Lena",
+          "presents": [
+            "The Silent (R)evolution of SAT"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "What Happened in Fall 2026: AI and P vs NP"
+          ]
+        }
+      ],
+      "description": "tarunyaa's X article asks what P vs NP would mean for engineering, as OpenAI and Anthropic report AI-assisted results on three-SAT, VP vs VNP and matrix multiplication. Scott Aaronson feels a proof is not far; Lance Fortnow says it is far out of reach.\n\nIn this episode:\n- Three worlds, from P not equal to NP to practical P = NP\n- How SAT solvers tame hard problems today\n- A SAT-based equivalence check to try this week\n\nSources: tarunyaa (@tarunyaa_); Scott Aaronson; Lance Fortnow; Anthropic; Johannes K. Fichte et al.; Emanuele Viola\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - P vs NP for Engineers Three Worlds, and the Math Is Moving (tarunyaa) (2026-12-01).mp3"
+    },
     {
       "id": "2026-12-01_morning-edition-tuesday-1-december-2026",
       "title": "Claude's Quantum Attack, Anthropic Delays Pretraining | AI Daily 1 Dec",

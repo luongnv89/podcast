@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Tue, 01 Dec 2026 05:12:46 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 08:37:05 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-01_what-would-p-np-mean-for-engineering</guid>
+    <title>P vs NP for Engineers: Three Worlds, and the Math Is Moving (tarunyaa)</title>
+    <link>https://luongnv.com/podcast/#2026-12-01_what-would-p-np-mean-for-engineering</link>
+    <description>What if the hard problems got easy? tarunyaa's X article maps three P vs NP worlds for engineers, as labs report AI-assisted results on three-SAT and VP vs VNP.
+
+Scott Aaronson now feels a proof that P differs from NP is not far; Lance Fortnow says it remains far out of reach; Emanuele Viola bets P equals NP.
+
+For builders: how SAT solvers and decomposition already tame NP-hard design problems, why known bounds matter, and an equivalence check to try.
+
+Sources:
+- What would P=NP mean for engineering?, tarunyaa (@tarunyaa_) (https://x.com/tarunyaa_/status/2127466258744365467)
+- HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT, Scott Aaronson (https://scottaaronson.blog/?p=10379)
+- VP ≠ VNP, Lance Fortnow (https://blog.computationalcomplexity.org/2026/11/vp-vnp.html)
+- formal-math/eth/README.md at main · anthropics/formal-math, Anthropic (https://github.com/anthropics/formal-math/blob/main/eth/README.md)
+- The Silent (R)evolution of SAT, Johannes K. Fichte et al. (https://dl.acm.org/doi/fullHtml/10.1145/3560469)
+- What Happened in Fall 2026: AI and P vs NP, Emanuele Viola (https://cacm.acm.org/blogcacm/what-happened-in-fall-2026-ai-and-p-vs-np)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>What if the hard problems got easy? tarunyaa's X article maps three P vs NP worlds for engineers, as labs report AI-assisted results on three-SAT and VP vs VNP.</p><p>Scott Aaronson now feels a proof that P differs from NP is not far; Lance Fortnow says it remains far out of reach; Emanuele Viola bets P equals NP.</p><p>For builders: how SAT solvers and decomposition already tame NP-hard design problems, why known bounds matter, and an equivalence check to try.</p><p>Sources:</p><ul><li>What would P=NP mean for engineering?, tarunyaa (@tarunyaa_): <a href="https://x.com/tarunyaa_/status/2127466258744365467">https://x.com/tarunyaa_/status/2127466258744365467</a></li><li>HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT, Scott Aaronson: <a href="https://scottaaronson.blog/?p=10379">https://scottaaronson.blog/?p=10379</a></li><li>VP ≠ VNP, Lance Fortnow: <a href="https://blog.computationalcomplexity.org/2026/11/vp-vnp.html">https://blog.computationalcomplexity.org/2026/11/vp-vnp.html</a></li><li>formal-math/eth/README.md at main · anthropics/formal-math, Anthropic: <a href="https://github.com/anthropics/formal-math/blob/main/eth/README.md">https://github.com/anthropics/formal-math/blob/main/eth/README.md</a></li><li>The Silent (R)evolution of SAT, Johannes K. Fichte et al.: <a href="https://dl.acm.org/doi/fullHtml/10.1145/3560469">https://dl.acm.org/doi/fullHtml/10.1145/3560469</a></li><li>What Happened in Fall 2026: AI and P vs NP, Emanuele Viola: <a href="https://cacm.acm.org/blogcacm/what-happened-in-fall-2026-ai-and-p-vs-np">https://cacm.acm.org/blogcacm/what-happened-in-fall-2026-ai-and-p-vs-np</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 08:33:49 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media/2026-12-01_what-would-p-np-mean-for-engineering.mp3?v=6f7703fb" length="18201905" type="audio/mpeg"/>
+    <itunes:duration>1138</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-01_what-would-p-np-mean-for-engineering/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-01_morning-edition-tuesday-1-december-2026</guid>
     <title>Claude's Quantum Attack, Anthropic Delays Pretraining | AI Daily 1 Dec</title>
