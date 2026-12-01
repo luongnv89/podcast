@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Mon, 30 Nov 2026 23:59:06 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 00:11:44 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-11-30_a-converse-of-the-dual-attack-and-a-quantum</guid>
+    <title>LWE Dual Attack in Reverse: Lattice Crypto Gets Sturdier (Part 3 of 4)</title>
+    <link>https://luongnv.com/podcast/#2026-11-30_a-converse-of-the-dual-attack-and-a-quantum</link>
+    <description>Anthropic's "A converse of the dual attack" proves that any circuit telling lattice noise from static hands a quantum attacker a short dual vector.
+
+At small noise rates, LWE and approximate SIVP become quantumly equivalent, pinned to where the basic dual attack is estimated to succeed.
+
+Part three of four: the CIRG, Scott Aaronson, and Ducas and Pulles weigh in; no classical speedup claimed on mainstream lattice systems, hybrids still advised.
+
+Sources:
+- A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates, Anthropic
+- formal-math/lattices at main · anthropics/formal-math, Anthropic (https://github.com/anthropics/formal-math/tree/main/lattices)
+- A Decade of Lattice Cryptography, Chris Peikert (https://eprint.iacr.org/2015/939)
+- Initial Assessment of Anthropic’s Findings on Lattice Cryptography, Cryptography Incident Review Group (https://cirg.org/statements/1/)
+- Now It Can Be Told, Scott Aaronson (https://scottaaronson.blog/?p=10405)
+- Does the Dual-Sieve Attack on Learning with Errors even Work?, Léo Ducas and Ludo Pulles (https://eprint.iacr.org/2023/302)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Anthropic's "A converse of the dual attack" proves that any circuit telling lattice noise from static hands a quantum attacker a short dual vector.</p><p>At small noise rates, LWE and approximate SIVP become quantumly equivalent, pinned to where the basic dual attack is estimated to succeed.</p><p>Part three of four: the CIRG, Scott Aaronson, and Ducas and Pulles weigh in; no classical speedup claimed on mainstream lattice systems, hybrids still advised.</p><p>Sources:</p><ul><li>A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates, Anthropic</li><li>formal-math/lattices at main · anthropics/formal-math, Anthropic: <a href="https://github.com/anthropics/formal-math/tree/main/lattices">https://github.com/anthropics/formal-math/tree/main/lattices</a></li><li>A Decade of Lattice Cryptography, Chris Peikert: <a href="https://eprint.iacr.org/2015/939">https://eprint.iacr.org/2015/939</a></li><li>Initial Assessment of Anthropic’s Findings on Lattice Cryptography, Cryptography Incident Review Group: <a href="https://cirg.org/statements/1/">https://cirg.org/statements/1/</a></li><li>Now It Can Be Told, Scott Aaronson: <a href="https://scottaaronson.blog/?p=10405">https://scottaaronson.blog/?p=10405</a></li><li>Does the Dual-Sieve Attack on Learning with Errors even Work?, Léo Ducas and Ludo Pulles: <a href="https://eprint.iacr.org/2023/302">https://eprint.iacr.org/2023/302</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 00:08:32 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media/2026-11-30_a-converse-of-the-dual-attack-and-a-quantum.mp3?v=4c25a2e2" length="14742457" type="audio/mpeg"/>
+    <itunes:duration>921</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-11-30_a-converse-of-the-dual-attack-and-a-quantum/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-11-30_approximate-search-svp-reduces-to-sis-and-sivp</guid>
     <title>Lattice Crypto Foundations: Why SVP Backs SIS and LWE (Part 2 of 4)</title>

@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LWE Dual Attack in Reverse: Lattice Crypto Gets Sturdier (Part 3 of 4) | Build Wiz AI Show</title>
+<meta name="description" content="Anthropic&#x27;s paper &quot;A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates&quot; turns a classic attack on LWE around. Part three of four explains what that means for plain LWE&#x27;s worst-case foundations, and for builders.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-11-30_a-converse-of-the-dual-attack-and-a-quantum/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-11-30_a-converse-of-the-dual-attack-and-a-quantum/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="LWE Dual Attack in Reverse: Lattice Crypto Gets Sturdier (Part 3 of 4)">
+<meta property="og:description" content="Anthropic&#x27;s paper &quot;A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates&quot; turns a classic attack on LWE around. Part three of four explains what that means for plain LWE&#x27;s worst-case foundations, and for builders.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-11-30_a-converse-of-the-dual-attack-and-a-quantum/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media/2026-11-30_a-converse-of-the-dual-attack-and-a-quantum.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="LWE Dual Attack in Reverse: Lattice Crypto Gets Sturdier (Part 3 of 4)">
+<meta name="twitter:description" content="Anthropic&#x27;s paper &quot;A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates&quot; turns a classic attack on LWE around. Part three of four explains what that means for plain LWE&#x27;s worst-case foundations, and for builders.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "LWE Dual Attack in Reverse: Lattice Crypto Gets Sturdier (Part 3 of 4)",
+ "description": "Anthropic's paper \"A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates\" turns a classic attack on LWE around. Part three of four explains what that means for plain LWE's worst-case foundations, and for builders.\n\nIn this episode:\n- The dual attack and its quantum converse\n- Why the noise rate sets the strength of LWE's proof\n- The CIRG's assessment and a hybrid key exchange tip\n\nSources: Anthropic; Cryptography Incident Review Group; Scott Aaronson; Léo Ducas and Ludo Pulles; Chris Peikert\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-11-30_a-converse-of-the-dual-attack-and-a-quantum/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media/2026-11-30_a-converse-of-the-dual-attack-and-a-quantum.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT15M21S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/"
+ },
+ "datePublished": "2026-12-01T00:08:32Z",
+ "timeRequired": "PT15M21S"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../">Build Wiz AI Show</a>
+  <h1 id="title">LWE Dual Attack in Reverse: Lattice Crypto Gets Sturdier (Part 3 of 4)</h1>
+  <p class="meta"><span class="dur">15 min</span> · <time datetime="2026-12-01T00:08:32Z">2026-12-01</time> · English</p>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media/2026-11-30_a-converse-of-the-dual-attack-and-a-quantum.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Anthropic&#x27;s paper &quot;A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates&quot; turns a classic attack on LWE around. Part three of four explains what that means for plain LWE&#x27;s worst-case foundations, and for builders.
+
+In this episode:
+- The dual attack and its quantum converse
+- Why the noise rate sets the strength of LWE&#x27;s proof
+- The CIRG&#x27;s assessment and a hybrid key exchange tip
+
+Sources: Anthropic; Cryptography Incident Review Group; Scott Aaronson; Léo Ducas and Ludo Pulles; Chris Peikert
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../#2026-11-30_a-converse-of-the-dual-attack-and-a-quantum">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media/2026-11-30_a-converse-of-the-dual-attack-and-a-quantum.mp3" download="Build Wiz AI Show - LWE Dual Attack in Reverse Lattice Crypto Gets Sturdier (Part 3 of 4) (2026-12-01).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="LWE Dual Attack in Reverse: Lattice Crypto Gets Sturdier (Part 3 of 4)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Anthropic&#x27;s paper &quot;A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates&quot; turns a classic attack on LWE around. Part three of four explains what that means for plain LWE&#x27;s worst-case foundations, and for builders.
+
+In this episode:
+- The dual attack and its quantum converse
+- Why the noise rate sets the strength of LWE&#x27;s proof
+- The CIRG&#x27;s assessment and a hybrid key exchange tip
+
+Sources: Anthropic; Cryptography Incident Review Group; Scott Aaronson; Léo Ducas and Ludo Pulles; Chris Peikert
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Alice:</strong> If an attacker can just tell your encrypted noise from pure static, what does that give away?</p>
+    <p><strong>Bob:</strong> A new Anthropic paper proves a converse of the dual attack, a classic way to attack LWE.</p>
+    <p><strong>Alice:</strong> So is that bad news for lattice encryption, or good news? Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and this is part three of our four-part mini series on Anthropic's lattice papers, one paper per episode.</p>
+    <p><strong>Bob:</strong> I'm Bob! The series in one line: four papers on lattice problems and lattice-based cryptography, which Anthropic's README says were discovered by an internal research Claude model.</p>
+    <p><strong>Alice:</strong> And today we're on the third paper. What's it called?</p>
+    <p><strong>Bob:</strong> It's "A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates", dated November 2026. It builds on a companion paper, and its results are part of a Lean 4 formalization, with the main theorems checked by a tool called Comparator.</p>
+    <p><strong>Alice:</strong> Before we dive in, what's the ground rule for listeners today?</p>
+    <p><strong>Bob:</strong> These papers are preprints, so treat every result as a claim. The README itself says that whether the Lean statements match the papers "is for the reader to judge", and later we'll hear the outside experts' initial assessment.</p>
+    <p><strong>Alice:</strong> Okay, start from zero for me. What's a lattice?</p>
+    <p><strong>Bob:</strong> Picture an orchard planted on a perfect grid that runs forever, in many directions at once. A lattice is that set of points, given by a few basic step vectors called a basis. And lattice-based cryptography, in Chris Peikert's survey, uses "conjectured hard problems on point lattices" as the foundation for secure systems.</p>
+    <p><strong>Alice:</strong> And which hard problems live on that grid?</p>
+    <p><strong>Bob:</strong> The classic one is the shortest vector problem, SVP: find a nonzero grid point close to the origin, within some approximation factor. Its sibling SIVP asks for a whole set of short independent vectors, one per direction. And CVP, the closest vector problem, asks for the grid point nearest a given target.</p>
+    <p><strong>Alice:</strong> And where does LWE come into the picture?</p>
+    <p><strong>Bob:</strong> LWE, learning with errors, is one of the field's foundational problems. Each sample is a random vector plus a number mixing it with a secret and a small random error, whose size is set by the noise rate. The task is to find the secret, or just tell the samples apart from uniform random ones.</p>
+    <p><strong>Alice:</strong> So what's the dual attack? It's right there in the title.</p>
+    <p><strong>Bob:</strong> Every lattice has a partner grid, called the dual lattice. In its basic form, the dual attack uses one short vector of that dual grid to tell LWE samples apart from uniform ones.</p>
+    <p><strong>Alice:</strong> How does one short vector manage that?</p>
+    <p><strong>Bob:</strong> Think of the dual vector as a comb you drag through the data. If the points hide near the grid, the teeth catch in a steady rhythm; if they're pure static, it slides through evenly. In the paper's terms, a nonzero dual vector gives a distinguisher between Gaussian noise around the lattice and the uniform distribution.</p>
+    <p><strong>Alice:</strong> A comb for hidden grids, I like it already. But why does the vector have to be short?</p>
+    <p><strong>Bob:</strong> Because the noise blurs the rhythm, and a longer vector magnifies the blur. The paper's overview spells it out: unless the dual lattice has a short enough nonzero vector, the noise is statistically almost indistinguishable from uniform.</p>
+    <p><strong>Alice:</strong> So attackers go hunting for short dual vectors. With what?</p>
+    <p><strong>Bob:</strong> With lattice reduction, a tool whose quality is summed up by a number called the root Hermite factor. Estimates like those of Albrecht, Player and Scott, which the paper cites, predict the quality at which the basic dual attack succeeds.</p>
+    <p><strong>Alice:</strong> Now the title. What's a converse of the dual attack?</p>
+    <p><strong>Bob:</strong> The dual attack says: short dual vector, therefore a distinguisher. The converse runs it backwards: given a circuit that tells this noise apart from uniform, a quantum algorithm finds a short nonzero dual vector. In the paper's words, "in this sense Theorem A is a converse of the dual attack".</p>
+    <p><strong>Alice:</strong> Any circuit at all? Even a clever one nobody has invented yet?</p>
+    <p><strong>Bob:</strong> That's the point. It's like a smoke alarm rule: if any alarm in the building goes off, there really is a fire, and this procedure walks you to it. Mapped back: a working distinguisher, however it works inside, can be turned into a short dual vector, the same kind of object the classic attack runs on.</p>
+    <p><strong>Alice:</strong> An alarm that hands you a map. Fancy! So that answers our cold open: telling noise from static gives away a short dual vector?</p>
+    <p><strong>Bob:</strong> Yes, with a quantum computer and one catch: the vector it finds is longer than the dual attack strictly needs, by roughly the square root of the dimension. For arbitrary acceptance functions, the paper shows that loss can't be avoided.</p>
+    <p><strong>Alice:</strong> Okay, and what are the other catches?</p>
+    <p><strong>Bob:</strong> The distinguisher has to be a circuit without quantum advice. And only the last step needs a quantum computer: the steps before it can run on a classical machine. That last step reuses the companion paper's version of Regev's quantum step, which turns a decoder for one lattice into samples from its partner.</p>
+    <p><strong>Alice:</strong> So why does a converse matter to people who build encryption?</p>
+    <p><strong>Bob:</strong> Because of worst-case hardness, which Peikert's survey lists among lattice crypto's attractive features. Imagine a vault maker who proves that opening a random vault off the line is as hard as opening the toughest vault anyone could design. Mapped back: breaking a random-looking key would solve a lattice problem on every lattice, even the worst one.</p>
+    <p><strong>Alice:</strong> And how does this paper move that dream forward?</p>
+    <p><strong>Bob:</strong> It speaks to a question from Lyubashevsky and Micciancio: can cryptography rest on the worst-case hardness of search SVP or CVP? With the companion paper, it bases the security of Regev's LWE-based cryptosystem, with Regev's parameters, on the worst-case quantum hardness of approximate search CVP.</p>
+    <p><strong>Alice:</strong> Is that actually new, though?</p>
+    <p><strong>Bob:</strong> The paper quotes Peikert's survey: "no cryptosystem has yet been proved secure based on CVP". To be fair, it also notes the same conclusion follows without the new theorem, from the companion paper and adaptations of known reductions.</p>
+    <p><strong>Alice:</strong> Nice, a paper that flags its own shortcut. Now the second half of the title: why does the noise rate matter so much?</p>
+    <p><strong>Bob:</strong> Imagine a radio station under static: the louder it is, the harder the song is to hear, and in LWE the noise rate is that static level. Security proofs turn it into an approximation factor: how loose the worst-case lattice problem underneath is allowed to be.</p>
+    <p><strong>Alice:</strong> So what did the older proofs give you?</p>
+    <p><strong>Bob:</strong> The previously known reductions from SIVP to LWE had an approximation factor of one over the noise rate, up to a polynomial factor. So when the noise is very faint, that factor gets huge, and the worst-case problem underneath gets much looser.</p>
+    <p><strong>Alice:</strong> And the new reduction does better?</p>
+    <p><strong>Bob:</strong> It's a quantum reduction whose factor is roughly the square root of that, again up to a polynomial factor. Same noise, a much tighter worst-case problem underneath.</p>
+    <p><strong>Alice:</strong> A square root sounds like a modest tweak to me.</p>
+    <p><strong>Bob:</strong> It's like going from "somewhere in this city" to "somewhere on this street": when the factor is enormous, its square root is a big step. And the full equivalence needs small noise: one over the noise rate must exceed a large enough power of the dimension.</p>
+    <p><strong>Alice:</strong> Okay, the equivalence itself. Equivalent in what sense?</p>
+    <p><strong>Bob:</strong> There are two directions. Theorem B turns any LWE solver or distinguisher into a quantum algorithm for approximate SIVP. Theorem C goes the other way: a good SIVP solution, used as a trapdoor, lets a classical algorithm recover the LWE secret.</p>
+    <p><strong>Alice:</strong> And do the two directions actually line up?</p>
+    <p><strong>Bob:</strong> Think of it as a currency exchange that quotes nearly the same rate both ways. For the right parameters, the two reductions agree on the approximation factor up to a polynomial factor, so LWE with enough samples is quantumly equivalent to SIVP. And the rate is pinned to the root Hermite factor at which the basic dual attack is estimated to succeed.</p>
+    <p><strong>Alice:</strong> Wait. So the dual attack sets the exchange rate?</p>
+    <p><strong>Bob:</strong> In plain words, yes: at these noise rates, breaking LWE is about as hard as worst-case SIVP at the quality where the basic dual attack is expected to work. My take: the dual attack isn't just one attack among many here, it marks where the proof's guarantee sits.</p>
+    <p><strong>Alice:</strong> A currency exchange with no fees. Now I'm suspicious.</p>
+    <p><strong>Bob:</strong> Fair, because there are fees: polynomial factors, quantum reductions, and conditions on the modulus and the noise. The paper also says its reductions run in polynomial time, often of large degree, and give no meaningful bounds for concrete parameters.</p>
+    <p><strong>Alice:</strong> So what does this mean for the encryption in my browser? Maya, you read the outside assessment.</p>
+    <p><strong>Maya:</strong> The Cryptography Incident Review Group, in "Initial Assessment of Anthropic's Findings on Lattice Cryptography", says Anthropic shared its results with several of them on November 16th. They separate two flavors: structured lattices, behind several NIST standards, and unstructured ones, less efficient but possibly with fewer avenues for attack.</p>
+    <p><strong>Alice:</strong> And which of those two flavors is today's paper about?</p>
+    <p><strong>Bob:</strong> Plain LWE, the unstructured kind: the paper says its analogues for Module-LWE aren't treated. Picture a plain brick wall next to a wall of identical prefab panels. The prefab one goes up faster, but a trick that beats one panel may beat them all.</p>
+    <p><strong>Alice:</strong> So what does the review group say about that unstructured side?</p>
+    <p><strong>Maya:</strong> Anthropic said it found no improvement in classical attacks on any mainstream lattice cryptosystem, or in quantum attacks on the unstructured ones. And the group writes that other findings in the report strengthen the theoretical foundation for unstructured lattices, which they call "meaningful evidence" for their post-quantum security.</p>
+    <p><strong>Alice:</strong> And the structured side, where the NIST standards live?</p>
+    <p><strong>Maya:</strong> There, the headline is a quantum attack on some versions of Ring- and Module-LWE. Applied to ML-KEM and ML-DSA, they say it needs vastly more computation than the best previously known attacks. Those are already far beyond practical reach, and "the scale of the new attack is galactic".</p>
+    <p><strong>Alice:</strong> Galactic isn't a word you expect in a security memo.</p>
+    <p><strong>Bob:</strong> And that module attack comes from the first paper in the set, "Galactic quasi-polynomial quantum algorithms for integral and module lattices", not from today's. The README adds that the results are asymptotic and the algorithms aren't practical for ML-KEM and ML-DSA parameter sets.</p>
+    <p><strong>Alice:</strong> Let's push back now. Sam, you brought a skeptical paper on the dual attack itself.</p>
+    <p><strong>Sam:</strong> Léo Ducas and Ludo Pulles, in "Does the Dual-Sieve Attack on Learning with Errors even Work?" on the IACR ePrint archive, looked at recent claimed improvements to the dual attack. Their point: those works rest on heuristics that have received very little theoretical and experimental attention.</p>
+    <p><strong>Alice:</strong> And what did they find when they actually checked?</p>
+    <p><strong>Sam:</strong> They found those heuristics contradict formal, unconditional theorems in some regimes and well-tested heuristics in others, and they confirmed it with experiments. Their conclusion: the success probability of the recent Dual-Sieve-FFT attacks is "presumably significantly overestimated".</p>
+    <p><strong>Alice:</strong> So does that undercut today's paper, Bob?</p>
+    <p><strong>Bob:</strong> Not directly, but it's a useful caution. The equivalence is pinned to where the basic dual attack is estimated to succeed, and estimates for the fancier variants are exactly what Ducas and Pulles question. Theorem A itself, though, is a proof about any distinguisher circuit, not a heuristic.</p>
+    <p><strong>Alice:</strong> Lena, you've got the builder's reaction from outside the paper.</p>
+    <p><strong>Lena:</strong> Scott Aaronson, in "Now It Can Be Told" on his blog Shtetl-Optimized, wrote just before the release about the module-lattice result. He expects post-quantum crypto to fall back on "generic LWE and lattice problems, which are apparently still standing", which practical people dislike because they need larger key sizes.</p>
+    <p><strong>Alice:</strong> Is he worried about today's encryption, then?</p>
+    <p><strong>Lena:</strong> No. He calls it a huge development in cryptanalysis, but "not an imminent danger to current encryption". His reasons: the attack needs a quantum computer, the constants are huge, and these Module-LWE systems apparently aren't used in isolation.</p>
+    <p><strong>Alice:</strong> And what does the paper itself admit it doesn't do?</p>
+    <p><strong>Bob:</strong> It gets no classical reduction from approximate search SVP to LWE, and it leaves Module-LWE untreated. So it's a result about foundations, not a new attack on deployed systems.</p>
+    <p><strong>Alice:</strong> Time for Builder's Corner. Bob, what's the one thing builders should do this week?</p>
+    <p><strong>Bob:</strong> Check that your key exchange is hybrid. The review group encourages hybrids that combine schemes based on different mathematical foundations, and recommends the highest security level each application can support. Today's paper makes plain LWE's foundations look sturdier, but a hybrid means no single foundation carries all the weight.</p>
+    <p><strong>Alice:</strong> And what about the code itself?</p>
+    <p><strong>Bob:</strong> My take: make the algorithm choice a config setting, not something baked deep into your code, since the group recommends agile systems where schemes can be replaced quickly. Then if expert advice changes, it's a deploy, not a rewrite.</p>
+    <p><strong>Alice:</strong> A deploy, not a rewrite. I'm putting that on a sticky note.</p>
+    <p><strong>Bob:</strong> Then let me give you the takeaways in three lines.</p>
+    <p><strong>Alice:</strong> Go for it, the short version please.</p>
+    <p><strong>Bob:</strong> One, any circuit that tells lattice noise from uniform yields, quantumly, a short dual vector: a converse of the dual attack. Two, at small noise rates, LWE and approximate SIVP are quantumly equivalent, at the quality where the basic dual attack is estimated to succeed. Three, it's about foundations, and Anthropic reported no classical speedup against mainstream lattice systems.</p>
+    <p><strong>Alice:</strong> And what's still open at the end of all this?</p>
+    <p><strong>Bob:</strong> Plenty. Can the quantum steps be removed? The paper even proves that some of its losses can't be shaved off by a broad class of reductions, unless lattice problems get a quasi-polynomial-time quantum algorithm.</p>
+    <p><strong>Alice:</strong> And will people check the proofs themselves?</p>
+    <p><strong>Bob:</strong> That's the other thread. The README says AI readers have compared the Lean statements with the text, but whether they say what the papers say is for the reader to judge.</p>
+    <p><strong>Alice:</strong> Next time, part four wraps up the series with the last paper, on public-key encryption from GapSVP, built classically.</p>
+    <p><strong>Bob:</strong> Thanks to Anthropic for the paper and its README, to the Cryptography Incident Review Group, Scott Aaronson, Léo Ducas and Ludo Pulles, Chris Peikert, and to Maya, Sam and Lena. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-11-30_a-converse-of-the-dual-attack-and-a-quantum/", "title": "LWE Dual Attack in Reverse: Lattice Crypto Gets Sturdier (Part 3 of 4)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-11-30_a-converse-of-the-dual-attack-and-a-quantum", "episode_title": "LWE Dual Attack in Reverse: Lattice Crypto Gets Sturdier (Part 3 of 4)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-11-30_a-converse-of-the-dual-attack-and-a-quantum", "title": "LWE Dual Attack in Reverse: Lattice Crypto Gets Sturdier (Part 3 of 4)", "summary": ["Anthropic's \"A converse of the dual attack\" proves that any circuit telling lattice noise from static hands a quantum attacker a short dual vector.", "At small noise rates, LWE and approximate SIVP become quantumly equivalent, pinned to where the basic dual attack is estimated to succeed.", "Part three of four: the CIRG, Scott Aaronson, and Ducas and Pulles weigh in; no classical speedup claimed on mainstream lattice systems, hybrids still advised."], "description": "Anthropic's paper \"A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates\" turns a classic attack on LWE around. Part three of four explains what that means for plain LWE's worst-case foundations, and for builders.\n\nIn this episode:\n- The dual attack and its quantum converse\n- Why the noise rate sets the strength of LWE's proof\n- The CIRG's assessment and a hybrid key exchange tip\n\nSources: Anthropic; Cryptography Incident Review Group; Scott Aaronson; Léo Ducas and Ludo Pulles; Chris Peikert\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates", "author": "Anthropic", "kind": "pdf"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>
