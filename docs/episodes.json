@@ -24,8 +24,47 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-01T08:37:05Z",
+  "updated": "2026-12-01T17:25:23Z",
   "episodes": [
+    {
+      "id": "2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful",
+      "title": "Aladdin and the Magic Lamp: Bedtime Story for Kids, Our Retelling (after Andrew Lang)",
+      "summary": [
+        "A gentle bedtime retelling of Aladdin and the Wonderful Lamp, from Andrew Lang's The Blue Fairy Book, translated by Violet Hunt.",
+        "A poor boy finds a magic lamp in a cave of treasures, and its genie helps him build a palace for a princess.",
+        "A sly magician tricks the lamp away, but Aladdin wins it back with a sleepy plan. It ends with a soft goodnight."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "en",
+      "format": "bedtime-story",
+      "published": "2026-12-01T16:54:35Z",
+      "duration_s": 463.867,
+      "size_bytes": 7423884,
+      "audio": "https://luongnv.com/once-upon-a-time-en-media/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful.mp3",
+      "audio_sha256": "41976a7a91497efa8f3ea250c8e6a4287ce552b17d494c0459bdc07063753f67",
+      "transcript": "episodes/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Aladdin and the Wonderful Lamp",
+        "author": "Andrew Lang, translated by Violet Hunt",
+        "url": "https://en.wikisource.org/wiki/The_Blue_Fairy_Book/Aladdin_and_the_Wonderful_Lamp",
+        "published": "2007-03-21T19:15:54Z",
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Dreamy Flashback\", \"Carefree\", \"Marty Gots a Plan\", \"Winner Winner!\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful",
+      "image": {
+        "square": "art/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful/square.jpg",
+        "wide": "art/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful/wide.jpg",
+        "thumb": "art/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful/thumb.jpg",
+        "alt": "Pencil drawing of Aladdin, a smiling boy in a red vest, holding a glowing golden magic lamp under a starry night sky, with jewel-fruit trees and a domed palace behind him"
+      },
+      "description": "Aladdin and the Magic Lamp, the Arabian Nights tale from Andrew Lang's The Blue Fairy Book, translated by Violet Hunt, retold in our own words as a bedtime story. A poor boy finds a magic lamp, loses it to a sly magician, then wins it back.\n\nIn this episode:\n- The cave of treasures\n- The genie of the lamp\n- New lamps for old\n\nSources: Aladdin and the Wonderful Lamp, Andrew Lang, translated by Violet Hunt\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Aladdin and the Magic Lamp Bedtime Story for Kids, Our Retelling (after Andrew Lang) (2026-12-01).mp3"
+    },
     {
       "id": "2026-12-01_what-would-p-np-mean-for-engineering",
       "title": "P vs NP for Engineers: Three Worlds, and the Math Is Moving (tarunyaa)",
