@@ -1,0 +1,337 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.756
+<v Bob>Can you prove a lock is safe with no quantum computer in the proof, and still beat the quantum guarantee?
+
+2
+00:00:06.056 --> 00:00:11.300
+<v Alice>A new Anthropic paper says yes, for a textbook encryption scheme, at least on paper.
+
+3
+00:00:11.600 --> 00:00:16.125
+<v Bob>So what's the catch hiding in two words of its title, exponential modulus?
+
+4
+00:00:20.425 --> 00:00:28.015
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and Alice is explaining today.
+
+5
+00:00:28.315 --> 00:00:37.698
+<v Alice>Hi everyone! This is part four of our four-part mini series on Anthropic's lattice papers, one paper per episode, and today is the finale.
+
+6
+00:00:37.998 --> 00:00:42.523
+<v Bob>Before we dive in, can you give me a one-line recap of the first three parts?
+
+7
+00:00:42.823 --> 00:00:56.717
+<v Alice>Part one was a quantum attack on some structured lattice problems, galactic in cost. Part two showed that finding approximately short vectors reduces to other standard problems. Part three was a converse of the dual attack.
+
+8
+00:00:57.017 --> 00:01:00.017
+<v Bob>And what's today's paper about, in one breath?
+
+9
+00:01:00.317 --> 00:01:16.344
+<v Alice>Its title starts "Public-key encryption from GapSVP", and it bases a classic encryption scheme on a worst-case lattice problem, with no quantum step in the proof. Anthropic's repository says the results were discovered by an internal research Claude model.
+
+10
+00:01:16.644 --> 00:01:21.854
+<v Bob>Ground rule, then: these are fresh claims. How much has anyone actually checked them?
+
+11
+00:01:22.154 --> 00:01:33.703
+<v Alice>Two checks so far. Anthropic shared the results with a group of independent cryptographers, who published an initial assessment, and the main theorems come with a machine-checked Lean formalization.
+
+12
+00:01:34.003 --> 00:01:36.283
+<v Bob>Is that the same thing as peer review?
+
+13
+00:01:36.583 --> 00:01:44.347
+<v Alice>My reading: no, a paper this fresh hasn't been through journal peer review, so we'll treat every result as the paper's claim.
+
+14
+00:01:44.647 --> 00:01:48.041
+<v Bob>Okay, start from zero for me. What's a lattice?
+
+15
+00:01:48.341 --> 00:02:02.398
+<v Alice>Picture an orchard planted in perfectly regular rows, except the rows run in many directions at once. A lattice is that: a regular grid of points in many dimensions, described by a few basic steps called a basis.
+
+16
+00:02:02.698 --> 00:02:06.503
+<v Bob>And the famous hard problem is finding the shortest vector, right?
+
+17
+00:02:06.803 --> 00:02:21.545
+<v Alice>Right: the shortest nonzero lattice point, measured from the origin. GapSVP is the yes-or-no version. You're promised the shortest vector is either below some length, or longer than that length times a factor, and you decide which.
+
+18
+00:02:21.845 --> 00:02:26.068
+<v Bob>Why the promise? It sounds like a quiz with half the answer given away.
+
+19
+00:02:26.368 --> 00:02:42.103
+<v Alice>Imagine a line judge who only has to call balls that are clearly in or way out, never the close ones. That factor is the width of the gap, and the field wants it smaller: finding reductions with smaller factors is part of an open problem stated by Bennett.
+
+20
+00:02:42.403 --> 00:02:46.162
+<v Bob>And worst case? You keep saying that like it's a badge of honour.
+
+21
+00:02:46.462 --> 00:03:04.860
+<v Alice>It's a badge! Worst case means the answer must be right for every lattice, even the nastiest one, while LWE is about random instances. A reduction joins them, like a guarantee that anyone who can pick random locks off the assembly line could also pick the toughest lock ever made.
+
+22
+00:03:05.160 --> 00:03:08.837
+<v Bob>So what does LWE look like, without formulas?
+
+23
+00:03:09.137 --> 00:03:23.031
+<v Alice>Think of it as a stack of simple equations about a secret, where every answer has been nudged by a small random error. Decision LWE asks one thing: are these noisy answers, or pure random pairs?
+
+24
+00:03:23.331 --> 00:03:27.763
+<v Bob>And the quantum versus classical part, where does that come in?
+
+25
+00:03:28.063 --> 00:03:38.289
+<v Alice>In the proof, not in the scheme. The encryption runs on normal computers, but the original guarantee said: break it, and you'd get a quantum algorithm for GapSVP.
+
+26
+00:03:38.589 --> 00:03:43.323
+<v Bob>Quick detour first. What is public-key encryption, for the builders listening?
+
+27
+00:03:43.623 --> 00:04:03.141
+<v Alice>It's like a mailbox with a slot: anyone can drop a letter in, but only the person with the key opens it. Your public key locks, your private key unlocks. This paper proves the standard security notion, IND-CPA, for Regev's scheme against ordinary probabilistic polynomial-time computers.
+
+28
+00:04:03.441 --> 00:04:07.583
+<v Bob>Maya, you went back to where Regev's scheme started. What did you find?
+
+29
+00:04:07.883 --> 00:04:25.244
+<v Maya>Oded Regev's paper "On Lattices, Learning with Errors, Random Linear Codes, and Cryptography" is upfront. Its abstract says: "Our reduction, however, is quantum." So solving his learning problem efficiently would give a quantum algorithm for GapSVP, not a classical one.
+
+30
+00:04:25.544 --> 00:04:28.286
+<v Bob>Did Regev himself see that as a gap?
+
+31
+00:04:28.586 --> 00:04:38.985
+<v Maya>He flagged it: "A main open question is whether this reduction can be made classical." And he presents his cryptosystem as much more efficient than previous lattice-based cryptosystems.
+
+32
+00:04:39.285 --> 00:04:43.218
+<v Bob>Ordinary lock, but the certificate needed a quantum inspector.
+
+33
+00:04:43.518 --> 00:04:56.222
+<v Alice>Nicely put. Peikert already had a classical certificate, just a weaker one. Published reductions give encryption from GapSVP within roughly the dimension to the one and a half quantumly, and the dimension squared classically.
+
+34
+00:04:56.522 --> 00:05:00.582
+<v Bob>Wait, so this paper isn't the first classical proof?
+
+35
+00:05:00.882 --> 00:05:12.512
+<v Alice>Correct, and that's the honest headline. Classical was already possible; what's new is a much tighter factor, close to the dimension times logarithmic terms, which beats even the quantum proof's factor.
+
+36
+00:05:12.812 --> 00:05:16.188
+<v Bob>How do they squeeze the factor down? Give me the intuition.
+
+37
+00:05:16.488 --> 00:05:33.796
+<v Alice>They make the LWE dimension bigger, k times the lattice's rank, and split each sample into blocks. It's like sifting flour through finer and finer sieves, all in one pass. Each block is a narrower spread than the one before, so more blocks mean a smaller factor.
+
+38
+00:05:34.096 --> 00:05:37.395
+<v Bob>And this narrowing is where quantum used to sneak in?
+
+39
+00:05:37.695 --> 00:05:49.291
+<v Alice>Exactly. In Regev's proof, the step that produces narrower samples is the quantum part. Here the narrowing happens inside one sample, and the oracle is used adaptively.
+
+40
+00:05:49.591 --> 00:05:53.651
+<v Bob>Hold on, what's an oracle here? It sounds a bit mystical.
+
+41
+00:05:53.951 --> 00:06:09.439
+<v Alice>No crystal ball, promise! It's a black box that claims to break decision LWE: the reduction feeds it carefully built inputs and estimates how often it accepts. Comparing those rates across mixed inputs tells it which side of the gap the lattice is on.
+
+42
+00:06:09.739 --> 00:06:13.835
+<v Bob>So is this the classical iterative reduction people were waiting for?
+
+43
+00:06:14.135 --> 00:06:29.290
+<v Alice>Careful here. Peikert called it a "key question that remains open" whether a classical, iterative reduction exists for LWE. This paper says its reductions aren't iterative in that sense, because the oracle isn't used to find short vectors.
+
+44
+00:06:29.590 --> 00:06:33.523
+<v Bob>So credit where due, but not that particular trophy.
+
+45
+00:06:33.823 --> 00:06:47.093
+<v Alice>Right. The trophy it does claim is the factor: for fixed k of three or more, it's below the quantum one. And in the second version, it's the factor for collision-resistant hash functions, up to logarithmic factors.
+
+46
+00:06:47.393 --> 00:06:50.513
+<v Bob>Hash functions? Why is that a nice benchmark?
+
+47
+00:06:50.813 --> 00:07:02.416
+<v Alice>Think of it as two buildings that now sit on equally deep foundations. Lattice-based hashing already rested on GapSVP at that factor; now encryption does too, up to logarithmic terms.
+
+48
+00:07:02.716 --> 00:07:08.088
+<v Bob>Now the catch from the title. What does exponential modulus mean in plain words?
+
+49
+00:07:08.388 --> 00:07:24.250
+<v Alice>Imagine a clock with an absurd number of hours on its face: telling time still works, but every reading is enormous to write down. In LWE, all the arithmetic wraps around a modulus, and here the modulus is two to the power of the dimension.
+
+50
+00:07:24.550 --> 00:07:27.670
+<v Bob>Why so huge? Couldn't they just pick a small one?
+
+51
+00:07:27.970 --> 00:07:41.133
+<v Alice>The paper gives the reason: the modulus is exponential because the starting samples are drawn with an LLL-reduced basis, a standard tidied-up description of the lattice. Peikert's classical proof had the same cause.
+
+52
+00:07:41.433 --> 00:07:44.177
+<v Bob>And what does that cost a builder, practically?
+
+53
+00:07:44.477 --> 00:07:58.499
+<v Alice>Size. The paper's limitations section says that in its encryption corollary, public keys have about k squared times the dimension to the fourth power bits. I'd call it a theorem about foundations, not a scheme anyone should ship.
+
+54
+00:07:58.799 --> 00:08:02.000
+<v Bob>Ouch. So nobody's putting this one in a browser.
+
+55
+00:08:02.300 --> 00:08:18.103
+<v Alice>Not this version. But there's an escape hatch, using reductions by Brakerski, Langlois, Peikert, Regev and Stehlé. You trade the giant modulus for a dimension around the square of the original, and keep a classical guarantee for polynomial moduli.
+
+56
+00:08:18.403 --> 00:08:22.592
+<v Bob>Lena, you looked at the builder's side of key sizes. What did you find?
+
+57
+00:08:22.892 --> 00:08:40.529
+<v Lena>Scott Aaronson wrote on his blog Shtetl-Optimized, before the papers came out, that he expected a fall back on "generic LWE and lattice problems, which are apparently still standing". The catch, in his words: practical people don't like them "because they require larger key sizes".
+
+58
+00:08:40.829 --> 00:08:43.648
+<v Bob>So bigger keys are the price of less structure?
+
+59
+00:08:43.948 --> 00:08:54.220
+<v Lena>That's the trade he argues for. He asked why not accept larger keys "in exchange for a less structured lattice problem", one less likely to admit some clever algorithm.
+
+60
+00:08:54.520 --> 00:09:07.049
+<v Alice>And that's the link to today. This paper works with plain LWE, uniform random vectors and a shared secret, so it sits on the unstructured side, which the CIRG says these findings strengthen.
+
+61
+00:09:07.349 --> 00:09:11.874
+<v Bob>Sam, you're our skeptic today. What should listeners not read into this?
+
+62
+00:09:12.174 --> 00:09:34.286
+<v Sam>The Cryptography Incident Review Group is clear in its "Initial Assessment of Anthropic's Findings on Lattice Cryptography". Anthropic said it found no improvement in classical attacks on any mainstream lattice cryptosystems, or in quantum attacks on the unstructured ones. The group calls the other findings "meaningful evidence" for mainstream unstructured-lattice systems.
+
+63
+00:09:34.586 --> 00:09:38.554
+<v Bob>And the headline attack from part one, does it touch any of this?
+
+64
+00:09:38.854 --> 00:09:56.666
+<v Sam>Different flavor of lattice. The assessment says the prominent claim targets certain module-lattice problems. Against NIST's standards, ML-KEM and ML-DSA, it needs vastly more computation than the best known attacks, and large-scale quantum computation at that.
+
+65
+00:09:56.966 --> 00:10:00.214
+<v Bob>Fair. Are there any limits inside the paper itself?
+
+66
+00:10:00.514 --> 00:10:15.811
+<v Alice>Yes, it lists them: stateful oracles and search problems like the shortest independent vectors problem aren't treated. And a reduction is conditional: the scheme is secure unless someone solves GapSVP at that factor, which nobody has proved impossible.
+
+67
+00:10:16.111 --> 00:10:19.185
+<v Bob>And the Lean proof, does that settle the question?
+
+68
+00:10:19.485 --> 00:10:32.009
+<v Alice>It helps: the repository says the encryption corollary is among the formalized statements, checked from three standard axioms. But it also says that whether the statements say what the papers say is for the reader to judge.
+
+69
+00:10:32.309 --> 00:10:38.111
+<v Bob>Time for Builder's Corner. Alice, it's a foundations paper, so what should builders actually do?
+
+70
+00:10:38.411 --> 00:10:54.240
+<v Alice>Keep migrating. The CIRG recommends continuing the transition to post-quantum cryptography, choosing the highest security level each application can support, and using hybrids that combine schemes based on different mathematical foundations.
+
+71
+00:10:54.540 --> 00:10:57.706
+<v Bob>What does that look like concretely, on Monday morning?
+
+72
+00:10:58.006 --> 00:11:15.629
+<v Alice>I'd say: check whether your TLS library or load balancer offers a hybrid key exchange pairing ML-KEM with a classical one. Turn it on, and keep the algorithm a setting, not code. That's the agility the CIRG asks for, so individual schemes can be swapped quickly if needed.
+
+73
+00:11:15.929 --> 00:11:19.223
+<v Bob>And where does unstructured LWE fit in that plan?
+
+74
+00:11:19.523 --> 00:11:30.259
+<v Alice>As a respectable fallback. The CIRG says unstructured lattices are less efficient but may offer fewer avenues for attack, and this paper firms up their classical foundation.
+
+75
+00:11:30.559 --> 00:11:34.574
+<v Bob>Let's wrap the whole series. One line per part, please.
+
+76
+00:11:34.874 --> 00:11:55.913
+<v Alice>Part one: a quantum attack on some structured lattice problems, significant asymptotically but galactic in cost. Part two: finding approximately short vectors reduces to SIS and SIVP. Part three: a converse of the dual attack, plus a quantum equivalence of SIVP and LWE at small noise rates.
+
+77
+00:11:56.213 --> 00:11:59.078
+<v Bob>And today's part four, in one line?
+
+78
+00:11:59.378 --> 00:12:17.097
+<v Alice>Classical public-key encryption from worst-case GapSVP at a factor close to the dimension, but with an exponential modulus and huge keys. And across the series, the CIRG relays that Anthropic found no improvement in classical attacks on mainstream lattice systems.
+
+79
+00:12:17.397 --> 00:12:19.785
+<v Bob>So what's still open after four papers?
+
+80
+00:12:20.085 --> 00:12:36.330
+<v Alice>Smaller factors are still part of Bennett's open problem, and Peikert's classical, iterative reduction isn't what this paper delivers. On the attack side, the CIRG's key question is whether improvements will actually reduce the cost of breaking the NIST standards.
+
+81
+00:12:36.630 --> 00:12:40.133
+<v Bob>And dropping the giant modulus without blowing up the dimension?
+
+82
+00:12:40.433 --> 00:12:47.559
+<v Alice>In my view that's open too, since the paper only reaches polynomial moduli by going to roughly the square of the dimension.
+
+83
+00:12:47.859 --> 00:12:59.837
+<v Bob>That's the finale of our four-part series on Anthropic's lattice papers. Thanks to Anthropic for the paper and its formal-math repository, and to the Cryptography Incident Review Group, Scott Aaronson and Oded Regev.
+
+84
+00:13:00.137 --> 00:13:12.278
+<v Alice>And thanks to Maya, Lena and Sam for joining us, and if you're just arriving, part one is the place to start. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

@@ -24,8 +24,89 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-01T00:11:44Z",
+  "updated": "2026-12-01T00:25:37Z",
   "episodes": [
+    {
+      "id": "2026-11-30_public-key-encryption-from-gapsvp-within-o-n",
+      "title": "Anthropic's Lattice Encryption Proof: No Quantum Step (Part 4 of 4)",
+      "summary": [
+        "Anthropic's \"Public-key encryption from GapSVP\" paper bases Regev's encryption on worst-case GapSVP with no quantum step, at a factor below the old quantum proof's.",
+        "The catch is an exponential modulus and public keys of about k squared times n to the fourth bits: a foundations result, not a scheme to ship.",
+        "Series finale: a one-line recap of all four papers, what the CIRG says about classical attacks, and why builders should keep moving to hybrids."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-01T00:19:25Z",
+      "duration_s": 798.878,
+      "size_bytes": 12783479,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-11-30_public-key-encryption-from-gapsvp-within-o-n.mp3",
+      "audio_sha256": "eee6fd410e4f00dd2c74818047cb5ea486fb480d56965ef7a13a87a47732fb28",
+      "transcript": "episodes/2026-11-30_public-key-encryption-from-gapsvp-within-o-n/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Public-key encryption from GapSVP within Õ(n), classically: an adaptive reduction to decision LWE in dimension kn with exponential modulus",
+        "author": "Anthropic",
+        "url": null,
+        "published": null,
+        "kind": "pdf"
+      },
+      "sources": [
+        {
+          "title": "Public-key encryption from GapSVP within Õ(n), classically: an adaptive reduction to decision LWE in dimension kn with exponential modulus",
+          "author": "Anthropic",
+          "url": null
+        },
+        {
+          "title": "formal-math/lattices at main · anthropics/formal-math",
+          "author": "Anthropic",
+          "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
+        },
+        {
+          "title": "On Lattices, Learning with Errors, Random Linear Codes, and Cryptography",
+          "author": "Oded Regev",
+          "url": "https://arxiv.org/abs/2401.03703"
+        },
+        {
+          "title": "Now It Can Be Told",
+          "author": "Scott Aaronson",
+          "url": "https://scottaaronson.blog/?p=10405"
+        },
+        {
+          "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+          "author": "Cryptography Incident Review Group",
+          "url": "https://cirg.org/statements/1/"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "On Lattices, Learning with Errors, Random Linear Codes, and Cryptography"
+          ]
+        },
+        {
+          "name": "Lena",
+          "presents": [
+            "Now It Can Be Told"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "Initial Assessment of Anthropic’s Findings on Lattice Cryptography"
+          ]
+        }
+      ],
+      "description": "Anthropic's paper \"Public-key encryption from GapSVP within Õ(n), classically\" proves Regev's encryption scheme secure unless worst-case GapSVP is solved, with no quantum step in the proof. Its factor beats the quantum proof's, but it needs an exponential modulus and huge keys.\n\nIn this episode:\n- Lattices, LWE and GapSVP from zero\n- Why Regev's original proof was quantum\n- What the exponential modulus costs\n- CIRG advice: hybrids and agility\n\nSources: Anthropic; Oded Regev; Scott Aaronson; Cryptography Incident Review Group\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Anthropic's Lattice Encryption Proof No Quantum Step (Part 4 of 4) (2026-12-01).mp3"
+    },
     {
       "id": "2026-11-30_a-converse-of-the-dual-attack-and-a-quantum",
       "title": "LWE Dual Attack in Reverse: Lattice Crypto Gets Sturdier (Part 3 of 4)",

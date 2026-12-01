@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Tue, 01 Dec 2026 00:11:44 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 00:25:37 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,32 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-11-30_public-key-encryption-from-gapsvp-within-o-n</guid>
+    <title>Anthropic's Lattice Encryption Proof: No Quantum Step (Part 4 of 4)</title>
+    <link>https://luongnv.com/podcast/#2026-11-30_public-key-encryption-from-gapsvp-within-o-n</link>
+    <description>Anthropic's "Public-key encryption from GapSVP" paper bases Regev's encryption on worst-case GapSVP with no quantum step, at a factor below the old quantum proof's.
+
+The catch is an exponential modulus and public keys of about k squared times n to the fourth bits: a foundations result, not a scheme to ship.
+
+Series finale: a one-line recap of all four papers, what the CIRG says about classical attacks, and why builders should keep moving to hybrids.
+
+Sources:
+- Public-key encryption from GapSVP within Õ(n), classically: an adaptive reduction to decision LWE in dimension kn with exponential modulus, Anthropic
+- formal-math/lattices at main · anthropics/formal-math, Anthropic (https://github.com/anthropics/formal-math/tree/main/lattices)
+- On Lattices, Learning with Errors, Random Linear Codes, and Cryptography, Oded Regev (https://arxiv.org/abs/2401.03703)
+- Now It Can Be Told, Scott Aaronson (https://scottaaronson.blog/?p=10405)
+- Initial Assessment of Anthropic’s Findings on Lattice Cryptography, Cryptography Incident Review Group (https://cirg.org/statements/1/)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Anthropic's "Public-key encryption from GapSVP" paper bases Regev's encryption on worst-case GapSVP with no quantum step, at a factor below the old quantum proof's.</p><p>The catch is an exponential modulus and public keys of about k squared times n to the fourth bits: a foundations result, not a scheme to ship.</p><p>Series finale: a one-line recap of all four papers, what the CIRG says about classical attacks, and why builders should keep moving to hybrids.</p><p>Sources:</p><ul><li>Public-key encryption from GapSVP within Õ(n), classically: an adaptive reduction to decision LWE in dimension kn with exponential modulus, Anthropic</li><li>formal-math/lattices at main · anthropics/formal-math, Anthropic: <a href="https://github.com/anthropics/formal-math/tree/main/lattices">https://github.com/anthropics/formal-math/tree/main/lattices</a></li><li>On Lattices, Learning with Errors, Random Linear Codes, and Cryptography, Oded Regev: <a href="https://arxiv.org/abs/2401.03703">https://arxiv.org/abs/2401.03703</a></li><li>Now It Can Be Told, Scott Aaronson: <a href="https://scottaaronson.blog/?p=10405">https://scottaaronson.blog/?p=10405</a></li><li>Initial Assessment of Anthropic’s Findings on Lattice Cryptography, Cryptography Incident Review Group: <a href="https://cirg.org/statements/1/">https://cirg.org/statements/1/</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 00:19:25 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media/2026-11-30_public-key-encryption-from-gapsvp-within-o-n.mp3?v=eee6fd41" length="12783479" type="audio/mpeg"/>
+    <itunes:duration>799</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-11-30_public-key-encryption-from-gapsvp-within-o-n/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-11-30_a-converse-of-the-dual-attack-and-a-quantum</guid>
     <title>LWE Dual Attack in Reverse: Lattice Crypto Gets Sturdier (Part 3 of 4)</title>

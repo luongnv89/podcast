@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anthropic&#x27;s Lattice Encryption Proof: No Quantum Step (Part 4 of 4) | Build Wiz AI Show</title>
+<meta name="description" content="Anthropic&#x27;s paper &quot;Public-key encryption from GapSVP within Õ(n), classically&quot; proves Regev&#x27;s encryption scheme secure unless worst-case GapSVP is solved, with no quantum step in the proof. Its factor beats the quantum proof&#x27;s, but it needs an exponential modulus and huge keys.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-11-30_public-key-encryption-from-gapsvp-within-o-n/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-11-30_public-key-encryption-from-gapsvp-within-o-n/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="Anthropic&#x27;s Lattice Encryption Proof: No Quantum Step (Part 4 of 4)">
+<meta property="og:description" content="Anthropic&#x27;s paper &quot;Public-key encryption from GapSVP within Õ(n), classically&quot; proves Regev&#x27;s encryption scheme secure unless worst-case GapSVP is solved, with no quantum step in the proof. Its factor beats the quantum proof&#x27;s, but it needs an exponential modulus and huge keys.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-11-30_public-key-encryption-from-gapsvp-within-o-n/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media/2026-11-30_public-key-encryption-from-gapsvp-within-o-n.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Anthropic&#x27;s Lattice Encryption Proof: No Quantum Step (Part 4 of 4)">
+<meta name="twitter:description" content="Anthropic&#x27;s paper &quot;Public-key encryption from GapSVP within Õ(n), classically&quot; proves Regev&#x27;s encryption scheme secure unless worst-case GapSVP is solved, with no quantum step in the proof. Its factor beats the quantum proof&#x27;s, but it needs an exponential modulus and huge keys.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "Anthropic's Lattice Encryption Proof: No Quantum Step (Part 4 of 4)",
+ "description": "Anthropic's paper \"Public-key encryption from GapSVP within Õ(n), classically\" proves Regev's encryption scheme secure unless worst-case GapSVP is solved, with no quantum step in the proof. Its factor beats the quantum proof's, but it needs an exponential modulus and huge keys.\n\nIn this episode:\n- Lattices, LWE and GapSVP from zero\n- Why Regev's original proof was quantum\n- What the exponential modulus costs\n- CIRG advice: hybrids and agility\n\nSources: Anthropic; Oded Regev; Scott Aaronson; Cryptography Incident Review Group\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-11-30_public-key-encryption-from-gapsvp-within-o-n/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media/2026-11-30_public-key-encryption-from-gapsvp-within-o-n.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT13M19S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/"
+ },
+ "datePublished": "2026-12-01T00:19:25Z",
+ "timeRequired": "PT13M19S"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../">Build Wiz AI Show</a>
+  <h1 id="title">Anthropic&#x27;s Lattice Encryption Proof: No Quantum Step (Part 4 of 4)</h1>
+  <p class="meta"><span class="dur">13 min</span> · <time datetime="2026-12-01T00:19:25Z">2026-12-01</time> · English</p>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media/2026-11-30_public-key-encryption-from-gapsvp-within-o-n.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Anthropic&#x27;s paper &quot;Public-key encryption from GapSVP within Õ(n), classically&quot; proves Regev&#x27;s encryption scheme secure unless worst-case GapSVP is solved, with no quantum step in the proof. Its factor beats the quantum proof&#x27;s, but it needs an exponential modulus and huge keys.
+
+In this episode:
+- Lattices, LWE and GapSVP from zero
+- Why Regev&#x27;s original proof was quantum
+- What the exponential modulus costs
+- CIRG advice: hybrids and agility
+
+Sources: Anthropic; Oded Regev; Scott Aaronson; Cryptography Incident Review Group
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../#2026-11-30_public-key-encryption-from-gapsvp-within-o-n">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media/2026-11-30_public-key-encryption-from-gapsvp-within-o-n.mp3" download="Build Wiz AI Show - Anthropic&#x27;s Lattice Encryption Proof No Quantum Step (Part 4 of 4) (2026-12-01).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="Anthropic&#x27;s Lattice Encryption Proof: No Quantum Step (Part 4 of 4)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Anthropic&#x27;s paper &quot;Public-key encryption from GapSVP within Õ(n), classically&quot; proves Regev&#x27;s encryption scheme secure unless worst-case GapSVP is solved, with no quantum step in the proof. Its factor beats the quantum proof&#x27;s, but it needs an exponential modulus and huge keys.
+
+In this episode:
+- Lattices, LWE and GapSVP from zero
+- Why Regev&#x27;s original proof was quantum
+- What the exponential modulus costs
+- CIRG advice: hybrids and agility
+
+Sources: Anthropic; Oded Regev; Scott Aaronson; Cryptography Incident Review Group
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Bob:</strong> Can you prove a lock is safe with no quantum computer in the proof, and still beat the quantum guarantee?</p>
+    <p><strong>Alice:</strong> A new Anthropic paper says yes, for a textbook encryption scheme, at least on paper.</p>
+    <p><strong>Bob:</strong> So what's the catch hiding in two words of its title, exponential modulus? Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and Alice is explaining today.</p>
+    <p><strong>Alice:</strong> Hi everyone! This is part four of our four-part mini series on Anthropic's lattice papers, one paper per episode, and today is the finale.</p>
+    <p><strong>Bob:</strong> Before we dive in, can you give me a one-line recap of the first three parts?</p>
+    <p><strong>Alice:</strong> Part one was a quantum attack on some structured lattice problems, galactic in cost. Part two showed that finding approximately short vectors reduces to other standard problems. Part three was a converse of the dual attack.</p>
+    <p><strong>Bob:</strong> And what's today's paper about, in one breath?</p>
+    <p><strong>Alice:</strong> Its title starts "Public-key encryption from GapSVP", and it bases a classic encryption scheme on a worst-case lattice problem, with no quantum step in the proof. Anthropic's repository says the results were discovered by an internal research Claude model.</p>
+    <p><strong>Bob:</strong> Ground rule, then: these are fresh claims. How much has anyone actually checked them?</p>
+    <p><strong>Alice:</strong> Two checks so far. Anthropic shared the results with a group of independent cryptographers, who published an initial assessment, and the main theorems come with a machine-checked Lean formalization.</p>
+    <p><strong>Bob:</strong> Is that the same thing as peer review?</p>
+    <p><strong>Alice:</strong> My reading: no, a paper this fresh hasn't been through journal peer review, so we'll treat every result as the paper's claim.</p>
+    <p><strong>Bob:</strong> Okay, start from zero for me. What's a lattice?</p>
+    <p><strong>Alice:</strong> Picture an orchard planted in perfectly regular rows, except the rows run in many directions at once. A lattice is that: a regular grid of points in many dimensions, described by a few basic steps called a basis.</p>
+    <p><strong>Bob:</strong> And the famous hard problem is finding the shortest vector, right?</p>
+    <p><strong>Alice:</strong> Right: the shortest nonzero lattice point, measured from the origin. GapSVP is the yes-or-no version. You're promised the shortest vector is either below some length, or longer than that length times a factor, and you decide which.</p>
+    <p><strong>Bob:</strong> Why the promise? It sounds like a quiz with half the answer given away.</p>
+    <p><strong>Alice:</strong> Imagine a line judge who only has to call balls that are clearly in or way out, never the close ones. That factor is the width of the gap, and the field wants it smaller: finding reductions with smaller factors is part of an open problem stated by Bennett.</p>
+    <p><strong>Bob:</strong> And worst case? You keep saying that like it's a badge of honour.</p>
+    <p><strong>Alice:</strong> It's a badge! Worst case means the answer must be right for every lattice, even the nastiest one, while LWE is about random instances. A reduction joins them, like a guarantee that anyone who can pick random locks off the assembly line could also pick the toughest lock ever made.</p>
+    <p><strong>Bob:</strong> So what does LWE look like, without formulas?</p>
+    <p><strong>Alice:</strong> Think of it as a stack of simple equations about a secret, where every answer has been nudged by a small random error. Decision LWE asks one thing: are these noisy answers, or pure random pairs?</p>
+    <p><strong>Bob:</strong> And the quantum versus classical part, where does that come in?</p>
+    <p><strong>Alice:</strong> In the proof, not in the scheme. The encryption runs on normal computers, but the original guarantee said: break it, and you'd get a quantum algorithm for GapSVP.</p>
+    <p><strong>Bob:</strong> Quick detour first. What is public-key encryption, for the builders listening?</p>
+    <p><strong>Alice:</strong> It's like a mailbox with a slot: anyone can drop a letter in, but only the person with the key opens it. Your public key locks, your private key unlocks. This paper proves the standard security notion, IND-CPA, for Regev's scheme against ordinary probabilistic polynomial-time computers.</p>
+    <p><strong>Bob:</strong> Maya, you went back to where Regev's scheme started. What did you find?</p>
+    <p><strong>Maya:</strong> Oded Regev's paper "On Lattices, Learning with Errors, Random Linear Codes, and Cryptography" is upfront. Its abstract says: "Our reduction, however, is quantum." So solving his learning problem efficiently would give a quantum algorithm for GapSVP, not a classical one.</p>
+    <p><strong>Bob:</strong> Did Regev himself see that as a gap?</p>
+    <p><strong>Maya:</strong> He flagged it: "A main open question is whether this reduction can be made classical." And he presents his cryptosystem as much more efficient than previous lattice-based cryptosystems.</p>
+    <p><strong>Bob:</strong> Ordinary lock, but the certificate needed a quantum inspector.</p>
+    <p><strong>Alice:</strong> Nicely put. Peikert already had a classical certificate, just a weaker one. Published reductions give encryption from GapSVP within roughly the dimension to the one and a half quantumly, and the dimension squared classically.</p>
+    <p><strong>Bob:</strong> Wait, so this paper isn't the first classical proof?</p>
+    <p><strong>Alice:</strong> Correct, and that's the honest headline. Classical was already possible; what's new is a much tighter factor, close to the dimension times logarithmic terms, which beats even the quantum proof's factor.</p>
+    <p><strong>Bob:</strong> How do they squeeze the factor down? Give me the intuition.</p>
+    <p><strong>Alice:</strong> They make the LWE dimension bigger, k times the lattice's rank, and split each sample into blocks. It's like sifting flour through finer and finer sieves, all in one pass. Each block is a narrower spread than the one before, so more blocks mean a smaller factor.</p>
+    <p><strong>Bob:</strong> And this narrowing is where quantum used to sneak in?</p>
+    <p><strong>Alice:</strong> Exactly. In Regev's proof, the step that produces narrower samples is the quantum part. Here the narrowing happens inside one sample, and the oracle is used adaptively.</p>
+    <p><strong>Bob:</strong> Hold on, what's an oracle here? It sounds a bit mystical.</p>
+    <p><strong>Alice:</strong> No crystal ball, promise! It's a black box that claims to break decision LWE: the reduction feeds it carefully built inputs and estimates how often it accepts. Comparing those rates across mixed inputs tells it which side of the gap the lattice is on.</p>
+    <p><strong>Bob:</strong> So is this the classical iterative reduction people were waiting for?</p>
+    <p><strong>Alice:</strong> Careful here. Peikert called it a "key question that remains open" whether a classical, iterative reduction exists for LWE. This paper says its reductions aren't iterative in that sense, because the oracle isn't used to find short vectors.</p>
+    <p><strong>Bob:</strong> So credit where due, but not that particular trophy.</p>
+    <p><strong>Alice:</strong> Right. The trophy it does claim is the factor: for fixed k of three or more, it's below the quantum one. And in the second version, it's the factor for collision-resistant hash functions, up to logarithmic factors.</p>
+    <p><strong>Bob:</strong> Hash functions? Why is that a nice benchmark?</p>
+    <p><strong>Alice:</strong> Think of it as two buildings that now sit on equally deep foundations. Lattice-based hashing already rested on GapSVP at that factor; now encryption does too, up to logarithmic terms.</p>
+    <p><strong>Bob:</strong> Now the catch from the title. What does exponential modulus mean in plain words?</p>
+    <p><strong>Alice:</strong> Imagine a clock with an absurd number of hours on its face: telling time still works, but every reading is enormous to write down. In LWE, all the arithmetic wraps around a modulus, and here the modulus is two to the power of the dimension.</p>
+    <p><strong>Bob:</strong> Why so huge? Couldn't they just pick a small one?</p>
+    <p><strong>Alice:</strong> The paper gives the reason: the modulus is exponential because the starting samples are drawn with an LLL-reduced basis, a standard tidied-up description of the lattice. Peikert's classical proof had the same cause.</p>
+    <p><strong>Bob:</strong> And what does that cost a builder, practically?</p>
+    <p><strong>Alice:</strong> Size. The paper's limitations section says that in its encryption corollary, public keys have about k squared times the dimension to the fourth power bits. I'd call it a theorem about foundations, not a scheme anyone should ship.</p>
+    <p><strong>Bob:</strong> Ouch. So nobody's putting this one in a browser.</p>
+    <p><strong>Alice:</strong> Not this version. But there's an escape hatch, using reductions by Brakerski, Langlois, Peikert, Regev and Stehlé. You trade the giant modulus for a dimension around the square of the original, and keep a classical guarantee for polynomial moduli.</p>
+    <p><strong>Bob:</strong> Lena, you looked at the builder's side of key sizes. What did you find?</p>
+    <p><strong>Lena:</strong> Scott Aaronson wrote on his blog Shtetl-Optimized, before the papers came out, that he expected a fall back on "generic LWE and lattice problems, which are apparently still standing". The catch, in his words: practical people don't like them "because they require larger key sizes".</p>
+    <p><strong>Bob:</strong> So bigger keys are the price of less structure?</p>
+    <p><strong>Lena:</strong> That's the trade he argues for. He asked why not accept larger keys "in exchange for a less structured lattice problem", one less likely to admit some clever algorithm.</p>
+    <p><strong>Alice:</strong> And that's the link to today. This paper works with plain LWE, uniform random vectors and a shared secret, so it sits on the unstructured side, which the CIRG says these findings strengthen.</p>
+    <p><strong>Bob:</strong> Sam, you're our skeptic today. What should listeners not read into this?</p>
+    <p><strong>Sam:</strong> The Cryptography Incident Review Group is clear in its "Initial Assessment of Anthropic's Findings on Lattice Cryptography". Anthropic said it found no improvement in classical attacks on any mainstream lattice cryptosystems, or in quantum attacks on the unstructured ones. The group calls the other findings "meaningful evidence" for mainstream unstructured-lattice systems.</p>
+    <p><strong>Bob:</strong> And the headline attack from part one, does it touch any of this?</p>
+    <p><strong>Sam:</strong> Different flavor of lattice. The assessment says the prominent claim targets certain module-lattice problems. Against NIST's standards, ML-KEM and ML-DSA, it needs vastly more computation than the best known attacks, and large-scale quantum computation at that.</p>
+    <p><strong>Bob:</strong> Fair. Are there any limits inside the paper itself?</p>
+    <p><strong>Alice:</strong> Yes, it lists them: stateful oracles and search problems like the shortest independent vectors problem aren't treated. And a reduction is conditional: the scheme is secure unless someone solves GapSVP at that factor, which nobody has proved impossible.</p>
+    <p><strong>Bob:</strong> And the Lean proof, does that settle the question?</p>
+    <p><strong>Alice:</strong> It helps: the repository says the encryption corollary is among the formalized statements, checked from three standard axioms. But it also says that whether the statements say what the papers say is for the reader to judge.</p>
+    <p><strong>Bob:</strong> Time for Builder's Corner. Alice, it's a foundations paper, so what should builders actually do?</p>
+    <p><strong>Alice:</strong> Keep migrating. The CIRG recommends continuing the transition to post-quantum cryptography, choosing the highest security level each application can support, and using hybrids that combine schemes based on different mathematical foundations.</p>
+    <p><strong>Bob:</strong> What does that look like concretely, on Monday morning?</p>
+    <p><strong>Alice:</strong> I'd say: check whether your TLS library or load balancer offers a hybrid key exchange pairing ML-KEM with a classical one. Turn it on, and keep the algorithm a setting, not code. That's the agility the CIRG asks for, so individual schemes can be swapped quickly if needed.</p>
+    <p><strong>Bob:</strong> And where does unstructured LWE fit in that plan?</p>
+    <p><strong>Alice:</strong> As a respectable fallback. The CIRG says unstructured lattices are less efficient but may offer fewer avenues for attack, and this paper firms up their classical foundation.</p>
+    <p><strong>Bob:</strong> Let's wrap the whole series. One line per part, please.</p>
+    <p><strong>Alice:</strong> Part one: a quantum attack on some structured lattice problems, significant asymptotically but galactic in cost. Part two: finding approximately short vectors reduces to SIS and SIVP. Part three: a converse of the dual attack, plus a quantum equivalence of SIVP and LWE at small noise rates.</p>
+    <p><strong>Bob:</strong> And today's part four, in one line?</p>
+    <p><strong>Alice:</strong> Classical public-key encryption from worst-case GapSVP at a factor close to the dimension, but with an exponential modulus and huge keys. And across the series, the CIRG relays that Anthropic found no improvement in classical attacks on mainstream lattice systems.</p>
+    <p><strong>Bob:</strong> So what's still open after four papers?</p>
+    <p><strong>Alice:</strong> Smaller factors are still part of Bennett's open problem, and Peikert's classical, iterative reduction isn't what this paper delivers. On the attack side, the CIRG's key question is whether improvements will actually reduce the cost of breaking the NIST standards.</p>
+    <p><strong>Bob:</strong> And dropping the giant modulus without blowing up the dimension?</p>
+    <p><strong>Alice:</strong> In my view that's open too, since the paper only reaches polynomial moduli by going to roughly the square of the dimension.</p>
+    <p><strong>Bob:</strong> That's the finale of our four-part series on Anthropic's lattice papers. Thanks to Anthropic for the paper and its formal-math repository, and to the Cryptography Incident Review Group, Scott Aaronson and Oded Regev.</p>
+    <p><strong>Alice:</strong> And thanks to Maya, Lena and Sam for joining us, and if you're just arriving, part one is the place to start. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-11-30_public-key-encryption-from-gapsvp-within-o-n/", "title": "Anthropic's Lattice Encryption Proof: No Quantum Step (Part 4 of 4)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-11-30_public-key-encryption-from-gapsvp-within-o-n", "episode_title": "Anthropic's Lattice Encryption Proof: No Quantum Step (Part 4 of 4)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-11-30_public-key-encryption-from-gapsvp-within-o-n", "title": "Anthropic's Lattice Encryption Proof: No Quantum Step (Part 4 of 4)", "summary": ["Anthropic's \"Public-key encryption from GapSVP\" paper bases Regev's encryption on worst-case GapSVP with no quantum step, at a factor below the old quantum proof's.", "The catch is an exponential modulus and public keys of about k squared times n to the fourth bits: a foundations result, not a scheme to ship.", "Series finale: a one-line recap of all four papers, what the CIRG says about classical attacks, and why builders should keep moving to hybrids."], "description": "Anthropic's paper \"Public-key encryption from GapSVP within Õ(n), classically\" proves Regev's encryption scheme secure unless worst-case GapSVP is solved, with no quantum step in the proof. Its factor beats the quantum proof's, but it needs an exponential modulus and huge keys.\n\nIn this episode:\n- Lattices, LWE and GapSVP from zero\n- Why Regev's original proof was quantum\n- What the exponential modulus costs\n- CIRG advice: hybrids and agility\n\nSources: Anthropic; Oded Regev; Scott Aaronson; Cryptography Incident Review Group\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "Public-key encryption from GapSVP within Õ(n), classically: an adaptive reduction to decision LWE in dimension kn with exponential modulus", "author": "Anthropic", "kind": "pdf"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>
