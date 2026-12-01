@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude&#x27;s Quantum Attack, Anthropic Delays Pretraining | AI Daily 1 Dec | Build Wiz AI Show</title>
+<meta name="description" content="An internal Claude model found a quantum attack on the maths behind ML-KEM, and cryptographers including Dan Boneh say it is far too costly to threaten today&#x27;s encryption. Bob and Alice cover the AI news of the last day.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-01_morning-edition-tuesday-1-december-2026/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-01_morning-edition-tuesday-1-december-2026/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="Claude&#x27;s Quantum Attack, Anthropic Delays Pretraining | AI Daily 1 Dec">
+<meta property="og:description" content="An internal Claude model found a quantum attack on the maths behind ML-KEM, and cryptographers including Dan Boneh say it is far too costly to threaten today&#x27;s encryption. Bob and Alice cover the AI news of the last day.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-01_morning-edition-tuesday-1-december-2026/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media/2026-12-01_morning-edition-tuesday-1-december-2026.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Claude&#x27;s Quantum Attack, Anthropic Delays Pretraining | AI Daily 1 Dec">
+<meta name="twitter:description" content="An internal Claude model found a quantum attack on the maths behind ML-KEM, and cryptographers including Dan Boneh say it is far too costly to threaten today&#x27;s encryption. Bob and Alice cover the AI news of the last day.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "Claude's Quantum Attack, Anthropic Delays Pretraining | AI Daily 1 Dec",
+ "description": "An internal Claude model found a quantum attack on the maths behind ML-KEM, and cryptographers including Dan Boneh say it is far too costly to threaten today's encryption. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Anthropic delays pretraining; OpenAI's Altman and Brockman call for limits\n- Ai2's open Olmicro models and AWS Quick Docs with agents\n- Apple's news deals for Siri, China's robot export licences\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-01_morning-edition-tuesday-1-december-2026/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media/2026-12-01_morning-edition-tuesday-1-december-2026.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT7M24S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/"
+ },
+ "datePublished": "2026-12-01T05:09:35Z",
+ "timeRequired": "PT7M24S",
+ "isBasedOn": "https://luongnv.com/news/reports/2026-12-01-morning.html"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../">Build Wiz AI Show</a>
+  <h1 id="title">Claude&#x27;s Quantum Attack, Anthropic Delays Pretraining | AI Daily 1 Dec</h1>
+  <p class="meta"><span class="dur">7 min</span> · <time datetime="2026-12-01T05:09:35Z">2026-12-01</time> · English</p>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media/2026-12-01_morning-edition-tuesday-1-december-2026.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">An internal Claude model found a quantum attack on the maths behind ML-KEM, and cryptographers including Dan Boneh say it is far too costly to threaten today&#x27;s encryption. Bob and Alice cover the AI news of the last day.
+
+In this episode:
+- Anthropic delays pretraining; OpenAI&#x27;s Altman and Brockman call for limits
+- Ai2&#x27;s open Olmicro models and AWS Quick Docs with agents
+- Apple&#x27;s news deals for Siri, China&#x27;s robot export licences
+
+Sources: The AI Gazette (morning and afternoon editions)
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../#2026-12-01_morning-edition-tuesday-1-december-2026">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media/2026-12-01_morning-edition-tuesday-1-december-2026.mp3" download="Build Wiz AI Show - Claude&#x27;s Quantum Attack, Anthropic Delays Pretraining AI Daily 1 Dec (2026-12-01).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="Claude&#x27;s Quantum Attack, Anthropic Delays Pretraining | AI Daily 1 Dec" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="An internal Claude model found a quantum attack on the maths behind ML-KEM, and cryptographers including Dan Boneh say it is far too costly to threaten today&#x27;s encryption. Bob and Alice cover the AI news of the last day.
+
+In this episode:
+- Anthropic delays pretraining; OpenAI&#x27;s Altman and Brockman call for limits
+- Ai2&#x27;s open Olmicro models and AWS Quick Docs with agents
+- Apple&#x27;s news deals for Siri, China&#x27;s robot export licences
+
+Sources: The AI Gazette (morning and afternoon editions)
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://luongnv.com/news/reports/2026-12-01-morning.html" rel="noopener">The AI Gazette, morning edition, Tuesday 1 December 2026</a> by The AI Gazette</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Alice:</strong> An AI found a quantum attack on the maths behind post-quantum encryption. So why are cryptographers so calm?</p>
+    <p><strong>Bob:</strong> And Anthropic just pushed back training its next model by at least six weeks.</p>
+    <p><strong>Alice:</strong> Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and this is our daily edition: the AI news of the last day, in about eight minutes.</p>
+    <p><strong>Bob:</strong> And I'm Bob. Every story today comes from The AI Gazette, this morning's edition and yesterday afternoon's. Six stories. Let's go.</p>
+    <p><strong>Alice:</strong> Six stories in eight minutes. Deep breath. Bob, yesterday on AI Daily, our codebreaking rumours story said nobody has published anything. Well?</p>
+    <p><strong>Bob:</strong> Now they have! Anthropic put four papers on lattice cryptography on GitHub, with a Lean formalization of the theorems. And the repository says the results were discovered by an internal research Claude model.</p>
+    <p><strong>Alice:</strong> So is my encryption broken?</p>
+    <p><strong>Bob:</strong> No. The main paper attacks Module-LWE, the problem under ML-KEM, the new post-quantum standard. But the paper itself calls the algorithms galactic: not practical at the sizes the standards use. Imagine a lock you really could pick, but only from a ladder that reaches the moon. The weakness is real in theory, and far out of reach in practice.</p>
+    <p><strong>Alice:</strong> How far out of reach?</p>
+    <p><strong>Bob:</strong> The Cryptography Incident Review Group, with members like Dan Boneh and Matthew Green, says the attack needs vastly more computation than the best attacks known before. And Cloudflare says it doesn't affect deployed systems.</p>
+    <p><strong>Alice:</strong> And if you want the paper itself, we unpacked it in Quantum Lattice Attack, Explained. Story two: the pacing debate. What did Dario Amodei announce?</p>
+    <p><strong>Bob:</strong> Anthropic delayed pretraining its next model by at least six weeks, from November to January. Mainly to secure its model weights and improve alignment. And he writes that no safety or security incident caused it.</p>
+    <p><strong>Alice:</strong> What are they doing with the time?</p>
+    <p><strong>Bob:</strong> Dozens of staff moved to alignment, security and safeguards, and more than 18,000 security issues were found and fixed internally. Plus a 14-day trial: a new frontier model won't be used for research to make future models more capable. Think of it as letting bread dough rest before you bake the next batch. The new model sits still while people look it over.</p>
+    <p><strong>Alice:</strong> And the law part of his essay?</p>
+    <p><strong>Bob:</strong> Five principles for frontier AI law. Testing by government agencies or licensed third parties, with power to block releases. And a legal waiting period: a speed limit on models helping to improve their successors.</p>
+    <p><strong>Alice:</strong> And OpenAI?</p>
+    <p><strong>Bob:</strong> Hours later, OpenAI posted principles that TechCrunch attributes to Sam Altman and Greg Brockman: evolving limits on how smart superintelligence becomes, and proof of safeguards before passing each capability threshold. But TechCrunch notes there's no government role and no enforcement.</p>
+    <p><strong>Alice:</strong> So Anthropic wants a law, and OpenAI wants the labs to set the bar. Story three is for builders with small machines.</p>
+    <p><strong>Bob:</strong> Ai2 released Olmicro: five fully open models, from 275 million to 2.7 billion parameters. Open data, open code, and 1,707 checkpoints from training.</p>
+    <p><strong>Alice:</strong> Why do the checkpoints matter?</p>
+    <p><strong>Bob:</strong> It's like getting the whole time-lapse of a plant growing, not just the final photo. Researchers can study the training along the way. Ai2 calls it a modern successor to Pythia, for research on modest hardware.</p>
+    <p><strong>Alice:</strong> Is it any good?</p>
+    <p><strong>Bob:</strong> Ai2 says its 2.7 billion model scores 56.5 on its own benchmark suite, against 56.7 for SmolLM3 3B, while training on 5.27 trillion tokens against 11.2 trillion. Ai2's numbers, on Ai2's test.</p>
+    <p><strong>Alice:</strong> Small, open, and half the training data. Nice. Story four: Amazon wants agents inside your documents?</p>
+    <p><strong>Bob:</strong> Yes. AWS announced Quick Docs, Quick Sheets and Quick Slides, in its AI workspace for businesses. Agents keep data up to date, answer comments and make tracked edits. And the agent gets its own cursor, so you can see where it's working. It's like a coworker typing in the shared doc next to you, with a name tag on their cursor. You always know which edits are the machine's.</p>
+    <p><strong>Alice:</strong> When can I try it?</p>
+    <p><strong>Bob:</strong> Quick Docs enters preview in December, Sheets and Slides in January. No pricing yet. And AWS's marketing chief told Bloomberg the apps were built with help from AI coding agents, The Verge reports.</p>
+    <p><strong>Alice:</strong> Agents building the apps that agents work in. Story five. Apple and the news?</p>
+    <p><strong>Bob:</strong> Apple signed publishers including the AP, the BBC, CNN and The Guardian to feed licensed reporting into Siri AI answers. And the answers link back to the sources they used. Think of it as a librarian who hands you the answer and the book it came from. You can keep reading on the publisher's own site.</p>
+    <p><strong>Alice:</strong> Who gets it?</p>
+    <p><strong>Bob:</strong> Siri AI is in beta, in six languages, and not available in the EU on iPhone, iPad and Apple Watch. Apple gave no financial terms.</p>
+    <p><strong>Alice:</strong> Last story. China and robots?</p>
+    <p><strong>Bob:</strong> From the 29th of December, exporters of some legged robots need a licence from China. That covers heavy or rugged machines, their high-torque joints, and software from robot operating systems to model training.</p>
+    <p><strong>Alice:</strong> Why should builders care?</p>
+    <p><strong>Bob:</strong> Ars Technica reports that US firms such as Tesla rely on Chinese robotics components for humanoid robots. It's like a bakery learning that its flour mill now needs a permit to ship. The parts may still come, just with paperwork.</p>
+    <p><strong>Alice:</strong> So controls on AI hardware now run both ways. Reality check. What isn't confirmed?</p>
+    <p><strong>Bob:</strong> Plenty. The lattice papers aren't peer reviewed yet. Anthropic's delay and the 18,000 figure are its own statements, with no outside check. OpenAI's post is principles, not commitments with dates. And Ai2's benchmarks are its own.</p>
+    <p><strong>Alice:</strong> And could the attack get better?</p>
+    <p><strong>Bob:</strong> The review group expects it will. The open question is whether it ever reaches practical sizes.</p>
+    <p><strong>Alice:</strong> Builder's Corner. What do we do this week?</p>
+    <p><strong>Bob:</strong> If you're planning a post-quantum move, follow the review group's advice: keep migrating, pick the highest security level your app can support, and combine schemes with different maths. Then check which level your crypto library uses today.</p>
+    <p><strong>Alice:</strong> Today in three lines?</p>
+    <p><strong>Bob:</strong> One: AI-found maths now arrives with machine-checked proofs and outside review. Two: the labs talk about pacing, but split on who enforces it. Three: export controls on AI hardware run both ways now.</p>
+    <p><strong>Alice:</strong> I'll watch whether OpenAI ever puts dates on its thresholds.</p>
+    <p><strong>Bob:</strong> And whether Anthropic starts that training run in January, or extends the delay.</p>
+    <p><strong>Alice:</strong> Today's stories come from The AI Gazette, this morning's edition and yesterday afternoon's. Thanks to them for the reporting.</p>
+    <p><strong>Bob:</strong> See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-01_morning-edition-tuesday-1-december-2026/", "title": "Claude's Quantum Attack, Anthropic Delays Pretraining | AI Daily 1 Dec", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-01_morning-edition-tuesday-1-december-2026", "episode_title": "Claude's Quantum Attack, Anthropic Delays Pretraining | AI Daily 1 Dec", "show": "Build Wiz AI Show", "episode_language": "en", "category": "daily"}, "ep": {"id": "2026-12-01_morning-edition-tuesday-1-december-2026", "title": "Claude's Quantum Attack, Anthropic Delays Pretraining | AI Daily 1 Dec", "summary": ["An internal Claude model found a quantum attack on the maths behind ML-KEM, and cryptographers say it is far too costly to matter today.", "Anthropic delays pretraining its next model by at least six weeks; OpenAI answers with \"evolving limits\".", "Also: Ai2's open Olmicro models, AWS Quick Docs with agents, Apple's news deals for Siri, China's robot export licences."], "description": "An internal Claude model found a quantum attack on the maths behind ML-KEM, and cryptographers including Dan Boneh say it is far too costly to threaten today's encryption. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Anthropic delays pretraining; OpenAI's Altman and Brockman call for limits\n- Ai2's open Olmicro models and AWS Quick Docs with agents\n- Apple's news deals for Siri, China's robot export licences\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "daily", "source": {"title": "The AI Gazette, morning edition, Tuesday 1 December 2026", "author": "The AI Gazette", "url": "https://luongnv.com/news/reports/2026-12-01-morning.html", "kind": "article"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>

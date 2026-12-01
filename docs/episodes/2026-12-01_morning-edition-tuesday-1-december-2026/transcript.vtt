@@ -1,0 +1,233 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.824
+<v Alice>An AI found a quantum attack on the maths behind post-quantum encryption. So why are cryptographers so calm?
+
+2
+00:00:07.124 --> 00:00:11.985
+<v Bob>And Anthropic just pushed back training its next model by at least six weeks.
+
+3
+00:00:16.285 --> 00:00:28.554
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and this is our daily edition: the AI news of the last day, in about eight minutes.
+
+4
+00:00:28.854 --> 00:00:36.827
+<v Bob>And I'm Bob. Every story today comes from The AI Gazette, this morning's edition and yesterday afternoon's. Six stories. Let's go.
+
+5
+00:00:37.127 --> 00:00:40.549
+<v Alice>Six stories in eight minutes. Deep breath.
+
+6
+00:00:40.849 --> 00:00:48.184
+<v Alice>Bob, yesterday on AI Daily, our codebreaking rumours story said nobody has published anything. Well?
+
+7
+00:00:48.484 --> 00:00:59.905
+<v Bob>Now they have! Anthropic put four papers on lattice cryptography on GitHub, with a Lean formalization of the theorems. And the repository says the results were discovered by an internal research Claude model.
+
+8
+00:01:00.205 --> 00:01:01.982
+<v Alice>So is my encryption broken?
+
+9
+00:01:02.282 --> 00:01:14.851
+<v Bob>No. The main paper attacks Module-LWE, the problem under ML-KEM, the new post-quantum standard. But the paper itself calls the algorithms galactic: not practical at the sizes the standards use.
+
+10
+00:01:15.151 --> 00:01:23.763
+<v Bob>Imagine a lock you really could pick, but only from a ladder that reaches the moon. The weakness is real in theory, and far out of reach in practice.
+
+11
+00:01:24.063 --> 00:01:25.822
+<v Alice>How far out of reach?
+
+12
+00:01:26.122 --> 00:01:38.502
+<v Bob>The Cryptography Incident Review Group, with members like Dan Boneh and Matthew Green, says the attack needs vastly more computation than the best attacks known before. And Cloudflare says it doesn't affect deployed systems.
+
+13
+00:01:38.802 --> 00:01:44.302
+<v Alice>And if you want the paper itself, we unpacked it in Quantum Lattice Attack, Explained.
+
+14
+00:01:44.602 --> 00:01:49.847
+<v Alice>Story two: the pacing debate. What did Dario Amodei announce?
+
+15
+00:01:50.147 --> 00:02:02.079
+<v Bob>Anthropic delayed pretraining its next model by at least six weeks, from November to January. Mainly to secure its model weights and improve alignment. And he writes that no safety or security incident caused it.
+
+16
+00:02:02.379 --> 00:02:04.578
+<v Alice>What are they doing with the time?
+
+17
+00:02:04.878 --> 00:02:20.298
+<v Bob>Dozens of staff moved to alignment, security and safeguards, and more than 18,000 security issues were found and fixed internally. Plus a 14-day trial: a new frontier model won't be used for research to make future models more capable.
+
+18
+00:02:20.598 --> 00:02:27.294
+<v Bob>Think of it as letting bread dough rest before you bake the next batch. The new model sits still while people look it over.
+
+19
+00:02:27.594 --> 00:02:29.839
+<v Alice>And the law part of his essay?
+
+20
+00:02:30.139 --> 00:02:42.791
+<v Bob>Five principles for frontier AI law. Testing by government agencies or licensed third parties, with power to block releases. And a legal waiting period: a speed limit on models helping to improve their successors.
+
+21
+00:02:43.091 --> 00:02:44.293
+<v Alice>And OpenAI?
+
+22
+00:02:44.593 --> 00:03:01.383
+<v Bob>Hours later, OpenAI posted principles that TechCrunch attributes to Sam Altman and Greg Brockman: evolving limits on how smart superintelligence becomes, and proof of safeguards before passing each capability threshold. But TechCrunch notes there's no government role and no enforcement.
+
+23
+00:03:01.683 --> 00:03:06.289
+<v Alice>So Anthropic wants a law, and OpenAI wants the labs to set the bar.
+
+24
+00:03:06.589 --> 00:03:10.046
+<v Alice>Story three is for builders with small machines.
+
+25
+00:03:10.346 --> 00:03:23.602
+<v Bob>Ai2 released Olmicro: five fully open models, from 275 million to 2.7 billion parameters. Open data, open code, and 1,707 checkpoints from training.
+
+26
+00:03:23.902 --> 00:03:25.954
+<v Alice>Why do the checkpoints matter?
+
+27
+00:03:26.254 --> 00:03:37.501
+<v Bob>It's like getting the whole time-lapse of a plant growing, not just the final photo. Researchers can study the training along the way. Ai2 calls it a modern successor to Pythia, for research on modest hardware.
+
+28
+00:03:37.801 --> 00:03:38.944
+<v Alice>Is it any good?
+
+29
+00:03:39.244 --> 00:03:57.611
+<v Bob>Ai2 says its 2.7 billion model scores 56.5 on its own benchmark suite, against 56.7 for SmolLM3 3B, while training on 5.27 trillion tokens against 11.2 trillion. Ai2's numbers, on Ai2's test.
+
+30
+00:03:57.911 --> 00:04:02.436
+<v Alice>Small, open, and half the training data. Nice.
+
+31
+00:04:02.736 --> 00:04:07.133
+<v Alice>Story four: Amazon wants agents inside your documents?
+
+32
+00:04:07.433 --> 00:04:21.321
+<v Bob>Yes. AWS announced Quick Docs, Quick Sheets and Quick Slides, in its AI workspace for businesses. Agents keep data up to date, answer comments and make tracked edits. And the agent gets its own cursor, so you can see where it's working.
+
+33
+00:04:21.621 --> 00:04:29.037
+<v Bob>It's like a coworker typing in the shared doc next to you, with a name tag on their cursor. You always know which edits are the machine's.
+
+34
+00:04:29.337 --> 00:04:30.907
+<v Alice>When can I try it?
+
+35
+00:04:31.207 --> 00:04:42.581
+<v Bob>Quick Docs enters preview in December, Sheets and Slides in January. No pricing yet. And AWS's marketing chief told Bloomberg the apps were built with help from AI coding agents, The Verge reports.
+
+36
+00:04:42.881 --> 00:04:46.048
+<v Alice>Agents building the apps that agents work in.
+
+37
+00:04:46.348 --> 00:04:49.294
+<v Alice>Story five. Apple and the news?
+
+38
+00:04:49.594 --> 00:05:00.468
+<v Bob>Apple signed publishers including the AP, the BBC, CNN and The Guardian to feed licensed reporting into Siri AI answers. And the answers link back to the sources they used.
+
+39
+00:05:00.768 --> 00:05:07.464
+<v Bob>Think of it as a librarian who hands you the answer and the book it came from. You can keep reading on the publisher's own site.
+
+40
+00:05:07.764 --> 00:05:09.165
+<v Alice>Who gets it?
+
+41
+00:05:09.465 --> 00:05:19.017
+<v Bob>Siri AI is in beta, in six languages, and not available in the EU on iPhone, iPad and Apple Watch. Apple gave no financial terms.
+
+42
+00:05:19.317 --> 00:05:22.153
+<v Alice>Last story. China and robots?
+
+43
+00:05:22.453 --> 00:05:34.849
+<v Bob>From the 29th of December, exporters of some legged robots need a licence from China. That covers heavy or rugged machines, their high-torque joints, and software from robot operating systems to model training.
+
+44
+00:05:35.149 --> 00:05:36.884
+<v Alice>Why should builders care?
+
+45
+00:05:37.184 --> 00:05:50.346
+<v Bob>Ars Technica reports that US firms such as Tesla rely on Chinese robotics components for humanoid robots. It's like a bakery learning that its flour mill now needs a permit to ship. The parts may still come, just with paperwork.
+
+46
+00:05:50.646 --> 00:05:54.661
+<v Alice>So controls on AI hardware now run both ways.
+
+47
+00:05:54.961 --> 00:05:58.081
+<v Alice>Reality check. What isn't confirmed?
+
+48
+00:05:58.381 --> 00:06:13.511
+<v Bob>Plenty. The lattice papers aren't peer reviewed yet. Anthropic's delay and the 18,000 figure are its own statements, with no outside check. OpenAI's post is principles, not commitments with dates. And Ai2's benchmarks are its own.
+
+49
+00:06:13.811 --> 00:06:15.781
+<v Alice>And could the attack get better?
+
+50
+00:06:16.081 --> 00:06:21.756
+<v Bob>The review group expects it will. The open question is whether it ever reaches practical sizes.
+
+51
+00:06:22.056 --> 00:06:24.955
+<v Alice>Builder's Corner. What do we do this week?
+
+52
+00:06:25.255 --> 00:06:38.644
+<v Bob>If you're planning a post-quantum move, follow the review group's advice: keep migrating, pick the highest security level your app can support, and combine schemes with different maths. Then check which level your crypto library uses today.
+
+53
+00:06:38.944 --> 00:06:40.931
+<v Alice>Today in three lines?
+
+54
+00:06:41.231 --> 00:06:54.742
+<v Bob>One: AI-found maths now arrives with machine-checked proofs and outside review. Two: the labs talk about pacing, but split on who enforces it. Three: export controls on AI hardware run both ways now.
+
+55
+00:06:55.042 --> 00:06:58.975
+<v Alice>I'll watch whether OpenAI ever puts dates on its thresholds.
+
+56
+00:06:59.275 --> 00:07:03.800
+<v Bob>And whether Anthropic starts that training run in January, or extends the delay.
+
+57
+00:07:04.100 --> 00:07:11.516
+<v Alice>Today's stories come from The AI Gazette, this morning's edition and yesterday afternoon's. Thanks to them for the reporting.
+
+58
+00:07:11.816 --> 00:07:17.572
+<v Bob>See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

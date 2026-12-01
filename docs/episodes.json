@@ -24,8 +24,54 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-01T00:25:37Z",
+  "updated": "2026-12-01T05:12:46Z",
   "episodes": [
+    {
+      "id": "2026-12-01_morning-edition-tuesday-1-december-2026",
+      "title": "Claude's Quantum Attack, Anthropic Delays Pretraining | AI Daily 1 Dec",
+      "summary": [
+        "An internal Claude model found a quantum attack on the maths behind ML-KEM, and cryptographers say it is far too costly to matter today.",
+        "Anthropic delays pretraining its next model by at least six weeks; OpenAI answers with \"evolving limits\".",
+        "Also: Ai2's open Olmicro models, AWS Quick Docs with agents, Apple's news deals for Siri, China's robot export licences."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-01T05:09:35Z",
+      "duration_s": 444.172,
+      "size_bytes": 7108014,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-01_morning-edition-tuesday-1-december-2026.mp3",
+      "audio_sha256": "06ae5c80722d729167f50e4ec42084da16e846170d7378cb5420329702df5712",
+      "transcript": "episodes/2026-12-01_morning-edition-tuesday-1-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Tuesday 1 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-01-morning.html",
+        "published": "2026-11-30",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, morning edition, Tuesday 1 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-01-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Monday 30 November 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-11-30-afternoon.html"
+        }
+      ],
+      "description": "An internal Claude model found a quantum attack on the maths behind ML-KEM, and cryptographers including Dan Boneh say it is far too costly to threaten today's encryption. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Anthropic delays pretraining; OpenAI's Altman and Brockman call for limits\n- Ai2's open Olmicro models and AWS Quick Docs with agents\n- Apple's news deals for Siri, China's robot export licences\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Claude's Quantum Attack, Anthropic Delays Pretraining AI Daily 1 Dec (2026-12-01).mp3"
+    },
     {
       "id": "2026-11-30_public-key-encryption-from-gapsvp-within-o-n",
       "title": "Anthropic's Lattice Encryption Proof: No Quantum Step (Part 4 of 4)",
