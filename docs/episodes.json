@@ -24,8 +24,47 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-01T17:25:23Z",
+  "updated": "2026-12-01T17:28:48Z",
   "episodes": [
+    {
+      "id": "2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful-vi",
+      "title": "Aladdin và cây đèn thần: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Andrew Lang)",
+      "summary": [
+        "Truyện Aladdin và cây đèn thần kể lại nhẹ nhàng cho giờ đi ngủ, theo The Blue Fairy Book của Andrew Lang, bản tiếng Anh của Violet Hunt.",
+        "Cậu bé nghèo Aladdin tìm thấy cây đèn thần trong hang kho báu, và thần đèn xây cho công chúa một tòa lâu đài.",
+        "Lão phù thủy lừa lấy mất cây đèn, nhưng Aladdin lấy lại được nhờ một ít bột ngủ. Rồi chúc bé ngủ ngon."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "vi",
+      "format": "bedtime-story",
+      "published": "2026-12-01T17:21:39Z",
+      "duration_s": 465.695,
+      "size_bytes": 7453166,
+      "audio": "https://luongnv.com/once-upon-a-time-vi-media/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful-vi.mp3",
+      "audio_sha256": "45ec473541bb394c551952728031c41766ae11313049bfc21813b124553fda8e",
+      "transcript": "episodes/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful-vi/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Aladdin and the Wonderful Lamp",
+        "author": "Andrew Lang, translated by Violet Hunt",
+        "url": "https://en.wikisource.org/wiki/The_Blue_Fairy_Book/Aladdin_and_the_Wonderful_Lamp",
+        "published": "2007-03-21T19:15:54Z",
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Dreamy Flashback\", \"Carefree\", \"Marty Gots a Plan\", \"Winner Winner!\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful",
+      "image": {
+        "square": "art/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful/square.jpg",
+        "wide": "art/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful/wide.jpg",
+        "thumb": "art/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful/thumb.jpg",
+        "alt": "Pencil drawing of Aladdin, a smiling boy in a red vest, holding a glowing golden magic lamp under a starry night sky, with jewel-fruit trees and a domed palace behind him"
+      },
+      "description": "Aladdin và cây đèn thần, truyện Nghìn lẻ một đêm trong The Blue Fairy Book của Andrew Lang, bản dịch của Violet Hunt, kể lại bằng lời của chúng tôi. Cậu bé nghèo tìm được đèn thần, bị lão phù thủy lừa mất, rồi lấy lại được.\n\nTrong tập này:\n- Hang kho báu\n- Thần đèn\n- Đổi đèn mới lấy đèn cũ\n\nNguồn: Aladdin and the Wonderful Lamp, Andrew Lang, bản dịch của Violet Hunt\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Aladdin và cây đèn thần truyện kể trước giờ ngủ cho bé, bản kể lại (theo Andrew Lang) (2026-12-01).mp3"
+    },
     {
       "id": "2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful",
       "title": "Aladdin and the Magic Lamp: Bedtime Story for Kids, Our Retelling (after Andrew Lang)",

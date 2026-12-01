@@ -7,7 +7,7 @@
   <description>Những câu chuyện nhẹ nhàng trước giờ ngủ cho bé, được kể chậm rãi bằng một giọng kể ấm áp. Mỗi tập kể lại một truyện cổ kinh điển thuộc phạm vi công cộng (Cô bé Lọ Lem, Hansel và Gretel, Vua Midas và nhiều truyện khác) bằng lời lẽ đơn giản, có nhạc nhẹ giữa các cảnh và lời chúc ngủ ngon êm dịu ở cuối. Truyện được kể lại cho hợp với giờ đi ngủ, không có gì quá đáng sợ. Lời kể và giọng đọc được tạo bằng AI, và mỗi tập đều ghi rõ nguồn truyện và nhạc. Có cả bản tiếng Anh và tiếng Pháp.</description>
   <itunes:summary>Những câu chuyện nhẹ nhàng trước giờ ngủ cho bé, được kể chậm rãi bằng một giọng kể ấm áp. Mỗi tập kể lại một truyện cổ kinh điển thuộc phạm vi công cộng (Cô bé Lọ Lem, Hansel và Gretel, Vua Midas và nhiều truyện khác) bằng lời lẽ đơn giản, có nhạc nhẹ giữa các cảnh và lời chúc ngủ ngon êm dịu ở cuối. Truyện được kể lại cho hợp với giờ đi ngủ, không có gì quá đáng sợ. Lời kể và giọng đọc được tạo bằng AI, và mỗi tập đều ghi rõ nguồn truyện và nhạc. Có cả bản tiếng Anh và tiếng Pháp.</itunes:summary>
   <language>vi</language>
-  <lastBuildDate>Fri, 27 Nov 2026 16:52:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 17:28:48 +0000</lastBuildDate>
   <itunes:author>Once Upon a Time Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,30 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful-vi</guid>
+    <title>Aladdin và cây đèn thần: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Andrew Lang)</title>
+    <link>https://luongnv.com/podcast/stories/#2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful-vi</link>
+    <description>Truyện Aladdin và cây đèn thần kể lại nhẹ nhàng cho giờ đi ngủ, theo The Blue Fairy Book của Andrew Lang, bản tiếng Anh của Violet Hunt.
+
+Cậu bé nghèo Aladdin tìm thấy cây đèn thần trong hang kho báu, và thần đèn xây cho công chúa một tòa lâu đài.
+
+Lão phù thủy lừa lấy mất cây đèn, nhưng Aladdin lấy lại được nhờ một ít bột ngủ. Rồi chúc bé ngủ ngon.
+
+Nguồn: Aladdin and the Wonderful Lamp, Andrew Lang, translated by Violet Hunt (https://en.wikisource.org/wiki/The_Blue_Fairy_Book/Aladdin_and_the_Wonderful_Lamp)
+
+Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Dreamy Flashback", "Carefree", "Marty Gots a Plan", "Winner Winner!", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)
+
+Viết và đọc bằng AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Truyện Aladdin và cây đèn thần kể lại nhẹ nhàng cho giờ đi ngủ, theo The Blue Fairy Book của Andrew Lang, bản tiếng Anh của Violet Hunt.</p><p>Cậu bé nghèo Aladdin tìm thấy cây đèn thần trong hang kho báu, và thần đèn xây cho công chúa một tòa lâu đài.</p><p>Lão phù thủy lừa lấy mất cây đèn, nhưng Aladdin lấy lại được nhờ một ít bột ngủ. Rồi chúc bé ngủ ngon.</p><p>Nguồn: Aladdin and the Wonderful Lamp, Andrew Lang, translated by Violet Hunt: <a href="https://en.wikisource.org/wiki/The_Blue_Fairy_Book/Aladdin_and_the_Wonderful_Lamp">https://en.wikisource.org/wiki/The_Blue_Fairy_Book/Aladdin_and_the_Wonderful_Lamp</a></p><p>Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Dreamy Flashback", "Carefree", "Marty Gots a Plan", "Winner Winner!", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)</p><p>Viết và đọc bằng AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 17:21:39 +0000</pubDate>
+    <enclosure url="https://luongnv.com/once-upon-a-time-vi-media/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful-vi.mp3?v=45ec4735" length="7453166" type="audio/mpeg"/>
+    <itunes:duration>466</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://luongnv.com/podcast/art/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful/square.jpg"/>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful-vi/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-11-27_the-ants-the-grasshopper-vi</guid>
     <title>Ve sầu và đàn kiến: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Aesop)</title>
