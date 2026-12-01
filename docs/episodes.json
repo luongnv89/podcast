@@ -24,8 +24,47 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-01T17:28:48Z",
+  "updated": "2026-12-01T17:40:02Z",
   "episodes": [
+    {
+      "id": "2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful-fr",
+      "title": "Aladin et la Lampe merveilleuse : histoire du soir pour enfants, notre version (d'après Andrew Lang)",
+      "summary": [
+        "Une douce version d'Aladin et la Lampe merveilleuse, d'après The Blue Fairy Book d'Andrew Lang, traduit en anglais par Violet Hunt.",
+        "Un garçon pauvre trouve une lampe magique dans une grotte aux trésors, et son génie bâtit un palais pour une princesse.",
+        "Un magicien rusé lui prend la lampe, mais Aladin la récupère grâce à une poudre qui fait dormir. Puis une douce bonne nuit."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "fr",
+      "format": "bedtime-story",
+      "published": "2026-12-01T17:36:36Z",
+      "duration_s": 586.712,
+      "size_bytes": 9389562,
+      "audio": "https://luongnv.com/once-upon-a-time-fr-media/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful-fr.mp3",
+      "audio_sha256": "877a8bdf8093db6623d53678383bdf4ca45eb963a78404a8626375500a8363e3",
+      "transcript": "episodes/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful-fr/transcript.vtt",
+      "voices": "OpenRouter · microsoft/mai-voice-2.1-flash",
+      "source": {
+        "title": "Aladdin and the Wonderful Lamp",
+        "author": "Andrew Lang, translated by Violet Hunt",
+        "url": "https://en.wikisource.org/wiki/The_Blue_Fairy_Book/Aladdin_and_the_Wonderful_Lamp",
+        "published": "2007-03-21T19:15:54Z",
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Dreamy Flashback\", \"Carefree\", \"Marty Gots a Plan\", \"Winner Winner!\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful",
+      "image": {
+        "square": "art/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful/square.jpg",
+        "wide": "art/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful/wide.jpg",
+        "thumb": "art/2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful/thumb.jpg",
+        "alt": "Pencil drawing of Aladdin, a smiling boy in a red vest, holding a glowing golden magic lamp under a starry night sky, with jewel-fruit trees and a domed palace behind him"
+      },
+      "description": "Aladin et la Lampe merveilleuse, conte des Mille et Une Nuits tiré du Blue Fairy Book d'Andrew Lang, traduit par Violet Hunt, notre version avec nos mots. Un garçon pauvre trouve une lampe magique, la perd, puis la retrouve.\n\nDans cet épisode :\n- La grotte aux trésors\n- Le génie de la lampe\n- Lampes neuves contre vieilles\n\nSources : Aladdin and the Wonderful Lamp, Andrew Lang, traduit par Violet Hunt\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Aladin et la Lampe merveilleuse histoire du soir pour enfants, notre version (d'après Andrew Lang) (2026-12-01).mp3"
+    },
     {
       "id": "2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful-vi",
       "title": "Aladdin và cây đèn thần: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Andrew Lang)",
