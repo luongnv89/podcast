@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 20:53:05 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 22:31:10 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-02_a-masterclass-on-the-cognitive-biases-behind</guid>
+    <title>Cognitive Biases for Creators: Why Spilled Coffee Wins Fans (Tuan Le)</title>
+    <link>https://luongnv.com/podcast/#2026-12-02_a-masterclass-on-the-cognitive-biases-behind</link>
+    <description>Why would spilling coffee make people like you more? Tuan Le's X article on eight cognitive biases that turn followers into cult-like fans.
+
+Bob and Alice unpack negativity bias, framing, the halo effect, the labor illusion, the pratfall effect, Von Restorff, in-group bias and the IKEA effect, with Charlotte Ruhl's primer.
+
+Guests bring the original Upworthy negativity study, Nielsen Norman Group on deceptive patterns and the Reuters Institute on news avoidance.
+
+Sources:
+- A Masterclass On The Cognitive Biases Behind Creating Cult-like Fans, Tuan Le (@tuanle) (https://x.com/tuanle/status/2128215753988165962)
+- Negativity drives online news consumption - Nature Human Behaviour, Claire E. Robertson et al. (https://www.nature.com/articles/s41562-023-01538-4)
+- What Is Cognitive Bias? Types &amp; Examples, Charlotte Ruhl (https://www.simplypsychology.org/cognitive-bias.html)
+- The effect of a pratfall on increasing interpersonal attractiveness - Psychonomic Science, Elliot Aronson, Ben Willerman and Joanne Floyd (https://link.springer.com/article/10.3758/BF03342263)
+- Deceptive Patterns in UX: How to Recognize and Avoid Them, Maria Rosala (https://www.nngroup.com/articles/deceptive-patterns/)
+- People are turning away from the news. Here’s why it may be happening, Dr Craig T. Robertson (https://reutersinstitute.politics.ox.ac.uk/news/people-are-turning-away-news-heres-why-it-may-be-happening)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Why would spilling coffee make people like you more? Tuan Le's X article on eight cognitive biases that turn followers into cult-like fans.</p><p>Bob and Alice unpack negativity bias, framing, the halo effect, the labor illusion, the pratfall effect, Von Restorff, in-group bias and the IKEA effect, with Charlotte Ruhl's primer.</p><p>Guests bring the original Upworthy negativity study, Nielsen Norman Group on deceptive patterns and the Reuters Institute on news avoidance.</p><p>Sources:</p><ul><li>A Masterclass On The Cognitive Biases Behind Creating Cult-like Fans, Tuan Le (@tuanle): <a href="https://x.com/tuanle/status/2128215753988165962">https://x.com/tuanle/status/2128215753988165962</a></li><li>Negativity drives online news consumption - Nature Human Behaviour, Claire E. Robertson et al.: <a href="https://www.nature.com/articles/s41562-023-01538-4">https://www.nature.com/articles/s41562-023-01538-4</a></li><li>What Is Cognitive Bias? Types &amp; Examples, Charlotte Ruhl: <a href="https://www.simplypsychology.org/cognitive-bias.html">https://www.simplypsychology.org/cognitive-bias.html</a></li><li>The effect of a pratfall on increasing interpersonal attractiveness - Psychonomic Science, Elliot Aronson, Ben Willerman and Joanne Floyd: <a href="https://link.springer.com/article/10.3758/BF03342263">https://link.springer.com/article/10.3758/BF03342263</a></li><li>Deceptive Patterns in UX: How to Recognize and Avoid Them, Maria Rosala: <a href="https://www.nngroup.com/articles/deceptive-patterns/">https://www.nngroup.com/articles/deceptive-patterns/</a></li><li>People are turning away from the news. Here’s why it may be happening, Dr Craig T. Robertson: <a href="https://reutersinstitute.politics.ox.ac.uk/news/people-are-turning-away-news-heres-why-it-may-be-happening">https://reutersinstitute.politics.ox.ac.uk/news/people-are-turning-away-news-heres-why-it-may-be-happening</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Wed, 02 Dec 2026 22:24:21 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media/2026-12-02_a-masterclass-on-the-cognitive-biases-behind.mp3?v=20ae719c" length="17048337" type="audio/mpeg"/>
+    <itunes:duration>1065</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-02_a-masterclass-on-the-cognitive-biases-behind/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-02_the-next-hard-problems-in-software-engineering</guid>
     <title>Coding Agents in 2027: When Can They Merge Without You? (Zach Lloyd)</title>

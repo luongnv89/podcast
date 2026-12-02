@@ -24,8 +24,94 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-02T20:53:05Z",
+  "updated": "2026-12-02T22:31:10Z",
   "episodes": [
+    {
+      "id": "2026-12-02_a-masterclass-on-the-cognitive-biases-behind",
+      "title": "Cognitive Biases for Creators: Why Spilled Coffee Wins Fans (Tuan Le)",
+      "summary": [
+        "Why would spilling coffee make people like you more? Tuan Le's X article on eight cognitive biases that turn followers into cult-like fans.",
+        "Bob and Alice unpack negativity bias, framing, the halo effect, the labor illusion, the pratfall effect, Von Restorff, in-group bias and the IKEA effect, with Charlotte Ruhl's primer.",
+        "Guests bring the original Upworthy negativity study, Nielsen Norman Group on deceptive patterns and the Reuters Institute on news avoidance."
+      ],
+      "category": "marketing",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-02T22:24:21Z",
+      "duration_s": 1065.451,
+      "size_bytes": 17048337,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-02_a-masterclass-on-the-cognitive-biases-behind.mp3",
+      "audio_sha256": "20ae719c48331dbc953d28bdf885ee73497c0d8aac55ece296d2f1e35e51afc2",
+      "transcript": "episodes/2026-12-02_a-masterclass-on-the-cognitive-biases-behind/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "A Masterclass On The Cognitive Biases Behind Creating Cult-like Fans",
+        "author": "Tuan Le (@tuanle)",
+        "url": "https://x.com/tuanle/status/2128215753988165962",
+        "published": "2026-12-02T19:52:30Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "A Masterclass On The Cognitive Biases Behind Creating Cult-like Fans",
+          "author": "Tuan Le (@tuanle)",
+          "url": "https://x.com/tuanle/status/2128215753988165962"
+        },
+        {
+          "title": "Negativity drives online news consumption - Nature Human Behaviour",
+          "author": "Claire E. Robertson et al.",
+          "url": "https://www.nature.com/articles/s41562-023-01538-4"
+        },
+        {
+          "title": "What Is Cognitive Bias? Types & Examples",
+          "author": "Charlotte Ruhl",
+          "url": "https://www.simplypsychology.org/cognitive-bias.html"
+        },
+        {
+          "title": "The effect of a pratfall on increasing interpersonal attractiveness - Psychonomic Science",
+          "author": "Elliot Aronson, Ben Willerman and Joanne Floyd",
+          "url": "https://link.springer.com/article/10.3758/BF03342263"
+        },
+        {
+          "title": "Deceptive Patterns in UX: How to Recognize and Avoid Them",
+          "author": "Maria Rosala",
+          "url": "https://www.nngroup.com/articles/deceptive-patterns/"
+        },
+        {
+          "title": "People are turning away from the news. Here’s why it may be happening",
+          "author": "Dr Craig T. Robertson",
+          "url": "https://reutersinstitute.politics.ox.ac.uk/news/people-are-turning-away-news-heres-why-it-may-be-happening"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Negativity drives online news consumption - Nature Human Behaviour"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "Deceptive Patterns in UX: How to Recognize and Avoid Them"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "People are turning away from the news. Here’s why it may be happening"
+          ]
+        }
+      ],
+      "description": "Tuan Le's X article explains eight cognitive biases that turn followers into cult-like fans. Why would spilled coffee make an expert more likable? Bob and Alice check the Upworthy and pratfall studies against the originals.\n\nIn this episode:\n- Negativity bias and click-through rates\n- Framing, halo, labor illusion and pratfalls\n- When persuasion turns into deceptive patterns\n\nSources: Tuan Le (@tuanle); Claire E. Robertson et al.; Charlotte Ruhl; Elliot Aronson, Ben Willerman and Joanne Floyd; Maria Rosala; Dr Craig T. Robertson\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Cognitive Biases for Creators Why Spilled Coffee Wins Fans (Tuan Le) (2026-12-02).mp3"
+    },
     {
       "id": "2026-12-02_the-next-hard-problems-in-software-engineering",
       "title": "Coding Agents in 2027: When Can They Merge Without You? (Zach Lloyd)",
