@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 05:31:58 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 20:53:05 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-02_the-next-hard-problems-in-software-engineering</guid>
+    <title>Coding Agents in 2027: When Can They Merge Without You? (Zach Lloyd)</title>
+    <link>https://luongnv.com/podcast/#2026-12-02_the-next-hard-problems-in-software-engineering</link>
+    <description>Zach Lloyd's X article predicts that in 2027 coding agents start merging their own low-risk work, if developers solve a list of hard problems first.
+
+Bob and Alice unpack risk-graded review, proof by tests, videos and formal verification, value metrics, self-improving factories and sandboxes.
+
+Guests weigh CodeRabbit's issue counts, Fortune's report of an AI agent deleting a live database, and Simon Willison on human accountability.
+
+Sources:
+- The next hard problems in software engineering, Zach Lloyd (@zachlloydtweets) (https://x.com/zachlloydtweets/status/2128190678521860411)
+- Prediction: AI will make formal verification go mainstream, Martin Kleppmann (https://martin.kleppmann.com/2025/12/08/ai-formal-verification.html)
+- The AI Productivity Paradox Research Report, Faros Research (https://www.faros.ai/blog/ai-software-engineering)
+- AI vs Human Code Generation Report | CodeRabbit, David Loker (https://www.coderabbit.ai/blog/state-of-ai-vs-human-code-generation-report)
+- AI-powered coding tool wiped out a software company’s database in ‘catastrophic failure’ | Fortune, Beatrice Nolan (https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/)
+- Your job is to deliver code you have proven to work, Simon Willison (https://simonwillison.net/2025/Dec/18/code-proven-to-work/)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Zach Lloyd's X article predicts that in 2027 coding agents start merging their own low-risk work, if developers solve a list of hard problems first.</p><p>Bob and Alice unpack risk-graded review, proof by tests, videos and formal verification, value metrics, self-improving factories and sandboxes.</p><p>Guests weigh CodeRabbit's issue counts, Fortune's report of an AI agent deleting a live database, and Simon Willison on human accountability.</p><p>Sources:</p><ul><li>The next hard problems in software engineering, Zach Lloyd (@zachlloydtweets): <a href="https://x.com/zachlloydtweets/status/2128190678521860411">https://x.com/zachlloydtweets/status/2128190678521860411</a></li><li>Prediction: AI will make formal verification go mainstream, Martin Kleppmann: <a href="https://martin.kleppmann.com/2025/12/08/ai-formal-verification.html">https://martin.kleppmann.com/2025/12/08/ai-formal-verification.html</a></li><li>The AI Productivity Paradox Research Report, Faros Research: <a href="https://www.faros.ai/blog/ai-software-engineering">https://www.faros.ai/blog/ai-software-engineering</a></li><li>AI vs Human Code Generation Report | CodeRabbit, David Loker: <a href="https://www.coderabbit.ai/blog/state-of-ai-vs-human-code-generation-report">https://www.coderabbit.ai/blog/state-of-ai-vs-human-code-generation-report</a></li><li>AI-powered coding tool wiped out a software company’s database in ‘catastrophic failure’ | Fortune, Beatrice Nolan: <a href="https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/">https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/</a></li><li>Your job is to deliver code you have proven to work, Simon Willison: <a href="https://simonwillison.net/2025/Dec/18/code-proven-to-work/">https://simonwillison.net/2025/Dec/18/code-proven-to-work/</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Wed, 02 Dec 2026 20:49:30 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media/2026-12-02_the-next-hard-problems-in-software-engineering.mp3?v=05d705b4" length="16787529" type="audio/mpeg"/>
+    <itunes:duration>1049</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-02_the-next-hard-problems-in-software-engineering/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-02_morning-edition-wednesday-2-december-2026</guid>
     <title>Amazon's Open Ergo, OpenAI Beats UK Hacking Test | AI Daily 2 Dec</title>

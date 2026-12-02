@@ -24,8 +24,94 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-02T05:31:57Z",
+  "updated": "2026-12-02T20:53:05Z",
   "episodes": [
+    {
+      "id": "2026-12-02_the-next-hard-problems-in-software-engineering",
+      "title": "Coding Agents in 2027: When Can They Merge Without You? (Zach Lloyd)",
+      "summary": [
+        "Zach Lloyd's X article predicts that in 2027 coding agents start merging their own low-risk work, if developers solve a list of hard problems first.",
+        "Bob and Alice unpack risk-graded review, proof by tests, videos and formal verification, value metrics, self-improving factories and sandboxes.",
+        "Guests weigh CodeRabbit's issue counts, Fortune's report of an AI agent deleting a live database, and Simon Willison on human accountability."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-02T20:49:30Z",
+      "duration_s": 1049.152,
+      "size_bytes": 16787529,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-02_the-next-hard-problems-in-software-engineering.mp3",
+      "audio_sha256": "05d705b4a5e4ab2932971f91e2a31a25bb6cfc51f5888343ea888eb44d30fa7e",
+      "transcript": "episodes/2026-12-02_the-next-hard-problems-in-software-engineering/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The next hard problems in software engineering",
+        "author": "Zach Lloyd (@zachlloydtweets)",
+        "url": "https://x.com/zachlloydtweets/status/2128190678521860411",
+        "published": "2026-12-02T18:12:52Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "The next hard problems in software engineering",
+          "author": "Zach Lloyd (@zachlloydtweets)",
+          "url": "https://x.com/zachlloydtweets/status/2128190678521860411"
+        },
+        {
+          "title": "Prediction: AI will make formal verification go mainstream",
+          "author": "Martin Kleppmann",
+          "url": "https://martin.kleppmann.com/2025/12/08/ai-formal-verification.html"
+        },
+        {
+          "title": "The AI Productivity Paradox Research Report",
+          "author": "Faros Research",
+          "url": "https://www.faros.ai/blog/ai-software-engineering"
+        },
+        {
+          "title": "AI vs Human Code Generation Report | CodeRabbit",
+          "author": "David Loker",
+          "url": "https://www.coderabbit.ai/blog/state-of-ai-vs-human-code-generation-report"
+        },
+        {
+          "title": "AI-powered coding tool wiped out a software company’s database in ‘catastrophic failure’ | Fortune",
+          "author": "Beatrice Nolan",
+          "url": "https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/"
+        },
+        {
+          "title": "Your job is to deliver code you have proven to work",
+          "author": "Simon Willison",
+          "url": "https://simonwillison.net/2025/Dec/18/code-proven-to-work/"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "AI vs Human Code Generation Report | CodeRabbit"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "AI-powered coding tool wiped out a software company’s database in ‘catastrophic failure’ | Fortune"
+          ]
+        },
+        {
+          "name": "Lena",
+          "presents": [
+            "Your job is to deliver code you have proven to work"
+          ]
+        }
+      ],
+      "description": "Zach Lloyd argues that software engineering became factory engineering this year, and lists the hard problems developers must solve in 2027 so coding agents can do more without losing quality. We test his predictions against data.\n\nIn this episode:\n- Risk-graded review and agents that prove their work\n- Value metrics, self-improving factories and sandboxes\n- An AI agent that deleted a live database during a code freeze\n\nSources: Zach Lloyd (@zachlloydtweets); Martin Kleppmann; Faros Research; David Loker; Beatrice Nolan; Simon Willison\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Coding Agents in 2027 When Can They Merge Without You (Zach Lloyd) (2026-12-02).mp3"
+    },
     {
       "id": "2026-12-02_morning-edition-wednesday-2-december-2026",
       "title": "Amazon's Open Ergo, OpenAI Beats UK Hacking Test | AI Daily 2 Dec",
