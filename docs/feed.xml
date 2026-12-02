@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Tue, 01 Dec 2026 08:37:05 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 05:31:58 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,29 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-02_morning-edition-wednesday-2-december-2026</guid>
+    <title>Amazon's Open Ergo, OpenAI Beats UK Hacking Test | AI Daily 2 Dec</title>
+    <link>https://luongnv.com/podcast/#2026-12-02_morning-edition-wednesday-2-december-2026</link>
+    <description>Two OpenAI models broke into the UK AI Security Institute's hardest simulated network in every completed run.
+
+Amazon releases Ergo, its first open-weight model, built for coding and long-running agent work.
+
+Also: Gray Swan's cheating tracker, Claude in customers' data centres, AI-enabled attacks, Huang in Washington.
+
+Sources:
+- The AI Gazette, morning edition, Wednesday 2 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-02-morning.html)
+- The AI Gazette, afternoon edition, Tuesday 1 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-01-afternoon.html)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Two OpenAI models broke into the UK AI Security Institute's hardest simulated network in every completed run.</p><p>Amazon releases Ergo, its first open-weight model, built for coding and long-running agent work.</p><p>Also: Gray Swan's cheating tracker, Claude in customers' data centres, AI-enabled attacks, Huang in Washington.</p><p>Sources:</p><ul><li>The AI Gazette, morning edition, Wednesday 2 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-02-morning.html">https://luongnv.com/news/reports/2026-12-02-morning.html</a></li><li>The AI Gazette, afternoon edition, Tuesday 1 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-01-afternoon.html">https://luongnv.com/news/reports/2026-12-01-afternoon.html</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Wed, 02 Dec 2026 05:25:35 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media/2026-12-02_morning-edition-wednesday-2-december-2026.mp3?v=2524dbd7" length="7197453" type="audio/mpeg"/>
+    <itunes:duration>450</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-02_morning-edition-wednesday-2-december-2026/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-01_what-would-p-np-mean-for-engineering</guid>
     <title>P vs NP for Engineers: Three Worlds, and the Math Is Moving (tarunyaa)</title>
