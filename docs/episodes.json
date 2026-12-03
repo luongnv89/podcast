@@ -24,8 +24,94 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-03T06:09:55Z",
+  "updated": "2026-12-03T08:54:43Z",
   "episodes": [
+    {
+      "id": "2026-12-03_the-1b-bet-on-ai-models-you-can-own",
+      "title": "Fine-Tuning Your Own AI: 1,000x Cheaper in One Test (Igor Babuschkin)",
+      "summary": [
+        "Could a model you fine-tune yourself beat a frontier model? On Y Combinator's Lightcone, Igor Babuschkin argues companies should own their AI models instead of renting them.",
+        "In one informal test, an agent fine-tuned an open model that wrote slightly better fake startups and ran a thousand times cheaper; LoRA Land research backs gains on narrow tasks.",
+        "The pushback: retrieval beats fine-tuning for facts, prices keep falling, and safety training can be undone. Plus a data center in about 60 days and continual learning."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-03T08:51:19Z",
+      "duration_s": 1090.932,
+      "size_bytes": 17456265,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-03_the-1b-bet-on-ai-models-you-can-own.mp3",
+      "audio_sha256": "76c1401a701d1f40d3d40fbffaf4e0f7ba6fc6b169642ff2abb810050e0515f0",
+      "transcript": "episodes/2026-12-03_the-1b-bet-on-ai-models-you-can-own/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+        "author": "Igor Babuschkin",
+        "url": "https://www.youtube.com/watch?v=78uR65ljtUU",
+        "published": "2026-12-02",
+        "kind": "text"
+      },
+      "sources": [
+        {
+          "title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+          "author": "Igor Babuschkin",
+          "url": "https://www.youtube.com/watch?v=78uR65ljtUU"
+        },
+        {
+          "title": "Fine Tuning Is For Form, Not Facts",
+          "author": "Waleed Kadous and Kourosh Hakhamaneshi",
+          "url": "https://www.anyscale.com/blog/fine-tuning-is-for-form-not-facts"
+        },
+        {
+          "title": "LoRA Land: 310 Fine-tuned LLMs that Rival GPT-4, A Technical Report",
+          "author": "Justin Zhao et al.",
+          "url": "https://arxiv.org/abs/2405.00732"
+        },
+        {
+          "title": "LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B",
+          "author": "Simon Lermen, Charlie Rogers-Smith and Jeffrey Ladish",
+          "url": "https://arxiv.org/abs/2310.20624"
+        },
+        {
+          "title": "Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs",
+          "author": "Oded Ovadia et al.",
+          "url": "https://arxiv.org/abs/2312.05934"
+        },
+        {
+          "title": "Welcome to LLMflation – LLM inference cost is going down fast",
+          "author": "Guido Appenzeller",
+          "url": "https://a16z.com/llmflation-llm-inference-cost/"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "Welcome to LLMflation – LLM inference cost is going down fast"
+          ]
+        }
+      ],
+      "description": "Igor Babuschkin, who co-founded xAI, tells Y Combinator's Lightcone why companies may now fine-tune and own their AI models instead of renting them. In one informal test, a fine-tuned open model ran a thousand times cheaper than a frontier model.\n\nIn this episode:\n- Why fine-tuning is back, and where it falls short\n- Open weights, safety and the US race\n- Continual learning, agent teams, cyber defense\n\nSources: Igor Babuschkin; Waleed Kadous et al.; Justin Zhao et al.; Guido Appenzeller; Oded Ovadia et al.; Simon Lermen et al.\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Fine-Tuning Your Own AI 1,000x Cheaper in One Test (Igor Babuschkin) (2026-12-03).mp3"
+    },
     {
       "id": "2026-12-03_morning-edition-thursday-3-december-2026",
       "title": "NSA Urges Post-Quantum Now, AI Agent Hits Perplexity | AI Daily 3 Dec",

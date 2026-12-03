@@ -1,0 +1,457 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.391
+<v Bob>Could a small model you train yourself beat a frontier model, and run a thousand times cheaper?
+
+2
+00:00:05.691 --> 00:00:13.490
+<v Alice>In one informal test, an agent fine-tuned an open model to write fake startups, and it came out slightly ahead.
+
+3
+00:00:13.790 --> 00:00:17.247
+<v Bob>So why was owning your model called a waste of money?
+
+4
+00:00:21.547 --> 00:00:29.520
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm asking the questions.
+
+5
+00:00:29.820 --> 00:00:44.643
+<v Alice>And I'm Alice! Today it's a conversation on Y Combinator's Lightcone with Igor Babuschkin, who co-founded xAI, helped build Grok, and now runs River AI. The big question: should you rent your AI model, or own it?
+
+6
+00:00:44.943 --> 00:00:47.940
+<v Bob>Big résumé. What else should we know about him?
+
+7
+00:00:48.240 --> 00:01:06.726
+<v Alice>On the show he's introduced as having led engineering on Grok and helped build the Colossus supercomputer, after DeepMind and OpenAI's reasoning team. His predictions are his own, and the headline cost number comes from one informal demo. So we'll test it against research, with three guests who push back.
+
+8
+00:01:07.026 --> 00:01:10.738
+<v Bob>Let's start at the start. What does renting a model even mean?
+
+9
+00:01:11.038 --> 00:01:22.332
+<v Alice>Igor describes how the big labs he helped train models for work. You collect the training data, you train one big model centrally, and you sell access through an API, charging by the token.
+
+10
+00:01:22.632 --> 00:01:25.332
+<v Bob>So why change something that works?
+
+11
+00:01:25.632 --> 00:01:48.297
+<v Alice>Igor thinks that's maybe not the future, mainly because of open-weight models. Think of it as a restaurant that hands you the full recipe, not just the plate: you can cook it at home and change the spices. Open weights means anyone can download the model and update it, and Guido Appenzeller at Andreessen Horowitz notes that open models let low-cost providers compete, which lowered prices.
+
+12
+00:01:48.597 --> 00:01:51.496
+<v Bob>Why does it matter who owns it, beyond the price?
+
+13
+00:01:51.796 --> 00:02:08.378
+<v Alice>For Igor, it's about not depending on one company. If there's just one company in the world building all of the intelligence, everybody else depends on it, and that doesn't feel like a great future to him. He'd rather see a million models, each better at what matters to its users.
+
+14
+00:02:08.678 --> 00:02:12.773
+<v Bob>And when the one big API goes down, we all sit there refreshing.
+
+15
+00:02:13.073 --> 00:02:31.180
+<v Alice>That's his resilience point, exactly! Imagine a whole city running on one power plant: one fault and every light goes out. He calls a single mega model brittle: it could be built the wrong way, or the API goes down, and anyone using coding agents knows that feeling.
+
+16
+00:02:31.480 --> 00:02:35.877
+<v Bob>Okay, the demo from our cold open. What exactly did Jared do?
+
+17
+00:02:36.177 --> 00:02:48.702
+<v Alice>He put two startups on the screen: one real YC company and one made up by an AI model. Igor had to spot the real one, and he admitted, this is really hard, both sound really reasonable.
+
+18
+00:02:49.002 --> 00:02:53.654
+<v Bob>Even a co-founder of xAI found it hard? Truth is stranger than fiction!
+
+19
+00:02:53.954 --> 00:03:10.101
+<v Alice>Here's how the test worked. Jared had Claude, as an agent, do the job two ways: first, write fake companies with a frontier model. Then fine-tune an open Qwen model to do the same, and compare which one writes more convincing fakes.
+
+20
+00:03:10.401 --> 00:03:12.627
+<v Bob>And the winner was the little one?
+
+21
+00:03:12.927 --> 00:03:24.220
+<v Alice>By a hair. In Jared's words, "Not a lot better, but like a bit better." The real punch line, he says, is the cost: it is 1,000 times cheaper to run.
+
+22
+00:03:24.520 --> 00:03:28.233
+<v Bob>A thousand times. How much work did that take him?
+
+23
+00:03:28.533 --> 00:03:37.737
+<v Alice>About 30 minutes of machine time and about 2 minutes of his own time, he says. It was a single prompt: he told the agent to do it, and it did it.
+
+24
+00:03:38.037 --> 00:03:41.842
+<v Bob>Wait, so what is fine-tuning, in plain words?
+
+25
+00:03:42.142 --> 00:03:59.988
+<v Alice>A post by Waleed Kadous and Kourosh Hakhamaneshi at Anyscale puts it simply: adjusting the weights of a model based on new data it didn't see in training. It's like taking a general doctor and sending them through a specialty residency. You get what they call a niche model for a niche use-case.
+
+26
+00:04:00.288 --> 00:04:03.327
+<v Bob>But how can a niche model beat a giant one?
+
+27
+00:04:03.627 --> 00:04:24.217
+<v Alice>Igor's answer: the big proprietary models are trained for generality, to do everything. But in a narrow domain you work in every day, with high quality training data, a fine-tuned model can often outperform the best proprietary models. A technical report on arXiv called LoRA Land tested exactly that.
+
+28
+00:04:24.517 --> 00:04:27.591
+<v Bob>Is there research behind that, or just one demo?
+
+29
+00:04:27.891 --> 00:04:43.863
+<v Alice>There's research. Justin Zhao and colleagues fine-tuned 310 models: 10 base models across 31 tasks. On average, the fine-tuned models beat their base models by 34 points and GPT-4 by 10 points.
+
+30
+00:04:44.163 --> 00:04:46.780
+<v Bob>And the cheap part? Does it show up there too?
+
+31
+00:04:47.080 --> 00:05:05.379
+<v Alice>It does: they served 25 fine-tuned small models on a single GPU. Picture one food truck with a stack of swappable menus instead of a whole fleet of trucks. Their conclusion is the quality and cost-effectiveness of many specialized models over a single, general-purpose one.
+
+32
+00:05:05.679 --> 00:05:09.902
+<v Bob>Sam, does that hold when the model has to learn your company's facts?
+
+33
+00:05:10.202 --> 00:05:25.704
+<v Sam>Not always. Oded Ovadia and colleagues compared fine-tuning with retrieval in a paper on arXiv. On knowledge-heavy tasks, retrieval consistently beat unsupervised fine-tuning, and models struggled to learn new facts through fine-tuning.
+
+34
+00:05:26.004 --> 00:05:29.078
+<v Bob>Retrieval meaning the model looks things up?
+
+35
+00:05:29.378 --> 00:05:43.098
+<v Sam>Right: it's like an open-book exam instead of cramming the night before. The facts sit in a separate store and get pulled into the prompt. One fix the paper found: showing the model many variations of the same fact during training.
+
+36
+00:05:43.398 --> 00:05:56.944
+<v Alice>And that matches the Anyscale post: fine-tuning is for form, not facts. It works best for style, and doesn't work that well for facts and hallucination. Jared's fake startups were a style task, so that fits.
+
+37
+00:05:57.244 --> 00:06:01.594
+<v Bob>Back to my teaser question. Why was this a waste of money just a year ago?
+
+38
+00:06:01.894 --> 00:06:19.996
+<v Alice>The hosts tell that history themselves. In 2023 and 2024, well-funded companies tried training their own models, and as they understood it, those efforts were a big waste of time and money. So in 2025, the advice was: just use a frontier model.
+
+39
+00:06:20.296 --> 00:06:21.789
+<v Bob>And now that's flipped?
+
+40
+00:06:22.089 --> 00:06:37.295
+<v Alice>In 2026 it has, they say: many startups in recent YC batches train their own models. Igor's first reason is agents. Coding agents are now really good at training models: tuning the settings, building the dataset.
+
+41
+00:06:37.595 --> 00:06:40.258
+<v Bob>So no PhD team required anymore?
+
+42
+00:06:40.558 --> 00:07:01.024
+<v Alice>It's like a kitchen gadget that does the knife work for you: suddenly anyone can try the fancy recipe. You don't have to hire a team of 50 people, he says, you can try it in an afternoon. And cheap methods help: LoRA Land notes that LoRA cuts the trainable parameters and memory while performing comparably to full fine-tuning.
+
+43
+00:07:01.324 --> 00:07:02.645
+<v Bob>And the second reason?
+
+44
+00:07:02.945 --> 00:07:16.241
+<v Alice>Better starting points. The open-weight models you fine-tune from keep getting better, and he says they're reaching a point where they're good enough for most tasks. Give them a little extra push, and they end up really strong in your domain.
+
+45
+00:07:16.541 --> 00:07:18.739
+<v Bob>Who's actually doing this, then?
+
+46
+00:07:19.039 --> 00:07:38.674
+<v Alice>Igor says the biggest projects are AI-native consumer companies. Picture a café that buys bread wholesale until the queue goes round the block, then builds its own oven. They prove the product on an expensive model, users pile in, and suddenly there's a huge token bill: that's when custom models get interesting.
+
+47
+00:07:38.974 --> 00:07:41.363
+<v Bob>So it's purely about the bill?
+
+48
+00:07:41.663 --> 00:08:01.778
+<v Alice>Not only: he says you want to own your own flywheel and be independent, or why couldn't OpenAI or Anthropic take over and do your job better? The ingredients are your data, lots of compute, and the expertise to train well. And the Anyscale post adds that the problem at the heart of fine-tuning is actually data labeling.
+
+49
+00:08:02.078 --> 00:08:06.684
+<v Bob>Theo, you watch the price tags. Does a big token bill stay big?
+
+50
+00:08:06.984 --> 00:08:22.420
+<v Theo>Not necessarily. Guido Appenzeller at Andreessen Horowitz calls it LLMflation: for a model of equivalent performance, the cost is decreasing by 10 times every year. At one quality level, the cost dropped by a factor of 1,000 in 3 years.
+
+51
+00:08:22.720 --> 00:08:25.798
+<v Bob>So the thousand-times gap could close on its own?
+
+52
+00:08:26.098 --> 00:08:38.367
+<v Theo>For a given level of quality, maybe. But he notes the top tier hasn't gotten cheaper: providers concede the low end and focus on the highest-quality tier. And he expects the decline to continue, though its rate may slow down.
+
+53
+00:08:38.667 --> 00:08:42.129
+<v Bob>Now the hardware. Owning models means owning compute too?
+
+54
+00:08:42.429 --> 00:08:55.812
+<v Alice>For his own company, yes. Compute got harder to rent this year, so, inspired by what they did at xAI, they built their own data center. By his account it's basically done, around 60 days from the idea.
+
+55
+00:08:56.112 --> 00:08:59.843
+<v Bob>Sixty days? My kitchen remodel took longer than that!
+
+56
+00:09:00.143 --> 00:09:14.809
+<v Alice>The trick isn't building from scratch. It's like opening a restaurant in an old diner instead of pouring new foundations: the walls are there, you swap the kitchen. He says you can't build a new building, you find an existing facility and retrofit it.
+
+57
+00:09:15.109 --> 00:09:19.506
+<v Bob>Let's talk geopolitics. Who makes the best open-weight models today?
+
+58
+00:09:19.806 --> 00:09:33.607
+<v Alice>Often Chinese teams, Igor says, and they're releasing one model after another at an accelerating pace. In the US, the big labs were so successful they took the oxygen out of the room for smaller labs pushing open weights.
+
+59
+00:09:33.907 --> 00:09:36.281
+<v Bob>Is anything changing on the US side?
+
+60
+00:09:36.581 --> 00:09:47.747
+<v Alice>He expects it to flip, with much better US open-weight models. And it's moving: yesterday on AI Daily, we covered it like this, "Amazon just released its first open-weight model."
+
+61
+00:09:48.047 --> 00:09:51.167
+<v Bob>Why would open models ever catch the closed ones?
+
+62
+00:09:51.467 --> 00:10:07.270
+<v Alice>He calls it a structural advantage. Think of it as a potluck where every cook shares the recipe, so the next cook starts from the best dish so far. When training recipes are visible, the next team can build on them and accelerate far more than if everything were closed.
+
+63
+00:10:07.570 --> 00:10:10.342
+<v Bob>But isn't handing out powerful weights risky?
+
+64
+00:10:10.642 --> 00:10:25.047
+<v Alice>Not today, he says: open-weight models aren't at a level that endangers all of society. But we're still learning where that threshold is, and for models like that, we should really think twice. Maya has a paper on exactly this.
+
+65
+00:10:25.347 --> 00:10:43.194
+<v Maya>Simon Lermen and colleagues, in a paper on arXiv, studied Meta's Llama chat models, which got heavy safety training before release. With a small budget and only one GPU, fine-tuning undid that safety training: the models stopped refusing harmful instructions, while keeping their general skills.
+
+66
+00:10:43.494 --> 00:10:46.661
+<v Bob>So once the weights are out, the guardrails can come off?
+
+67
+00:10:46.961 --> 00:11:03.147
+<v Maya>That's their warning. It's like handing out a car with the speed limiter bolted on: a mechanic can unbolt it. They argue that risks from fine-tuning should be a core part of any decision to release model weights, and that future models will have significantly more dangerous capabilities.
+
+68
+00:11:03.447 --> 00:11:07.415
+<v Bob>Let's talk teams. How does he build a company with agents everywhere?
+
+69
+00:11:07.715 --> 00:11:25.828
+<v Alice>His analogy: every team member becomes the manager of a pretty large team of agents. Picture a head chef with a crew of tireless line cooks: the food comes out fast, but the chef decides the menu. Someone can produce tremendous amounts of code in an hour, so keeping everyone aligned gets harder.
+
+70
+00:11:26.128 --> 00:11:29.335
+<v Bob>So how does his team stay in sync with all that output?
+
+71
+00:11:29.635 --> 00:11:38.757
+<v Alice>Low-tech: they meet every single day, leave the agents out of it, and check whether the agents' work actually makes sense or got something wrong.
+
+72
+00:11:39.057 --> 00:11:41.922
+<v Bob>So where does that leave company size?
+
+73
+00:11:42.222 --> 00:11:53.434
+<v Alice>Smaller companies of humans with more agents, he predicts. Teams of five to ten people, he thinks, will be able to compete with companies that have tens of thousands of employees.
+
+74
+00:11:53.734 --> 00:11:55.879
+<v Bob>Then what's still left for humans?
+
+75
+00:11:56.179 --> 00:12:14.792
+<v Alice>Learning over time. Imagine a brilliant temp who arrives every morning with no memory of yesterday: dazzling on day one, stuck by day two. That's Igor's experience with agents, and his line is: "Humans have solved continual learning already but the agents don't have it at all."
+
+76
+00:12:15.092 --> 00:12:19.228
+<v Bob>Continual learning. So the model keeps learning after it ships?
+
+77
+00:12:19.528 --> 00:12:33.375
+<v Alice>Yes, while you use it: remember our Knowledge Factory episode with Harrison Chase? There the line was "the model doesn't know your company", so Chase kept that knowledge outside the model. Igor's bet is to bake it into the weights.
+
+78
+00:12:33.675 --> 00:12:36.110
+<v Bob>So when does he think agents get it?
+
+79
+00:12:36.410 --> 00:12:50.212
+<v Alice>His expectation is that over the next one to two years, people figure out how to do online learning well. Then your company's own coding agent, deployed on-prem, gets a little better every time someone on your team uses it.
+
+80
+00:12:50.512 --> 00:12:53.284
+<v Bob>And on my phone? My own little model?
+
+81
+00:12:53.584 --> 00:13:09.050
+<v Alice>Eventually, he thinks. Models that run on a phone or laptop are still pretty weak, but in five or ten years he expects plenty of intelligence locally, maybe continually learning too. And your private data wouldn't have to go to an API anymore.
+
+82
+00:13:09.350 --> 00:13:13.573
+<v Bob>He's worked at the big labs. What did he learn there about picking research bets?
+
+83
+00:13:13.873 --> 00:13:30.629
+<v Alice>DeepMind taught him talent density, and OpenAI an incredibly good intuition about scaling models. On bets, think of a coach who watches every practice instead of reading reports. Leaders should sit in the team's meetings, because the people doing the work have the best intuition.
+
+84
+00:13:30.929 --> 00:13:34.862
+<v Bob>Now the serious part. What worries him most about where this goes?
+
+85
+00:13:35.162 --> 00:13:56.247
+<v Alice>Recursive self-improvement: on the show, coding agents already help train the models. Think of it as compound interest, where the interest itself earns interest. If one team accelerates faster, he says, that compounds, and soon someone is 10 times, then 100 times more advanced than the next best team.
+
+86
+00:13:56.547 --> 00:13:59.366
+<v Bob>And open weights help with that how?
+
+87
+00:13:59.666 --> 00:14:13.432
+<v Alice>His biggest worry is one player racing far ahead of everyone on Earth. Open weights, he says, help the rest keep pace with the frontier, and give users a choice so nobody is forced to use a single company's model.
+
+88
+00:14:13.732 --> 00:14:16.771
+<v Bob>He also went to Washington. What came up there?
+
+89
+00:14:17.071 --> 00:14:32.347
+<v Alice>Cybersecurity. Officials there stressed that lots of US infrastructure isn't perfectly secured. So how do the bottom 99 percent of companies prepare for powerful agents used in attacks, say on a database still using its default password?
+
+90
+00:14:32.647 --> 00:14:34.969
+<v Bob>And open models are part of his answer?
+
+91
+00:14:35.269 --> 00:14:49.500
+<v Alice>A big part. It's like a neighborhood watch every corner shop can afford. He wants cheap defensive tokens, so small businesses get an agent that hunts for security holes, plus cheap code review agents anyone on GitHub can install.
+
+92
+00:14:49.800 --> 00:14:54.453
+<v Bob>Time for the skeptics. First, our own caveat on that headline number?
+
+93
+00:14:54.753 --> 00:15:06.430
+<v Alice>It's one informal test on one fun task, run during the show. And the result was, in Jared's own words, "Not a lot better": the big gap was in cost, not quality.
+
+94
+00:15:06.730 --> 00:15:10.379
+<v Bob>And what do the outside critics say about fine-tuning itself?
+
+95
+00:15:10.679 --> 00:15:26.959
+<v Alice>Kadous and Hakhamaneshi call it "not a silver bullet" for domain-specific performance. For some problems, they write, simply refining the prompt might work better than fine-tuning. Their plea is to stop setting false hopes that it will magically solve every problem.
+
+96
+00:15:27.259 --> 00:15:30.077
+<v Bob>Does Igor hedge at all, himself?
+
+97
+00:15:30.377 --> 00:15:45.378
+<v Alice>He does. For a real business, he says, it's the last mile that takes the most work, like making sure the model doesn't break on certain inputs. And he admits few companies yet have flywheels where they measurably benefit from their own AI systems.
+
+98
+00:15:45.678 --> 00:15:50.458
+<v Bob>Time for Builder's Corner. Alice, what's one thing a team can try this week?
+
+99
+00:15:50.758 --> 00:16:05.849
+<v Alice>Pick one narrow task your product runs over and over, where the token bill keeps growing and you have your own high quality examples. Then have a coding agent fine-tune an open model on it, and pit it against your current model, the way Jared did.
+
+100
+00:16:06.149 --> 00:16:08.038
+<v Bob>How do I know it actually won?
+
+101
+00:16:08.338 --> 00:16:21.909
+<v Alice>Pick an objective, measurable metric before you start, as Igor advises for agent loops, and test the inputs where it might break. My take: if the task is about facts rather than style, try retrieval first.
+
+102
+00:16:22.209 --> 00:16:25.840
+<v Bob>One task, one metric, one afternoon. Got it.
+
+103
+00:16:26.140 --> 00:16:29.724
+<v Alice>That's the whole experiment in a nutshell, really, Bob.
+
+104
+00:16:30.024 --> 00:16:32.970
+<v Bob>So what should listeners remember from this one?
+
+105
+00:16:33.270 --> 00:16:52.033
+<v Alice>First, open weights let you own a model instead of renting one, and Igor thinks that matters for resilience. Second, on a narrow task with good data, a fine-tuned small model can rival a giant, and agents make trying it cheap. Third, fine-tuning is for form more than facts.
+
+106
+00:16:52.333 --> 00:16:53.672
+<v Bob>And the bigger picture?
+
+107
+00:16:53.972 --> 00:17:07.088
+<v Alice>Small teams managing many agents, models that keep learning, and open weights as a check on any one player racing ahead. My take: the thousand-times number is a reason to run your own test, not a promise.
+
+108
+00:17:07.388 --> 00:17:09.485
+<v Bob>What's still open, honestly?
+
+109
+00:17:09.785 --> 00:17:21.603
+<v Alice>Whether continual learning really arrives in one to two years: Igor says we don't really know how to do it super well yet. And where the danger threshold for open weights sits, which he says we're still learning.
+
+110
+00:17:21.903 --> 00:17:25.232
+<v Bob>And whether the savings survive falling prices.
+
+111
+00:17:25.532 --> 00:17:36.350
+<v Alice>Right: Appenzeller says it's very hard to predict whether prices keep falling at this rate. If they do, today's savings gap could narrow; that part is my guess, not his.
+
+112
+00:17:36.650 --> 00:17:42.881
+<v Bob>Thanks to Igor Babuschkin and Y Combinator's Lightcone for the conversation, and to Maya, Sam and Theo.
+
+113
+00:17:43.181 --> 00:17:59.507
+<v Alice>And thanks to Waleed Kadous and Kourosh Hakhamaneshi at Anyscale, and Justin Zhao and colleagues for LoRA Land. Thanks also to Guido Appenzeller at Andreessen Horowitz, Oded Ovadia and colleagues, and Simon Lermen, Charlie Rogers-Smith and Jeffrey Ladish.
+
+114
+00:17:59.807 --> 00:18:04.332
+<v Bob>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

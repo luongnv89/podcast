@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Thu, 03 Dec 2026 06:09:55 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 08:54:43 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-03_the-1b-bet-on-ai-models-you-can-own</guid>
+    <title>Fine-Tuning Your Own AI: 1,000x Cheaper in One Test (Igor Babuschkin)</title>
+    <link>https://luongnv.com/podcast/#2026-12-03_the-1b-bet-on-ai-models-you-can-own</link>
+    <description>Could a model you fine-tune yourself beat a frontier model? On Y Combinator's Lightcone, Igor Babuschkin argues companies should own their AI models instead of renting them.
+
+In one informal test, an agent fine-tuned an open model that wrote slightly better fake startups and ran a thousand times cheaper; LoRA Land research backs gains on narrow tasks.
+
+The pushback: retrieval beats fine-tuning for facts, prices keep falling, and safety training can be undone. Plus a data center in about 60 days and continual learning.
+
+Sources:
+- He Helped Build Grok. Now He’s Betting Against the Labs., Igor Babuschkin (https://www.youtube.com/watch?v=78uR65ljtUU)
+- Fine Tuning Is For Form, Not Facts, Waleed Kadous and Kourosh Hakhamaneshi (https://www.anyscale.com/blog/fine-tuning-is-for-form-not-facts)
+- LoRA Land: 310 Fine-tuned LLMs that Rival GPT-4, A Technical Report, Justin Zhao et al. (https://arxiv.org/abs/2405.00732)
+- LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B, Simon Lermen, Charlie Rogers-Smith and Jeffrey Ladish (https://arxiv.org/abs/2310.20624)
+- Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs, Oded Ovadia et al. (https://arxiv.org/abs/2312.05934)
+- Welcome to LLMflation – LLM inference cost is going down fast, Guido Appenzeller (https://a16z.com/llmflation-llm-inference-cost/)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Could a model you fine-tune yourself beat a frontier model? On Y Combinator's Lightcone, Igor Babuschkin argues companies should own their AI models instead of renting them.</p><p>In one informal test, an agent fine-tuned an open model that wrote slightly better fake startups and ran a thousand times cheaper; LoRA Land research backs gains on narrow tasks.</p><p>The pushback: retrieval beats fine-tuning for facts, prices keep falling, and safety training can be undone. Plus a data center in about 60 days and continual learning.</p><p>Sources:</p><ul><li>He Helped Build Grok. Now He’s Betting Against the Labs., Igor Babuschkin: <a href="https://www.youtube.com/watch?v=78uR65ljtUU">https://www.youtube.com/watch?v=78uR65ljtUU</a></li><li>Fine Tuning Is For Form, Not Facts, Waleed Kadous and Kourosh Hakhamaneshi: <a href="https://www.anyscale.com/blog/fine-tuning-is-for-form-not-facts">https://www.anyscale.com/blog/fine-tuning-is-for-form-not-facts</a></li><li>LoRA Land: 310 Fine-tuned LLMs that Rival GPT-4, A Technical Report, Justin Zhao et al.: <a href="https://arxiv.org/abs/2405.00732">https://arxiv.org/abs/2405.00732</a></li><li>LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B, Simon Lermen, Charlie Rogers-Smith and Jeffrey Ladish: <a href="https://arxiv.org/abs/2310.20624">https://arxiv.org/abs/2310.20624</a></li><li>Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs, Oded Ovadia et al.: <a href="https://arxiv.org/abs/2312.05934">https://arxiv.org/abs/2312.05934</a></li><li>Welcome to LLMflation – LLM inference cost is going down fast, Guido Appenzeller: <a href="https://a16z.com/llmflation-llm-inference-cost/">https://a16z.com/llmflation-llm-inference-cost/</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Thu, 03 Dec 2026 08:51:19 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media/2026-12-03_the-1b-bet-on-ai-models-you-can-own.mp3?v=76c1401a" length="17456265" type="audio/mpeg"/>
+    <itunes:duration>1091</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-03_the-1b-bet-on-ai-models-you-can-own/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-03_morning-edition-thursday-3-december-2026</guid>
     <title>NSA Urges Post-Quantum Now, AI Agent Hits Perplexity | AI Daily 3 Dec</title>

@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fine-Tuning Your Own AI: 1,000x Cheaper in One Test (Igor Babuschkin) | Build Wiz AI Show</title>
+<meta name="description" content="Igor Babuschkin, who co-founded xAI, tells Y Combinator&#x27;s Lightcone why companies may now fine-tune and own their AI models instead of renting them. In one informal test, a fine-tuned open model ran a thousand times cheaper than a frontier model.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-03_the-1b-bet-on-ai-models-you-can-own/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-03_the-1b-bet-on-ai-models-you-can-own/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="Fine-Tuning Your Own AI: 1,000x Cheaper in One Test (Igor Babuschkin)">
+<meta property="og:description" content="Igor Babuschkin, who co-founded xAI, tells Y Combinator&#x27;s Lightcone why companies may now fine-tune and own their AI models instead of renting them. In one informal test, a fine-tuned open model ran a thousand times cheaper than a frontier model.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-03_the-1b-bet-on-ai-models-you-can-own/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media/2026-12-03_the-1b-bet-on-ai-models-you-can-own.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Fine-Tuning Your Own AI: 1,000x Cheaper in One Test (Igor Babuschkin)">
+<meta name="twitter:description" content="Igor Babuschkin, who co-founded xAI, tells Y Combinator&#x27;s Lightcone why companies may now fine-tune and own their AI models instead of renting them. In one informal test, a fine-tuned open model ran a thousand times cheaper than a frontier model.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "Fine-Tuning Your Own AI: 1,000x Cheaper in One Test (Igor Babuschkin)",
+ "description": "Igor Babuschkin, who co-founded xAI, tells Y Combinator's Lightcone why companies may now fine-tune and own their AI models instead of renting them. In one informal test, a fine-tuned open model ran a thousand times cheaper than a frontier model.\n\nIn this episode:\n- Why fine-tuning is back, and where it falls short\n- Open weights, safety and the US race\n- Continual learning, agent teams, cyber defense\n\nSources: Igor Babuschkin; Waleed Kadous et al.; Justin Zhao et al.; Guido Appenzeller; Oded Ovadia et al.; Simon Lermen et al.\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-03_the-1b-bet-on-ai-models-you-can-own/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media/2026-12-03_the-1b-bet-on-ai-models-you-can-own.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT18M11S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/"
+ },
+ "datePublished": "2026-12-03T08:51:19Z",
+ "timeRequired": "PT18M11S",
+ "isBasedOn": "https://www.youtube.com/watch?v=78uR65ljtUU"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../">Build Wiz AI Show</a>
+  <h1 id="title">Fine-Tuning Your Own AI: 1,000x Cheaper in One Test (Igor Babuschkin)</h1>
+  <p class="meta"><span class="dur">18 min</span> · <time datetime="2026-12-03T08:51:19Z">2026-12-03</time> · English</p>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media/2026-12-03_the-1b-bet-on-ai-models-you-can-own.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Igor Babuschkin, who co-founded xAI, tells Y Combinator&#x27;s Lightcone why companies may now fine-tune and own their AI models instead of renting them. In one informal test, a fine-tuned open model ran a thousand times cheaper than a frontier model.
+
+In this episode:
+- Why fine-tuning is back, and where it falls short
+- Open weights, safety and the US race
+- Continual learning, agent teams, cyber defense
+
+Sources: Igor Babuschkin; Waleed Kadous et al.; Justin Zhao et al.; Guido Appenzeller; Oded Ovadia et al.; Simon Lermen et al.
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../#2026-12-03_the-1b-bet-on-ai-models-you-can-own">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media/2026-12-03_the-1b-bet-on-ai-models-you-can-own.mp3" download="Build Wiz AI Show - Fine-Tuning Your Own AI 1,000x Cheaper in One Test (Igor Babuschkin) (2026-12-03).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="Fine-Tuning Your Own AI: 1,000x Cheaper in One Test (Igor Babuschkin)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Igor Babuschkin, who co-founded xAI, tells Y Combinator&#x27;s Lightcone why companies may now fine-tune and own their AI models instead of renting them. In one informal test, a fine-tuned open model ran a thousand times cheaper than a frontier model.
+
+In this episode:
+- Why fine-tuning is back, and where it falls short
+- Open weights, safety and the US race
+- Continual learning, agent teams, cyber defense
+
+Sources: Igor Babuschkin; Waleed Kadous et al.; Justin Zhao et al.; Guido Appenzeller; Oded Ovadia et al.; Simon Lermen et al.
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://www.youtube.com/watch?v=78uR65ljtUU" rel="noopener">He Helped Build Grok. Now He’s Betting Against the Labs.</a> by Igor Babuschkin</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Bob:</strong> Could a small model you train yourself beat a frontier model, and run a thousand times cheaper?</p>
+    <p><strong>Alice:</strong> In one informal test, an agent fine-tuned an open model to write fake startups, and it came out slightly ahead.</p>
+    <p><strong>Bob:</strong> So why was owning your model called a waste of money? Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm asking the questions.</p>
+    <p><strong>Alice:</strong> And I'm Alice! Today it's a conversation on Y Combinator's Lightcone with Igor Babuschkin, who co-founded xAI, helped build Grok, and now runs River AI. The big question: should you rent your AI model, or own it?</p>
+    <p><strong>Bob:</strong> Big résumé. What else should we know about him?</p>
+    <p><strong>Alice:</strong> On the show he's introduced as having led engineering on Grok and helped build the Colossus supercomputer, after DeepMind and OpenAI's reasoning team. His predictions are his own, and the headline cost number comes from one informal demo. So we'll test it against research, with three guests who push back.</p>
+    <p><strong>Bob:</strong> Let's start at the start. What does renting a model even mean?</p>
+    <p><strong>Alice:</strong> Igor describes how the big labs he helped train models for work. You collect the training data, you train one big model centrally, and you sell access through an API, charging by the token.</p>
+    <p><strong>Bob:</strong> So why change something that works?</p>
+    <p><strong>Alice:</strong> Igor thinks that's maybe not the future, mainly because of open-weight models. Think of it as a restaurant that hands you the full recipe, not just the plate: you can cook it at home and change the spices. Open weights means anyone can download the model and update it, and Guido Appenzeller at Andreessen Horowitz notes that open models let low-cost providers compete, which lowered prices.</p>
+    <p><strong>Bob:</strong> Why does it matter who owns it, beyond the price?</p>
+    <p><strong>Alice:</strong> For Igor, it's about not depending on one company. If there's just one company in the world building all of the intelligence, everybody else depends on it, and that doesn't feel like a great future to him. He'd rather see a million models, each better at what matters to its users.</p>
+    <p><strong>Bob:</strong> And when the one big API goes down, we all sit there refreshing.</p>
+    <p><strong>Alice:</strong> That's his resilience point, exactly! Imagine a whole city running on one power plant: one fault and every light goes out. He calls a single mega model brittle: it could be built the wrong way, or the API goes down, and anyone using coding agents knows that feeling.</p>
+    <p><strong>Bob:</strong> Okay, the demo from our cold open. What exactly did Jared do?</p>
+    <p><strong>Alice:</strong> He put two startups on the screen: one real YC company and one made up by an AI model. Igor had to spot the real one, and he admitted, this is really hard, both sound really reasonable.</p>
+    <p><strong>Bob:</strong> Even a co-founder of xAI found it hard? Truth is stranger than fiction!</p>
+    <p><strong>Alice:</strong> Here's how the test worked. Jared had Claude, as an agent, do the job two ways: first, write fake companies with a frontier model. Then fine-tune an open Qwen model to do the same, and compare which one writes more convincing fakes.</p>
+    <p><strong>Bob:</strong> And the winner was the little one?</p>
+    <p><strong>Alice:</strong> By a hair. In Jared's words, "Not a lot better, but like a bit better." The real punch line, he says, is the cost: it is 1,000 times cheaper to run.</p>
+    <p><strong>Bob:</strong> A thousand times. How much work did that take him?</p>
+    <p><strong>Alice:</strong> About 30 minutes of machine time and about 2 minutes of his own time, he says. It was a single prompt: he told the agent to do it, and it did it.</p>
+    <p><strong>Bob:</strong> Wait, so what is fine-tuning, in plain words?</p>
+    <p><strong>Alice:</strong> A post by Waleed Kadous and Kourosh Hakhamaneshi at Anyscale puts it simply: adjusting the weights of a model based on new data it didn't see in training. It's like taking a general doctor and sending them through a specialty residency. You get what they call a niche model for a niche use-case.</p>
+    <p><strong>Bob:</strong> But how can a niche model beat a giant one?</p>
+    <p><strong>Alice:</strong> Igor's answer: the big proprietary models are trained for generality, to do everything. But in a narrow domain you work in every day, with high quality training data, a fine-tuned model can often outperform the best proprietary models. A technical report on arXiv called LoRA Land tested exactly that.</p>
+    <p><strong>Bob:</strong> Is there research behind that, or just one demo?</p>
+    <p><strong>Alice:</strong> There's research. Justin Zhao and colleagues fine-tuned 310 models: 10 base models across 31 tasks. On average, the fine-tuned models beat their base models by 34 points and GPT-4 by 10 points.</p>
+    <p><strong>Bob:</strong> And the cheap part? Does it show up there too?</p>
+    <p><strong>Alice:</strong> It does: they served 25 fine-tuned small models on a single GPU. Picture one food truck with a stack of swappable menus instead of a whole fleet of trucks. Their conclusion is the quality and cost-effectiveness of many specialized models over a single, general-purpose one.</p>
+    <p><strong>Bob:</strong> Sam, does that hold when the model has to learn your company's facts?</p>
+    <p><strong>Sam:</strong> Not always. Oded Ovadia and colleagues compared fine-tuning with retrieval in a paper on arXiv. On knowledge-heavy tasks, retrieval consistently beat unsupervised fine-tuning, and models struggled to learn new facts through fine-tuning.</p>
+    <p><strong>Bob:</strong> Retrieval meaning the model looks things up?</p>
+    <p><strong>Sam:</strong> Right: it's like an open-book exam instead of cramming the night before. The facts sit in a separate store and get pulled into the prompt. One fix the paper found: showing the model many variations of the same fact during training.</p>
+    <p><strong>Alice:</strong> And that matches the Anyscale post: fine-tuning is for form, not facts. It works best for style, and doesn't work that well for facts and hallucination. Jared's fake startups were a style task, so that fits.</p>
+    <p><strong>Bob:</strong> Back to my teaser question. Why was this a waste of money just a year ago?</p>
+    <p><strong>Alice:</strong> The hosts tell that history themselves. In 2023 and 2024, well-funded companies tried training their own models, and as they understood it, those efforts were a big waste of time and money. So in 2025, the advice was: just use a frontier model.</p>
+    <p><strong>Bob:</strong> And now that's flipped?</p>
+    <p><strong>Alice:</strong> In 2026 it has, they say: many startups in recent YC batches train their own models. Igor's first reason is agents. Coding agents are now really good at training models: tuning the settings, building the dataset.</p>
+    <p><strong>Bob:</strong> So no PhD team required anymore?</p>
+    <p><strong>Alice:</strong> It's like a kitchen gadget that does the knife work for you: suddenly anyone can try the fancy recipe. You don't have to hire a team of 50 people, he says, you can try it in an afternoon. And cheap methods help: LoRA Land notes that LoRA cuts the trainable parameters and memory while performing comparably to full fine-tuning.</p>
+    <p><strong>Bob:</strong> And the second reason?</p>
+    <p><strong>Alice:</strong> Better starting points. The open-weight models you fine-tune from keep getting better, and he says they're reaching a point where they're good enough for most tasks. Give them a little extra push, and they end up really strong in your domain.</p>
+    <p><strong>Bob:</strong> Who's actually doing this, then?</p>
+    <p><strong>Alice:</strong> Igor says the biggest projects are AI-native consumer companies. Picture a café that buys bread wholesale until the queue goes round the block, then builds its own oven. They prove the product on an expensive model, users pile in, and suddenly there's a huge token bill: that's when custom models get interesting.</p>
+    <p><strong>Bob:</strong> So it's purely about the bill?</p>
+    <p><strong>Alice:</strong> Not only: he says you want to own your own flywheel and be independent, or why couldn't OpenAI or Anthropic take over and do your job better? The ingredients are your data, lots of compute, and the expertise to train well. And the Anyscale post adds that the problem at the heart of fine-tuning is actually data labeling.</p>
+    <p><strong>Bob:</strong> Theo, you watch the price tags. Does a big token bill stay big?</p>
+    <p><strong>Theo:</strong> Not necessarily. Guido Appenzeller at Andreessen Horowitz calls it LLMflation: for a model of equivalent performance, the cost is decreasing by 10 times every year. At one quality level, the cost dropped by a factor of 1,000 in 3 years.</p>
+    <p><strong>Bob:</strong> So the thousand-times gap could close on its own?</p>
+    <p><strong>Theo:</strong> For a given level of quality, maybe. But he notes the top tier hasn't gotten cheaper: providers concede the low end and focus on the highest-quality tier. And he expects the decline to continue, though its rate may slow down.</p>
+    <p><strong>Bob:</strong> Now the hardware. Owning models means owning compute too?</p>
+    <p><strong>Alice:</strong> For his own company, yes. Compute got harder to rent this year, so, inspired by what they did at xAI, they built their own data center. By his account it's basically done, around 60 days from the idea.</p>
+    <p><strong>Bob:</strong> Sixty days? My kitchen remodel took longer than that!</p>
+    <p><strong>Alice:</strong> The trick isn't building from scratch. It's like opening a restaurant in an old diner instead of pouring new foundations: the walls are there, you swap the kitchen. He says you can't build a new building, you find an existing facility and retrofit it.</p>
+    <p><strong>Bob:</strong> Let's talk geopolitics. Who makes the best open-weight models today?</p>
+    <p><strong>Alice:</strong> Often Chinese teams, Igor says, and they're releasing one model after another at an accelerating pace. In the US, the big labs were so successful they took the oxygen out of the room for smaller labs pushing open weights.</p>
+    <p><strong>Bob:</strong> Is anything changing on the US side?</p>
+    <p><strong>Alice:</strong> He expects it to flip, with much better US open-weight models. And it's moving: yesterday on AI Daily, we covered it like this, "Amazon just released its first open-weight model."</p>
+    <p><strong>Bob:</strong> Why would open models ever catch the closed ones?</p>
+    <p><strong>Alice:</strong> He calls it a structural advantage. Think of it as a potluck where every cook shares the recipe, so the next cook starts from the best dish so far. When training recipes are visible, the next team can build on them and accelerate far more than if everything were closed.</p>
+    <p><strong>Bob:</strong> But isn't handing out powerful weights risky?</p>
+    <p><strong>Alice:</strong> Not today, he says: open-weight models aren't at a level that endangers all of society. But we're still learning where that threshold is, and for models like that, we should really think twice. Maya has a paper on exactly this.</p>
+    <p><strong>Maya:</strong> Simon Lermen and colleagues, in a paper on arXiv, studied Meta's Llama chat models, which got heavy safety training before release. With a small budget and only one GPU, fine-tuning undid that safety training: the models stopped refusing harmful instructions, while keeping their general skills.</p>
+    <p><strong>Bob:</strong> So once the weights are out, the guardrails can come off?</p>
+    <p><strong>Maya:</strong> That's their warning. It's like handing out a car with the speed limiter bolted on: a mechanic can unbolt it. They argue that risks from fine-tuning should be a core part of any decision to release model weights, and that future models will have significantly more dangerous capabilities.</p>
+    <p><strong>Bob:</strong> Let's talk teams. How does he build a company with agents everywhere?</p>
+    <p><strong>Alice:</strong> His analogy: every team member becomes the manager of a pretty large team of agents. Picture a head chef with a crew of tireless line cooks: the food comes out fast, but the chef decides the menu. Someone can produce tremendous amounts of code in an hour, so keeping everyone aligned gets harder.</p>
+    <p><strong>Bob:</strong> So how does his team stay in sync with all that output?</p>
+    <p><strong>Alice:</strong> Low-tech: they meet every single day, leave the agents out of it, and check whether the agents' work actually makes sense or got something wrong.</p>
+    <p><strong>Bob:</strong> So where does that leave company size?</p>
+    <p><strong>Alice:</strong> Smaller companies of humans with more agents, he predicts. Teams of five to ten people, he thinks, will be able to compete with companies that have tens of thousands of employees.</p>
+    <p><strong>Bob:</strong> Then what's still left for humans?</p>
+    <p><strong>Alice:</strong> Learning over time. Imagine a brilliant temp who arrives every morning with no memory of yesterday: dazzling on day one, stuck by day two. That's Igor's experience with agents, and his line is: "Humans have solved continual learning already but the agents don't have it at all."</p>
+    <p><strong>Bob:</strong> Continual learning. So the model keeps learning after it ships?</p>
+    <p><strong>Alice:</strong> Yes, while you use it: remember our Knowledge Factory episode with Harrison Chase? There the line was "the model doesn't know your company", so Chase kept that knowledge outside the model. Igor's bet is to bake it into the weights.</p>
+    <p><strong>Bob:</strong> So when does he think agents get it?</p>
+    <p><strong>Alice:</strong> His expectation is that over the next one to two years, people figure out how to do online learning well. Then your company's own coding agent, deployed on-prem, gets a little better every time someone on your team uses it.</p>
+    <p><strong>Bob:</strong> And on my phone? My own little model?</p>
+    <p><strong>Alice:</strong> Eventually, he thinks. Models that run on a phone or laptop are still pretty weak, but in five or ten years he expects plenty of intelligence locally, maybe continually learning too. And your private data wouldn't have to go to an API anymore.</p>
+    <p><strong>Bob:</strong> He's worked at the big labs. What did he learn there about picking research bets?</p>
+    <p><strong>Alice:</strong> DeepMind taught him talent density, and OpenAI an incredibly good intuition about scaling models. On bets, think of a coach who watches every practice instead of reading reports. Leaders should sit in the team's meetings, because the people doing the work have the best intuition.</p>
+    <p><strong>Bob:</strong> Now the serious part. What worries him most about where this goes?</p>
+    <p><strong>Alice:</strong> Recursive self-improvement: on the show, coding agents already help train the models. Think of it as compound interest, where the interest itself earns interest. If one team accelerates faster, he says, that compounds, and soon someone is 10 times, then 100 times more advanced than the next best team.</p>
+    <p><strong>Bob:</strong> And open weights help with that how?</p>
+    <p><strong>Alice:</strong> His biggest worry is one player racing far ahead of everyone on Earth. Open weights, he says, help the rest keep pace with the frontier, and give users a choice so nobody is forced to use a single company's model.</p>
+    <p><strong>Bob:</strong> He also went to Washington. What came up there?</p>
+    <p><strong>Alice:</strong> Cybersecurity. Officials there stressed that lots of US infrastructure isn't perfectly secured. So how do the bottom 99 percent of companies prepare for powerful agents used in attacks, say on a database still using its default password?</p>
+    <p><strong>Bob:</strong> And open models are part of his answer?</p>
+    <p><strong>Alice:</strong> A big part. It's like a neighborhood watch every corner shop can afford. He wants cheap defensive tokens, so small businesses get an agent that hunts for security holes, plus cheap code review agents anyone on GitHub can install.</p>
+    <p><strong>Bob:</strong> Time for the skeptics. First, our own caveat on that headline number?</p>
+    <p><strong>Alice:</strong> It's one informal test on one fun task, run during the show. And the result was, in Jared's own words, "Not a lot better": the big gap was in cost, not quality.</p>
+    <p><strong>Bob:</strong> And what do the outside critics say about fine-tuning itself?</p>
+    <p><strong>Alice:</strong> Kadous and Hakhamaneshi call it "not a silver bullet" for domain-specific performance. For some problems, they write, simply refining the prompt might work better than fine-tuning. Their plea is to stop setting false hopes that it will magically solve every problem.</p>
+    <p><strong>Bob:</strong> Does Igor hedge at all, himself?</p>
+    <p><strong>Alice:</strong> He does. For a real business, he says, it's the last mile that takes the most work, like making sure the model doesn't break on certain inputs. And he admits few companies yet have flywheels where they measurably benefit from their own AI systems.</p>
+    <p><strong>Bob:</strong> Time for Builder's Corner. Alice, what's one thing a team can try this week?</p>
+    <p><strong>Alice:</strong> Pick one narrow task your product runs over and over, where the token bill keeps growing and you have your own high quality examples. Then have a coding agent fine-tune an open model on it, and pit it against your current model, the way Jared did.</p>
+    <p><strong>Bob:</strong> How do I know it actually won?</p>
+    <p><strong>Alice:</strong> Pick an objective, measurable metric before you start, as Igor advises for agent loops, and test the inputs where it might break. My take: if the task is about facts rather than style, try retrieval first.</p>
+    <p><strong>Bob:</strong> One task, one metric, one afternoon. Got it.</p>
+    <p><strong>Alice:</strong> That's the whole experiment in a nutshell, really, Bob.</p>
+    <p><strong>Bob:</strong> So what should listeners remember from this one?</p>
+    <p><strong>Alice:</strong> First, open weights let you own a model instead of renting one, and Igor thinks that matters for resilience. Second, on a narrow task with good data, a fine-tuned small model can rival a giant, and agents make trying it cheap. Third, fine-tuning is for form more than facts.</p>
+    <p><strong>Bob:</strong> And the bigger picture?</p>
+    <p><strong>Alice:</strong> Small teams managing many agents, models that keep learning, and open weights as a check on any one player racing ahead. My take: the thousand-times number is a reason to run your own test, not a promise.</p>
+    <p><strong>Bob:</strong> What's still open, honestly?</p>
+    <p><strong>Alice:</strong> Whether continual learning really arrives in one to two years: Igor says we don't really know how to do it super well yet. And where the danger threshold for open weights sits, which he says we're still learning.</p>
+    <p><strong>Bob:</strong> And whether the savings survive falling prices.</p>
+    <p><strong>Alice:</strong> Right: Appenzeller says it's very hard to predict whether prices keep falling at this rate. If they do, today's savings gap could narrow; that part is my guess, not his.</p>
+    <p><strong>Bob:</strong> Thanks to Igor Babuschkin and Y Combinator's Lightcone for the conversation, and to Maya, Sam and Theo.</p>
+    <p><strong>Alice:</strong> And thanks to Waleed Kadous and Kourosh Hakhamaneshi at Anyscale, and Justin Zhao and colleagues for LoRA Land. Thanks also to Guido Appenzeller at Andreessen Horowitz, Oded Ovadia and colleagues, and Simon Lermen, Charlie Rogers-Smith and Jeffrey Ladish.</p>
+    <p><strong>Bob:</strong> That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-03_the-1b-bet-on-ai-models-you-can-own/", "title": "Fine-Tuning Your Own AI: 1,000x Cheaper in One Test (Igor Babuschkin)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-03_the-1b-bet-on-ai-models-you-can-own", "episode_title": "Fine-Tuning Your Own AI: 1,000x Cheaper in One Test (Igor Babuschkin)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-12-03_the-1b-bet-on-ai-models-you-can-own", "title": "Fine-Tuning Your Own AI: 1,000x Cheaper in One Test (Igor Babuschkin)", "summary": ["Could a model you fine-tune yourself beat a frontier model? On Y Combinator's Lightcone, Igor Babuschkin argues companies should own their AI models instead of renting them.", "In one informal test, an agent fine-tuned an open model that wrote slightly better fake startups and ran a thousand times cheaper; LoRA Land research backs gains on narrow tasks.", "The pushback: retrieval beats fine-tuning for facts, prices keep falling, and safety training can be undone. Plus a data center in about 60 days and continual learning."], "description": "Igor Babuschkin, who co-founded xAI, tells Y Combinator's Lightcone why companies may now fine-tune and own their AI models instead of renting them. In one informal test, a fine-tuned open model ran a thousand times cheaper than a frontier model.\n\nIn this episode:\n- Why fine-tuning is back, and where it falls short\n- Open weights, safety and the US race\n- Continual learning, agent teams, cyber defense\n\nSources: Igor Babuschkin; Waleed Kadous et al.; Justin Zhao et al.; Guido Appenzeller; Oded Ovadia et al.; Simon Lermen et al.\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "He Helped Build Grok. Now He’s Betting Against the Labs.", "author": "Igor Babuschkin", "url": "https://www.youtube.com/watch?v=78uR65ljtUU", "kind": "text"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>
