@@ -24,8 +24,54 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-02T22:31:10Z",
+  "updated": "2026-12-03T06:09:55Z",
   "episodes": [
+    {
+      "id": "2026-12-03_morning-edition-thursday-3-december-2026",
+      "title": "NSA Urges Post-Quantum Now, AI Agent Hits Perplexity | AI Daily 3 Dec",
+      "summary": [
+        "The NSA urges an immediate switch to post-quantum encryption after AI companies disclosed new discoveries.",
+        "An AI agent hammered Perplexity with 48,000 requests in 13 minutes, and Claude caught logic bugs that fuzzing missed.",
+        "Plus OpenAI and Grok Build make up, Google's Gemini 4 Live, and Jeff Dean's 1.2 billion dollar seed round."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-03T06:06:23Z",
+      "duration_s": 423.852,
+      "size_bytes": 6782841,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-03_morning-edition-thursday-3-december-2026.mp3",
+      "audio_sha256": "ec2f1264db1adf59dc854520f2811c885c4352672f689218b6ceb203e3f879b7",
+      "transcript": "episodes/2026-12-03_morning-edition-thursday-3-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Thursday 3 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-03-morning.html",
+        "published": "2026-12-02T18:00:00+01:00",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, morning edition, Thursday 3 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-03-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Wednesday 2 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-02-afternoon.html"
+        }
+      ],
+      "description": "The NSA told owners and vendors of US national security systems to immediately accelerate the move to post-quantum cryptography, after frontier AI companies disclosed new discoveries. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- An autonomous AI agent attacks Perplexity, hunting for Amazon Bedrock keys\n- Anthropic: Claude code review finds logic bugs fuzzing missed\n- OpenAI stays in Grok Build, Google's Gemini 4 Live, Jeff Dean's Discovery Loop\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - NSA Urges Post-Quantum Now, AI Agent Hits Perplexity AI Daily 3 Dec (2026-12-03).mp3"
+    },
     {
       "id": "2026-12-02_a-masterclass-on-the-cognitive-biases-behind",
       "title": "Cognitive Biases for Creators: Why Spilled Coffee Wins Fans (Tuan Le)",
