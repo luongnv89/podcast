@@ -24,8 +24,94 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-04T05:10:54Z",
+  "updated": "2026-12-04T14:46:45Z",
   "episodes": [
+    {
+      "id": "2026-12-04_how-to-get-dangerously-good-with-ai-agents",
+      "title": "Better AI Agents From a Folder of Plain Text Files (Greg Isenberg)",
+      "summary": [
+        "Greg Isenberg's X guide to AI agents: the people with an edge use the same models, but build a setup of plain files around them.",
+        "Bob and Alice unpack his seven parts: briefs, a memory folder, skills, evals, a taste file, agent teams, tools and schedules.",
+        "Guests bring Chroma's Context Rot report, Anthropic's multi-agent research system and Walden Yan's case against multi-agents."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-04T14:43:31Z",
+      "duration_s": 1069.379,
+      "size_bytes": 17111446,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-04_how-to-get-dangerously-good-with-ai-agents.mp3",
+      "audio_sha256": "375f8a50831f72972d93909593d6b791daefb4746e45cefcef6f332217da7472",
+      "transcript": "episodes/2026-12-04_how-to-get-dangerously-good-with-ai-agents/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)",
+        "author": "Greg Isenberg (@gregisenberg)",
+        "url": "https://x.com/gregisenberg/status/2128546860163879229",
+        "published": "2026-12-03T17:48:12Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)",
+          "author": "Greg Isenberg (@gregisenberg)",
+          "url": "https://x.com/gregisenberg/status/2128546860163879229"
+        },
+        {
+          "title": "Effective context engineering for AI agents",
+          "author": "Anthropic",
+          "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+        },
+        {
+          "title": "A Field Guide to Rapidly Improving AI Products – Hamel’s Blog",
+          "author": "Hamel Husain",
+          "url": "https://hamel.dev/blog/posts/field-guide/"
+        },
+        {
+          "title": "Context Rot: How Increasing Input Tokens Impacts LLM Performance",
+          "author": "Kelly Hong et al.",
+          "url": "https://research.trychroma.com/context-rot"
+        },
+        {
+          "title": "How we built our multi-agent research system",
+          "author": "Anthropic",
+          "url": "https://www.anthropic.com/engineering/multi-agent-research-system"
+        },
+        {
+          "title": "Don’t Build Multi-Agents",
+          "author": "Walden Yan",
+          "url": "https://cognition.ai/blog/dont-build-multi-agents"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Context Rot: How Increasing Input Tokens Impacts LLM Performance"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "Don’t Build Multi-Agents"
+          ]
+        },
+        {
+          "name": "Lena",
+          "presents": [
+            "How we built our multi-agent research system"
+          ]
+        }
+      ],
+      "description": "Greg Isenberg's guide to AI agents says the people with an edge use the same models, but build a setup around them. Bob and Alice walk through his seven parts, with guests who test them.\n\nIn this episode:\n- Brief an agent like a new hire, and give it a memory folder\n- Skills, pass or fail evals, and a taste file\n- Agent teams with a router and a checker, and where they break\n\nSources: Greg Isenberg (@gregisenberg); Anthropic; Hamel Husain; Kelly Hong et al.; Walden Yan\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Better AI Agents From a Folder of Plain Text Files (Greg Isenberg) (2026-12-04).mp3"
+    },
     {
       "id": "2026-12-04_morning-edition-friday-4-december-2026",
       "title": "DeepSeek May Withhold Top Models, Qwen4 Goes Local | AI Daily 4 Dec",

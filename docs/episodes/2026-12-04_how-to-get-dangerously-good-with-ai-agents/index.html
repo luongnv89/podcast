@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Better AI Agents From a Folder of Plain Text Files (Greg Isenberg) | Build Wiz AI Show</title>
+<meta name="description" content="Greg Isenberg&#x27;s guide to AI agents says the people with an edge use the same models, but build a setup around them. Bob and Alice walk through his seven parts, with guests who test them.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-04_how-to-get-dangerously-good-with-ai-agents/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-04_how-to-get-dangerously-good-with-ai-agents/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="Better AI Agents From a Folder of Plain Text Files (Greg Isenberg)">
+<meta property="og:description" content="Greg Isenberg&#x27;s guide to AI agents says the people with an edge use the same models, but build a setup around them. Bob and Alice walk through his seven parts, with guests who test them.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-04_how-to-get-dangerously-good-with-ai-agents/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media/2026-12-04_how-to-get-dangerously-good-with-ai-agents.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Better AI Agents From a Folder of Plain Text Files (Greg Isenberg)">
+<meta name="twitter:description" content="Greg Isenberg&#x27;s guide to AI agents says the people with an edge use the same models, but build a setup around them. Bob and Alice walk through his seven parts, with guests who test them.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "Better AI Agents From a Folder of Plain Text Files (Greg Isenberg)",
+ "description": "Greg Isenberg's guide to AI agents says the people with an edge use the same models, but build a setup around them. Bob and Alice walk through his seven parts, with guests who test them.\n\nIn this episode:\n- Brief an agent like a new hire, and give it a memory folder\n- Skills, pass or fail evals, and a taste file\n- Agent teams with a router and a checker, and where they break\n\nSources: Greg Isenberg (@gregisenberg); Anthropic; Hamel Husain; Kelly Hong et al.; Walden Yan\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-04_how-to-get-dangerously-good-with-ai-agents/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media/2026-12-04_how-to-get-dangerously-good-with-ai-agents.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT17M49S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/"
+ },
+ "datePublished": "2026-12-04T14:43:31Z",
+ "timeRequired": "PT17M49S",
+ "isBasedOn": "https://x.com/gregisenberg/status/2128546860163879229"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../">Build Wiz AI Show</a>
+  <h1 id="title">Better AI Agents From a Folder of Plain Text Files (Greg Isenberg)</h1>
+  <p class="meta"><span class="dur">18 min</span> · <time datetime="2026-12-04T14:43:31Z">2026-12-04</time> · English</p>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media/2026-12-04_how-to-get-dangerously-good-with-ai-agents.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Greg Isenberg&#x27;s guide to AI agents says the people with an edge use the same models, but build a setup around them. Bob and Alice walk through his seven parts, with guests who test them.
+
+In this episode:
+- Brief an agent like a new hire, and give it a memory folder
+- Skills, pass or fail evals, and a taste file
+- Agent teams with a router and a checker, and where they break
+
+Sources: Greg Isenberg (@gregisenberg); Anthropic; Hamel Husain; Kelly Hong et al.; Walden Yan
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../#2026-12-04_how-to-get-dangerously-good-with-ai-agents">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media/2026-12-04_how-to-get-dangerously-good-with-ai-agents.mp3" download="Build Wiz AI Show - Better AI Agents From a Folder of Plain Text Files (Greg Isenberg) (2026-12-04).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="Better AI Agents From a Folder of Plain Text Files (Greg Isenberg)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Greg Isenberg&#x27;s guide to AI agents says the people with an edge use the same models, but build a setup around them. Bob and Alice walk through his seven parts, with guests who test them.
+
+In this episode:
+- Brief an agent like a new hire, and give it a memory folder
+- Skills, pass or fail evals, and a taste file
+- Agent teams with a router and a checker, and where they break
+
+Sources: Greg Isenberg (@gregisenberg); Anthropic; Hamel Husain; Kelly Hong et al.; Walden Yan
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://x.com/gregisenberg/status/2128546860163879229" rel="noopener">How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)</a> by Greg Isenberg (@gregisenberg)</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Bob:</strong> Same AI models for everyone, so why do some people get far more out of them?</p>
+    <p><strong>Alice:</strong> Greg Isenberg says they build a setup around the same models. And it starts with a folder of plain text files.</p>
+    <p><strong>Bob:</strong> So what goes in that folder, and why make it today? Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm the one asking the questions.</p>
+    <p><strong>Alice:</strong> And I'm Alice! Today it's Greg Isenberg's long X article, "How to get dangerously good with AI agents". It's the guide he'd want if he were starting from zero: seven parts, each with prompts and files to copy.</p>
+    <p><strong>Bob:</strong> And he promises that if we stick around to the end, we'll use AI better than 99.9 percent of people. No pressure!</p>
+    <p><strong>Alice:</strong> That's Greg's promise, not a measured result, so we'll leave it with him. We'll also bring in five other sources and three guests to explain his ideas, back them up, or push back.</p>
+    <p><strong>Bob:</strong> Before the seven parts, where do these agents actually live?</p>
+    <p><strong>Alice:</strong> Greg sees two kinds of tools, and his guide works with either. The first runs on your own computer, inside a folder of files: he names Claude Code and Codex, plus open-source agents you host yourself.</p>
+    <p><strong>Bob:</strong> And the second kind, the one that never sleeps?</p>
+    <p><strong>Alice:</strong> It runs in the cloud and stays on when your laptop is closed. His example is Grok Bot, which he calls his personal favourite: each bot gets a role and its own memory, and several bots can share a group chat.</p>
+    <p><strong>Bob:</strong> Part one. He says good prompting is mostly writing a good brief. What does he mean?</p>
+    <p><strong>Alice:</strong> Imagine leaving a babysitter one sticky note: "kids, dinner, bed". You'd get an average evening, like the average answer from a one-line prompt. People blame the model, Greg says, but the model only had one line to work with.</p>
+    <p><strong>Bob:</strong> Kids, dinner, bed. Honestly, that's my prompting style. What goes on the full note?</p>
+    <p><strong>Alice:</strong> His template has labelled lines. Goal: what you want and why it matters. Context: who it's for, what already exists, files to read first; then Done looks like, Avoid, Check your work.</p>
+    <p><strong>Bob:</strong> And how does the note end?</p>
+    <p><strong>Alice:</strong> With one line: "Before you start, ask me up to five questions about anything unclear." Greg says that line does more work than the rest. The questions find the holes in your thinking while they're still cheap to fix.</p>
+    <p><strong>Bob:</strong> Is there research behind briefing an agent like that?</p>
+    <p><strong>Alice:</strong> Anthropic's engineering post "Effective context engineering for AI agents" names the same trap. It warns against vague guidance that "falsely assumes shared context", and wants prompts specific enough to guide behavior, yet flexible.</p>
+    <p><strong>Bob:</strong> Lena, you build these systems. Did a team learn that the hard way?</p>
+    <p><strong>Lena:</strong> Anthropic did, in its post "How we built our multi-agent research system". Their lead agent first gave short orders like "research the semiconductor shortage", and the helper agents misread the task or ran the same searches. Their fix: each one needs an objective, an output format, guidance on tools and sources, and clear task boundaries.</p>
+    <p><strong>Bob:</strong> So even agents need a proper briefing from their agent boss. What else does Greg add?</p>
+    <p><strong>Alice:</strong> Dictate your briefs: people type one line, but talk for two minutes, and that holds the missing context. And when a result misses, fix the brief and run it again, not the output by hand.</p>
+    <p><strong>Bob:</strong> Part two, memory. Why does an agent need one?</p>
+    <p><strong>Alice:</strong> Picture a substitute teacher who shows up every morning with no idea who the kids are. That's an agent without memory: every session starts from zero, and Greg says you spend a surprising part of your day explaining yourself again.</p>
+    <p><strong>Bob:</strong> Explaining myself again every morning? That's my whole Monday.</p>
+    <p><strong>Alice:</strong> A memory system sounds complicated, he says, but it's a folder of plain text files your agent reads before it does anything. A rules file, then me, voice, facts and decisions files, plus a page per person and per project.</p>
+    <p><strong>Bob:</strong> Which of those files matters most?</p>
+    <p><strong>Alice:</strong> The rules file, because it tells the agent how to use everything else: read the me, voice and facts files first, never delete anything, date new facts. Anthropic's post notes that Claude Code drops its own rules file into context up front, then fetches other files just in time.</p>
+    <p><strong>Bob:</strong> Is a notes folder something the labs actually recommend?</p>
+    <p><strong>Alice:</strong> Anthropic's context engineering post describes the same pattern as structured note-taking: the agent writes notes to memory outside the context window, and pulls them back in later. Its example is a custom agent keeping a notes file to track progress.</p>
+    <p><strong>Bob:</strong> Greg also mentions context rot. What's that?</p>
+    <p><strong>Alice:</strong> Inside one long session, old instructions, dead ends and tool output pile up, and the answers get worse. His fix: start fresh sessions far more often, and have the agent write a one-page handoff file first.</p>
+    <p><strong>Bob:</strong> Maya, is context rot measured, or just a feeling?</p>
+    <p><strong>Maya:</strong> It's measured. Kelly Hong and colleagues at Chroma tested 18 models in "Context Rot: How Increasing Input Tokens Impacts LLM Performance": across all experiments, performance consistently degrades with increasing input length. It's like asking a friend to find one sentence in a whole shelf of books instead of one page.</p>
+    <p><strong>Bob:</strong> Even for strong models?</p>
+    <p><strong>Maya:</strong> Yes. On chat histories of about 113 thousand tokens, models did much worse than on focused versions of about 300 tokens holding only the relevant parts. Their conclusion is that whether relevant information is present isn't all that matters: "what matters more is how that information is presented."</p>
+    <p><strong>Bob:</strong> Part three, skills. What's a skill, in plain words?</p>
+    <p><strong>Alice:</strong> Think of a recipe card taped inside the cupboard: one dish, the steps, the mistakes to avoid. A skill is a one-page set of instructions for one job, in plain English. If you can explain a task to a coworker, you can write one.</p>
+    <p><strong>Bob:</strong> Do I start from a blank card? I'm terrible with blank pages.</p>
+    <p><strong>Alice:</strong> No: do the job once with your agent, correct it until it's right, then ask it to turn that into a skill. When to use it, the steps in order, the checks before calling it finished, and every mistake you corrected.</p>
+    <p><strong>Bob:</strong> Which line in the skill matters most?</p>
+    <p><strong>Alice:</strong> The description at the top: the agent decides whether to use a skill from that line alone, so write it with the phrases you say out loud. It echoes our episode on Agent Skills and how Uber evals them, where we said: "The agent uses the description to decide whether the skill applies."</p>
+    <p><strong>Bob:</strong> So the agent picks skills by that one line. What makes the steps good?</p>
+    <p><strong>Alice:</strong> And write the reason into each step. "Never estimate a number" is a rule; "Never estimate a number, because people forward this email" lets the agent make a good call in a case you didn't think of.</p>
+    <p><strong>Bob:</strong> Can a skill be more than one page of text?</p>
+    <p><strong>Alice:</strong> It can be a folder, and Greg says three examples of output you loved teach more than another paragraph of rules. Anthropic's post agrees: instead of a laundry list of edge cases, curate diverse, canonical examples, because for a model they're "pictures" worth a thousand words.</p>
+    <p><strong>Bob:</strong> Part four, evals. Greg calls this the part that matters most.</p>
+    <p><strong>Alice:</strong> And the part people skip because the word sounds technical! Think of it as a driving test on a fixed route, scored every time. An eval gives your agent a job with a known great answer; change one thing, and keep it only if the score goes up.</p>
+    <p><strong>Bob:</strong> Where do I even start?</p>
+    <p><strong>Alice:</strong> By reading. Open the last thirty times your agent ran a job, look at every step, and write pass or fail with one line on what went wrong. After thirty, he says, you'll see the same four or five failures repeat.</p>
+    <p><strong>Bob:</strong> Reading thirty sessions sounds like the boring part.</p>
+    <p><strong>Alice:</strong> It is, and Hamel Husain backs it in his "Field Guide to Rapidly Improving AI Products": error analysis is the single most valuable activity in AI development. In one case, an apartment-leasing assistant went from 33 percent to 95 percent on dates after the team read its logs and built tests.</p>
+    <p><strong>Bob:</strong> Who grades the answers? Me, every time?</p>
+    <p><strong>Alice:</strong> Simple checks go to a script, the rest to a second model as judge, with three to six pass-or-fail questions, not a 1 to 5 scale. Hamel makes the same case: on a 1 to 5 scale, graders struggle to tell a 3 from a 4.</p>
+    <p><strong>Bob:</strong> Can I trust the judge?</p>
+    <p><strong>Alice:</strong> Use a different model than the one that did the work, since models go easy on their own output. Then grade ten results by hand and rewrite the rubric until you mostly match.</p>
+    <p><strong>Bob:</strong> Then he hands the whole loop to the agent?</p>
+    <p><strong>Alice:</strong> Yes, a pattern he says got popular after Andrej Karpathy. The agent may edit one file, the skill, to improve one number, the pass rate. It never touches the cases or the grader, and held-back cases check it didn't just learn your examples.</p>
+    <p><strong>Bob:</strong> Locking the test so nobody cheats. Haven't we been here before?</p>
+    <p><strong>Alice:</strong> We have! Our episode on Claude Code verification, with graders, tests and checks, said to keep the checks out of reach of the changes they judge. Greg's reason: an agent that can edit the cases or the grader may make the test easier, when it should be making the skill better.</p>
+    <p><strong>Bob:</strong> Part five is taste and agency. Why taste?</p>
+    <p><strong>Alice:</strong> When everyone has the same models, a lot of output starts to look alike, Greg says. What still separates people is telling great work from average, and choosing which problems to go after.</p>
+    <p><strong>Bob:</strong> Can you really write taste down?</p>
+    <p><strong>Alice:</strong> Picture a tailor's notebook of what each client loves and hates, so every fitting starts closer. That's his taste file: five examples you love, five you hate, a line on why for each. Then Always, Never, and the bar: "I'd put my name on this and send it to someone I respect."</p>
+    <p><strong>Bob:</strong> A tailor for my prompts. Very fancy! How does the file get better?</p>
+    <p><strong>Alice:</strong> Through rejection. Every time you turn something down, add one sentence on why. Or ask for five versions, pick one, and say why the others lost; he also hands the file to a reviewer agent that says ship, fix, or start over.</p>
+    <p><strong>Bob:</strong> And agency? That sounds harder to put in a file.</p>
+    <p><strong>Alice:</strong> He agrees, but says you can practice it. Keep a running list of everything that annoys you at work, and once a week have an agent fix the costliest one. And when an agent says it can't be done, ask for three other ways.</p>
+    <p><strong>Bob:</strong> Part six: running more than one agent. How does that work?</p>
+    <p><strong>Alice:</strong> Imagine a restaurant kitchen: a head chef hands out the orders, cooks work at separate stations, and someone checks every plate before it leaves. That's his setup: one agent routes the work, a different model checks it, and one summary reaches you. Anthropic's research system uses the same orchestrator-worker pattern, a lead agent delegating to helpers that work in parallel.</p>
+    <p><strong>Bob:</strong> How do I start, without chaos?</p>
+    <p><strong>Alice:</strong> Three briefs for three tasks that don't depend on each other, each agent in its own space: a separate git worktree for code, a separate folder for anything else. A reviewer on a different lab's model checks each result.</p>
+    <p><strong>Bob:</strong> Lena, does running agents in parallel actually pay off?</p>
+    <p><strong>Lena:</strong> In Anthropic's research system, a lead agent with helper agents beat a single agent by 90.2 percent on their internal research eval. It's like sending several friends to search different aisles of a store at once. The catch: multi-agent systems use about 15 times more tokens than chats.</p>
+    <p><strong>Bob:</strong> Fifteen times the tokens. My wallet just flinched.</p>
+    <p><strong>Lena:</strong> And they say most coding tasks have fewer truly parallel pieces than research, and agents aren't yet great at coordinating with each other in real time. It fits best where the task is valuable and splits cleanly.</p>
+    <p><strong>Bob:</strong> Last part: connecting tools and putting it on a schedule.</p>
+    <p><strong>Alice:</strong> Think of it as giving a house-sitter keys: first the mailbox key, and only later the front door. Greg connects tools one at a time, starting with read-only access to email and calendar, then a small test task before the next one.</p>
+    <p><strong>Bob:</strong> Do I have to build those connections myself? Please say no.</p>
+    <p><strong>Alice:</strong> Rarely, he says: most tools have plugins or connectors, and many use a standard called MCP. Anthropic's post adds a warning: if a human engineer can't definitively say which tool to use, an agent can't be expected to do better.</p>
+    <p><strong>Bob:</strong> And the schedule part?</p>
+    <p><strong>Alice:</strong> First job: a morning briefing on weekdays that drafts replies but sends nothing. Second, a nightly review that reads the day's sessions, finds your corrections and repeats, and proposes changes to memory and skills for you to approve. Some people call this dreaming.</p>
+    <p><strong>Bob:</strong> An agent that dreams about my mistakes. Comforting.</p>
+    <p><strong>Alice:</strong> That's why his safety rules matter. Passwords and card numbers go in the tool's vault or a password manager, never in the chat; anything you can't undo, like paying or deleting, gets an ask-me-first rule. And new routines stay drafts until you've agreed with ten in a row.</p>
+    <p><strong>Bob:</strong> And his shortcut, if this all feels like a lot?</p>
+    <p><strong>Alice:</strong> Have your agent set it all up with you, one step at a time. He even suggests pasting the whole guide in first, so the agent has the reasoning behind each step.</p>
+    <p><strong>Bob:</strong> Time for the skeptics. Sam, you're not sold on the agent team?</p>
+    <p><strong>Sam:</strong> Not yet. Walden Yan at Cognition wrote a post called "Don't Build Multi-Agents", with a Flappy Bird clone split between two helpers. One builds a background that looks like Super Mario Bros, the other a bird that looks nothing like the game, and a final agent must combine them.</p>
+    <p><strong>Bob:</strong> So what does he say to do instead?</p>
+    <p><strong>Sam:</strong> Share context, meaning full agent traces, because actions carry implicit decisions. It's like two painters doing halves of one wall without talking: you get two shades. He wrote that in 2025, running multiple agents in collaboration only results in fragile systems.</p>
+    <p><strong>Bob:</strong> Does that sink Greg's part six?</p>
+    <p><strong>Alice:</strong> Not quite, in my view: Greg's setup keeps tasks independent, each with its own brief and a checker. But that's exactly where Yan's warning bites, so pick tasks that truly don't depend on each other.</p>
+    <p><strong>Bob:</strong> Any other caveats we should flag?</p>
+    <p><strong>Alice:</strong> Greg's guide is practical advice, not a study, and the 99.9 percent line is a promise. The best numbers we quoted come from builders' own reports: Anthropic's eval is internal, and Hamel's leasing story is one company.</p>
+    <p><strong>Bob:</strong> Time for Builder's Corner. Alice, if a listener does just one thing this week, what is it?</p>
+    <p><strong>Alice:</strong> Greg's own answer: "If you only do one thing from this guide, make the memory folder today", because everything else gets easier once it exists. Create one folder with a rules file, plus files for who you are, how you write, true facts about you and the business, and your decisions.</p>
+    <p><strong>Bob:</strong> And what goes in the rules file?</p>
+    <p><strong>Alice:</strong> Four of his rules: read the me, voice and facts files before any task, never delete anything, date every new fact, and ask before anything that can't be undone. Then let the agent interview you to fill the files, one question at a time.</p>
+    <p><strong>Bob:</strong> And the next time I give it a task?</p>
+    <p><strong>Alice:</strong> Write the brief in his labelled lines: Goal and why it matters, Context and files to read, Done looks like, Avoid, Check your work. End it with: "ask me up to five questions about anything unclear." That works in any agent tool you picked.</p>
+    <p><strong>Bob:</strong> So, Alice, what should listeners remember from this one?</p>
+    <p><strong>Alice:</strong> Greg's big idea: every part is the same move. Take something that lived only in your head, like what you want or what good looks like. Then write it down where an agent can read it.</p>
+    <p><strong>Bob:</strong> And why plain files, not a fancy app?</p>
+    <p><strong>Alice:</strong> Because the files outlast the tools: there will be a better model and a better app, and what you wrote works there too. From our other sources: keep context tight, and look at your actual data before trusting a score.</p>
+    <p><strong>Bob:</strong> What's still open, honestly?</p>
+    <p><strong>Alice:</strong> Whether agent teams beat one agent outside research: Yan expects better cross-agent context passing to arrive one day, and Anthropic says coordination is still hard. And why long contexts degrade, which the Chroma report says it doesn't explain.</p>
+    <p><strong>Bob:</strong> And whether a judge model stays honest over time.</p>
+    <p><strong>Alice:</strong> Right: Hamel warns about criteria drift, where your idea of good changes as you see more outputs. My guess is your rubric will keep moving too, so keep reading the sessions.</p>
+    <p><strong>Bob:</strong> Thanks to Greg Isenberg for the guide, and to Maya, Sam and Lena for joining us.</p>
+    <p><strong>Alice:</strong> And thanks to Anthropic for its posts on context engineering and on its multi-agent research system, and to Hamel Husain for his field guide. Thanks also to Kelly Hong and colleagues at Chroma for the Context Rot report, and to Walden Yan at Cognition.</p>
+    <p><strong>Bob:</strong> That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-04_how-to-get-dangerously-good-with-ai-agents/", "title": "Better AI Agents From a Folder of Plain Text Files (Greg Isenberg)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-04_how-to-get-dangerously-good-with-ai-agents", "episode_title": "Better AI Agents From a Folder of Plain Text Files (Greg Isenberg)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-12-04_how-to-get-dangerously-good-with-ai-agents", "title": "Better AI Agents From a Folder of Plain Text Files (Greg Isenberg)", "summary": ["Greg Isenberg's X guide to AI agents: the people with an edge use the same models, but build a setup of plain files around them.", "Bob and Alice unpack his seven parts: briefs, a memory folder, skills, evals, a taste file, agent teams, tools and schedules.", "Guests bring Chroma's Context Rot report, Anthropic's multi-agent research system and Walden Yan's case against multi-agents."], "description": "Greg Isenberg's guide to AI agents says the people with an edge use the same models, but build a setup around them. Bob and Alice walk through his seven parts, with guests who test them.\n\nIn this episode:\n- Brief an agent like a new hire, and give it a memory folder\n- Skills, pass or fail evals, and a taste file\n- Agent teams with a router and a checker, and where they break\n\nSources: Greg Isenberg (@gregisenberg); Anthropic; Hamel Husain; Kelly Hong et al.; Walden Yan\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)", "author": "Greg Isenberg (@gregisenberg)", "url": "https://x.com/gregisenberg/status/2128546860163879229", "kind": "x"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>

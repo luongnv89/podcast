@@ -1,0 +1,449 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.270
+<v Bob>Same AI models for everyone, so why do some people get far more out of them?
+
+2
+00:00:04.570 --> 00:00:11.602
+<v Alice>Greg Isenberg says they build a setup around the same models. And it starts with a folder of plain text files.
+
+3
+00:00:11.902 --> 00:00:15.916
+<v Bob>So what goes in that folder, and why make it today?
+
+4
+00:00:20.216 --> 00:00:28.863
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm the one asking the questions.
+
+5
+00:00:29.163 --> 00:00:43.696
+<v Alice>And I'm Alice! Today it's Greg Isenberg's long X article, "How to get dangerously good with AI agents". It's the guide he'd want if he were starting from zero: seven parts, each with prompts and files to copy.
+
+6
+00:00:43.996 --> 00:00:51.028
+<v Bob>And he promises that if we stick around to the end, we'll use AI better than 99.9 percent of people. No pressure!
+
+7
+00:00:51.328 --> 00:01:02.366
+<v Alice>That's Greg's promise, not a measured result, so we'll leave it with him. We'll also bring in five other sources and three guests to explain his ideas, back them up, or push back.
+
+8
+00:01:02.666 --> 00:01:06.506
+<v Bob>Before the seven parts, where do these agents actually live?
+
+9
+00:01:06.806 --> 00:01:19.412
+<v Alice>Greg sees two kinds of tools, and his guide works with either. The first runs on your own computer, inside a folder of files: he names Claude Code and Codex, plus open-source agents you host yourself.
+
+10
+00:01:19.712 --> 00:01:22.577
+<v Bob>And the second kind, the one that never sleeps?
+
+11
+00:01:22.877 --> 00:01:35.703
+<v Alice>It runs in the cloud and stays on when your laptop is closed. His example is Grok Bot, which he calls his personal favourite: each bot gets a role and its own memory, and several bots can share a group chat.
+
+12
+00:01:36.003 --> 00:01:41.503
+<v Bob>Part one. He says good prompting is mostly writing a good brief. What does he mean?
+
+13
+00:01:41.803 --> 00:01:56.626
+<v Alice>Imagine leaving a babysitter one sticky note: "kids, dinner, bed". You'd get an average evening, like the average answer from a one-line prompt. People blame the model, Greg says, but the model only had one line to work with.
+
+14
+00:01:56.926 --> 00:02:02.983
+<v Bob>Kids, dinner, bed. Honestly, that's my prompting style. What goes on the full note?
+
+15
+00:02:03.283 --> 00:02:17.561
+<v Alice>His template has labelled lines. Goal: what you want and why it matters. Context: who it's for, what already exists, files to read first; then Done looks like, Avoid, Check your work.
+
+16
+00:02:17.861 --> 00:02:19.403
+<v Bob>And how does the note end?
+
+17
+00:02:19.703 --> 00:02:32.866
+<v Alice>With one line: "Before you start, ask me up to five questions about anything unclear." Greg says that line does more work than the rest. The questions find the holes in your thinking while they're still cheap to fix.
+
+18
+00:02:33.166 --> 00:02:35.938
+<v Bob>Is there research behind briefing an agent like that?
+
+19
+00:02:36.238 --> 00:02:51.189
+<v Alice>Anthropic's engineering post "Effective context engineering for AI agents" names the same trap. It warns against vague guidance that "falsely assumes shared context", and wants prompts specific enough to guide behavior, yet flexible.
+
+20
+00:02:51.489 --> 00:02:55.773
+<v Bob>Lena, you build these systems. Did a team learn that the hard way?
+
+21
+00:02:56.073 --> 00:03:17.728
+<v Lena>Anthropic did, in its post "How we built our multi-agent research system". Their lead agent first gave short orders like "research the semiconductor shortage", and the helper agents misread the task or ran the same searches. Their fix: each one needs an objective, an output format, guidance on tools and sources, and clear task boundaries.
+
+22
+00:03:18.028 --> 00:03:23.192
+<v Bob>So even agents need a proper briefing from their agent boss. What else does Greg add?
+
+23
+00:03:23.492 --> 00:03:34.785
+<v Alice>Dictate your briefs: people type one line, but talk for two minutes, and that holds the missing context. And when a result misses, fix the brief and run it again, not the output by hand.
+
+24
+00:03:35.085 --> 00:03:38.763
+<v Bob>Part two, memory. Why does an agent need one?
+
+25
+00:03:39.063 --> 00:03:52.017
+<v Alice>Picture a substitute teacher who shows up every morning with no idea who the kids are. That's an agent without memory: every session starts from zero, and Greg says you spend a surprising part of your day explaining yourself again.
+
+26
+00:03:52.317 --> 00:03:55.920
+<v Bob>Explaining myself again every morning? That's my whole Monday.
+
+27
+00:03:56.220 --> 00:04:10.660
+<v Alice>A memory system sounds complicated, he says, but it's a folder of plain text files your agent reads before it does anything. A rules file, then me, voice, facts and decisions files, plus a page per person and per project.
+
+28
+00:04:10.960 --> 00:04:13.186
+<v Bob>Which of those files matters most?
+
+29
+00:04:13.486 --> 00:04:31.716
+<v Alice>The rules file, because it tells the agent how to use everything else: read the me, voice and facts files first, never delete anything, date new facts. Anthropic's post notes that Claude Code drops its own rules file into context up front, then fetches other files just in time.
+
+30
+00:04:32.016 --> 00:04:35.217
+<v Bob>Is a notes folder something the labs actually recommend?
+
+31
+00:04:35.517 --> 00:04:51.158
+<v Alice>Anthropic's context engineering post describes the same pattern as structured note-taking: the agent writes notes to memory outside the context window, and pulls them back in later. Its example is a custom agent keeping a notes file to track progress.
+
+32
+00:04:51.458 --> 00:04:55.317
+<v Bob>Greg also mentions context rot. What's that?
+
+33
+00:04:55.617 --> 00:05:09.766
+<v Alice>Inside one long session, old instructions, dead ends and tool output pile up, and the answers get worse. His fix: start fresh sessions far more often, and have the agent write a one-page handoff file first.
+
+34
+00:05:10.066 --> 00:05:14.034
+<v Bob>Maya, is context rot measured, or just a feeling?
+
+35
+00:05:14.334 --> 00:05:34.735
+<v Maya>It's measured. Kelly Hong and colleagues at Chroma tested 18 models in "Context Rot: How Increasing Input Tokens Impacts LLM Performance": across all experiments, performance consistently degrades with increasing input length. It's like asking a friend to find one sentence in a whole shelf of books instead of one page.
+
+36
+00:05:35.035 --> 00:05:36.637
+<v Bob>Even for strong models?
+
+37
+00:05:36.937 --> 00:05:55.433
+<v Maya>Yes. On chat histories of about 113 thousand tokens, models did much worse than on focused versions of about 300 tokens holding only the relevant parts. Their conclusion is that whether relevant information is present isn't all that matters: "what matters more is how that information is presented."
+
+38
+00:05:55.733 --> 00:05:59.975
+<v Bob>Part three, skills. What's a skill, in plain words?
+
+39
+00:06:00.275 --> 00:06:14.715
+<v Alice>Think of a recipe card taped inside the cupboard: one dish, the steps, the mistakes to avoid. A skill is a one-page set of instructions for one job, in plain English. If you can explain a task to a coworker, you can write one.
+
+40
+00:06:15.015 --> 00:06:18.855
+<v Bob>Do I start from a blank card? I'm terrible with blank pages.
+
+41
+00:06:19.155 --> 00:06:32.446
+<v Alice>No: do the job once with your agent, correct it until it's right, then ask it to turn that into a skill. When to use it, the steps in order, the checks before calling it finished, and every mistake you corrected.
+
+42
+00:06:32.746 --> 00:06:35.018
+<v Bob>Which line in the skill matters most?
+
+43
+00:06:35.318 --> 00:06:52.445
+<v Alice>The description at the top: the agent decides whether to use a skill from that line alone, so write it with the phrases you say out loud. It echoes our episode on Agent Skills and how Uber evals them, where we said: "The agent uses the description to decide whether the skill applies."
+
+44
+00:06:52.745 --> 00:06:57.096
+<v Bob>So the agent picks skills by that one line. What makes the steps good?
+
+45
+00:06:57.396 --> 00:07:08.736
+<v Alice>And write the reason into each step. "Never estimate a number" is a rule; "Never estimate a number, because people forward this email" lets the agent make a good call in a case you didn't think of.
+
+46
+00:07:09.036 --> 00:07:12.035
+<v Bob>Can a skill be more than one page of text?
+
+47
+00:07:12.335 --> 00:07:30.020
+<v Alice>It can be a folder, and Greg says three examples of output you loved teach more than another paragraph of rules. Anthropic's post agrees: instead of a laundry list of edge cases, curate diverse, canonical examples, because for a model they're "pictures" worth a thousand words.
+
+48
+00:07:30.320 --> 00:07:35.181
+<v Bob>Part four, evals. Greg calls this the part that matters most.
+
+49
+00:07:35.481 --> 00:07:51.084
+<v Alice>And the part people skip because the word sounds technical! Think of it as a driving test on a fixed route, scored every time. An eval gives your agent a job with a known great answer; change one thing, and keep it only if the score goes up.
+
+50
+00:07:51.384 --> 00:07:52.887
+<v Bob>Where do I even start?
+
+51
+00:07:53.187 --> 00:08:07.081
+<v Alice>By reading. Open the last thirty times your agent ran a job, look at every step, and write pass or fail with one line on what went wrong. After thirty, he says, you'll see the same four or five failures repeat.
+
+52
+00:08:07.381 --> 00:08:10.601
+<v Bob>Reading thirty sessions sounds like the boring part.
+
+53
+00:08:10.901 --> 00:08:31.360
+<v Alice>It is, and Hamel Husain backs it in his "Field Guide to Rapidly Improving AI Products": error analysis is the single most valuable activity in AI development. In one case, an apartment-leasing assistant went from 33 percent to 95 percent on dates after the team read its logs and built tests.
+
+54
+00:08:31.660 --> 00:08:34.699
+<v Bob>Who grades the answers? Me, every time?
+
+55
+00:08:34.999 --> 00:08:49.230
+<v Alice>Simple checks go to a script, the rest to a second model as judge, with three to six pass-or-fail questions, not a 1 to 5 scale. Hamel makes the same case: on a 1 to 5 scale, graders struggle to tell a 3 from a 4.
+
+56
+00:08:49.530 --> 00:08:51.066
+<v Bob>Can I trust the judge?
+
+57
+00:08:51.366 --> 00:09:01.657
+<v Alice>Use a different model than the one that did the work, since models go easy on their own output. Then grade ten results by hand and rewrite the rubric until you mostly match.
+
+58
+00:09:01.957 --> 00:09:05.049
+<v Bob>Then he hands the whole loop to the agent?
+
+59
+00:09:05.349 --> 00:09:21.791
+<v Alice>Yes, a pattern he says got popular after Andrej Karpathy. The agent may edit one file, the skill, to improve one number, the pass rate. It never touches the cases or the grader, and held-back cases check it didn't just learn your examples.
+
+60
+00:09:22.091 --> 00:09:26.059
+<v Bob>Locking the test so nobody cheats. Haven't we been here before?
+
+61
+00:09:26.359 --> 00:09:43.333
+<v Alice>We have! Our episode on Claude Code verification, with graders, tests and checks, said to keep the checks out of reach of the changes they judge. Greg's reason: an agent that can edit the cases or the grader may make the test easier, when it should be making the skill better.
+
+62
+00:09:43.633 --> 00:09:47.601
+<v Bob>Part five is taste and agency. Why taste?
+
+63
+00:09:47.901 --> 00:09:59.029
+<v Alice>When everyone has the same models, a lot of output starts to look alike, Greg says. What still separates people is telling great work from average, and choosing which problems to go after.
+
+64
+00:09:59.329 --> 00:10:01.555
+<v Bob>Can you really write taste down?
+
+65
+00:10:01.855 --> 00:10:20.398
+<v Alice>Picture a tailor's notebook of what each client loves and hates, so every fitting starts closer. That's his taste file: five examples you love, five you hate, a line on why for each. Then Always, Never, and the bar: "I'd put my name on this and send it to someone I respect."
+
+66
+00:10:20.698 --> 00:10:24.840
+<v Bob>A tailor for my prompts. Very fancy! How does the file get better?
+
+67
+00:10:25.140 --> 00:10:40.474
+<v Alice>Through rejection. Every time you turn something down, add one sentence on why. Or ask for five versions, pick one, and say why the others lost; he also hands the file to a reviewer agent that says ship, fix, or start over.
+
+68
+00:10:40.774 --> 00:10:44.149
+<v Bob>And agency? That sounds harder to put in a file.
+
+69
+00:10:44.449 --> 00:10:57.403
+<v Alice>He agrees, but says you can practice it. Keep a running list of everything that annoys you at work, and once a week have an agent fix the costliest one. And when an agent says it can't be done, ask for three other ways.
+
+70
+00:10:57.703 --> 00:11:01.636
+<v Bob>Part six: running more than one agent. How does that work?
+
+71
+00:11:01.936 --> 00:11:24.554
+<v Alice>Imagine a restaurant kitchen: a head chef hands out the orders, cooks work at separate stations, and someone checks every plate before it leaves. That's his setup: one agent routes the work, a different model checks it, and one summary reaches you. Anthropic's research system uses the same orchestrator-worker pattern, a lead agent delegating to helpers that work in parallel.
+
+72
+00:11:24.854 --> 00:11:27.517
+<v Bob>How do I start, without chaos?
+
+73
+00:11:27.817 --> 00:11:41.200
+<v Alice>Three briefs for three tasks that don't depend on each other, each agent in its own space: a separate git worktree for code, a separate folder for anything else. A reviewer on a different lab's model checks each result.
+
+74
+00:11:41.500 --> 00:11:45.515
+<v Bob>Lena, does running agents in parallel actually pay off?
+
+75
+00:11:45.815 --> 00:12:04.219
+<v Lena>In Anthropic's research system, a lead agent with helper agents beat a single agent by 90.2 percent on their internal research eval. It's like sending several friends to search different aisles of a store at once. The catch: multi-agent systems use about 15 times more tokens than chats.
+
+76
+00:12:04.519 --> 00:12:08.324
+<v Bob>Fifteen times the tokens. My wallet just flinched.
+
+77
+00:12:08.624 --> 00:12:21.148
+<v Lena>And they say most coding tasks have fewer truly parallel pieces than research, and agents aren't yet great at coordinating with each other in real time. It fits best where the task is valuable and splits cleanly.
+
+78
+00:12:21.448 --> 00:12:25.079
+<v Bob>Last part: connecting tools and putting it on a schedule.
+
+79
+00:12:25.379 --> 00:12:39.354
+<v Alice>Think of it as giving a house-sitter keys: first the mailbox key, and only later the front door. Greg connects tools one at a time, starting with read-only access to email and calendar, then a small test task before the next one.
+
+80
+00:12:39.654 --> 00:12:43.239
+<v Bob>Do I have to build those connections myself? Please say no.
+
+81
+00:12:43.539 --> 00:12:59.435
+<v Alice>Rarely, he says: most tools have plugins or connectors, and many use a standard called MCP. Anthropic's post adds a warning: if a human engineer can't definitively say which tool to use, an agent can't be expected to do better.
+
+82
+00:12:59.735 --> 00:13:01.049
+<v Bob>And the schedule part?
+
+83
+00:13:01.349 --> 00:13:18.025
+<v Alice>First job: a morning briefing on weekdays that drafts replies but sends nothing. Second, a nightly review that reads the day's sessions, finds your corrections and repeats, and proposes changes to memory and skills for you to approve. Some people call this dreaming.
+
+84
+00:13:18.325 --> 00:13:21.910
+<v Bob>An agent that dreams about my mistakes. Comforting.
+
+85
+00:13:22.210 --> 00:13:39.383
+<v Alice>That's why his safety rules matter. Passwords and card numbers go in the tool's vault or a password manager, never in the chat; anything you can't undo, like paying or deleting, gets an ask-me-first rule. And new routines stay drafts until you've agreed with ten in a row.
+
+86
+00:13:39.683 --> 00:13:42.884
+<v Bob>And his shortcut, if this all feels like a lot?
+
+87
+00:13:43.184 --> 00:13:52.874
+<v Alice>Have your agent set it all up with you, one step at a time. He even suggests pasting the whole guide in first, so the agent has the reasoning behind each step.
+
+88
+00:13:53.174 --> 00:13:57.269
+<v Bob>Time for the skeptics. Sam, you're not sold on the agent team?
+
+89
+00:13:57.569 --> 00:14:15.196
+<v Sam>Not yet. Walden Yan at Cognition wrote a post called "Don't Build Multi-Agents", with a Flappy Bird clone split between two helpers. One builds a background that looks like Super Mario Bros, the other a bird that looks nothing like the game, and a final agent must combine them.
+
+90
+00:14:15.496 --> 00:14:17.594
+<v Bob>So what does he say to do instead?
+
+91
+00:14:17.894 --> 00:14:35.834
+<v Sam>Share context, meaning full agent traces, because actions carry implicit decisions. It's like two painters doing halves of one wall without talking: you get two shades. He wrote that in 2025, running multiple agents in collaboration only results in fragile systems.
+
+92
+00:14:36.134 --> 00:14:38.696
+<v Bob>Does that sink Greg's part six?
+
+93
+00:14:38.996 --> 00:14:51.822
+<v Alice>Not quite, in my view: Greg's setup keeps tasks independent, each with its own brief and a checker. But that's exactly where Yan's warning bites, so pick tasks that truly don't depend on each other.
+
+94
+00:14:52.122 --> 00:14:54.275
+<v Bob>Any other caveats we should flag?
+
+95
+00:14:54.575 --> 00:15:10.035
+<v Alice>Greg's guide is practical advice, not a study, and the 99.9 percent line is a promise. The best numbers we quoted come from builders' own reports: Anthropic's eval is internal, and Hamel's leasing story is one company.
+
+96
+00:15:10.335 --> 00:15:16.218
+<v Bob>Time for Builder's Corner. Alice, if a listener does just one thing this week, what is it?
+
+97
+00:15:16.518 --> 00:15:34.539
+<v Alice>Greg's own answer: "If you only do one thing from this guide, make the memory folder today", because everything else gets easier once it exists. Create one folder with a rules file, plus files for who you are, how you write, true facts about you and the business, and your decisions.
+
+98
+00:15:34.839 --> 00:15:36.763
+<v Bob>And what goes in the rules file?
+
+99
+00:15:37.063 --> 00:15:52.565
+<v Alice>Four of his rules: read the me, voice and facts files before any task, never delete anything, date every new fact, and ask before anything that can't be undone. Then let the agent interview you to fill the files, one question at a time.
+
+100
+00:15:52.865 --> 00:15:55.272
+<v Bob>And the next time I give it a task?
+
+101
+00:15:55.572 --> 00:16:12.033
+<v Alice>Write the brief in his labelled lines: Goal and why it matters, Context and files to read, Done looks like, Avoid, Check your work. End it with: "ask me up to five questions about anything unclear." That works in any agent tool you picked.
+
+102
+00:16:12.333 --> 00:16:15.882
+<v Bob>So, Alice, what should listeners remember from this one?
+
+103
+00:16:16.182 --> 00:16:27.476
+<v Alice>Greg's big idea: every part is the same move. Take something that lived only in your head, like what you want or what good looks like. Then write it down where an agent can read it.
+
+104
+00:16:27.776 --> 00:16:30.915
+<v Bob>And why plain files, not a fancy app?
+
+105
+00:16:31.215 --> 00:16:44.203
+<v Alice>Because the files outlast the tools: there will be a better model and a better app, and what you wrote works there too. From our other sources: keep context tight, and look at your actual data before trusting a score.
+
+106
+00:16:44.503 --> 00:16:46.517
+<v Bob>What's still open, honestly?
+
+107
+00:16:46.817 --> 00:17:03.015
+<v Alice>Whether agent teams beat one agent outside research: Yan expects better cross-agent context passing to arrive one day, and Anthropic says coordination is still hard. And why long contexts degrade, which the Chroma report says it doesn't explain.
+
+108
+00:17:03.315 --> 00:17:06.407
+<v Bob>And whether a judge model stays honest over time.
+
+109
+00:17:06.707 --> 00:17:17.234
+<v Alice>Right: Hamel warns about criteria drift, where your idea of good changes as you see more outputs. My guess is your rubric will keep moving too, so keep reading the sessions.
+
+110
+00:17:17.534 --> 00:17:22.744
+<v Bob>Thanks to Greg Isenberg for the guide, and to Maya, Sam and Lena for joining us.
+
+111
+00:17:23.044 --> 00:17:37.745
+<v Alice>And thanks to Anthropic for its posts on context engineering and on its multi-agent research system, and to Hamel Husain for his field guide. Thanks also to Kelly Hong and colleagues at Chroma for the Context Rot report, and to Walden Yan at Cognition.
+
+112
+00:17:38.045 --> 00:17:42.779
+<v Bob>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.
