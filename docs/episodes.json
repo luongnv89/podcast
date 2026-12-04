@@ -24,8 +24,47 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-04T17:00:20Z",
+  "updated": "2026-12-04T17:06:40Z",
   "episodes": [
+    {
+      "id": "2026-12-04_english-fairy-tales-jack-and-the-beanstalk-fr",
+      "title": "Jack et le haricot magique : histoire du soir pour enfants, notre version (d'après Joseph Jacobs)",
+      "summary": [
+        "Une douce histoire du soir : Jack et le haricot magique, d'après English Fairy Tales de Joseph Jacobs, racontée avec nos mots.",
+        "Jack échange sa vache contre des haricots magiques, et un haricot géant pousse jusqu'à la maison d'un ogre dans les nuages.",
+        "Il rapporte de l'or, une poule aux œufs d'or et une harpe qui chante. L'histoire finit par un doux bonsoir."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "fr",
+      "format": "bedtime-story",
+      "published": "2026-12-04T16:59:55Z",
+      "duration_s": 463.376,
+      "size_bytes": 7415961,
+      "audio": "https://luongnv.com/once-upon-a-time-fr-media/2026-12-04_english-fairy-tales-jack-and-the-beanstalk-fr.mp3",
+      "audio_sha256": "942fc480814b7c10b041c899bdc47a57aceb887ff4cb3105552d331ff71ab181",
+      "transcript": "episodes/2026-12-04_english-fairy-tales-jack-and-the-beanstalk-fr/transcript.vtt",
+      "voices": "OpenRouter · microsoft/mai-voice-2.1-flash",
+      "source": {
+        "title": "Jack and the Beanstalk",
+        "author": "Joseph Jacobs",
+        "url": "https://en.wikisource.org/wiki/English_Fairy_Tales/Jack_and_the_Beanstalk",
+        "published": null,
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Dreamy Flashback\", \"Marty Gots a Plan\", \"Call to Adventure\", \"Carefree\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-04_english-fairy-tales-jack-and-the-beanstalk",
+      "image": {
+        "square": "art/2026-12-04_english-fairy-tales-jack-and-the-beanstalk/square.jpg",
+        "wide": "art/2026-12-04_english-fairy-tales-jack-and-the-beanstalk/wide.jpg",
+        "thumb": "art/2026-12-04_english-fairy-tales-jack-and-the-beanstalk/thumb.jpg",
+        "alt": "Pencil drawing of Jack, a smiling boy in a red vest, holding three magic beans beside a giant green beanstalk that climbs up to a little house on a cloud, with his cottage and a tree in the sunny fields"
+      },
+      "description": "Jack et le haricot magique, le conte anglais tiré d'English Fairy Tales de Joseph Jacobs, notre version avec nos mots pour l'heure du coucher. Jack échange sa vache contre des haricots magiques et grimpe jusqu'à la maison d'un ogre dans les nuages.\n\nDans cet épisode :\n- Les haricots magiques\n- La poule aux œufs d'or\n- La harpe qui chante\n\nSources : Jack and the Beanstalk, Joseph Jacobs, English Fairy Tales\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Jack et le haricot magique histoire du soir pour enfants, notre version (d'après Joseph Jacobs) (2026-12-04).mp3"
+    },
     {
       "id": "2026-12-04_english-fairy-tales-jack-and-the-beanstalk-vi",
       "title": "Jack và cây đậu thần: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Joseph Jacobs)",
