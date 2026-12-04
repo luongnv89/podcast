@@ -24,8 +24,47 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-04T14:46:45Z",
+  "updated": "2026-12-04T16:57:02Z",
   "episodes": [
+    {
+      "id": "2026-12-04_english-fairy-tales-jack-and-the-beanstalk",
+      "title": "Jack and the Beanstalk: Bedtime Story for Kids, Our Retelling (after Joseph Jacobs)",
+      "summary": [
+        "A gentle bedtime retelling of Jack and the Beanstalk, from Joseph Jacobs' English Fairy Tales, told in our own words.",
+        "Jack swaps his cow for magic beans, and a beanstalk grows into the clouds, up to an ogre's house.",
+        "He brings home gold, a hen that lays golden eggs and a singing harp. It ends with a soft goodnight."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "en",
+      "format": "bedtime-story",
+      "published": "2026-12-04T16:42:38Z",
+      "duration_s": 378.258,
+      "size_bytes": 6054235,
+      "audio": "https://luongnv.com/once-upon-a-time-en-media/2026-12-04_english-fairy-tales-jack-and-the-beanstalk.mp3",
+      "audio_sha256": "e7b49d36d1ca4001e7adfa139b1dfdf5441977f807dc9fd92c7d7a90adb4e909",
+      "transcript": "episodes/2026-12-04_english-fairy-tales-jack-and-the-beanstalk/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Jack and the Beanstalk",
+        "author": "Joseph Jacobs",
+        "url": "https://en.wikisource.org/wiki/English_Fairy_Tales/Jack_and_the_Beanstalk",
+        "published": null,
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Dreamy Flashback\", \"Marty Gots a Plan\", \"Call to Adventure\", \"Carefree\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-04_english-fairy-tales-jack-and-the-beanstalk",
+      "image": {
+        "square": "art/2026-12-04_english-fairy-tales-jack-and-the-beanstalk/square.jpg",
+        "wide": "art/2026-12-04_english-fairy-tales-jack-and-the-beanstalk/wide.jpg",
+        "thumb": "art/2026-12-04_english-fairy-tales-jack-and-the-beanstalk/thumb.jpg",
+        "alt": "Pencil drawing of Jack, a smiling boy in a red vest, holding three magic beans beside a giant green beanstalk that climbs up to a little house on a cloud, with his cottage and a tree in the sunny fields"
+      },
+      "description": "Jack and the Beanstalk, the English fairy tale from Joseph Jacobs' English Fairy Tales, retold in our own words as a bedtime story. Jack swaps his cow for magic beans and climbs a giant beanstalk to an ogre's house in the clouds.\n\nIn this episode:\n- The magic beans\n- The golden hen\n- The singing harp\n\nSources: Jack and the Beanstalk, Joseph Jacobs, English Fairy Tales\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Jack and the Beanstalk Bedtime Story for Kids, Our Retelling (after Joseph Jacobs) (2026-12-04).mp3"
+    },
     {
       "id": "2026-12-04_how-to-get-dangerously-good-with-ai-agents",
       "title": "Better AI Agents From a Folder of Plain Text Files (Greg Isenberg)",

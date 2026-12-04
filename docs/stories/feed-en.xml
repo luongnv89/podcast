@@ -7,7 +7,7 @@
   <description>Gentle bedtime stories for children, told slowly by a warm narrator. Each episode retells a classic, public-domain tale (Cinderella, Hansel and Gretel, King Midas and more) in simple words, with soft music between the scenes and a calm goodnight at the end. The tales are adapted for bedtime, so nothing is too scary. Scripts and voices are made with AI, and every episode credits its source and its music. Also in French and Vietnamese.</description>
   <itunes:summary>Gentle bedtime stories for children, told slowly by a warm narrator. Each episode retells a classic, public-domain tale (Cinderella, Hansel and Gretel, King Midas and more) in simple words, with soft music between the scenes and a calm goodnight at the end. The tales are adapted for bedtime, so nothing is too scary. Scripts and voices are made with AI, and every episode credits its source and its music. Also in French and Vietnamese.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Tue, 01 Dec 2026 17:25:23 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 16:57:02 +0000</lastBuildDate>
   <itunes:author>Once Upon a Time Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,30 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-04_english-fairy-tales-jack-and-the-beanstalk</guid>
+    <title>Jack and the Beanstalk: Bedtime Story for Kids, Our Retelling (after Joseph Jacobs)</title>
+    <link>https://luongnv.com/podcast/stories/#2026-12-04_english-fairy-tales-jack-and-the-beanstalk</link>
+    <description>A gentle bedtime retelling of Jack and the Beanstalk, from Joseph Jacobs' English Fairy Tales, told in our own words.
+
+Jack swaps his cow for magic beans, and a beanstalk grows into the clouds, up to an ogre's house.
+
+He brings home gold, a hen that lays golden eggs and a singing harp. It ends with a soft goodnight.
+
+Source: Jack and the Beanstalk, Joseph Jacobs (https://en.wikisource.org/wiki/English_Fairy_Tales/Jack_and_the_Beanstalk)
+
+Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Dreamy Flashback", "Marty Gots a Plan", "Call to Adventure", "Carefree", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>A gentle bedtime retelling of Jack and the Beanstalk, from Joseph Jacobs' English Fairy Tales, told in our own words.</p><p>Jack swaps his cow for magic beans, and a beanstalk grows into the clouds, up to an ogre's house.</p><p>He brings home gold, a hen that lays golden eggs and a singing harp. It ends with a soft goodnight.</p><p>Source: Jack and the Beanstalk, Joseph Jacobs: <a href="https://en.wikisource.org/wiki/English_Fairy_Tales/Jack_and_the_Beanstalk">https://en.wikisource.org/wiki/English_Fairy_Tales/Jack_and_the_Beanstalk</a></p><p>Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Dreamy Flashback", "Marty Gots a Plan", "Call to Adventure", "Carefree", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)</p><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Fri, 04 Dec 2026 16:42:38 +0000</pubDate>
+    <enclosure url="https://luongnv.com/once-upon-a-time-en-media/2026-12-04_english-fairy-tales-jack-and-the-beanstalk.mp3?v=e7b49d36" length="6054235" type="audio/mpeg"/>
+    <itunes:duration>378</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://luongnv.com/podcast/art/2026-12-04_english-fairy-tales-jack-and-the-beanstalk/square.jpg"/>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-04_english-fairy-tales-jack-and-the-beanstalk/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful</guid>
     <title>Aladdin and the Magic Lamp: Bedtime Story for Kids, Our Retelling (after Andrew Lang)</title>
