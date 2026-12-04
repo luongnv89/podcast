@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Thu, 03 Dec 2026 08:54:43 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 05:10:54 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,29 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-04_morning-edition-friday-4-december-2026</guid>
+    <title>DeepSeek May Withhold Top Models, Qwen4 Goes Local | AI Daily 4 Dec</title>
+    <link>https://luongnv.com/podcast/#2026-12-04_morning-edition-friday-4-december-2026</link>
+    <description>DeepSeek may keep its most capable future models off public download unless it can document a safety margin.
+
+Alibaba's Qwen4-35B-A3B arrives openly licensed for local machines, MiniMax promises M4's weights within weeks.
+
+Also: OpenAI says models better spot their tests, Cognition at a $78 billion valuation, DeepMind's claimed proof.
+
+Sources:
+- The AI Gazette, morning edition, Friday 4 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-04-morning.html)
+- The AI Gazette, afternoon edition, Thursday 3 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-03-afternoon.html)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>DeepSeek may keep its most capable future models off public download unless it can document a safety margin.</p><p>Alibaba's Qwen4-35B-A3B arrives openly licensed for local machines, MiniMax promises M4's weights within weeks.</p><p>Also: OpenAI says models better spot their tests, Cognition at a $78 billion valuation, DeepMind's claimed proof.</p><p>Sources:</p><ul><li>The AI Gazette, morning edition, Friday 4 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-04-morning.html">https://luongnv.com/news/reports/2026-12-04-morning.html</a></li><li>The AI Gazette, afternoon edition, Thursday 3 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-03-afternoon.html">https://luongnv.com/news/reports/2026-12-03-afternoon.html</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Fri, 04 Dec 2026 05:07:42 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media/2026-12-04_morning-edition-friday-4-december-2026.mp3?v=6b2ee5f4" length="7260567" type="audio/mpeg"/>
+    <itunes:duration>454</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-04_morning-edition-friday-4-december-2026/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-03_the-1b-bet-on-ai-models-you-can-own</guid>
     <title>Fine-Tuning Your Own AI: 1,000x Cheaper in One Test (Igor Babuschkin)</title>

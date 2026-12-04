@@ -24,8 +24,54 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-03T08:54:43Z",
+  "updated": "2026-12-04T05:10:54Z",
   "episodes": [
+    {
+      "id": "2026-12-04_morning-edition-friday-4-december-2026",
+      "title": "DeepSeek May Withhold Top Models, Qwen4 Goes Local | AI Daily 4 Dec",
+      "summary": [
+        "DeepSeek may keep its most capable future models off public download unless it can document a safety margin.",
+        "Alibaba's Qwen4-35B-A3B arrives openly licensed for local machines, MiniMax promises M4's weights within weeks.",
+        "Also: OpenAI says models better spot their tests, Cognition at a $78 billion valuation, DeepMind's claimed proof."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-04T05:07:42Z",
+      "duration_s": 453.697,
+      "size_bytes": 7260567,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-04_morning-edition-friday-4-december-2026.mp3",
+      "audio_sha256": "6b2ee5f4bc02a3e9d66de53096688245cb0f880ed75e881a31a9400c671a6be9",
+      "transcript": "episodes/2026-12-04_morning-edition-friday-4-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Friday 4 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-04-morning.html",
+        "published": "2026-12-03T15:23:43+01:00",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, morning edition, Friday 4 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-04-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Thursday 3 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-03-afternoon.html"
+        }
+      ],
+      "description": "DeepSeek says it may keep its most capable future models off public download unless it can document a safety margin, while Alibaba's Qwen4-35B-A3B and MiniMax's M4 push open models forward. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- OpenAI: newer models are better at noticing safety tests\n- Cognition, maker of Devin, valued at $78 billion\n- Gemini 4 agents and a claimed proof of a 1984 conjecture\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - DeepSeek May Withhold Top Models, Qwen4 Goes Local AI Daily 4 Dec (2026-12-04).mp3"
+    },
     {
       "id": "2026-12-03_the-1b-bet-on-ai-models-you-can-own",
       "title": "Fine-Tuning Your Own AI: 1,000x Cheaper in One Test (Igor Babuschkin)",
