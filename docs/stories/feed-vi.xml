@@ -7,7 +7,7 @@
   <description>Những câu chuyện nhẹ nhàng trước giờ ngủ cho bé, được kể chậm rãi bằng một giọng kể ấm áp. Mỗi tập kể lại một truyện cổ kinh điển thuộc phạm vi công cộng (Cô bé Lọ Lem, Hansel và Gretel, Vua Midas và nhiều truyện khác) bằng lời lẽ đơn giản, có nhạc nhẹ giữa các cảnh và lời chúc ngủ ngon êm dịu ở cuối. Truyện được kể lại cho hợp với giờ đi ngủ, không có gì quá đáng sợ. Lời kể và giọng đọc được tạo bằng AI, và mỗi tập đều ghi rõ nguồn truyện và nhạc. Có cả bản tiếng Anh và tiếng Pháp.</description>
   <itunes:summary>Những câu chuyện nhẹ nhàng trước giờ ngủ cho bé, được kể chậm rãi bằng một giọng kể ấm áp. Mỗi tập kể lại một truyện cổ kinh điển thuộc phạm vi công cộng (Cô bé Lọ Lem, Hansel và Gretel, Vua Midas và nhiều truyện khác) bằng lời lẽ đơn giản, có nhạc nhẹ giữa các cảnh và lời chúc ngủ ngon êm dịu ở cuối. Truyện được kể lại cho hợp với giờ đi ngủ, không có gì quá đáng sợ. Lời kể và giọng đọc được tạo bằng AI, và mỗi tập đều ghi rõ nguồn truyện và nhạc. Có cả bản tiếng Anh và tiếng Pháp.</itunes:summary>
   <language>vi</language>
-  <lastBuildDate>Tue, 01 Dec 2026 17:28:48 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 17:00:20 +0000</lastBuildDate>
   <itunes:author>Once Upon a Time Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,30 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-04_english-fairy-tales-jack-and-the-beanstalk-vi</guid>
+    <title>Jack và cây đậu thần: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Joseph Jacobs)</title>
+    <link>https://luongnv.com/podcast/stories/#2026-12-04_english-fairy-tales-jack-and-the-beanstalk-vi</link>
+    <description>Truyện kể trước giờ ngủ Jack và cây đậu thần, theo English Fairy Tales của Joseph Jacobs, kể lại bằng lời của chúng tôi.
+
+Jack đổi cô bò lấy mấy hạt đậu thần, và cây đậu mọc cao tới ngôi nhà của gã khổng lồ trên mây.
+
+Cậu mang về vàng, cô gà đẻ trứng vàng và cây đàn hạc biết hát. Truyện kết thúc bằng lời chúc ngủ ngon êm dịu.
+
+Nguồn: Jack and the Beanstalk, Joseph Jacobs (https://en.wikisource.org/wiki/English_Fairy_Tales/Jack_and_the_Beanstalk)
+
+Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Dreamy Flashback", "Marty Gots a Plan", "Call to Adventure", "Carefree", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)
+
+Viết và đọc bằng AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Truyện kể trước giờ ngủ Jack và cây đậu thần, theo English Fairy Tales của Joseph Jacobs, kể lại bằng lời của chúng tôi.</p><p>Jack đổi cô bò lấy mấy hạt đậu thần, và cây đậu mọc cao tới ngôi nhà của gã khổng lồ trên mây.</p><p>Cậu mang về vàng, cô gà đẻ trứng vàng và cây đàn hạc biết hát. Truyện kết thúc bằng lời chúc ngủ ngon êm dịu.</p><p>Nguồn: Jack and the Beanstalk, Joseph Jacobs: <a href="https://en.wikisource.org/wiki/English_Fairy_Tales/Jack_and_the_Beanstalk">https://en.wikisource.org/wiki/English_Fairy_Tales/Jack_and_the_Beanstalk</a></p><p>Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Dreamy Flashback", "Marty Gots a Plan", "Call to Adventure", "Carefree", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)</p><p>Viết và đọc bằng AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Fri, 04 Dec 2026 16:53:31 +0000</pubDate>
+    <enclosure url="https://luongnv.com/once-upon-a-time-vi-media/2026-12-04_english-fairy-tales-jack-and-the-beanstalk-vi.mp3?v=a1e9a92d" length="6013720" type="audio/mpeg"/>
+    <itunes:duration>376</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://luongnv.com/podcast/art/2026-12-04_english-fairy-tales-jack-and-the-beanstalk/square.jpg"/>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-04_english-fairy-tales-jack-and-the-beanstalk-vi/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful-vi</guid>
     <title>Aladdin và cây đèn thần: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Andrew Lang)</title>
