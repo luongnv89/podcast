@@ -1,0 +1,213 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.636
+<v Alice>OpenAI says it just disproved one of topology's best-known open problems. With six papers, posted overnight.
+
+2
+00:00:07.936 --> 00:00:14.168
+<v Bob>But has any outside mathematician checked it? And why is one of OpenAI's own safety assessors unhappy?
+
+3
+00:00:18.468 --> 00:00:30.609
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and this is our daily edition: the AI news of the last day, in about eight minutes.
+
+4
+00:00:30.909 --> 00:00:40.972
+<v Bob>And I'm Bob, with stories from The AI Gazette, this morning's edition and yesterday afternoon's. Six stories, and two of them are about who checks the labs' homework. Let's go!
+
+5
+00:00:41.272 --> 00:00:44.775
+<v Alice>Saturday morning, and the labs didn't take the night off.
+
+6
+00:00:45.075 --> 00:00:50.703
+<v Alice>Lead story. OpenAI and a famous math problem. What did they post?
+
+7
+00:00:51.003 --> 00:01:02.250
+<v Bob>Overnight, OpenAI added six papers to its public math repository. And the lead paper opens with one bold line: we disprove the smooth four-dimensional Poincaré conjecture.
+
+8
+00:01:02.550 --> 00:01:06.901
+<v Alice>Okay, translate that for me. What does the conjecture ask?
+
+9
+00:01:07.201 --> 00:01:27.138
+<v Bob>It asks whether every smooth four-dimensional shape that is topologically a sphere is also, smoothly, the standard sphere. Think of it as two cakes with the exact same outside. The question is whether the layers inside must match too. Mapped back: the papers say no, and they call the odd ones exotic four-spheres.
+
+10
+00:01:27.438 --> 00:01:32.346
+<v Alice>I failed cake decorating. Topology was never going to happen.
+
+11
+00:01:32.646 --> 00:01:45.599
+<v Bob>Ha! The lead paper runs 177 pages. OpenAI also posted a Lean formalization of the headline statement. But here's the catch: it uses a different argument, so it doesn't check the papers' own proofs.
+
+12
+00:01:45.899 --> 00:01:49.658
+<v Alice>So who did the work? The AI, or people?
+
+13
+00:01:49.958 --> 00:01:59.474
+<v Bob>We don't know. The repository doesn't say how much was done by AI systems and how much by people. And no independent mathematician had weighed in when the Gazette went to press.
+
+14
+00:01:59.774 --> 00:02:05.146
+<v Alice>Story two stays with OpenAI, and safety. Who is Apollo Research?
+
+15
+00:02:05.446 --> 00:02:18.864
+<v Bob>One of four independent assessors OpenAI signed in November, with METR, Transluce and Goodfire. Apollo's job: check whether models could covertly work against their developers, and whether OpenAI's safeguards would catch it.
+
+16
+00:02:19.164 --> 00:02:20.722
+<v Alice>And now there's a problem?
+
+17
+00:02:21.022 --> 00:02:40.750
+<v Bob>According to TechCrunch, Apollo's head of research, Alex Meinke, posted that OpenAI has interpreted the full scope of their assessment as one part of one model's training. Imagine hiring a building inspector, then showing them only the kitchen. Mapped back: the inspector is Apollo, and the kitchen is that one slice of training.
+
+18
+00:02:41.050 --> 00:02:43.004
+<v Alice>What does OpenAI say?
+
+19
+00:02:43.304 --> 00:02:53.448
+<v Bob>Neither company answered TechCrunch's questions. But OpenAI's finance chief, Sarah Friar, told Axios that the company has leaned into safety and walked the walk on it.
+
+20
+00:02:53.748 --> 00:02:56.264
+<v Alice>Two very different accounts, then.
+
+21
+00:02:56.564 --> 00:03:01.728
+<v Alice>Speaking of checking the labs. Anthropic answered OpenAI's speed-limit idea?
+
+22
+00:03:02.028 --> 00:03:14.179
+<v Bob>Yes. In November, OpenAI's chief scientist proposed common limits based on pretraining loss. Now Anthropic's Jared Kaplan has published Anthropic's own loss curve, which labs rarely share.
+
+23
+00:03:14.479 --> 00:03:16.914
+<v Alice>And his verdict on loss as a brake?
+
+24
+00:03:17.214 --> 00:03:38.191
+<v Bob>Great research tool, poor speed limit. It misses gains from reinforcement learning, it's easy to game, and capping it would push labs to do more reinforcement learning, which he says may be more dangerous. It's like capping a car's engine size while drivers just bolt on a turbo. Mapped back: the engine is pretraining, the turbo is reinforcement learning.
+
+25
+00:03:38.491 --> 00:03:40.763
+<v Alice>So what would he measure instead?
+
+26
+00:03:41.063 --> 00:03:53.797
+<v Bob>Several things together, including whether models can evade monitors, and how much AI is speeding up AI research. One caveat: the two labs' curves come from different codebases, so their heights can't be compared.
+
+27
+00:03:54.097 --> 00:03:58.064
+<v Alice>Now the money. Is OpenAI's growth really stalling?
+
+28
+00:03:58.364 --> 00:04:13.668
+<v Bob>That's the report. According to The Wall Street Journal, as relayed by Bloomberg and CNBC, OpenAI ended November at about 50 billion dollars in annualised revenue. Roughly where it stood two months earlier, and almost 20 percent below its internal target.
+
+29
+00:04:13.968 --> 00:04:15.152
+<v Alice>Why the stall?
+
+30
+00:04:15.452 --> 00:04:30.954
+<v Bob>In large part, the Journal says, a sluggish debut for GPT-6.2, its latest model. Think of it as a band's new album that doesn't fill any more seats. Mapped back: the album is the new model, and the seats are paying customers.
+
+31
+00:04:31.254 --> 00:04:32.633
+<v Alice>And the markets?
+
+32
+00:04:32.933 --> 00:04:44.784
+<v Bob>They flinched. CNBC reports Nasdaq futures dropped about 2.6 percent, and CoreWeave fell 7.5 percent before the opening bell. OpenAI hasn't confirmed or disputed the figures.
+
+33
+00:04:45.084 --> 00:04:49.098
+<v Alice>Builders, perk up. Microsoft has a new speech model?
+
+34
+00:04:49.398 --> 00:05:00.564
+<v Bob>MAI Transcribe 2.5. It covers 65 languages, costs ten cents per hour of audio, and Microsoft says it transcribes a whole hour in under 6 seconds.
+
+35
+00:05:00.864 --> 00:05:03.426
+<v Alice>Faster than I can find the play button.
+
+36
+00:05:03.726 --> 00:05:22.611
+<v Bob>Ha, yes. It's like a court stenographer who has typed the whole trial before you sit down. Mapped back: the stenographer is the model. Microsoft also claims a 23 percent lower word error rate than MAI Transcribe 2, and up to 10,000 custom keywords per request, for names and jargon.
+
+37
+00:05:22.911 --> 00:05:24.112
+<v Alice>Any catch?
+
+38
+00:05:24.412 --> 00:05:31.143
+<v Bob>Two. Those numbers are Microsoft's own claims. And the ten-cent price is labelled limited time.
+
+39
+00:05:31.443 --> 00:05:35.968
+<v Alice>Last story, agent security. F5 is buying Zenity?
+
+40
+00:05:36.268 --> 00:05:53.952
+<v Bob>For about 700 million dollars. Zenity's software learns what each AI agent in a company is meant to do and what it can reach, and blocks anything outside those boundaries. Think of it as a hotel key card that opens only your own room. Mapped back: the agent holds the card, and Zenity is the lock.
+
+41
+00:05:54.252 --> 00:05:56.227
+<v Alice>Neat. Is this a trend?
+
+42
+00:05:56.527 --> 00:06:11.407
+<v Bob>SecurityWeek reports it's F5's third AI security acquisition since September 2025. F5's chief executive put it neatly: having permission isn't the same as having the right intent. The deal still needs regulatory approval.
+
+43
+00:06:11.707 --> 00:06:15.930
+<v Alice>Quick reality check before we wrap. What's still unconfirmed?
+
+44
+00:06:16.230 --> 00:06:27.303
+<v Bob>Plenty. OpenAI's math papers are unreviewed preprints. The revenue figures come from unnamed people cited by the Journal. And Microsoft's speed numbers come from its own internal measurements.
+
+45
+00:06:27.603 --> 00:06:32.940
+<v Alice>And the Gazette didn't read Meinke's post itself, only TechCrunch's report of it.
+
+46
+00:06:33.240 --> 00:06:36.488
+<v Alice>Builder's Corner. One thing to try this week?
+
+47
+00:06:36.788 --> 00:06:49.277
+<v Bob>Pick one agent you run and write two lists: what it's meant to do, and what it can reach. If the second list is longer, trim its permissions. That's exactly the gap Zenity sells against, and you can close it on paper today.
+
+48
+00:06:49.577 --> 00:06:51.800
+<v Alice>Today in three lines?
+
+49
+00:06:52.100 --> 00:07:06.928
+<v Bob>One: OpenAI claims a big math result, but nobody outside has checked it yet. Two: the labs are arguing in public over how to measure, and who gets to check them. Three: agents need tight permissions, and that's now a market of its own.
+
+50
+00:07:07.228 --> 00:07:12.136
+<v Alice>What I'll watch: will independent mathematicians back OpenAI's papers?
+
+51
+00:07:12.436 --> 00:07:17.344
+<v Bob>And whether OpenAI widens Apollo's access, or the other assessors speak up too.
+
+52
+00:07:17.644 --> 00:07:24.898
+<v Alice>Today's stories come from The AI Gazette, this morning's edition and yesterday afternoon's. Thanks to them for the reporting.
+
+53
+00:07:25.198 --> 00:07:31.174
+<v Bob>See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

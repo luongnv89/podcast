@@ -24,8 +24,54 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-04T17:06:40Z",
+  "updated": "2026-12-05T05:11:17Z",
   "episodes": [
+    {
+      "id": "2026-12-05_morning-edition-saturday-5-december-2026",
+      "title": "OpenAI Says It Disproved Poincaré, F5 Buys Zenity | AI Daily 5 Dec",
+      "summary": [
+        "OpenAI posts six papers it says disprove the smooth four-dimensional Poincaré conjecture; no outside check yet.",
+        "Also: Apollo Research says OpenAI narrowed its safety review, Anthropic's loss curve, OpenAI's revenue, MAI Transcribe 2.5.",
+        "F5 buys agent-security firm Zenity: builders should know what each agent can reach."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-05T05:08:06Z",
+      "duration_s": 457.774,
+      "size_bytes": 7325768,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-05_morning-edition-saturday-5-december-2026.mp3",
+      "audio_sha256": "82ea4d85996102d6fb4a993f6407ee1332f2f68aa47ff47b317a60045ca2c0cc",
+      "transcript": "episodes/2026-12-05_morning-edition-saturday-5-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Saturday 5 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-05-morning.html",
+        "published": "2026-12-05T01:56:16+01:00",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, morning edition, Saturday 5 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-05-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Friday 4 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-04-afternoon.html"
+        }
+      ],
+      "description": "OpenAI posted six papers it says disprove the smooth four-dimensional Poincaré conjecture, one of topology's best-known open problems. Apollo Research says OpenAI narrowed its safety review, and F5 buys Zenity. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- OpenAI's Poincaré preprints, unreviewed so far\n- Anthropic's loss curve and OpenAI's stalled revenue report\n- Microsoft's MAI Transcribe 2.5 and F5's Zenity deal\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - OpenAI Says It Disproved Poincaré, F5 Buys Zenity AI Daily 5 Dec (2026-12-05).mp3"
+    },
     {
       "id": "2026-12-04_english-fairy-tales-jack-and-the-beanstalk-fr",
       "title": "Jack et le haricot magique : histoire du soir pour enfants, notre version (d'après Joseph Jacobs)",
