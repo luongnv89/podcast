@@ -24,8 +24,94 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-05T05:11:17Z",
+  "updated": "2026-12-05T07:48:42Z",
   "episodes": [
+    {
+      "id": "2026-12-05_how-to-become-dangerously-good-at-distribution",
+      "title": "Distribution: Why Ordinary Products Beat Better Ones (Vibe Marketer)",
+      "summary": [
+        "J.B.'s X masterclass on distribution says ordinary products outsell better ones, and lays out a four-part system to build reach from zero.",
+        "Bob and Alice unpack Access, Attention, Trust and Ownership, and check the Wix and Base44 deal and Dropbox's referral lift against TechCrunch and Entrepreneur.",
+        "Guests bring Brian Balfour on product channel fit, Marc Andreessen on why the market matters most, and Samuel Edwards on copying referral programs."
+      ],
+      "category": "marketing",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-05T07:45:29Z",
+      "duration_s": 1024.847,
+      "size_bytes": 16398827,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-05_how-to-become-dangerously-good-at-distribution.mp3",
+      "audio_sha256": "df8e3eca0428ae8dde770d43f971d23a316e0fc010b47c6245100adfdbb0d9aa",
+      "transcript": "episodes/2026-12-05_how-to-become-dangerously-good-at-distribution/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "How to Become Dangerously Good at Distribution (Full Masterclass)",
+        "author": "J.B. (@VibeMarketer_)",
+        "url": "https://x.com/VibeMarketer_/status/2128855634582073563",
+        "published": "2026-12-04T14:15:10Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "How to Become Dangerously Good at Distribution (Full Masterclass)",
+          "author": "J.B. (@VibeMarketer_)",
+          "url": "https://x.com/VibeMarketer_/status/2128855634582073563"
+        },
+        {
+          "title": "6-month-old, solo-owned vibe coder Base44 sells to Wix for $80M cash",
+          "author": "Julie Bort",
+          "url": "https://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash/"
+        },
+        {
+          "title": "The Law of Shitty Clickthroughs",
+          "author": "Andrew Chen",
+          "url": "https://andrewchen.com/the-law-of-shitty-clickthroughs/"
+        },
+        {
+          "title": "Product Channel Fit Will Make or Break Your Growth Strategy — Brian Balfour",
+          "author": "Brian Balfour",
+          "url": "https://brianbalfour.com/essays/product-channel-fit-for-growth"
+        },
+        {
+          "title": "How Airbnb and Dropbox Achieved Tremendous Growth With Referral Marketing",
+          "author": "Samuel Edwards",
+          "url": "https://www.entrepreneur.com/growing-a-business/how-airbnb-and-dropbox-achieved-tremendous-growth-with/248867"
+        },
+        {
+          "title": "The only thing that matters",
+          "author": "Marc Andreessen",
+          "url": "https://pmarchive.com/guide_to_startups_part4.html"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "How Airbnb and Dropbox Achieved Tremendous Growth With Referral Marketing"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "The only thing that matters"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "Product Channel Fit Will Make or Break Your Growth Strategy — Brian Balfour"
+          ]
+        }
+      ],
+      "description": "J.B., who posts as Vibe Marketer, argues that distribution is how ordinary products outsell better ones, and gives a four-part system to build it from zero. Bob and Alice test his Wix and Dropbox numbers.\n\nIn this episode:\n- The only four ways into any channel\n- Finding attention that is still cheap, and proof people believe\n- Owning your audience, and when the market matters more\n\nSources: J.B. (@VibeMarketer_); Julie Bort; Andrew Chen; Brian Balfour; Samuel Edwards; Marc Andreessen\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Distribution Why Ordinary Products Beat Better Ones (Vibe Marketer) (2026-12-05).mp3"
+    },
     {
       "id": "2026-12-05_morning-edition-saturday-5-december-2026",
       "title": "OpenAI Says It Disproved Poincaré, F5 Buys Zenity | AI Daily 5 Dec",

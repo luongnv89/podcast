@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Sat, 05 Dec 2026 05:11:17 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 07:48:42 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-05_how-to-become-dangerously-good-at-distribution</guid>
+    <title>Distribution: Why Ordinary Products Beat Better Ones (Vibe Marketer)</title>
+    <link>https://luongnv.com/podcast/#2026-12-05_how-to-become-dangerously-good-at-distribution</link>
+    <description>J.B.'s X masterclass on distribution says ordinary products outsell better ones, and lays out a four-part system to build reach from zero.
+
+Bob and Alice unpack Access, Attention, Trust and Ownership, and check the Wix and Base44 deal and Dropbox's referral lift against TechCrunch and Entrepreneur.
+
+Guests bring Brian Balfour on product channel fit, Marc Andreessen on why the market matters most, and Samuel Edwards on copying referral programs.
+
+Sources:
+- How to Become Dangerously Good at Distribution (Full Masterclass), J.B. (@VibeMarketer_) (https://x.com/VibeMarketer_/status/2128855634582073563)
+- 6-month-old, solo-owned vibe coder Base44 sells to Wix for $80M cash, Julie Bort (https://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash/)
+- The Law of Shitty Clickthroughs, Andrew Chen (https://andrewchen.com/the-law-of-shitty-clickthroughs/)
+- Product Channel Fit Will Make or Break Your Growth Strategy — Brian Balfour, Brian Balfour (https://brianbalfour.com/essays/product-channel-fit-for-growth)
+- How Airbnb and Dropbox Achieved Tremendous Growth With Referral Marketing, Samuel Edwards (https://www.entrepreneur.com/growing-a-business/how-airbnb-and-dropbox-achieved-tremendous-growth-with/248867)
+- The only thing that matters, Marc Andreessen (https://pmarchive.com/guide_to_startups_part4.html)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>J.B.'s X masterclass on distribution says ordinary products outsell better ones, and lays out a four-part system to build reach from zero.</p><p>Bob and Alice unpack Access, Attention, Trust and Ownership, and check the Wix and Base44 deal and Dropbox's referral lift against TechCrunch and Entrepreneur.</p><p>Guests bring Brian Balfour on product channel fit, Marc Andreessen on why the market matters most, and Samuel Edwards on copying referral programs.</p><p>Sources:</p><ul><li>How to Become Dangerously Good at Distribution (Full Masterclass), J.B. (@VibeMarketer_): <a href="https://x.com/VibeMarketer_/status/2128855634582073563">https://x.com/VibeMarketer_/status/2128855634582073563</a></li><li>6-month-old, solo-owned vibe coder Base44 sells to Wix for $80M cash, Julie Bort: <a href="https://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash/">https://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash/</a></li><li>The Law of Shitty Clickthroughs, Andrew Chen: <a href="https://andrewchen.com/the-law-of-shitty-clickthroughs/">https://andrewchen.com/the-law-of-shitty-clickthroughs/</a></li><li>Product Channel Fit Will Make or Break Your Growth Strategy — Brian Balfour, Brian Balfour: <a href="https://brianbalfour.com/essays/product-channel-fit-for-growth">https://brianbalfour.com/essays/product-channel-fit-for-growth</a></li><li>How Airbnb and Dropbox Achieved Tremendous Growth With Referral Marketing, Samuel Edwards: <a href="https://www.entrepreneur.com/growing-a-business/how-airbnb-and-dropbox-achieved-tremendous-growth-with/248867">https://www.entrepreneur.com/growing-a-business/how-airbnb-and-dropbox-achieved-tremendous-growth-with/248867</a></li><li>The only thing that matters, Marc Andreessen: <a href="https://pmarchive.com/guide_to_startups_part4.html">https://pmarchive.com/guide_to_startups_part4.html</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Sat, 05 Dec 2026 07:45:29 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media/2026-12-05_how-to-become-dangerously-good-at-distribution.mp3?v=df8e3eca" length="16398827" type="audio/mpeg"/>
+    <itunes:duration>1025</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-05_how-to-become-dangerously-good-at-distribution/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-05_morning-edition-saturday-5-december-2026</guid>
     <title>OpenAI Says It Disproved Poincaré, F5 Buys Zenity | AI Daily 5 Dec</title>
