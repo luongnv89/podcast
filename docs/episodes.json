@@ -24,8 +24,104 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-05T07:48:42Z",
+  "updated": "2026-12-06T04:58:42Z",
   "episodes": [
+    {
+      "id": "2026-12-06_afternoon-edition-saturday-5-december-2026",
+      "title": "NSA Says Switch Encryption Now, Huang Faces Congress | AI Weekly 6 Dec",
+      "summary": [
+        "The NSA told national security systems to move to post-quantum encryption now, after AI companies disclosed new cryptography discoveries.",
+        "Nvidia's Jensen Huang testified to the House and the Senate, then Nvidia delayed its quarterly report over control weaknesses.",
+        "Also: Amazon Ergo, Qwen4 and MiniMax M4, OpenAI's dots, attack agents, AI code review, machine-made proofs and OpenAI's stalled growth."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-06T04:55:27Z",
+      "duration_s": 1417.336,
+      "size_bytes": 22678666,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-06_afternoon-edition-saturday-5-december-2026.mp3",
+      "audio_sha256": "0db45bb0108b7d80b39286224671a519ccd35665ecb16e159bd8133e9ea9f181",
+      "transcript": "episodes/2026-12-06_afternoon-edition-saturday-5-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, afternoon edition, Saturday 5 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-05-afternoon.html",
+        "published": "2026-12-05",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, afternoon edition, Saturday 5 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-05-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Monday 30 November 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-11-30-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Monday 30 November 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-11-30-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Tuesday 1 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-01-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Tuesday 1 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-01-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Wednesday 2 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-02-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Wednesday 2 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-02-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Thursday 3 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-03-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Thursday 3 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-03-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Friday 4 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-04-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Friday 4 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-04-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Saturday 5 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-05-morning.html"
+        }
+      ],
+      "description": "The NSA urged an immediate move to post-quantum cryptography after OpenAI and Anthropic disclosed private discoveries, as Nvidia's Jensen Huang testified before Congress. Bob and Alice cover the biggest AI news of the week.\n\nIn this episode:\n- Anthropic's lattice papers, Cloudflare's 2027 deadline and Italy's warning\n- Amazon Ergo, Qwen4-35B-A3B, MiniMax M4 and OpenAI's dots agents\n- Attack agents, AI code review and machine-written maths proofs\n\nSources: The AI Gazette (this week's editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - NSA Says Switch Encryption Now, Huang Faces Congress AI Weekly 6 Dec (2026-12-06).mp3"
+    },
     {
       "id": "2026-12-05_how-to-become-dangerously-good-at-distribution",
       "title": "Distribution: Why Ordinary Products Beat Better Ones (Vibe Marketer)",
