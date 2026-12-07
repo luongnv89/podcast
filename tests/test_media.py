@@ -1203,6 +1203,35 @@ class PublishCommandTest(Tmp):
         self.assertNotIn(f"episodes/{EP}/episode.mp3", feed_xml)
         self.assertEqual(_git_in(self.work, "status", "--porcelain"), "")
 
+    def test_publish_rebuilds_and_pushes_the_show_feeds_by_category(self) -> None:
+        # Podcast #59: a daily episode reaches AI Gazette Show's feed with the publish that
+        # adds it, and stays in Build Wiz AI Show's feed; the marketing feed is rebuilt too.
+        (self.job / "category.txt").write_text("daily\n", encoding="utf-8")
+        code, report = self.publish(self.ok)
+        self.assertEqual(code, 0, report)
+        self.assertTrue(report["git"]["pushed"], report)
+        files = _git_in(self.origin, "ls-tree", "-r", "--name-only", "main").split()
+        self.assertIn("docs/gazette/feed.xml", files)
+        self.assertIn("docs/marketing/feed.xml", files)
+
+        def guids(path: str) -> list[str]:
+            root = ET.fromstring(_git_in(self.origin, "show", f"main:{path}").encode("utf-8"))
+            return [item.findtext("guid") for item in root.iter("item")]
+
+        self.assertEqual(guids("docs/gazette/feed.xml"), [EP])
+        self.assertEqual(guids("docs/feed.xml"), [EP])
+        self.assertEqual(guids("docs/marketing/feed.xml"), [])
+        self.assertIn(URL, _git_in(self.origin, "show", "main:docs/gazette/feed.xml"))
+        self.assertEqual(_git_in(self.work, "status", "--porcelain"), "")
+
+        # Moved to Marketing by hand and published again: it changes show feed, same guid.
+        (self.job / "category.txt").write_text("marketing\n", encoding="utf-8")
+        code, report = self.publish(self.ok)
+        self.assertEqual(code, 0, report)
+        self.assertEqual(guids("docs/marketing/feed.xml"), [EP])
+        self.assertEqual(guids("docs/gazette/feed.xml"), [])
+        self.assertEqual(guids("docs/feed.xml"), [EP])
+
     # M1: a publish never reports a push that did not reach origin.
 
     def ok(self, url: str) -> dict:

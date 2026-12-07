@@ -15,6 +15,18 @@ Build Wiz AI Show episode on the site, for directories that ingest a feed such a
 (Studio -> Create -> New podcast -> Submit RSS feed). The show is hosted on Spotify for
 Creators, so this feed must never be submitted to Spotify: that would make a second show.
 
+Two more shows are made of Build Wiz AI Show episodes, picked by their ``category`` in
+``episodes.json`` (podcast #59). Unlike ``docs/feed.xml``, these two feeds ARE meant for
+Spotify: each is submitted once as a new show.
+
+- ``docs/marketing/feed.xml`` (key ``marketing``): Marketing in AI Era Show, every English
+  Build Wiz AI Show episode with ``category: marketing``.
+- ``docs/gazette/feed.xml`` (key ``gazette``): AI Gazette Show, every English Build Wiz AI
+  Show episode with ``category: daily`` (AI Daily and the Sunday AI Weekly).
+
+Their episodes stay in ``docs/feed.xml`` too, under the same ``<guid>``. An entry without a
+``category`` is in neither (``publish.py`` gives every new entry one).
+
 The stories are one show in three languages, and a Spotify show has one language, so
 there is one feed per language (``FEEDS``): ``docs/stories/feed-en.xml``, ``-fr`` and
 ``-vi``, each with its own title, description and cover. A feed holds every episode of
@@ -75,10 +87,14 @@ COMMON = {
 }
 
 PODCAST_SHOW = "Build Wiz AI Show"
+MARKETING_SHOW = "Marketing in AI Era Show"
+GAZETTE_SHOW = "AI Gazette Show"
 
 # One feed per key. A story feed takes its show, page and category from COMMON; the
-# Build Wiz AI Show feed sets its own. Descriptions stay under Spotify's 600-character
-# limit (tests/test_feed.py checks it).
+# Build Wiz AI Show feeds set their own. ``episode_category``, when set, keeps only the
+# entries whose ``category`` is that word. ``page`` is the site page (relative to
+# BASE_URL) the channel links to. Descriptions stay under Spotify's 600-character limit
+# (tests/test_feed.py checks it).
 FEEDS: dict[str, dict[str, str]] = {
     "en": {
         "file": "stories/feed-en.xml",
@@ -144,6 +160,54 @@ FEEDS: dict[str, dict[str, str]] = {
             "counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by "
             "recurring guests who bring in outside sources. Every claim is checked against "
             "its source, and every source is credited. Scripts and voices are made with AI."
+        ),
+        "source": "Source",
+        "sources": "Sources",
+        "made_with": "Written and voiced with AI",
+    },
+    # Two shows made of Build Wiz AI Show episodes picked by ``category`` (podcast #59).
+    # They are new shows on Spotify; the episodes stay in ``buildwiz`` too.
+    "marketing": {
+        "lang": "en",
+        "show": PODCAST_SHOW,
+        "episode_category": "marketing",
+        "page": "?tab=marketing",
+        "author": MARKETING_SHOW,
+        "category": "Business",
+        "subcategory": "Marketing",
+        "file": "marketing/feed.xml",
+        "image": "marketing/cover-3000.jpg",
+        "title": MARKETING_SHOW,
+        "description": (
+            "Growth and marketing ideas, made clear for the AI era. Each episode takes one "
+            "source, an article, a study or a talk on marketing, distribution, content or "
+            "sales, and unpacks everything worth knowing: the main ideas, the evidence, the "
+            "counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by "
+            "recurring guests who bring in outside sources. Every claim is checked against "
+            "its source, and every source is credited. Scripts and voices are made with AI."
+        ),
+        "source": "Source",
+        "sources": "Sources",
+        "made_with": "Written and voiced with AI",
+    },
+    "gazette": {
+        "lang": "en",
+        "show": PODCAST_SHOW,
+        "episode_category": "daily",
+        "page": "?tab=daily",
+        "author": GAZETTE_SHOW,
+        "category": "News",
+        "subcategory": "Tech News",
+        "file": "gazette/feed.xml",
+        "image": "gazette/cover-3000.jpg",
+        "title": GAZETTE_SHOW,
+        "description": (
+            "The day's AI news, made clear for builders. Every morning from Monday to "
+            "Saturday, hosts Bob and Alice walk through the most important AI stories of the "
+            "day: models, products, research, policy and money, with why each one matters. On "
+            "Sundays, a longer weekly edition sums up the whole week. Every story is checked "
+            "against its source, and every source is credited. Scripts and voices are made "
+            "with AI."
         ),
         "source": "Source",
         "sources": "Sources",
@@ -244,9 +308,11 @@ def show_of(ep: dict[str, Any]) -> str:
 
 
 def feed_episodes(index: dict[str, Any], key: str) -> list[dict[str, Any]]:
-    """The episodes of one feed (a show in one language), newest first."""
+    """The episodes of one feed (a show in one language, and one ``category`` when the
+    feed sets ``episode_category``), newest first."""
     meta = _meta(key)
     lang = meta["lang"]
+    category = meta.get("episode_category")
     chosen = [
         e
         for e in index.get("episodes") or []
@@ -255,6 +321,7 @@ def feed_episodes(index: dict[str, Any], key: str) -> list[dict[str, Any]]:
         and e.get("audio")
         and show_of(e) == meta["show"]
         and (e.get("language") or "en") == lang
+        and (category is None or e.get("category") == category)
         and e.get("feed") is not False
     ]
     return sorted(chosen, key=lambda e: e.get("published") or "", reverse=True)
