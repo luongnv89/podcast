@@ -24,8 +24,94 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-06T04:58:42Z",
+  "updated": "2026-12-07T00:49:33Z",
   "episodes": [
+    {
+      "id": "2026-12-07_the-two-frontiers-of-intelligence",
+      "title": "AI Cost: How Much Intelligence Is Your Task Worth? (Satya Nadella)",
+      "summary": [
+        "Satya Nadella's essay \"The Two Frontiers of Intelligence\" says the AI race that matters now is cost-to-outcome: how much intelligence a task is worth.",
+        "Bob and Alice unpack Stigler's economics of information, decision engines, Unilever's open-weight switch, routing by difficulty and Jevons paradox.",
+        "Guests bring FrugalGPT's cascades, RouteLLM's routers and a rebound-effect warning from Luccioni, Strubell and Crawford."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-07T00:46:19Z",
+      "duration_s": 966.729,
+      "size_bytes": 15468866,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-07_the-two-frontiers-of-intelligence.mp3",
+      "audio_sha256": "ab8f94063a65f3020d3637ce75c35f5e14e949f9cd6ce2ea41cb14ef486423c8",
+      "transcript": "episodes/2026-12-07_the-two-frontiers-of-intelligence/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The Two Frontiers of Intelligence",
+        "author": "Satya Nadella (@satyanadella)",
+        "url": "https://x.com/satyanadella/status/2129601701812592963",
+        "published": "2026-12-06T15:39:46Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "The Two Frontiers of Intelligence",
+          "author": "Satya Nadella (@satyanadella)",
+          "url": "https://x.com/satyanadella/status/2129601701812592963"
+        },
+        {
+          "title": "Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1982",
+          "author": "The Royal Swedish Academy of Sciences",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1982/press-release/"
+        },
+        {
+          "title": "Why the AI world is suddenly obsessed with a 160-year-old economics paradox",
+          "author": "Greg Rosalsky",
+          "url": "https://www.npr.org/sections/planet-money/2025/02/04/g-s1-46018/ai-deepseek-economics-jevons-paradox"
+        },
+        {
+          "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+          "author": "Lingjiao Chen, Matei Zaharia and James Zou",
+          "url": "https://arxiv.org/abs/2305.05176"
+        },
+        {
+          "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+          "author": "Isaac Ong et al.",
+          "url": "https://arxiv.org/abs/2406.18665"
+        },
+        {
+          "title": "From Efficiency Gains to Rebound Effects: The Problem of Jevons' Paradox in AI's Polarized Environmental Debate",
+          "author": "Alexandra Sasha Luccioni, Emma Strubell and Kate Crawford",
+          "url": "https://arxiv.org/abs/2501.16548"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "From Efficiency Gains to Rebound Effects: The Problem of Jevons' Paradox in AI's Polarized Environmental Debate"
+          ]
+        },
+        {
+          "name": "Lena",
+          "presents": [
+            "RouteLLM: Learning to Route LLMs with Preference Data"
+          ]
+        }
+      ],
+      "description": "Satya Nadella's essay \"The Two Frontiers of Intelligence\" argues that AI's second frontier is cost-to-outcome: matching the right intelligence to each task. Bob and Alice unpack why he never picks a model.\n\nIn this episode:\n- Stigler's economics of information, applied to AI\n- Decision engines, evals and routing by difficulty\n- Jevons paradox, and a rebound counterpoint\n\nSources: Satya Nadella (@satyanadella); The Royal Swedish Academy of Sciences; Greg Rosalsky; Lingjiao Chen et al.; Isaac Ong et al.; Alexandra Sasha Luccioni et al.\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI Cost How Much Intelligence Is Your Task Worth (Satya Nadella) (2026-12-07).mp3"
+    },
     {
       "id": "2026-12-06_afternoon-edition-saturday-5-december-2026",
       "title": "NSA Says Switch Encryption Now, Huang Faces Congress | AI Weekly 6 Dec",

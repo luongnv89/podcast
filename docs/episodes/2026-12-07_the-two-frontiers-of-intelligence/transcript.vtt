@@ -1,0 +1,373 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.242
+<v Bob>Why would a tech CEO say the last time he picked an AI model was never?
+
+2
+00:00:04.542 --> 00:00:11.712
+<v Alice>And what does a 1961 economics idea about searching for prices have to do with how much intelligence a task is worth?
+
+3
+00:00:16.012 --> 00:00:24.624
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm the one asking the questions.
+
+4
+00:00:24.924 --> 00:00:42.004
+<v Alice>And I'm Alice! Today it's an X article by Satya Nadella, "The Two Frontiers of Intelligence". NPR's Planet Money calls him Microsoft CEO Satya Nadella, and his big line is this: "Intelligence is an input to economic growth, not a measure of it."
+
+5
+00:00:42.304 --> 00:00:45.761
+<v Bob>So what exactly are his two frontiers?
+
+6
+00:00:46.061 --> 00:01:01.702
+<v Alice>The first is building intelligence: what models can do at the limit. The second is building with intelligence: what we can achieve with it, and at what cost. In his words, a frontier economy needs more than "a datacenter full of geniuses!"
+
+7
+00:01:02.002 --> 00:01:05.807
+<v Bob>A datacenter full of geniuses. That's quite the picture!
+
+8
+00:01:06.107 --> 00:01:21.237
+<v Alice>Imagine one team building ever faster engines, and another team building the cars, the roads and the delivery routes. Mapped back: the models are the engine, and the second frontier is everything that turns them into results people can use.
+
+9
+00:01:21.537 --> 00:01:25.342
+<v Bob>And what does he say about the first frontier, the one everyone is debating?
+
+10
+00:01:25.642 --> 00:01:48.272
+<v Alice>He says there's a lot of debate on how to pace it, since we lack the understanding to scale models while keeping them aligned and safe. It matters more in dual-use domains like cyber, cryptography and biology. He's glad, he says, for the White House Super Intelligence Accord and coordination across the industry, SI Force, and the federal government, and the essay doesn't go further.
+
+11
+00:01:48.572 --> 00:01:53.225
+<v Bob>So his essay is about the second frontier. Why does that one matter so much?
+
+12
+00:01:53.525 --> 00:02:05.376
+<v Alice>He calls it the cost-to-outcome frontier, where the real work happens to spread the benefits of this technology. And advancing the first without the second, he says, is like building a railroad to nowhere.
+
+13
+00:02:05.676 --> 00:02:12.534
+<v Bob>A railroad to nowhere. Then he reaches back to 1961 and the economist George Stigler. Who was he?
+
+14
+00:02:12.834 --> 00:02:30.094
+<v Alice>The Nobel Prize press release from the Royal Swedish Academy of Sciences calls Stigler the founder of the economics of information. His puzzle: in theory every good sells for one price everywhere, yet in practice, price variation is observed on most markets.
+
+15
+00:02:30.394 --> 00:02:34.234
+<v Bob>So why don't we all just go and find the cheapest price?
+
+16
+00:02:34.534 --> 00:02:51.115
+<v Alice>Because searching costs something too: information is gathered until the expected utility of further search no longer outweighs additional search costs. It's like buying a car versus a pack of gum: you call five dealers about the car, but you grab the first pack of gum you see.
+
+17
+00:02:51.415 --> 00:02:54.872
+<v Bob>Nobody shops around town for chewing gum. Fair enough!
+
+18
+00:02:55.172 --> 00:03:16.170
+<v Alice>Satya's summary: returns diminish with each extra search, and they're highest where prices vary most and stakes are greatest. The Academy even says a lack of market information can be rationally and deliberately chosen. Applied to AI, the goal is the right level of intelligence and effort for each task: "how much intelligence the task is worth".
+
+19
+00:03:16.470 --> 00:03:20.403
+<v Bob>So in his framework, where does the value actually come from?
+
+20
+00:03:20.703 --> 00:03:36.343
+<v Alice>From the right mix of intelligence, context and tools, serving a real-world outcome that can be concretely verified, which is what evals need to measure. Without a clear path to an outcome, he says, intelligence is "a cost, not an asset".
+
+21
+00:03:36.643 --> 00:03:39.387
+<v Bob>What first got him thinking about all this?
+
+22
+00:03:39.687 --> 00:03:54.678
+<v Alice>Decision engines. He says many valuable tasks don't need open-ended, general intelligence. Decision models are highly optimized classifiers that choose among a defined set of options in milliseconds, at a fraction of the cost of an LLM.
+
+23
+00:03:54.978 --> 00:03:59.538
+<v Bob>A classifier. So, basically a very fast multiple-choice machine?
+
+24
+00:03:59.838 --> 00:04:18.323
+<v Alice>Exactly! Think of a hospital triage nurse: she doesn't operate, she decides who sees the surgeon and who just needs a bandage. He says he's seeing decision engines used, internally and with customers, to decide when to invoke intelligence and how much, rather than using it all the time.
+
+25
+00:04:18.623 --> 00:04:20.903
+<v Bob>And what's the second thing on his mind?
+
+26
+00:04:21.203 --> 00:04:35.132
+<v Alice>Coding agents. He points to one that orchestrates multiple models together to deliver frontier-level results at significantly lower cost. The gain, he says, comes from the system as a whole, not from any single model.
+
+27
+00:04:35.432 --> 00:04:39.701
+<v Bob>And for everyday office work, do we even need the frontier models?
+
+28
+00:04:40.001 --> 00:05:01.396
+<v Alice>Often not, he says: for many well-defined enterprise tasks, the return on extra capability is already small, and tasks are getting saturated. You don't need a model that can prove the Riemann hypothesis to automate a routine workflow. He even warns that an extraordinarily capable model that's not aligned may add insider risk.
+
+29
+00:05:01.696 --> 00:05:06.128
+<v Bob>Maya, you brought research on mixing cheap and expensive models.
+
+30
+00:05:06.428 --> 00:05:25.839
+<v Maya>I did. Lingjiao Chen, Matei Zaharia and James Zou, on arXiv, in "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance", reviewed what popular LLM APIs cost. They found pricing structures whose fees can differ by two orders of magnitude.
+
+31
+00:05:26.139 --> 00:05:30.792
+<v Bob>Two orders of magnitude between models? Wow, that's a big gap.
+
+32
+00:05:31.092 --> 00:05:50.599
+<v Maya>So they propose an LLM cascade. It's like calling the junior help desk first and only escalating to the senior expert when the answer isn't good enough. FrugalGPT learns which combinations of LLMs to use for different queries, and in their experiments it matched the best individual LLM with up to 98 percent cost reduction.
+
+33
+00:05:50.899 --> 00:05:53.798
+<v Bob>Does he have a real company example of all this?
+
+34
+00:05:54.098 --> 00:06:14.209
+<v Alice>He does: a trade claims processing system Unilever built. They started with a frontier model, built a benchmark, and collected claims data and traces. Then they optimized open-weight models to results comparable to the frontier model on the same benchmark, at a fraction of the cost, while keeping control of the underlying IP.
+
+35
+00:06:14.509 --> 00:06:26.011
+<v Bob>That rings a bell from our episode on fine-tuning your own AI with Igor Babuschkin. A fine-tuned open model was "Not a lot better, but like a bit better", and 1,000 times cheaper to run.
+
+36
+00:06:26.311 --> 00:06:36.582
+<v Alice>Same direction of travel. Satya's line on why: "It's not like the complexity of processing a trade claim suddenly increases every time a new frontier model comes out!"
+
+37
+00:06:36.882 --> 00:06:40.977
+<v Bob>Trade claims don't get harder every time a model launches. Fair point!
+
+38
+00:06:41.277 --> 00:07:02.184
+<v Alice>He also names an idea, the Reverse Information Paradox: for many firms, using and retaining their tacit and proprietary knowledge matters most. It's like a grandmother's recipe that was never written down: the know-how lives in her hands, not in a cookbook. Mapped back, that know-how is your firm's edge, so you keep it.
+
+39
+00:07:02.484 --> 00:07:05.198
+<v Bob>Does it stop at making old workflows cheaper?
+
+40
+00:07:05.498 --> 00:07:19.346
+<v Alice>No, that's only the beginning. Many workflows were designed around the limits of human time, attention and organizational capacity. As intelligence gets more abundant, he says we can rethink them entirely, not just automate them.
+
+41
+00:07:19.646 --> 00:07:22.638
+<v Bob>Now his framework. Where does it start?
+
+42
+00:07:22.938 --> 00:07:34.327
+<v Alice>With an outcome, not an existing workflow. Bring the most capable model you have to understand the scenario, find the gaps in your harness or context, and collect high-value traces.
+
+43
+00:07:34.627 --> 00:07:37.491
+<v Bob>Then the evals. What makes a good one?
+
+44
+00:07:37.791 --> 00:07:51.128
+<v Alice>Evals based on business outcomes: define what good looks like, and turn it into something you can measure, using actual runs and user feedback. His rule is to optimize for reliability, not just capability.
+
+45
+00:07:51.428 --> 00:07:55.616
+<v Bob>Reliability over capability. Can you make that concrete?
+
+46
+00:07:55.916 --> 00:08:07.767
+<v Alice>Think of a driving test, not an IQ test. You don't care how clever the driver is; you care that they park safely every single time. That's what an eval on a business outcome checks.
+
+47
+00:08:08.067 --> 00:08:11.106
+<v Bob>Then find the right intelligence. Not the biggest one?
+
+48
+00:08:11.406 --> 00:08:26.576
+<v Alice>The right one, not necessarily the latest, best or biggest. And don't assume every task needs an LLM: specialized decision models and traditional software with embedded intelligence can sometimes deliver more reliable outcomes at lower cost.
+
+49
+00:08:26.876 --> 00:08:29.775
+<v Bob>And then comes the step with Stigler's name on it.
+
+50
+00:08:30.075 --> 00:08:49.118
+<v Alice>Route by difficulty: spend intelligence where outcomes vary and stakes are high, the same rule Stigler found for information search. Decision engines send difficult work and edge cases to frontier models, and routine work to smaller ones. That's why he writes, "The last time I picked a model was never."
+
+51
+00:08:49.418 --> 00:08:56.277
+<v Bob>He never picks a model, and I spend half my week picking models! Lena, does research back up routing like this?
+
+52
+00:08:56.577 --> 00:09:18.026
+<v Lena>It does. Isaac Ong and colleagues, on arXiv, in "RouteLLM: Learning to Route LLMs with Preference Data", built routers that dynamically pick between a stronger and a weaker LLM during inference. Trained on human preference data, those routers cut costs by more than two times in some cases, without compromising response quality.
+
+53
+00:09:18.326 --> 00:09:22.514
+<v Bob>And when a better model comes out, do I have to retrain the router?
+
+54
+00:09:22.814 --> 00:09:33.759
+<v Lena>Maybe not. They report the routers kept their performance even when the strong and weak models were changed at test time. For anyone shipping a product, that means the router can outlive the models it routes.
+
+55
+00:09:34.059 --> 00:09:37.737
+<v Bob>Which brings us to his last step: keep the loop running.
+
+56
+00:09:38.037 --> 00:09:58.995
+<v Alice>Each run produces evidence to improve your context, tools, models and evals, and you measure whether the next run does better or costs less. So when a new frontier model drops, run it against your evals. Two days later, you might remove that very same model, because a smaller model with better context gets the same outcome for less.
+
+57
+00:09:59.295 --> 00:10:03.901
+<v Bob>Wait. If all this makes AI cheaper, won't companies just spend less on it?
+
+58
+00:10:04.201 --> 00:10:26.216
+<v Alice>He says the opposite: it's Jevons paradox at work, and as intelligence gets cheaper, we use it on problems we could never afford to tackle before. Imagine taxi rides suddenly costing half as much: you take taxis to places you used to walk. Or as NPR's Greg Rosalsky puts it, when stuff gets cheaper, people tend to use or consume more of it.
+
+59
+00:10:26.516 --> 00:10:29.206
+<v Bob>Where does that paradox actually come from?
+
+60
+00:10:29.506 --> 00:10:50.000
+<v Alice>Rosalsky traces it in NPR's Planet Money. In 1865, the economist William Stanley Jevons published "The Coal Question", arguing that more efficient coal technology would lead to more consumption of coal, not less. Today's version: with fuel-efficient cars, every mile gets cheaper, so people drive more miles.
+
+61
+00:10:50.300 --> 00:10:53.501
+<v Bob>And Satya has reached for this idea before, hasn't he?
+
+62
+00:10:53.801 --> 00:11:09.059
+<v Alice>He has. When the Chinese company DeepSeek built a cutting-edge chatbot at a fraction of the cost, Nadella posted, "Jevons paradox strikes again!" Rosalsky adds that a profitable boom from cheaper AI is "far from guaranteed".
+
+63
+00:11:09.359 --> 00:11:12.943
+<v Bob>Sam, you're not sold on that Jevons optimism, are you?
+
+64
+00:11:13.243 --> 00:11:35.606
+<v Sam>Not entirely. Alexandra Sasha Luccioni, Emma Strubell and Kate Crawford, in a paper on arXiv, examine how Jevons paradox applies to AI, where efficiency gains may paradoxically spur increased consumption. They argue that rebound effects undermine the assumption that technical efficiency alone will ensure net reductions in environmental harm.
+
+65
+00:11:35.906 --> 00:11:41.425
+<v Bob>Fair warning. Now his last big idea, the sovereignty test. What is that?
+
+66
+00:11:41.725 --> 00:11:55.827
+<v Alice>The true sovereignty test, he writes, is whether you can substitute any model and still hill climb on an outcome that matters to you. And the economic test is whether swapping models gets you that outcome with higher quality or at lower cost.
+
+67
+00:11:56.127 --> 00:11:59.932
+<v Bob>Explain hill climbing on an outcome for a beginner, please.
+
+68
+00:12:00.232 --> 00:12:18.601
+<v Alice>It's like a restaurant that owns its recipes, its suppliers and its tasting notes: any good chef can walk in, and the food keeps getting better. Mapped back, the chef is whichever model you plug in. The recipes and notes are the evals, context and feedback loops that no model provider can replicate.
+
+69
+00:12:18.901 --> 00:12:27.002
+<v Bob>That echoes our episode on Self-Improvement Memory and agent harnesses: "Improving the harness can raise performance without touching the model's weights."
+
+70
+00:12:27.302 --> 00:12:42.989
+<v Alice>He warns that if every company in an industry uses the same models in the same way, they risk arriving at the same answers. His closing line: the firms that win won't be the ones that use the most intelligence, they'll be the ones that get the most out of it.
+
+71
+00:12:43.289 --> 00:12:49.521
+<v Bob>Time for honest counterpoints. Sam, could cheaper AI mean more energy and water use overall?
+
+72
+00:12:49.821 --> 00:13:07.505
+<v Sam>That's their worry. They say the debate has focused on direct impacts, like energy and water use in data centers, without addressing the indirect effects. And AI's path, they write, also hinges on business incentives, governance and social norms, not on efficiency alone.
+
+73
+00:13:07.805 --> 00:13:11.564
+<v Bob>So Satya's growth story and their climate worry are the same mechanism?
+
+74
+00:13:11.864 --> 00:13:24.133
+<v Alice>Yes, one paradox seen from two sides. And Rosalsky adds a twist: most economists who analyze it closely find that rebound effects in modern energy markets tend to be rather small.
+
+75
+00:13:24.433 --> 00:13:27.855
+<v Bob>Maya, any caution on that 98 percent figure?
+
+76
+00:13:28.155 --> 00:13:39.529
+<v Maya>One caution: it comes from their own experiments, on the models of that time, like GPT-4 and ChatGPT. Your workload may differ, so it's a reason to test, not a promise.
+
+77
+00:13:39.829 --> 00:13:42.829
+<v Bob>And what's our own caveat on Satya's examples?
+
+78
+00:13:43.129 --> 00:13:55.325
+<v Alice>The Unilever system, the decision-engine trend and the coding agent are his own accounts. The essay says "a fraction of the cost" and "significantly lower cost", but gives no figures we could check.
+
+79
+00:13:55.625 --> 00:14:01.044
+<v Bob>Time for Builder's Corner. Alice, how do I try his framework on one task this week?
+
+80
+00:14:01.344 --> 00:14:11.906
+<v Alice>Start with one outcome you can verify, not a workflow: say, every support ticket landing with the right team. Run your most capable model on it first, and collect the traces.
+
+81
+00:14:12.206 --> 00:14:14.950
+<v Bob>And how do I know if the cheaper option is any good?
+
+82
+00:14:15.250 --> 00:14:28.541
+<v Alice>Write an eval from those real runs: define what good looks like, using actual runs and user feedback. Then test a smaller model, or even plain software with no LLM at all, against that same eval.
+
+83
+00:14:28.841 --> 00:14:31.490
+<v Bob>And where do the really hard cases go?
+
+84
+00:14:31.790 --> 00:14:42.828
+<v Alice>To the big model. Send routine work to the small one, and difficult work and edge cases to the frontier model. Then measure whether the next run delivers the same outcome at a lower cost.
+
+85
+00:14:43.128 --> 00:14:46.712
+<v Bob>So, Alice, what should listeners remember from this one?
+
+86
+00:14:47.012 --> 00:15:04.743
+<v Alice>First, intelligence is an input to growth, not a measure of it. Second, match the intelligence to the task, the way Stigler matched search to the stakes. Third, build your edge in the system around the models: the evals, the context and the feedback loops.
+
+87
+00:15:05.043 --> 00:15:07.350
+<v Bob>What's still open after all this?
+
+88
+00:15:07.650 --> 00:15:18.305
+<v Alice>Whether cheaper intelligence turns into growth or just more consumption. Rosalsky notes we still don't know what AI will be capable of, or how people will ultimately want to use it.
+
+89
+00:15:18.605 --> 00:15:22.411
+<v Bob>And whether any of us will still be choosing effort levels next year.
+
+90
+00:15:22.711 --> 00:15:31.020
+<v Alice>He predicts effort level is the next to go. My guess is that the evals, not the models, become the thing teams argue about most.
+
+91
+00:15:31.320 --> 00:15:37.297
+<v Bob>Thanks to Satya Nadella for "The Two Frontiers of Intelligence", and to Maya, Sam and Lena for joining us.
+
+92
+00:15:37.597 --> 00:15:54.886
+<v Alice>And thanks to the Royal Swedish Academy of Sciences for its Nobel press release, and to Greg Rosalsky at NPR. Thanks also to Lingjiao Chen, Matei Zaharia and James Zou, to Isaac Ong and colleagues, and to Alexandra Sasha Luccioni, Emma Strubell and Kate Crawford.
+
+93
+00:15:55.186 --> 00:16:00.129
+<v Bob>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.
