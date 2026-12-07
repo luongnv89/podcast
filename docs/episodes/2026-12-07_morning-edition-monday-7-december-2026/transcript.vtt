@@ -1,0 +1,213 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.845
+<v Alice>OpenAI and Anthropic now say their own unreleased models found the cracks in internet cryptography. So what happens next?
+
+2
+00:00:08.145 --> 00:00:14.377
+<v Bob>And someone, nobody knows who, mailed two mathematicians a proof that's millions of lines long.
+
+3
+00:00:18.677 --> 00:00:30.481
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and this is our daily edition: the AI news of the last day, in about eight minutes.
+
+4
+00:00:30.781 --> 00:00:40.159
+<v Bob>And I'm Bob. Today's stories come from The AI Gazette's Monday morning edition, which covers everything since Saturday afternoon, Sunday included. Six stories.
+
+5
+00:00:40.459 --> 00:00:44.264
+<v Alice>And no new frontier model this time. Quiet weekend?
+
+6
+00:00:44.564 --> 00:00:45.939
+<v Bob>Not quiet at all.
+
+7
+00:00:46.239 --> 00:00:56.046
+<v Alice>Start with encryption. Yesterday's weekly edition, the one where the NSA said switch encryption now, left a big question open. Who found the weaknesses?
+
+8
+00:00:56.346 --> 00:01:08.553
+<v Bob>Now we know. On Saturday evening, Anthropic and OpenAI published the same joint statement. It's the first time either lab said publicly that its OWN models found the weaknesses behind the US government's warnings.
+
+9
+00:01:08.853 --> 00:01:11.125
+<v Alice>Should I panic about my bank app?
+
+10
+00:01:11.425 --> 00:01:28.854
+<v Bob>They say no. The weaknesses are in the underlying mathematics and have always existed. They don't affect NIST's post-quantum standards, and they're not an immediate threat to the public. Think of it like finding a crack in an old bridge's design: the crack was always there, someone just finally spotted it.
+
+11
+00:01:29.154 --> 00:01:30.842
+<v Alice>So which locks are cracked?
+
+12
+00:01:31.142 --> 00:01:41.205
+<v Bob>The statement doesn't name the algorithms. And both labs are moving their own switch to post-quantum cryptography forward, from several years out to the first half of 2027.
+
+13
+00:01:41.505 --> 00:01:44.451
+<v Alice>Fixing their own locks first. Fair.
+
+14
+00:01:44.751 --> 00:01:57.322
+<v Bob>They've also restricted access to the findings, tightened security around their most capable models, and won't publish their methods. Their argument: slowing legitimate research wouldn't stop adversaries from finding the same things.
+
+15
+00:01:57.622 --> 00:02:00.359
+<v Alice>And then Sunday night, the NSA again?
+
+16
+00:02:00.659 --> 00:02:16.839
+<v Bob>Reuters reported, citing two people familiar with the matter, that the NSA is weighing sweeping restrictions on AI cryptography research. Security clearances for sensitive crypto work by people in the AI industry, and a first look for the NSA at significant code-breaking findings.
+
+17
+00:02:17.139 --> 00:02:20.375
+<v Alice>A first look. Meaning what, exactly?
+
+18
+00:02:20.675 --> 00:02:36.525
+<v Bob>Imagine a museum that wants to see every new key a locksmith cuts before it leaves the shop. That's the idea. And the sources say Google, OpenAI and Anthropic have already paused this research at the NSA's request. One source said it cost Anthropic nearly two months.
+
+19
+00:02:36.825 --> 00:02:38.515
+<v Alice>Is any of this decided?
+
+20
+00:02:38.815 --> 00:02:45.975
+<v Bob>No. It's anonymously sourced and under consideration, not adopted. No legal basis, no timetable.
+
+21
+00:02:46.275 --> 00:02:50.545
+<v Alice>Now the mystery package. Bob, tell me about this proof.
+
+22
+00:02:50.845 --> 00:03:06.950
+<v Bob>Bhargav Bhatt and János Kollár posted a page at the Institute for Advanced Study. Someone who wishes to remain anonymous, at least for now, sent them Lean code proving resolution of singularities in positive and mixed characteristic. About 4.5 million lines.
+
+23
+00:03:07.250 --> 00:03:11.601
+<v Alice>4.5 million lines? Who checks that?
+
+24
+00:03:11.901 --> 00:03:24.471
+<v Bob>The computer does, first. They write it compiled on their computer over the course of several days. Lean is like a very strict teacher who marks every single step of your homework, and refuses anything that doesn't follow.
+
+25
+00:03:24.771 --> 00:03:28.502
+<v Alice>Several days to compile. My laptop just fainted.
+
+26
+00:03:28.802 --> 00:03:39.968
+<v Bob>Here's the catch. Compiling shows the code is consistent, not yet that its statements say what mathematicians mean. Nobody has publicly reviewed that. And the page doesn't say who wrote the proof, or how.
+
+27
+00:03:40.268 --> 00:03:43.005
+<v Alice>And DeepMind has its own pile of Lean?
+
+28
+00:03:43.305 --> 00:03:55.446
+<v Bob>Google DeepMind published Formal Papers, an open collection of machine-checked versions of maths and computer-science papers, in Lean 4. The README says they were generated autonomously by AI systems.
+
+29
+00:03:55.746 --> 00:03:57.763
+<v Alice>How many papers are we talking?
+
+30
+00:03:58.063 --> 00:04:15.195
+<v Bob>Lots. The news site MLQ counted 3,551 works in the 2023 repository alone. And DeepMind warns that definitions and statements can still misstate or diverge from the papers. Think of it as a translator who never makes a grammar mistake but can still get the meaning wrong.
+
+31
+00:04:15.495 --> 00:04:19.428
+<v Alice>So a proof can be perfect and still prove the wrong thing.
+
+32
+00:04:19.728 --> 00:04:30.546
+<v Bob>Exactly. And one sample record even lists the paper's authors as not contacted. The README also says its notes on discrepancies shouldn't be read as claims of errors in the papers.
+
+33
+00:04:30.846 --> 00:04:35.006
+<v Alice>A builder story now. A vibe-coding startup is closing?
+
+34
+00:04:35.306 --> 00:04:48.980
+<v Bob>Anything, from San Francisco, is closing its AI app builder. New sign-ups are closed, the editor turns off on December eleventh, apps go offline on January fourth, and anything not exported is permanently deleted on March fourth.
+
+35
+00:04:49.280 --> 00:04:51.560
+<v Alice>Ouch. And what do users do?
+
+36
+00:04:51.860 --> 00:05:08.650
+<v Bob>The notice recommends moving to rival Replit, or exporting the files. It's like your landlord handing you the keys to the building next door on your way out. TechCrunch reports Anything raised 11 million dollars at a 100 million dollar valuation last year, and spent 2 million dollars on the domain.
+
+37
+00:05:08.950 --> 00:05:12.252
+<v Alice>2 million on a domain name. Bold.
+
+38
+00:05:12.552 --> 00:05:15.196
+<v Bob>And the notice gives no reason for closing.
+
+39
+00:05:15.496 --> 00:05:19.233
+<v Alice>Last one. Britain and a law to slow AI?
+
+40
+00:05:19.533 --> 00:05:36.579
+<v Bob>Business Secretary Jonathan Reynolds told the BBC that a law to slow AI would be counterproductive, and the UK would lose access to the newest models. Imagine one runner deciding to wear heavy boots while the rest of the race keeps sprinting. His point: progress happens in the US and China.
+
+41
+00:05:36.879 --> 00:05:38.905
+<v Alice>Anyone pushing the other way?
+
+42
+00:05:39.205 --> 00:05:49.952
+<v Bob>On the same programme, Skype co-founder Jaan Tallinn called for a moratorium on further training of AI models. And Reynolds said a data centre in his own constituency? Absolutely.
+
+43
+00:05:50.252 --> 00:05:54.568
+<v Alice>Reality check. How much of today can we actually verify?
+
+44
+00:05:54.868 --> 00:06:09.405
+<v Bob>Less than it sounds. The crypto claims are the companies' own: methods and timelines are withheld, so nobody can check them independently. The NSA plan rests on anonymous sources. And both maths stories still await human review of their statements.
+
+45
+00:06:09.705 --> 00:06:13.720
+<v Alice>And Reynolds spoke in a TV interview, not a policy paper.
+
+46
+00:06:14.020 --> 00:06:17.476
+<v Alice>Builder's Corner. Bob, one thing for today?
+
+47
+00:06:17.776 --> 00:06:32.779
+<v Bob>If you built anything on Anything, export it now. The editor turns off on December eleventh, and projects, databases and secrets not migrated or exported get deleted. And for everyone else: know how you'd get your app out of any builder you rely on.
+
+48
+00:06:33.079 --> 00:06:35.077
+<v Alice>Today in three lines?
+
+49
+00:06:35.377 --> 00:06:48.156
+<v Bob>One: the labs confirm their models found the crypto weaknesses. Two: Washington may want to control that research itself. Three: machine-checked maths is arriving at scale, but humans still have to read the statements.
+
+50
+00:06:48.456 --> 00:06:52.343
+<v Alice>What I'll watch: which algorithms are actually affected?
+
+51
+00:06:52.643 --> 00:06:55.206
+<v Bob>And who sent that proof, and how was it made?
+
+52
+00:06:55.506 --> 00:07:01.819
+<v Alice>Today's stories come from The AI Gazette, its Monday morning edition. Thanks to them for the reporting.
+
+53
+00:07:02.119 --> 00:07:07.793
+<v Bob>See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

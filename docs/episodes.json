@@ -24,8 +24,42 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-07T00:49:33Z",
+  "updated": "2026-12-07T05:11:40Z",
   "episodes": [
+    {
+      "id": "2026-12-07_morning-edition-monday-7-december-2026",
+      "title": "OpenAI, Anthropic Find Crypto Flaws, NSA Eyes Rules | AI Daily 7 Dec",
+      "summary": [
+        "OpenAI and Anthropic say their own unreleased models found the cryptography weaknesses; the NSA weighs clearances.",
+        "Also: an anonymous 4.5-million-line Lean proof, DeepMind's Formal Papers, Anything shuts down, UK says no AI brake.",
+        "Builders on Anything: export your apps before the editor turns off on 11 December."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-07T05:08:29Z",
+      "duration_s": 434.393,
+      "size_bytes": 6951696,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-07_morning-edition-monday-7-december-2026.mp3",
+      "audio_sha256": "a40c9c7e2e09556ea8da98f0849d578dcc0bc013cbde58f95d429d8ba13eaa5a",
+      "transcript": "episodes/2026-12-07_morning-edition-monday-7-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Monday 7 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-07-morning.html",
+        "published": "2026-12-06T22:42:49+01:00",
+        "kind": "article"
+      },
+      "description": "OpenAI and Anthropic say their own unreleased models found weaknesses in some of the internet's cryptography, and Reuters reports the NSA is weighing security clearances for AI cryptography work. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- The labs' joint statement and their post-quantum switch by mid-2027\n- An anonymous 4.5-million-line Lean proof and Google DeepMind's Formal Papers\n- Anything shuts its AI app builder, and Britain rejects a law to slow AI\n\nSources: The AI Gazette (morning edition)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - OpenAI, Anthropic Find Crypto Flaws, NSA Eyes Rules AI Daily 7 Dec (2026-12-07).mp3"
+    },
     {
       "id": "2026-12-07_the-two-frontiers-of-intelligence",
       "title": "AI Cost: How Much Intelligence Is Your Task Worth? (Satya Nadella)",
