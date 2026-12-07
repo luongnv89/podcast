@@ -1,0 +1,180 @@
+{
+  "episodes": [
+    {
+      "id": "s-en",
+      "title": "Hansel & Gretel",
+      "summary": ["Two children get lost.", "They find a house of sweets.", "They outwit the witch."],
+      "show": "Once Upon a Time Show",
+      "language": "en",
+      "format": "bedtime-story",
+      "category": "bedtime",
+      "story_group": "g",
+      "published": "2026-11-05T21:28:03Z",
+      "duration_s": 403.6,
+      "size_bytes": 1234,
+      "audio": "episodes/s-en/episode.mp3",
+      "transcript": "episodes/s-en/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {"title": "Hansel and Gretel", "author": null, "url": "https://sites.pitt.edu/~dash/grimm015.html"},
+      "music_credit": "Music by Kevin MacLeod (incompetech.com). CC BY 4.0",
+      "image": {"square": "art/g/square.jpg", "wide": "art/g/wide.jpg", "thumb": "art/g/thumb.jpg", "alt": null}
+    },
+    {
+      "id": "s-fr",
+      "title": "Hansel et Gretel",
+      "summary": ["Deux enfants se perdent."],
+      "show": "Once Upon a Time Show",
+      "language": "fr",
+      "format": "bedtime-story",
+      "category": "bedtime",
+      "published": "2026-11-05T22:10:03Z",
+      "duration_s": 410,
+      "size_bytes": 2345,
+      "audio": "https://luongnv.com/podcast-media-stories/s-fr.mp3",
+      "audio_sha256": "aaaaaaaa11111111aaaaaaaa11111111aaaaaaaa11111111aaaaaaaa11111111",
+      "source": {"title": "Hansel et Gretel", "author": "Grimm", "url": "https://example.org/hg"}
+    },
+    {
+      "id": "s-vi",
+      "title": "Hansel và Gretel",
+      "summary": ["Hai đứa trẻ bị lạc."],
+      "show": "Once Upon a Time Show",
+      "language": "vi",
+      "format": "storytelling",
+      "published": "2026-11-05T21:34:30Z",
+      "duration_s": 399.4,
+      "size_bytes": 3456,
+      "audio": "https://luongnv.com/podcast-media-stories/s-vi.mp3",
+      "audio_sha256": "bbbbbbbb22222222bbbbbbbb22222222bbbbbbbb22222222bbbbbbbb22222222"
+    },
+    {
+      "id": "ai-1",
+      "title": "Agents in production",
+      "summary": ["One.", "Two.", "Three."],
+      "show": "Build Wiz AI Show",
+      "language": "en",
+      "format": "podcast-2host",
+      "category": "ai",
+      "published": "2026-11-06T08:00:00Z",
+      "duration_s": 1200.2,
+      "size_bytes": 4567,
+      "audio": "https://luongnv.com/podcast-media/ai-1.mp3",
+      "audio_sha256": "cccccccc33333333cccccccc33333333cccccccc33333333cccccccc33333333",
+      "transcript": "episodes/ai-1/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "sources": [
+        {"title": "Main post", "author": "Ann Author", "url": "https://x.com/a/status/1"},
+        {"title": "Guest study", "author": null, "url": "https://example.org/study"}
+      ]
+    },
+    {
+      "id": "mk-1",
+      "title": "Distribution beats product",
+      "summary": ["Reach first.", "Then product.", "Try one channel."],
+      "show": "Build Wiz AI Show",
+      "language": "en",
+      "format": "podcast-2host",
+      "category": "marketing",
+      "published": "2026-11-07T08:00:00Z",
+      "duration_s": 900,
+      "size_bytes": 5678,
+      "audio": "https://luongnv.com/podcast-media/mk-1.mp3",
+      "audio_sha256": "dddddddd44444444dddddddd44444444dddddddd44444444dddddddd44444444",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {"title": "Why ordinary products win", "author": "Vibe Marketer", "url": "https://example.com/dist"}
+    },
+    {
+      "id": "mk-2",
+      "title": "Old marketing <episode>",
+      "summary": ["Old."],
+      "show": "Build Wiz AI Show",
+      "language": "en",
+      "format": "podcast-2host",
+      "category": "marketing",
+      "published": "2026-11-02T08:00:00Z",
+      "duration_s": 600,
+      "size_bytes": 6789,
+      "audio": "https://luongnv.com/podcast-media/mk-2.mp3",
+      "audio_sha256": "eeeeeeee55555555eeeeeeee55555555eeeeeeee55555555eeeeeeee55555555",
+      "sources": [
+        {"title": "Study A", "author": "A", "url": "https://example.com/a"},
+        {"title": "Study B", "author": null, "url": "https://example.com/b"}
+      ]
+    },
+    {
+      "id": "mk-off",
+      "title": "Withdrawn marketing episode",
+      "show": "Build Wiz AI Show",
+      "language": "en",
+      "format": "podcast-2host",
+      "category": "marketing",
+      "published": "2026-11-09T08:00:00Z",
+      "audio": "https://luongnv.com/podcast-media/mk-off.mp3",
+      "feed": false
+    },
+    {
+      "id": "mk-vi",
+      "title": "Tiếp thị",
+      "show": "Build Wiz AI Show",
+      "language": "vi",
+      "format": "podcast-2host",
+      "category": "marketing",
+      "published": "2026-11-09T09:00:00Z",
+      "audio": "https://luongnv.com/podcast-media/mk-vi.mp3"
+    },
+    {
+      "id": "daily-1",
+      "title": "AI Daily 6 Nov",
+      "summary": ["Models.", "Money.", "Policy."],
+      "show": "Build Wiz AI Show",
+      "language": "en",
+      "format": "podcast-2host",
+      "category": "daily",
+      "published": "2026-11-06T07:00:00Z",
+      "duration_s": 480,
+      "size_bytes": 7890,
+      "audio": "https://luongnv.com/podcast-media/daily-1.mp3",
+      "audio_sha256": "ffffffff66666666ffffffff66666666ffffffff66666666ffffffff66666666",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "sources": [
+        {"title": "Story one", "author": "Wire", "url": "https://example.com/1"},
+        {"title": "Story two", "author": null, "url": "https://example.com/2"}
+      ]
+    },
+    {
+      "id": "weekly-1",
+      "title": "AI Weekly 8 Nov",
+      "summary": ["The week."],
+      "show": "Build Wiz AI Show",
+      "language": "en",
+      "format": "podcast-2host",
+      "category": "daily",
+      "published": "2026-11-08T07:00:00Z",
+      "duration_s": 1500,
+      "size_bytes": 8901,
+      "audio": "https://luongnv.com/podcast-media/weekly-1.mp3",
+      "audio_sha256": "0000000077777777000000007777777700000000777777770000000077777777"
+    },
+    {
+      "id": "daily-noaudio",
+      "title": "Daily without audio",
+      "show": "Build Wiz AI Show",
+      "language": "en",
+      "format": "podcast-2host",
+      "category": "daily",
+      "published": "2026-11-10T07:00:00Z"
+    },
+    {
+      "id": "nocat",
+      "title": "An entry from before categories",
+      "summary": ["Growth marketing for founders."],
+      "language": "en",
+      "format": "solo-explainer",
+      "published": "2026-11-01T00:00:00Z",
+      "duration_s": 300,
+      "size_bytes": 1000,
+      "audio": "https://luongnv.com/podcast-media/nocat.mp3",
+      "audio_sha256": "1111111188888888111111118888888811111111888888881111111188888888"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+  <title>Build Wiz AI Show</title>
+  <link>https://luongnv.com/podcast/</link>
+  <atom:link href="https://luongnv.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
+  <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
+  <language>en</language>
+  <lastBuildDate>Tue, 10 Nov 2026 09:00:00 +0000</lastBuildDate>
+  <itunes:author>Build Wiz AI Show</itunes:author>
+  <itunes:owner>
+    <itunes:name>Build Wiz AI</itunes:name>
+    <itunes:email>buildwizai@gmail.com</itunes:email>
+  </itunes:owner>
+  <itunes:image href="https://luongnv.com/podcast/cover-3000.jpg"/>
+  <image>
+    <url>https://luongnv.com/podcast/cover-3000.jpg</url>
+    <title>Build Wiz AI Show</title>
+    <link>https://luongnv.com/podcast/</link>
+  </image>
+  <itunes:category text="Technology"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">weekly-1</guid>
+    <title>AI Weekly 8 Nov</title>
+    <link>https://luongnv.com/podcast/#weekly-1</link>
+    <description>The week.
+
+Written and voiced with AI.</description>
+    <content:encoded><![CDATA[<p>The week.</p><p>Written and voiced with AI.</p>]]></content:encoded>
+    <pubDate>Sun, 08 Nov 2026 07:00:00 +0000</pubDate>
+    <enclosure url="https://luongnv.com/podcast-media/weekly-1.mp3?v=00000000" length="8901" type="audio/mpeg"/>
+    <itunes:duration>1500</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <guid isPermaLink="false">mk-1</guid>
+    <title>Distribution beats product</title>
+    <link>https://luongnv.com/podcast/#mk-1</link>
+    <description>Reach first.
+
+Then product.
+
+Try one channel.
+
+Source: Why ordinary products win, Vibe Marketer (https://example.com/dist)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Reach first.</p><p>Then product.</p><p>Try one channel.</p><p>Source: Why ordinary products win, Vibe Marketer: <a href="https://example.com/dist">https://example.com/dist</a></p><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Sat, 07 Nov 2026 08:00:00 +0000</pubDate>
+    <enclosure url="https://luongnv.com/podcast-media/mk-1.mp3?v=dddddddd" length="5678" type="audio/mpeg"/>
+    <itunes:duration>900</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <guid isPermaLink="false">ai-1</guid>
+    <title>Agents in production</title>
+    <link>https://luongnv.com/podcast/#ai-1</link>
+    <description>One.
+
+Two.
+
+Three.
+
+Sources:
+- Main post, Ann Author (https://x.com/a/status/1)
+- Guest study (https://example.org/study)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>One.</p><p>Two.</p><p>Three.</p><p>Sources:</p><ul><li>Main post, Ann Author: <a href="https://x.com/a/status/1">https://x.com/a/status/1</a></li><li>Guest study: <a href="https://example.org/study">https://example.org/study</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
+    <enclosure url="https://luongnv.com/podcast-media/ai-1.mp3?v=cccccccc" length="4567" type="audio/mpeg"/>
+    <itunes:duration>1200</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/ai-1/transcript.vtt" type="text/vtt"/>
+  </item>
+  <item>
+    <guid isPermaLink="false">daily-1</guid>
+    <title>AI Daily 6 Nov</title>
+    <link>https://luongnv.com/podcast/#daily-1</link>
+    <description>Models.
+
+Money.
+
+Policy.
+
+Sources:
+- Story one, Wire (https://example.com/1)
+- Story two (https://example.com/2)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Models.</p><p>Money.</p><p>Policy.</p><p>Sources:</p><ul><li>Story one, Wire: <a href="https://example.com/1">https://example.com/1</a></li><li>Story two: <a href="https://example.com/2">https://example.com/2</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Fri, 06 Nov 2026 07:00:00 +0000</pubDate>
+    <enclosure url="https://luongnv.com/podcast-media/daily-1.mp3?v=ffffffff" length="7890" type="audio/mpeg"/>
+    <itunes:duration>480</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <guid isPermaLink="false">mk-2</guid>
+    <title>Old marketing &lt;episode&gt;</title>
+    <link>https://luongnv.com/podcast/#mk-2</link>
+    <description>Old.
+
+Sources:
+- Study A, A (https://example.com/a)
+- Study B (https://example.com/b)
+
+Written and voiced with AI.</description>
+    <content:encoded><![CDATA[<p>Old.</p><p>Sources:</p><ul><li>Study A, A: <a href="https://example.com/a">https://example.com/a</a></li><li>Study B: <a href="https://example.com/b">https://example.com/b</a></li></ul><p>Written and voiced with AI.</p>]]></content:encoded>
+    <pubDate>Mon, 02 Nov 2026 08:00:00 +0000</pubDate>
+    <enclosure url="https://luongnv.com/podcast-media/mk-2.mp3?v=eeeeeeee" length="6789" type="audio/mpeg"/>
+    <itunes:duration>600</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <guid isPermaLink="false">nocat</guid>
+    <title>An entry from before categories</title>
+    <link>https://luongnv.com/podcast/#nocat</link>
+    <description>Growth marketing for founders.
+
+Written and voiced with AI.</description>
+    <content:encoded><![CDATA[<p>Growth marketing for founders.</p><p>Written and voiced with AI.</p>]]></content:encoded>
+    <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://luongnv.com/podcast-media/nocat.mp3?v=11111111" length="1000" type="audio/mpeg"/>
+    <itunes:duration>300</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+</channel>
+</rss>

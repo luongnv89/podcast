@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+  <title>Once Upon a Time Show : histoires du soir</title>
+  <link>https://luongnv.com/podcast/stories/</link>
+  <atom:link href="https://luongnv.com/podcast/stories/feed-fr.xml" rel="self" type="application/rss+xml"/>
+  <description>Des histoires du soir tout en douceur pour les enfants, racontées lentement par une voix chaleureuse. Chaque épisode reprend un conte classique du domaine public (Cendrillon, Hansel et Gretel, le roi Midas et d'autres) avec des mots simples, une petite musique entre les scènes et une bonne nuit tout en calme. Les contes sont adaptés pour le coucher : rien de trop effrayant. Textes et voix sont créés avec l'IA, et chaque épisode cite sa source et sa musique. Aussi en anglais et en vietnamien.</description>
+  <itunes:summary>Des histoires du soir tout en douceur pour les enfants, racontées lentement par une voix chaleureuse. Chaque épisode reprend un conte classique du domaine public (Cendrillon, Hansel et Gretel, le roi Midas et d'autres) avec des mots simples, une petite musique entre les scènes et une bonne nuit tout en calme. Les contes sont adaptés pour le coucher : rien de trop effrayant. Textes et voix sont créés avec l'IA, et chaque épisode cite sa source et sa musique. Aussi en anglais et en vietnamien.</itunes:summary>
+  <language>fr</language>
+  <lastBuildDate>Tue, 10 Nov 2026 09:00:00 +0000</lastBuildDate>
+  <itunes:author>Once Upon a Time Show</itunes:author>
+  <itunes:owner>
+    <itunes:name>Build Wiz AI</itunes:name>
+    <itunes:email>buildwizai@gmail.com</itunes:email>
+  </itunes:owner>
+  <itunes:image href="https://luongnv.com/podcast/stories/cover-fr.jpg"/>
+  <image>
+    <url>https://luongnv.com/podcast/stories/cover-fr.jpg</url>
+    <title>Once Upon a Time Show : histoires du soir</title>
+    <link>https://luongnv.com/podcast/stories/</link>
+  </image>
+  <itunes:category text="Kids &amp; Family">
+    <itunes:category text="Stories for Kids"/>
+  </itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">s-fr</guid>
+    <title>Hansel et Gretel</title>
+    <link>https://luongnv.com/podcast/stories/#s-fr</link>
+    <description>Deux enfants se perdent.
+
+Source: Hansel et Gretel, Grimm (https://example.org/hg)
+
+Écrit et lu avec l'IA.</description>
+    <content:encoded><![CDATA[<p>Deux enfants se perdent.</p><p>Source: Hansel et Gretel, Grimm: <a href="https://example.org/hg">https://example.org/hg</a></p><p>Écrit et lu avec l'IA.</p>]]></content:encoded>
+    <pubDate>Thu, 05 Nov 2026 22:10:03 +0000</pubDate>
+    <enclosure url="https://luongnv.com/podcast-media-stories/s-fr.mp3?v=aaaaaaaa" length="2345" type="audio/mpeg"/>
+    <itunes:duration>410</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+</channel>
+</rss>

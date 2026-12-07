@@ -18,6 +18,10 @@ two shows, each on its own page:
   **https://luongnv.com/podcast/stories/en/**, **/fr/** and **/vi/**
   (https://luongnv.com/podcast/stories/ lets the visitor choose).
 
+Two more shows have a feed but no page of their own: **Marketing in AI Era Show** and **AI
+Gazette Show** are made of Build Wiz AI Show episodes, picked by category (see "Marketing in
+AI Era Show and AI Gazette Show feeds").
+
 ## How it updates
 
 The site is static (`docs/`), deployed by GitHub Pages from `main`
@@ -51,7 +55,8 @@ The site is static (`docs/`), deployed by GitHub Pages from `main`
   `assets/cover/build-wiz-cover.html`, 1400 x 1400).
 - `scripts/publish.py` — pushes each delivered DropCast job's MP3 to its media repo's
   GitHub Pages site and waits until it is served, copies its transcript and art into `docs/`, updates
-  `episodes.json`, rebuilds the RSS feeds (stories and Build Wiz AI Show), the episode pages and the sitemap, and (with
+  `episodes.json`, rebuilds the RSS feeds (stories, Build Wiz AI Show, Marketing in AI Era Show
+  and AI Gazette Show), the episode pages and the sitemap, and (with
   `--push`) commits and pushes. Standard library only.
 - `scripts/pages.py` — writes the episode pages and the sitemap from `episodes.json`
   (`python3 scripts/pages.py build`; `publish.py` runs it on every publish).
@@ -616,6 +621,38 @@ platforms that read it by itself.
 - YouTube does not update an episode whose audio is re-voiced later; use "Re-upload from RSS
   feed" on that video.
 
+## Marketing in AI Era Show and AI Gazette Show feeds
+
+Two shows made of **English Build Wiz AI Show** episodes, picked by their `category` in
+`episodes.json` (#59). Unlike `docs/feed.xml`, these two feeds **are** for Spotify: each is
+submitted once as a new show.
+
+| Show | Feed | Episodes | Cover |
+|---|---|---|---|
+| Marketing in AI Era Show | https://luongnv.com/podcast/marketing/feed.xml | `category: marketing` | `docs/marketing/cover-3000.jpg` |
+| AI Gazette Show | https://luongnv.com/podcast/gazette/feed.xml | `category: daily` (AI Daily and the Sunday AI Weekly) | `docs/gazette/cover-3000.jpg` |
+
+- Keys `marketing` and `gazette` in `FEEDS` (`scripts/feed.py`); `episode_category` is the
+  filter (`feed_episodes()`). Newest first; `"feed": false` leaves an entry out of every feed.
+- The episodes **stay in Build Wiz AI Show's feed** (`docs/feed.xml`) too, under the same guid
+  (the job id), enclosure (`?v=<sha8>`) and show notes, so current listeners see no change.
+- An entry without a `category` is in neither feed. The publisher gives every new entry
+  one (see "Tabs (categories)"); a daily job names `daily` in its `category.txt`.
+- **Fully automatic:** `publish.py` rebuilds every feed in `FEEDS` after each publish and
+  commits the changed ones with the episode, so a new episode reaches both shows by itself.
+  `python3 scripts/feed.py list` shows what each feed holds.
+- Channel: owner Build Wiz AI (`buildwizai@gmail.com`), language `en`, not explicit,
+  episodic. Marketing in AI Era Show: category Business › Marketing, links to the
+  Marketing tab (`?tab=marketing`). AI Gazette Show: category News › Tech News, links to the
+  Daily tab (`?tab=daily`). Each item links to its episode on that tab (`?tab=…#<job id>`).
+  Descriptions (under Spotify's 600-character limit) are in `FEEDS`.
+- Covers: 3000 x 3000 JPEGs, variants of Build Wiz AI Show's cover with the show's name and
+  its own colour.
+
+**Submitting (once per show):** creators.spotify.com → **Add a new show** → **Find an
+existing show** → **Somewhere else** → paste the feed URL → enter the code emailed to
+buildwizai@gmail.com → check the details and submit.
+
 ## Autoplay (#47)
 
 The player on Build Wiz AI Show's page and on the three story language pages has an
@@ -691,7 +728,9 @@ from the header). The story pages have no tabs. Each episode in `episodes.json` 
 `category`: `ai`, `daily`, `bedtime`, `marketing` or `others` (`bedtime` is kept for the
 stories; on the main page an unknown category lands in Others). `daily` is the daily
 AI-news roundup (about eight minutes, every morning): it shares Build Wiz AI Show's feed
-(`docs/feed.xml`) and YouTube like the other tabs, and is never guessed, so a daily job
+(`docs/feed.xml`) and YouTube like the other tabs, is also in AI Gazette Show's feed
+(`docs/gazette/feed.xml`; `marketing` episodes are also in Marketing in AI Era Show's,
+`docs/marketing/feed.xml`), and is never guessed, so a daily job
 names it in its `category.txt` (or `--category daily`). The publisher picks it in this order:
 
 1. `--category` (one job at a time);
@@ -701,7 +740,9 @@ names it in its `category.txt` (or `--category daily`). The publisher picks it i
 5. a keyword guess from the title and summary (AI words → `ai`, more marketing words
    → `marketing`, neither → `others`; never `daily`).
 
-To move a live episode, edit its `category` in `docs/episodes.json`. Links keep the tab
+To move a live episode, edit its `category` in `docs/episodes.json`, then run
+`python3 scripts/feed.py build` (the two show feeds follow the new category). Links keep
+the tab
 in the query (`?tab=marketing`); a shared episode link (`#<job id>`) opens its own tab.
 
 Edit `docs/` in place (the publisher adds episodes there). `.github/pages-publish.json`
