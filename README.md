@@ -741,8 +741,8 @@ names it in its `category.txt` (or `--category daily`). The publisher picks it i
    → `marketing`, neither → `others`; never `daily`).
 
 To move a live episode, edit its `category` in `docs/episodes.json`, then run
-`python3 scripts/feed.py build` (a daily or marketing episode also moves between the
-two show feeds). Links keep the tab
+`python3 scripts/feed.py build` (the two show feeds follow the new category). Links keep
+the tab
 in the query (`?tab=marketing`); a shared episode link (`#<job id>`) opens its own tab.
 
 Edit `docs/` in place (the publisher adds episodes there). `.github/pages-publish.json`

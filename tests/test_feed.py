@@ -273,10 +273,19 @@ class ShowFeedsTest(unittest.TestCase):
                 self.assertNotIn("nocat", self.items(key))
 
     def test_feed_false_leaves_every_feed(self) -> None:
-        mk1 = next(e for e in self.index["episodes"] if e["id"] == "mk-1")
-        mk1["feed"] = False
-        self.assertNotIn("mk-1", self.items("marketing"))
-        self.assertNotIn("mk-1", self.items("buildwiz"))
+        for key, guid in (("marketing", "mk-1"), ("gazette", "daily-1")):
+            with self.subTest(key=key):
+                self.assertIn(guid, self.items(key))
+                next(e for e in self.index["episodes"] if e["id"] == guid)["feed"] = False
+                self.assertNotIn(guid, self.items(key))
+                self.assertNotIn(guid, self.items("buildwiz"))
+
+    def test_a_story_with_a_show_category_stays_out_of_the_show_feeds(self) -> None:
+        for category, key in (("marketing", "marketing"), ("daily", "gazette")):
+            with self.subTest(key=key):
+                next(e for e in self.index["episodes"] if e["id"] == "s-en")["category"] = category
+                self.assertNotIn("s-en", self.items(key))
+                self.assertIn("s-en", self.items("en"))
 
     def test_an_item_is_the_same_episode_in_both_feeds(self) -> None:
         for key, guid in (("marketing", "mk-1"), ("gazette", "daily-1")):

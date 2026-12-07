@@ -1224,7 +1224,7 @@ class PublishCommandTest(Tmp):
         self.assertIn(URL, _git_in(self.origin, "show", "main:docs/gazette/feed.xml"))
         self.assertEqual(_git_in(self.work, "status", "--porcelain"), "")
 
-        # Moved to Marketing by hand and published again: it changes show feed, same guid.
+        # Its category.txt changed to marketing and published again: it changes show feed, same guid.
         (self.job / "category.txt").write_text("marketing\n", encoding="utf-8")
         code, report = self.publish(self.ok)
         self.assertEqual(code, 0, report)
