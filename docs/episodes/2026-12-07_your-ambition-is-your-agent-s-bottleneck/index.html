@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Agents: Divide Your Estimate by 30 and Aim 10x Higher (Addy Osmani) | Build Wiz AI Show</title>
+<meta name="description" content="Addy Osmani argues that AI agents can often deliver the 10x or 100x version of your goals with today&#x27;s models, and that the real limits are your ambition and your checks. Bob and Alice unpack how to aim higher without scaling slop.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-07_your-ambition-is-your-agent-s-bottleneck/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-07_your-ambition-is-your-agent-s-bottleneck/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="AI Agents: Divide Your Estimate by 30 and Aim 10x Higher (Addy Osmani)">
+<meta property="og:description" content="Addy Osmani argues that AI agents can often deliver the 10x or 100x version of your goals with today&#x27;s models, and that the real limits are your ambition and your checks. Bob and Alice unpack how to aim higher without scaling slop.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-07_your-ambition-is-your-agent-s-bottleneck/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media/2026-12-07_your-ambition-is-your-agent-s-bottleneck.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Agents: Divide Your Estimate by 30 and Aim 10x Higher (Addy Osmani)">
+<meta name="twitter:description" content="Addy Osmani argues that AI agents can often deliver the 10x or 100x version of your goals with today&#x27;s models, and that the real limits are your ambition and your checks. Bob and Alice unpack how to aim higher without scaling slop.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "AI Agents: Divide Your Estimate by 30 and Aim 10x Higher (Addy Osmani)",
+ "description": "Addy Osmani argues that AI agents can often deliver the 10x or 100x version of your goals with today's models, and that the real limits are your ambition and your checks. Bob and Alice unpack how to aim higher without scaling slop.\n\nIn this episode:\n- Steam-era factories, Paul David and moving the machines\n- The ladder of zeros and the divide-by-30 estimate\n- Verify, decide, kill, and an impossible list\n\nSources: Addy Osmani (@addyosmani); Tim Harford; Astro Teller; Hao He et al.; Nathen Harvey and Derek DeBellis; Joel Becker et al.\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-07_your-ambition-is-your-agent-s-bottleneck/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media/2026-12-07_your-ambition-is-your-agent-s-bottleneck.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT17M55S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/"
+ },
+ "datePublished": "2026-12-07T06:56:49Z",
+ "timeRequired": "PT17M55S",
+ "isBasedOn": "https://x.com/addyosmani/status/2128026328871952420"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../">Build Wiz AI Show</a>
+  <h1 id="title">AI Agents: Divide Your Estimate by 30 and Aim 10x Higher (Addy Osmani)</h1>
+  <p class="meta"><span class="dur">18 min</span> · <time datetime="2026-12-07T06:56:49Z">2026-12-07</time> · English</p>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media/2026-12-07_your-ambition-is-your-agent-s-bottleneck.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Addy Osmani argues that AI agents can often deliver the 10x or 100x version of your goals with today&#x27;s models, and that the real limits are your ambition and your checks. Bob and Alice unpack how to aim higher without scaling slop.
+
+In this episode:
+- Steam-era factories, Paul David and moving the machines
+- The ladder of zeros and the divide-by-30 estimate
+- Verify, decide, kill, and an impossible list
+
+Sources: Addy Osmani (@addyosmani); Tim Harford; Astro Teller; Hao He et al.; Nathen Harvey and Derek DeBellis; Joel Becker et al.
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../#2026-12-07_your-ambition-is-your-agent-s-bottleneck">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media/2026-12-07_your-ambition-is-your-agent-s-bottleneck.mp3" download="Build Wiz AI Show - AI Agents Divide Your Estimate by 30 and Aim 10x Higher (Addy Osmani) (2026-12-07).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="AI Agents: Divide Your Estimate by 30 and Aim 10x Higher (Addy Osmani)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Addy Osmani argues that AI agents can often deliver the 10x or 100x version of your goals with today&#x27;s models, and that the real limits are your ambition and your checks. Bob and Alice unpack how to aim higher without scaling slop.
+
+In this episode:
+- Steam-era factories, Paul David and moving the machines
+- The ladder of zeros and the divide-by-30 estimate
+- Verify, decide, kill, and an impossible list
+
+Sources: Addy Osmani (@addyosmani); Tim Harford; Astro Teller; Hao He et al.; Nathen Harvey and Derek DeBellis; Joel Becker et al.
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://x.com/addyosmani/status/2128026328871952420" rel="noopener">Your Ambition is your Agent&#x27;s Bottleneck.</a> by Addy Osmani (@addyosmani)</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Bob:</strong> Why would dividing your next project estimate by 30 tell you more than the estimate itself?</p>
+    <p><strong>Alice:</strong> And if agents can already build ten times more, what's the bottleneck that's left?</p>
+    <p><strong>Bob:</strong> Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm the one asking the questions.</p>
+    <p><strong>Alice:</strong> And I'm Alice! Today's source is "Your Ambition is your Agent's Bottleneck.", an X article by Addy Osmani. His claim: the far more ambitious version of your goals may be more achievable with today's models than you think.</p>
+    <p><strong>Bob:</strong> So what's actually holding us back, if not the models?</p>
+    <p><strong>Alice:</strong> Us, mostly. He says you have to get past two estimates, your own and the model's. Then you'll rarely be blocked by its ability to do the work, but by the need to verify it, decide about it, or kill it.</p>
+    <p><strong>Bob:</strong> And where does his story begin? With old factories, right?</p>
+    <p><strong>Alice:</strong> Around 1900, when US factories began swapping steam engines for electric motors. But many kept the old layout: line shafts and belts running through the building, and several floors, so every machine sat close to a shaft. And productivity didn't change much!</p>
+    <p><strong>Bob:</strong> Wait, shiny new motors, and nothing changed?</p>
+    <p><strong>Alice:</strong> Tim Harford tells the same story for BBC News: one massive steam engine turned a central drive shaft along the whole factory. An electric motor could slot right into that old system. But to get the gains, he writes, you needed to change everything: the architecture and the production process.</p>
+    <p><strong>Bob:</strong> And where does the economist come in?</p>
+    <p><strong>Alice:</strong> Only in the 1920s were factories widely built around the motor, and Harford says productivity in American manufacturing then soared. The economic historian Paul David used this example in his 1990 paper, "The Dynamo and the Computer", to explain why computers were failing to turn up in productivity stats.</p>
+    <p><strong>Bob:</strong> Decades to rearrange the furniture. That's patience!</p>
+    <p><strong>Alice:</strong> It's like buying a dishwasher and still scrubbing every plate by hand, then using the machine as a drying rack. Mapped back: the motor is the agent, and the old layout is the plan you made when building was slow. Or as Harford puts it, you couldn't get these results simply by ripping out the steam engine and replacing it with an electric motor.</p>
+    <p><strong>Bob:</strong> And what does that look like with agents today?</p>
+    <p><strong>Alice:</strong> Every week, he sees teams say, "We'll get a 3x speedup, this is going to take 30 days instead of 90." Same plan, same three features, just faster. They give the agent the same small task they'd give an intern, and judge it on that.</p>
+    <p><strong>Bob:</strong> So how do we break out of the faster-intern trap?</p>
+    <p><strong>Alice:</strong> With an idea from Astro Teller, who runs X, Alphabet's moonshot factory. He's been saying for years that a ten-times improvement is often easier than a ten-percent one.</p>
+    <p><strong>Bob:</strong> Easier? Ten times better is easier? That sounds completely backwards.</p>
+    <p><strong>Alice:</strong> Teller explains it himself in Wired. Aiming for ten percent, you focus on the existing tools and assumptions, and you push with extra effort, extra money and extra resources. Aiming for ten times, you lean instead on bravery and creativity.</p>
+    <p><strong>Bob:</strong> Give me a picture for that one, please.</p>
+    <p><strong>Alice:</strong> Imagine a cyclist running late for work. To arrive a bit sooner, you pedal harder; to arrive ten times sooner, no amount of pedaling helps, so you take the train. Mapped back: ten percent is the same framework with more effort, ten times is a different framework.</p>
+    <p><strong>Bob:</strong> So I just aim ten times higher and hope for the best?</p>
+    <p><strong>Alice:</strong> Not quite. Ten-times production is easy these days, he says. But ten-times validated production is the goal: verifying that the work is right, deciding whether it's worth shipping, and killing it when it isn't.</p>
+    <p><strong>Bob:</strong> Now the uncomfortable part. Why am I the bottleneck?</p>
+    <p><strong>Alice:</strong> Because of a pattern he's seen dozens of times. Someone asks an agent for something small and bounded, it does well, so they ask for another small task. Six months later, they describe the agent as "good for small stuff."</p>
+    <p><strong>Bob:</strong> Guilty. My agent mostly renames variables.</p>
+    <p><strong>Alice:</strong> Imagine hiring a brilliant chef and only ever asking for toast, then telling your friends the chef is great at toast. Mapped back: the job we give an agent is the ceiling for what we can discover about its ability. Teller saw the same in Wired: when he talks about moonshots, everyone thinks moonshot thinking isn't for them.</p>
+    <p><strong>Bob:</strong> You said two estimates, though. What's the model's estimate?</p>
+    <p><strong>Alice:</strong> Models learned what work is from humans, so at times they just recite our memory of how long things take. The same inheritance makes them modest about scope. So push models further than even they might suggest they can go.</p>
+    <p><strong>Bob:</strong> Sam, you brought a study on how good our own estimates are.</p>
+    <p><strong>Sam:</strong> I did. Joel Becker and colleagues, on arXiv, ran a randomized controlled trial with 16 experienced open-source developers on 246 tasks in mature projects. Before starting, the developers forecast that AI would cut their completion time by 24 percent.</p>
+    <p><strong>Bob:</strong> And how did it actually turn out?</p>
+    <p><strong>Sam:</strong> Allowing AI increased completion time by 19 percent: AI tooling slowed them down. And afterwards, they still estimated it had cut their time by 20 percent. So our estimates can miss in both directions.</p>
+    <p><strong>Bob:</strong> So feeling faster isn't being faster. And if I hand an agent huge goals, won't I just get huge piles of junk?</p>
+    <p><strong>Alice:</strong> That's his section "Slop also scales". Anything that cuts the cost of getting things right also cuts the cost of getting things wrong. And he says there's plenty of evidence that slop is now 1000 times cheaper to build than two years ago.</p>
+    <p><strong>Bob:</strong> That's our episode "Software Factories Without Slop" and Dex Horthy's manifesto: "Slop is when we put less effort into producing something than we ask the consumer to spend understanding it."</p>
+    <p><strong>Alice:</strong> Same worry. Addy reaches back to the printing press: books got cheap, and so did confident gibberish. Then it took another couple of centuries to build editors, trustworthy publishers and peer review, as the bottleneck moved from production to validation.</p>
+    <p><strong>Bob:</strong> Help me picture that for a modern team.</p>
+    <p><strong>Alice:</strong> It's like a bakery whose new ovens bake all day long, while one person still tastes every loaf. Mapped back: building got cheap, checking didn't. And many "AI just produces slop" complaints, he says, come from orgs with no spec for what good is, so there's nothing to check the result against.</p>
+    <p><strong>Bob:</strong> Maya, you brought data on what happens to code quality at scale.</p>
+    <p><strong>Maya:</strong> I did. Hao He and colleagues, on arXiv, compared GitHub projects that adopted a widely popular AI coding agent with a matched group of similar projects that didn't, using a difference-in-differences design.</p>
+    <p><strong>Bob:</strong> And what did they find?</p>
+    <p><strong>Maya:</strong> A large but transient increase in development velocity, with a substantial and persistent increase in static analysis warnings and code complexity. It's like a sugar rush: a burst of energy, then the crash. Those warnings and that complexity were major factors driving the long-term slowdown.</p>
+    <p><strong>Bob:</strong> A sugar rush for your codebase. That's grimly familiar.</p>
+    <p><strong>Maya:</strong> Their conclusion: quality assurance is a major bottleneck for early adopters, and it should be a first-class citizen in the design of agentic AI coding tools and AI-driven workflows.</p>
+    <p><strong>Bob:</strong> So how do I aim higher without drowning in slop?</p>
+    <p><strong>Alice:</strong> He calls it the ladder: two, five, ten or a hundred times. Ask yourself, if this was that much cheaper to make, what would I do? The multipliers break at different points, and every zero is a new bottleneck to go hunt.</p>
+    <p><strong>Bob:</strong> Can I just skip a few rungs, then?</p>
+    <p><strong>Alice:</strong> You can skip rungs, but you can't skip the checks. A team that tries ten times without automated validation will get eaten alive by review problems. That's the quality assurance bottleneck from Maya's study.</p>
+    <p><strong>Bob:</strong> Lena, does the delivery data back that up?</p>
+    <p><strong>Lena:</strong> It does. Nathen Harvey and Derek DeBellis announced the 2024 DORA report on the Google Cloud Blog. As AI adoption increased, delivery throughput fell an estimated 1.5 percent, and stability an estimated 7.2 percent.</p>
+    <p><strong>Bob:</strong> Hold on. More AI, and less stable delivery?</p>
+    <p><strong>Lena:</strong> Yes, even though a 25 percent increase in AI adoption went with a 3.4 percent increase in code quality. Their reading: a better development process doesn't automatically improve delivery, not without basics like small batch sizes and robust testing. Think of a faster kitchen with the same narrow serving hatch: plates pile up, and some get dropped.</p>
+    <p><strong>Bob:</strong> Now the trick from the teaser. Why divide an estimate by 30?</p>
+    <p><strong>Alice:</strong> Because estimates are a recollection of the past, built on how long it takes a human to type, so they just get discounted. Take the estimate and divide by 30: three months becomes three days, three weeks becomes tomorrow. Then ask what it would take to make it happen by then.</p>
+    <p><strong>Bob:</strong> Give me a real example of that.</p>
+    <p><strong>Alice:</strong> A boring one: adding single sign-on for enterprise customers, scoped for a quarter. Divided by 30, coding isn't the constraint, since an agent can have a working integration with a test identity provider in a day. The real constraints are security review and coordinating with customers' IT admins, and you can start those today.</p>
+    <p><strong>Bob:</strong> So does it actually ship in three days?</p>
+    <p><strong>Alice:</strong> Maybe not: there's still a missing check, automated tests against real identity provider sandboxes. It might take two weeks instead of three days, but it definitely isn't a quarter, and now you know why.</p>
+    <p><strong>Bob:</strong> Is there an everyday version of that kind of speed?</p>
+    <p><strong>Alice:</strong> It's like a holiday dinner: you finish on time because everything is prepped, not because you chop faster. Mapped back, he cites the Empire State Building, about thirteen months, because speed was a property of the plan, not of the people.</p>
+    <p><strong>Bob:</strong> He lists four product ambitions. What's the first one?</p>
+    <p><strong>Alice:</strong> Clear out your agreed-upon backlog. It's a list of things you already decided were worth doing, and then didn't: a capacity issue, and that capacity changed. So ask what it would take to ship the top fifty items on your backlog in a month.</p>
+    <p><strong>Bob:</strong> Fifty in a month? Our sprint planning just fainted.</p>
+    <p><strong>Alice:</strong> And what's in the way isn't the code: it's fifty code reviews and vague specs. The point isn't shipping 50 things for the sake of it. It's letting good verification carry the 45 routine ones, so your judgment goes to the 5 that need it.</p>
+    <p><strong>Bob:</strong> And the second ambition on his list?</p>
+    <p><strong>Alice:</strong> Experiment 20 times, don't argue once. Four meetings over three weeks pick one of three onboarding ideas, and you never learn if the others were better. When build time is less than meeting time, he says, don't have the meeting.</p>
+    <p><strong>Bob:</strong> Most of us don't have the traffic for twenty A/B tests, though.</p>
+    <p><strong>Alice:</strong> True, so he says test in a funnel. Imagine a talent show: lots of acts audition, most go home after the first round, and only the finalists get the big stage. Mapped back: build ten real prototypes, dogfood them for a day, run five user tests on each survivor, and A/B test only the final one.</p>
+    <p><strong>Bob:</strong> And the third ambition is about the features we only ever argue about?</p>
+    <p><strong>Alice:</strong> Build what you don't know: build a decent guess, flag it, show it to the users who asked for it, and you know a week later. But cheap to build doesn't mean cheap to maintain, or as he puts it, "Code is cheap. Promises aren't." So set a metric before launch, and put a kill date on it.</p>
+    <p><strong>Bob:</strong> A kill date for features. How does that work?</p>
+    <p><strong>Alice:</strong> It's like a milk carton: the date is printed before you open it, so nobody argues about it later. Mapped back: by default, the feature gets killed. And celebrate the kill: Teller writes in Wired that we should celebrate "the audacity itself, regardless of whether they ultimately succeed."</p>
+    <p><strong>Bob:</strong> And ambition number four sounds like the scariest one.</p>
+    <p><strong>Alice:</strong> The next product, the next business: what would a new team in your market build? He recalls Andy Grove asking Gordon Moore what a new CEO would do at Intel, and Moore said get out of the memory business. So prototype the startup that would replace you, before someone else does.</p>
+    <p><strong>Bob:</strong> So at ten and a hundred times, what actually stops us?</p>
+    <p><strong>Alice:</strong> As building gets cheaper, the constraint moves to verifying the work, deciding what deserves to ship, and killing what doesn't. Agents can help with all three, but people still own the judgment.</p>
+    <p><strong>Bob:</strong> That's our episode "Verification as a habit", also from Addy Osmani: "the bottleneck has shifted from coding to being sure you're right", and "a green check only conveys one property".</p>
+    <p><strong>Alice:</strong> To earn each zero, track one signal per constraint: revert rate for verifying, decision time for deciding, and the share of missed-threshold experiments you actually kill on time. Revert rate is your slop meter, so watch it first.</p>
+    <p><strong>Bob:</strong> And what if the revert rate keeps climbing?</p>
+    <p><strong>Alice:</strong> Think of it as the smoke alarm in a busy kitchen: when it keeps going off, you stop adding dishes and fix the stove. Mapped back: go back a level and build the checks you skipped, the kind of basics DORA names, like small batch sizes and robust testing.</p>
+    <p><strong>Bob:</strong> And what's this impossible list he keeps mentioning?</p>
+    <p><strong>Alice:</strong> A file in your repo of what your agent tried and failed at, with the task, the prompt, the context and the check that failed. Models are changing every few months, so if someone confidently says an agent can't do something, they're likely to be wrong in three months.</p>
+    <p><strong>Bob:</strong> So I just rerun the same failures with the next model?</p>
+    <p><strong>Alice:</strong> With a better input and a better check, because many impossible things are simply underspecified. It's like the pencil marks on a kitchen door frame where you measure a child: every few months you measure again, and the mark moves up. Mapped back: your list tests both estimates, yours and the model's, against what actually happened.</p>
+    <p><strong>Bob:</strong> A growth chart for my agent. I kind of love that.</p>
+    <p><strong>Alice:</strong> Before we get carried away, let's do honest counterpoints. Sam, what should listeners keep in mind about that trial?</p>
+    <p><strong>Sam:</strong> Two things. These were early 2025 tools, and the authors examined 20 properties of their setting and found the slowdown robust, though they say experimental artifacts can't be entirely ruled out. So don't trust your gut on speed, measure it.</p>
+    <p><strong>Bob:</strong> Lena, and what's the caveat on the DORA numbers?</p>
+    <p><strong>Lena:</strong> They come from annual surveys, and the authors say AI doesn't appear to be a panacea: 39 percent of respondents reported little to no trust in AI-generated code. They encourage teams to replicate the findings in their own context.</p>
+    <p><strong>Bob:</strong> And what's our own caveat on Addy's piece?</p>
+    <p><strong>Alice:</strong> First, he says there's plenty of evidence slop is 1000 times cheaper, but the article doesn't show it. And he admits he writes from the perspective of someone at an AI lab, while most folks have a token budget, so he suggests just one ambitious task.</p>
+    <p><strong>Bob:</strong> Time for Builder's Corner. Alice, how do I try this on one project this week?</p>
+    <p><strong>Alice:</strong> Pick a project you've been putting off because it seems too big. Take its estimate, divide it by a number like 30, and ask what would have to be true to hit that date. Write down everything in the way.</p>
+    <p><strong>Bob:</strong> And then I just unleash the agent on it?</p>
+    <p><strong>Alice:</strong> Not yet. Some obstacles are only there because building used to be slow, so try without them; the rest are checks you don't have yet, so build those first. Then give the agent the goal, guardrails, a clear definition of done and a way to check its work.</p>
+    <p><strong>Bob:</strong> And how will I know if it's working?</p>
+    <p><strong>Alice:</strong> Watch your revert rate, how long decisions take, and whether you kill things on time. If reverts start climbing, fix your checks before you add another zero. And if the agent can't do it yet, add it to your impossible list and try again when the next model comes out.</p>
+    <p><strong>Bob:</strong> So, Alice, what should listeners remember from this one?</p>
+    <p><strong>Alice:</strong> First, move the machines: before you ask an agent to do your plan faster, ask if you'd still make the same plan today. Second, ten-times production is easy, ten-times validated production is the goal. Third, only add zeros as fast as your checks can keep up.</p>
+    <p><strong>Bob:</strong> What's still open after all this?</p>
+    <p><strong>Alice:</strong> Whether teams can build checks as fast as agents build features: the code quality study saw complexity keep rising. And my guess is that impossible lists will be some of the most interesting files in our repos next year.</p>
+    <p><strong>Bob:</strong> And whether that trial's slowdown still holds with the models we have now.</p>
+    <p><strong>Alice:</strong> Which is exactly the kind of question an impossible list answers: rerun it as models and checks improve, and let your ambition rise with the results.</p>
+    <p><strong>Bob:</strong> Thanks to Addy Osmani for "Your Ambition is your Agent's Bottleneck.", and to Maya, Sam and Lena for joining us.</p>
+    <p><strong>Alice:</strong> And thanks to Tim Harford at BBC News and Astro Teller in Wired. Thanks also to Hao He and colleagues, to Nathen Harvey and Derek DeBellis at Google Cloud, and to Joel Becker and colleagues.</p>
+    <p><strong>Bob:</strong> That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-07_your-ambition-is-your-agent-s-bottleneck/", "title": "AI Agents: Divide Your Estimate by 30 and Aim 10x Higher (Addy Osmani)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-07_your-ambition-is-your-agent-s-bottleneck", "episode_title": "AI Agents: Divide Your Estimate by 30 and Aim 10x Higher (Addy Osmani)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-12-07_your-ambition-is-your-agent-s-bottleneck", "title": "AI Agents: Divide Your Estimate by 30 and Aim 10x Higher (Addy Osmani)", "summary": ["Addy Osmani's X article \"Your Ambition is your Agent's Bottleneck.\" says the 10-100x version of your goals may already be within reach: the limit is you.", "Bob and Alice unpack the steam-to-electric factory story, ten times versus ten percent, the divide-by-30 estimate, four product ambitions and an impossible list.", "Guests bring He et al. on code quality after agent adoption, the 2024 DORA report on delivery stability, and Becker et al.'s trial where AI slowed developers by 19%."], "description": "Addy Osmani argues that AI agents can often deliver the 10x or 100x version of your goals with today's models, and that the real limits are your ambition and your checks. Bob and Alice unpack how to aim higher without scaling slop.\n\nIn this episode:\n- Steam-era factories, Paul David and moving the machines\n- The ladder of zeros and the divide-by-30 estimate\n- Verify, decide, kill, and an impossible list\n\nSources: Addy Osmani (@addyosmani); Tim Harford; Astro Teller; Hao He et al.; Nathen Harvey and Derek DeBellis; Joel Becker et al.\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "Your Ambition is your Agent's Bottleneck.", "author": "Addy Osmani (@addyosmani)", "url": "https://x.com/addyosmani/status/2128026328871952420", "kind": "x"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,433 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.310
+<v Bob>Why would dividing your next project estimate by 30 tell you more than the estimate itself?
+
+2
+00:00:05.610 --> 00:00:10.553
+<v Alice>And if agents can already build ten times more, what's the bottleneck that's left?
+
+3
+00:00:14.853 --> 00:00:23.000
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm the one asking the questions.
+
+4
+00:00:23.300 --> 00:00:38.123
+<v Alice>And I'm Alice! Today's source is "Your Ambition is your Agent's Bottleneck.", an X article by Addy Osmani. His claim: the far more ambitious version of your goals may be more achievable with today's models than you think.
+
+5
+00:00:38.423 --> 00:00:41.926
+<v Bob>So what's actually holding us back, if not the models?
+
+6
+00:00:42.226 --> 00:00:55.408
+<v Alice>Us, mostly. He says you have to get past two estimates, your own and the model's. Then you'll rarely be blocked by its ability to do the work, but by the need to verify it, decide about it, or kill it.
+
+7
+00:00:55.708 --> 00:00:59.130
+<v Bob>And where does his story begin? With old factories, right?
+
+8
+00:00:59.430 --> 00:01:16.650
+<v Alice>Around 1900, when US factories began swapping steam engines for electric motors. But many kept the old layout: line shafts and belts running through the building, and several floors, so every machine sat close to a shaft. And productivity didn't change much!
+
+9
+00:01:16.950 --> 00:01:20.581
+<v Bob>Wait, shiny new motors, and nothing changed?
+
+10
+00:01:20.881 --> 00:01:39.110
+<v Alice>Tim Harford tells the same story for BBC News: one massive steam engine turned a central drive shaft along the whole factory. An electric motor could slot right into that old system. But to get the gains, he writes, you needed to change everything: the architecture and the production process.
+
+11
+00:01:39.410 --> 00:01:42.055
+<v Bob>And where does the economist come in?
+
+12
+00:01:42.355 --> 00:02:02.256
+<v Alice>Only in the 1920s were factories widely built around the motor, and Harford says productivity in American manufacturing then soared. The economic historian Paul David used this example in his 1990 paper, "The Dynamo and the Computer", to explain why computers were failing to turn up in productivity stats.
+
+13
+00:02:02.556 --> 00:02:05.932
+<v Bob>Decades to rearrange the furniture. That's patience!
+
+14
+00:02:06.232 --> 00:02:26.087
+<v Alice>It's like buying a dishwasher and still scrubbing every plate by hand, then using the machine as a drying rack. Mapped back: the motor is the agent, and the old layout is the plan you made when building was slow. Or as Harford puts it, you couldn't get these results simply by ripping out the steam engine and replacing it with an electric motor.
+
+15
+00:02:26.387 --> 00:02:28.822
+<v Bob>And what does that look like with agents today?
+
+16
+00:02:29.122 --> 00:02:45.018
+<v Alice>Every week, he sees teams say, "We'll get a 3x speedup, this is going to take 30 days instead of 90." Same plan, same three features, just faster. They give the agent the same small task they'd give an intern, and judge it on that.
+
+17
+00:02:45.318 --> 00:02:48.183
+<v Bob>So how do we break out of the faster-intern trap?
+
+18
+00:02:48.483 --> 00:02:59.092
+<v Alice>With an idea from Astro Teller, who runs X, Alphabet's moonshot factory. He's been saying for years that a ten-times improvement is often easier than a ten-percent one.
+
+19
+00:02:59.392 --> 00:03:04.381
+<v Bob>Easier? Ten times better is easier? That sounds completely backwards.
+
+20
+00:03:04.681 --> 00:03:20.933
+<v Alice>Teller explains it himself in Wired. Aiming for ten percent, you focus on the existing tools and assumptions, and you push with extra effort, extra money and extra resources. Aiming for ten times, you lean instead on bravery and creativity.
+
+21
+00:03:21.233 --> 00:03:23.505
+<v Bob>Give me a picture for that one, please.
+
+22
+00:03:23.805 --> 00:03:40.561
+<v Alice>Imagine a cyclist running late for work. To arrive a bit sooner, you pedal harder; to arrive ten times sooner, no amount of pedaling helps, so you take the train. Mapped back: ten percent is the same framework with more effort, ten times is a different framework.
+
+23
+00:03:40.861 --> 00:03:44.511
+<v Bob>So I just aim ten times higher and hope for the best?
+
+24
+00:03:44.811 --> 00:03:57.463
+<v Alice>Not quite. Ten-times production is easy these days, he says. But ten-times validated production is the goal: verifying that the work is right, deciding whether it's worth shipping, and killing it when it isn't.
+
+25
+00:03:57.763 --> 00:04:01.185
+<v Bob>Now the uncomfortable part. Why am I the bottleneck?
+
+26
+00:04:01.485 --> 00:04:15.843
+<v Alice>Because of a pattern he's seen dozens of times. Someone asks an agent for something small and bounded, it does well, so they ask for another small task. Six months later, they describe the agent as "good for small stuff."
+
+27
+00:04:16.143 --> 00:04:19.472
+<v Bob>Guilty. My agent mostly renames variables.
+
+28
+00:04:19.772 --> 00:04:38.559
+<v Alice>Imagine hiring a brilliant chef and only ever asking for toast, then telling your friends the chef is great at toast. Mapped back: the job we give an agent is the ceiling for what we can discover about its ability. Teller saw the same in Wired: when he talks about moonshots, everyone thinks moonshot thinking isn't for them.
+
+29
+00:04:38.859 --> 00:04:42.955
+<v Bob>You said two estimates, though. What's the model's estimate?
+
+30
+00:04:43.255 --> 00:04:56.749
+<v Alice>Models learned what work is from humans, so at times they just recite our memory of how long things take. The same inheritance makes them modest about scope. So push models further than even they might suggest they can go.
+
+31
+00:04:57.049 --> 00:05:01.017
+<v Bob>Sam, you brought a study on how good our own estimates are.
+
+32
+00:05:01.317 --> 00:05:20.151
+<v Sam>I did. Joel Becker and colleagues, on arXiv, ran a randomized controlled trial with 16 experienced open-source developers on 246 tasks in mature projects. Before starting, the developers forecast that AI would cut their completion time by 24 percent.
+
+33
+00:05:20.451 --> 00:05:22.595
+<v Bob>And how did it actually turn out?
+
+34
+00:05:22.895 --> 00:05:36.616
+<v Sam>Allowing AI increased completion time by 19 percent: AI tooling slowed them down. And afterwards, they still estimated it had cut their time by 20 percent. So our estimates can miss in both directions.
+
+35
+00:05:36.916 --> 00:05:44.587
+<v Bob>So feeling faster isn't being faster. And if I hand an agent huge goals, won't I just get huge piles of junk?
+
+36
+00:05:44.887 --> 00:05:59.332
+<v Alice>That's his section "Slop also scales". Anything that cuts the cost of getting things right also cuts the cost of getting things wrong. And he says there's plenty of evidence that slop is now 1000 times cheaper to build than two years ago.
+
+37
+00:05:59.632 --> 00:06:10.925
+<v Bob>That's our episode "Software Factories Without Slop" and Dex Horthy's manifesto: "Slop is when we put less effort into producing something than we ask the consumer to spend understanding it."
+
+38
+00:06:11.225 --> 00:06:26.773
+<v Alice>Same worry. Addy reaches back to the printing press: books got cheap, and so did confident gibberish. Then it took another couple of centuries to build editors, trustworthy publishers and peer review, as the bottleneck moved from production to validation.
+
+39
+00:06:27.073 --> 00:06:29.608
+<v Bob>Help me picture that for a modern team.
+
+40
+00:06:29.908 --> 00:06:48.521
+<v Alice>It's like a bakery whose new ovens bake all day long, while one person still tastes every loaf. Mapped back: building got cheap, checking didn't. And many "AI just produces slop" complaints, he says, come from orgs with no spec for what good is, so there's nothing to check the result against.
+
+41
+00:06:48.821 --> 00:06:53.300
+<v Bob>Maya, you brought data on what happens to code quality at scale.
+
+42
+00:06:53.600 --> 00:07:06.175
+<v Maya>I did. Hao He and colleagues, on arXiv, compared GitHub projects that adopted a widely popular AI coding agent with a matched group of similar projects that didn't, using a difference-in-differences design.
+
+43
+00:07:06.475 --> 00:07:07.961
+<v Bob>And what did they find?
+
+44
+00:07:08.261 --> 00:07:26.808
+<v Maya>A large but transient increase in development velocity, with a substantial and persistent increase in static analysis warnings and code complexity. It's like a sugar rush: a burst of energy, then the crash. Those warnings and that complexity were major factors driving the long-term slowdown.
+
+45
+00:07:27.108 --> 00:07:30.913
+<v Bob>A sugar rush for your codebase. That's grimly familiar.
+
+46
+00:07:31.213 --> 00:07:42.460
+<v Maya>Their conclusion: quality assurance is a major bottleneck for early adopters, and it should be a first-class citizen in the design of agentic AI coding tools and AI-driven workflows.
+
+47
+00:07:42.760 --> 00:07:46.154
+<v Bob>So how do I aim higher without drowning in slop?
+
+48
+00:07:46.454 --> 00:08:01.753
+<v Alice>He calls it the ladder: two, five, ten or a hundred times. Ask yourself, if this was that much cheaper to make, what would I do? The multipliers break at different points, and every zero is a new bottleneck to go hunt.
+
+49
+00:08:02.053 --> 00:08:04.442
+<v Bob>Can I just skip a few rungs, then?
+
+50
+00:08:04.742 --> 00:08:17.568
+<v Alice>You can skip rungs, but you can't skip the checks. A team that tries ten times without automated validation will get eaten alive by review problems. That's the quality assurance bottleneck from Maya's study.
+
+51
+00:08:17.868 --> 00:08:20.640
+<v Bob>Lena, does the delivery data back that up?
+
+52
+00:08:20.940 --> 00:08:37.097
+<v Lena>It does. Nathen Harvey and Derek DeBellis announced the 2024 DORA report on the Google Cloud Blog. As AI adoption increased, delivery throughput fell an estimated 1.5 percent, and stability an estimated 7.2 percent.
+
+53
+00:08:37.397 --> 00:08:40.981
+<v Bob>Hold on. More AI, and less stable delivery?
+
+54
+00:08:41.281 --> 00:09:03.046
+<v Lena>Yes, even though a 25 percent increase in AI adoption went with a 3.4 percent increase in code quality. Their reading: a better development process doesn't automatically improve delivery, not without basics like small batch sizes and robust testing. Think of a faster kitchen with the same narrow serving hatch: plates pile up, and some get dropped.
+
+55
+00:09:03.346 --> 00:09:07.696
+<v Bob>Now the trick from the teaser. Why divide an estimate by 30?
+
+56
+00:09:07.996 --> 00:09:25.634
+<v Alice>Because estimates are a recollection of the past, built on how long it takes a human to type, so they just get discounted. Take the estimate and divide by 30: three months becomes three days, three weeks becomes tomorrow. Then ask what it would take to make it happen by then.
+
+57
+00:09:25.934 --> 00:09:27.905
+<v Bob>Give me a real example of that.
+
+58
+00:09:28.205 --> 00:09:48.334
+<v Alice>A boring one: adding single sign-on for enterprise customers, scoped for a quarter. Divided by 30, coding isn't the constraint, since an agent can have a working integration with a test identity provider in a day. The real constraints are security review and coordinating with customers' IT admins, and you can start those today.
+
+59
+00:09:48.634 --> 00:09:51.534
+<v Bob>So does it actually ship in three days?
+
+60
+00:09:51.834 --> 00:10:04.358
+<v Alice>Maybe not: there's still a missing check, automated tests against real identity provider sandboxes. It might take two weeks instead of three days, but it definitely isn't a quarter, and now you know why.
+
+61
+00:10:04.658 --> 00:10:07.523
+<v Bob>Is there an everyday version of that kind of speed?
+
+62
+00:10:07.823 --> 00:10:22.140
+<v Alice>It's like a holiday dinner: you finish on time because everything is prepped, not because you chop faster. Mapped back, he cites the Empire State Building, about thirteen months, because speed was a property of the plan, not of the people.
+
+63
+00:10:22.440 --> 00:10:25.990
+<v Bob>He lists four product ambitions. What's the first one?
+
+64
+00:10:26.290 --> 00:10:41.327
+<v Alice>Clear out your agreed-upon backlog. It's a list of things you already decided were worth doing, and then didn't: a capacity issue, and that capacity changed. So ask what it would take to ship the top fifty items on your backlog in a month.
+
+65
+00:10:41.627 --> 00:10:45.404
+<v Bob>Fifty in a month? Our sprint planning just fainted.
+
+66
+00:10:45.704 --> 00:11:00.497
+<v Alice>And what's in the way isn't the code: it's fifty code reviews and vague specs. The point isn't shipping 50 things for the sake of it. It's letting good verification carry the 45 routine ones, so your judgment goes to the 5 that need it.
+
+67
+00:11:00.797 --> 00:11:02.942
+<v Bob>And the second ambition on his list?
+
+68
+00:11:03.242 --> 00:11:17.891
+<v Alice>Experiment 20 times, don't argue once. Four meetings over three weeks pick one of three onboarding ideas, and you never learn if the others were better. When build time is less than meeting time, he says, don't have the meeting.
+
+69
+00:11:18.191 --> 00:11:21.822
+<v Bob>Most of us don't have the traffic for twenty A/B tests, though.
+
+70
+00:11:22.122 --> 00:11:43.928
+<v Alice>True, so he says test in a funnel. Imagine a talent show: lots of acts audition, most go home after the first round, and only the finalists get the big stage. Mapped back: build ten real prototypes, dogfood them for a day, run five user tests on each survivor, and A/B test only the final one.
+
+71
+00:11:44.228 --> 00:11:48.370
+<v Bob>And the third ambition is about the features we only ever argue about?
+
+72
+00:11:48.670 --> 00:12:06.737
+<v Alice>Build what you don't know: build a decent guess, flag it, show it to the users who asked for it, and you know a week later. But cheap to build doesn't mean cheap to maintain, or as he puts it, "Code is cheap. Promises aren't." So set a metric before launch, and put a kill date on it.
+
+73
+00:12:07.037 --> 00:12:10.129
+<v Bob>A kill date for features. How does that work?
+
+74
+00:12:10.429 --> 00:12:28.362
+<v Alice>It's like a milk carton: the date is printed before you open it, so nobody argues about it later. Mapped back: by default, the feature gets killed. And celebrate the kill: Teller writes in Wired that we should celebrate "the audacity itself, regardless of whether they ultimately succeed."
+
+75
+00:12:28.662 --> 00:12:32.166
+<v Bob>And ambition number four sounds like the scariest one.
+
+76
+00:12:32.466 --> 00:12:49.219
+<v Alice>The next product, the next business: what would a new team in your market build? He recalls Andy Grove asking Gordon Moore what a new CEO would do at Intel, and Moore said get out of the memory business. So prototype the startup that would replace you, before someone else does.
+
+77
+00:12:49.519 --> 00:12:53.452
+<v Bob>So at ten and a hundred times, what actually stops us?
+
+78
+00:12:53.752 --> 00:13:05.429
+<v Alice>As building gets cheaper, the constraint moves to verifying the work, deciding what deserves to ship, and killing what doesn't. Agents can help with all three, but people still own the judgment.
+
+79
+00:13:05.729 --> 00:13:16.848
+<v Bob>That's our episode "Verification as a habit", also from Addy Osmani: "the bottleneck has shifted from coding to being sure you're right", and "a green check only conveys one property".
+
+80
+00:13:17.148 --> 00:13:31.844
+<v Alice>To earn each zero, track one signal per constraint: revert rate for verifying, decision time for deciding, and the share of missed-threshold experiments you actually kill on time. Revert rate is your slop meter, so watch it first.
+
+81
+00:13:32.144 --> 00:13:34.532
+<v Bob>And what if the revert rate keeps climbing?
+
+82
+00:13:34.832 --> 00:13:50.380
+<v Alice>Think of it as the smoke alarm in a busy kitchen: when it keeps going off, you stop adding dishes and fix the stove. Mapped back: go back a level and build the checks you skipped, the kind of basics DORA names, like small batch sizes and robust testing.
+
+83
+00:13:50.680 --> 00:13:53.726
+<v Bob>And what's this impossible list he keeps mentioning?
+
+84
+00:13:54.026 --> 00:14:10.596
+<v Alice>A file in your repo of what your agent tried and failed at, with the task, the prompt, the context and the check that failed. Models are changing every few months, so if someone confidently says an agent can't do something, they're likely to be wrong in three months.
+
+85
+00:14:10.896 --> 00:14:14.225
+<v Bob>So I just rerun the same failures with the next model?
+
+86
+00:14:14.525 --> 00:14:34.868
+<v Alice>With a better input and a better check, because many impossible things are simply underspecified. It's like the pencil marks on a kitchen door frame where you measure a child: every few months you measure again, and the mark moves up. Mapped back: your list tests both estimates, yours and the model's, against what actually happened.
+
+87
+00:14:35.168 --> 00:14:38.288
+<v Bob>A growth chart for my agent. I kind of love that.
+
+88
+00:14:38.588 --> 00:14:45.795
+<v Alice>Before we get carried away, let's do honest counterpoints. Sam, what should listeners keep in mind about that trial?
+
+89
+00:14:46.095 --> 00:15:01.399
+<v Sam>Two things. These were early 2025 tools, and the authors examined 20 properties of their setting and found the slowdown robust, though they say experimental artifacts can't be entirely ruled out. So don't trust your gut on speed, measure it.
+
+90
+00:15:01.699 --> 00:15:05.203
+<v Bob>Lena, and what's the caveat on the DORA numbers?
+
+91
+00:15:05.503 --> 00:15:20.203
+<v Lena>They come from annual surveys, and the authors say AI doesn't appear to be a panacea: 39 percent of respondents reported little to no trust in AI-generated code. They encourage teams to replicate the findings in their own context.
+
+92
+00:15:20.503 --> 00:15:23.245
+<v Bob>And what's our own caveat on Addy's piece?
+
+93
+00:15:23.545 --> 00:15:39.012
+<v Alice>First, he says there's plenty of evidence slop is 1000 times cheaper, but the article doesn't show it. And he admits he writes from the perspective of someone at an AI lab, while most folks have a token budget, so he suggests just one ambitious task.
+
+94
+00:15:39.312 --> 00:15:44.348
+<v Bob>Time for Builder's Corner. Alice, how do I try this on one project this week?
+
+95
+00:15:44.648 --> 00:15:56.324
+<v Alice>Pick a project you've been putting off because it seems too big. Take its estimate, divide it by a number like 30, and ask what would have to be true to hit that date. Write down everything in the way.
+
+96
+00:15:56.624 --> 00:15:58.978
+<v Bob>And then I just unleash the agent on it?
+
+97
+00:15:59.278 --> 00:16:14.698
+<v Alice>Not yet. Some obstacles are only there because building used to be slow, so try without them; the rest are checks you don't have yet, so build those first. Then give the agent the goal, guardrails, a clear definition of done and a way to check its work.
+
+98
+00:16:14.998 --> 00:16:16.969
+<v Bob>And how will I know if it's working?
+
+99
+00:16:17.269 --> 00:16:32.573
+<v Alice>Watch your revert rate, how long decisions take, and whether you kill things on time. If reverts start climbing, fix your checks before you add another zero. And if the agent can't do it yet, add it to your impossible list and try again when the next model comes out.
+
+100
+00:16:32.873 --> 00:16:36.423
+<v Bob>So, Alice, what should listeners remember from this one?
+
+101
+00:16:36.723 --> 00:16:53.931
+<v Alice>First, move the machines: before you ask an agent to do your plan faster, ask if you'd still make the same plan today. Second, ten-times production is easy, ten-times validated production is the goal. Third, only add zeros as fast as your checks can keep up.
+
+102
+00:16:54.231 --> 00:16:56.376
+<v Bob>What's still open after all this?
+
+103
+00:16:56.676 --> 00:17:09.281
+<v Alice>Whether teams can build checks as fast as agents build features: the code quality study saw complexity keep rising. And my guess is that impossible lists will be some of the most interesting files in our repos next year.
+
+104
+00:17:09.581 --> 00:17:13.647
+<v Bob>And whether that trial's slowdown still holds with the models we have now.
+
+105
+00:17:13.947 --> 00:17:23.325
+<v Alice>Which is exactly the kind of question an impossible list answers: rerun it as models and checks improve, and let your ambition rise with the results.
+
+106
+00:17:23.625 --> 00:17:30.750
+<v Bob>Thanks to Addy Osmani for "Your Ambition is your Agent's Bottleneck.", and to Maya, Sam and Lena for joining us.
+
+107
+00:17:31.050 --> 00:17:43.157
+<v Alice>And thanks to Tim Harford at BBC News and Astro Teller in Wired. Thanks also to Hao He and colleagues, to Nathen Harvey and Derek DeBellis at Google Cloud, and to Joel Becker and colleagues.
+
+108
+00:17:43.457 --> 00:17:48.237
+<v Bob>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

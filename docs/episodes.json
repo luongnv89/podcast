@@ -24,8 +24,94 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-07T05:11:40Z",
+  "updated": "2026-12-07T07:00:02Z",
   "episodes": [
+    {
+      "id": "2026-12-07_your-ambition-is-your-agent-s-bottleneck",
+      "title": "AI Agents: Divide Your Estimate by 30 and Aim 10x Higher (Addy Osmani)",
+      "summary": [
+        "Addy Osmani's X article \"Your Ambition is your Agent's Bottleneck.\" says the 10-100x version of your goals may already be within reach: the limit is you.",
+        "Bob and Alice unpack the steam-to-electric factory story, ten times versus ten percent, the divide-by-30 estimate, four product ambitions and an impossible list.",
+        "Guests bring He et al. on code quality after agent adoption, the 2024 DORA report on delivery stability, and Becker et al.'s trial where AI slowed developers by 19%."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-07T06:56:49Z",
+      "duration_s": 1074.837,
+      "size_bytes": 17198803,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-07_your-ambition-is-your-agent-s-bottleneck.mp3",
+      "audio_sha256": "b0114c47fa1a72dd8ff91372c55c0f190fe3e5251039c6cd2ec993422d5497dc",
+      "transcript": "episodes/2026-12-07_your-ambition-is-your-agent-s-bottleneck/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Your Ambition is your Agent's Bottleneck.",
+        "author": "Addy Osmani (@addyosmani)",
+        "url": "https://x.com/addyosmani/status/2128026328871952420",
+        "published": "2026-12-02T07:19:48Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "Your Ambition is your Agent's Bottleneck.",
+          "author": "Addy Osmani (@addyosmani)",
+          "url": "https://x.com/addyosmani/status/2128026328871952420"
+        },
+        {
+          "title": "Why didn't electricity immediately change manufacturing?",
+          "author": "Tim Harford",
+          "url": "https://www.bbc.com/news/business-40673694"
+        },
+        {
+          "title": "Google X Head on Moonshots: 10X Is Easier Than 10 Percent",
+          "author": "Astro Teller",
+          "url": "https://www.wired.com/2013/02/moonshots-matter-heres-how-to-make-them-happen/"
+        },
+        {
+          "title": "Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects",
+          "author": "Hao He et al.",
+          "url": "https://arxiv.org/abs/2511.04427"
+        },
+        {
+          "title": "Announcing the 2024 DORA report | Google Cloud Blog",
+          "author": "Nathen Harvey and Derek DeBellis",
+          "url": "https://cloud.google.com/blog/products/devops-sre/announcing-the-2024-dora-report"
+        },
+        {
+          "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+          "author": "Joel Becker et al.",
+          "url": "https://arxiv.org/abs/2507.09089"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"
+          ]
+        },
+        {
+          "name": "Lena",
+          "presents": [
+            "Announcing the 2024 DORA report | Google Cloud Blog"
+          ]
+        }
+      ],
+      "description": "Addy Osmani argues that AI agents can often deliver the 10x or 100x version of your goals with today's models, and that the real limits are your ambition and your checks. Bob and Alice unpack how to aim higher without scaling slop.\n\nIn this episode:\n- Steam-era factories, Paul David and moving the machines\n- The ladder of zeros and the divide-by-30 estimate\n- Verify, decide, kill, and an impossible list\n\nSources: Addy Osmani (@addyosmani); Tim Harford; Astro Teller; Hao He et al.; Nathen Harvey and Derek DeBellis; Joel Becker et al.\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI Agents Divide Your Estimate by 30 and Aim 10x Higher (Addy Osmani) (2026-12-07).mp3"
+    },
     {
       "id": "2026-12-07_morning-edition-monday-7-december-2026",
       "title": "OpenAI, Anthropic Find Crypto Flaws, NSA Eyes Rules | AI Daily 7 Dec",

@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Mon, 07 Dec 2026 05:11:40 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 07:00:02 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-07_your-ambition-is-your-agent-s-bottleneck</guid>
+    <title>AI Agents: Divide Your Estimate by 30 and Aim 10x Higher (Addy Osmani)</title>
+    <link>https://luongnv.com/podcast/#2026-12-07_your-ambition-is-your-agent-s-bottleneck</link>
+    <description>Addy Osmani's X article "Your Ambition is your Agent's Bottleneck." says the 10-100x version of your goals may already be within reach: the limit is you.
+
+Bob and Alice unpack the steam-to-electric factory story, ten times versus ten percent, the divide-by-30 estimate, four product ambitions and an impossible list.
+
+Guests bring He et al. on code quality after agent adoption, the 2024 DORA report on delivery stability, and Becker et al.'s trial where AI slowed developers by 19%.
+
+Sources:
+- Your Ambition is your Agent's Bottleneck., Addy Osmani (@addyosmani) (https://x.com/addyosmani/status/2128026328871952420)
+- Why didn't electricity immediately change manufacturing?, Tim Harford (https://www.bbc.com/news/business-40673694)
+- Google X Head on Moonshots: 10X Is Easier Than 10 Percent, Astro Teller (https://www.wired.com/2013/02/moonshots-matter-heres-how-to-make-them-happen/)
+- Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects, Hao He et al. (https://arxiv.org/abs/2511.04427)
+- Announcing the 2024 DORA report | Google Cloud Blog, Nathen Harvey and Derek DeBellis (https://cloud.google.com/blog/products/devops-sre/announcing-the-2024-dora-report)
+- Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity, Joel Becker et al. (https://arxiv.org/abs/2507.09089)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Addy Osmani's X article "Your Ambition is your Agent's Bottleneck." says the 10-100x version of your goals may already be within reach: the limit is you.</p><p>Bob and Alice unpack the steam-to-electric factory story, ten times versus ten percent, the divide-by-30 estimate, four product ambitions and an impossible list.</p><p>Guests bring He et al. on code quality after agent adoption, the 2024 DORA report on delivery stability, and Becker et al.'s trial where AI slowed developers by 19%.</p><p>Sources:</p><ul><li>Your Ambition is your Agent's Bottleneck., Addy Osmani (@addyosmani): <a href="https://x.com/addyosmani/status/2128026328871952420">https://x.com/addyosmani/status/2128026328871952420</a></li><li>Why didn't electricity immediately change manufacturing?, Tim Harford: <a href="https://www.bbc.com/news/business-40673694">https://www.bbc.com/news/business-40673694</a></li><li>Google X Head on Moonshots: 10X Is Easier Than 10 Percent, Astro Teller: <a href="https://www.wired.com/2013/02/moonshots-matter-heres-how-to-make-them-happen/">https://www.wired.com/2013/02/moonshots-matter-heres-how-to-make-them-happen/</a></li><li>Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects, Hao He et al.: <a href="https://arxiv.org/abs/2511.04427">https://arxiv.org/abs/2511.04427</a></li><li>Announcing the 2024 DORA report | Google Cloud Blog, Nathen Harvey and Derek DeBellis: <a href="https://cloud.google.com/blog/products/devops-sre/announcing-the-2024-dora-report">https://cloud.google.com/blog/products/devops-sre/announcing-the-2024-dora-report</a></li><li>Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity, Joel Becker et al.: <a href="https://arxiv.org/abs/2507.09089">https://arxiv.org/abs/2507.09089</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Mon, 07 Dec 2026 06:56:49 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media/2026-12-07_your-ambition-is-your-agent-s-bottleneck.mp3?v=b0114c47" length="17198803" type="audio/mpeg"/>
+    <itunes:duration>1075</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-07_your-ambition-is-your-agent-s-bottleneck/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-07_morning-edition-monday-7-december-2026</guid>
     <title>OpenAI, Anthropic Find Crypto Flaws, NSA Eyes Rules | AI Daily 7 Dec</title>
