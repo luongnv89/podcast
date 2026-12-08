@@ -24,8 +24,47 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-08T16:54:15Z",
+  "updated": "2026-12-08T16:57:35Z",
   "episodes": [
+    {
+      "id": "2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by-vi",
+      "title": "Nhện Anansi: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Barker và Sinclair)",
+      "summary": [
+        "Nhện Anansi, truyện cổ Tây Phi trong West African Folk-Tales của W. H. Barker và Cecilia Sinclair (1917), kể lại bằng lời của chúng tôi.",
+        "Chú nhện Anansi muốn mọi câu chuyện mang tên mình, nên Nyankupon đòi chú mang đến ong, con trăn và con hổ.",
+        "Nhờ cái đầu thông minh chứ không nhờ sức mạnh, Anansi mang được cả ba, và từ đó có chuyện của Anansi. Chúc bé ngủ ngon."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "vi",
+      "format": "bedtime-story",
+      "published": "2026-12-08T16:50:47Z",
+      "duration_s": 297.341,
+      "size_bytes": 4759415,
+      "audio": "https://luongnv.com/once-upon-a-time-vi-media/2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by-vi.mp3",
+      "audio_sha256": "54b274875eaa461513ab1dbcb246a249179d8216ee52ba8071c8700c155f1929",
+      "transcript": "episodes/2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by-vi/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "How We Got the Name \"Spider Tales\"",
+        "author": "W. H. Barker and Cecilia Sinclair",
+        "url": "https://surlalunefairytales.com/oldsite/books/africa/barker/howwegotspidertales.html",
+        "published": null,
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Call to Adventure\", \"Golly Gee\", \"Marty Gots a Plan\", \"Winner Winner!\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by",
+      "image": {
+        "square": "art/2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by/square.jpg",
+        "wide": "art/2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by/wide.jpg",
+        "thumb": "art/2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by/thumb.jpg",
+        "alt": "Pencil drawing of Anansi the Spider, a friendly striped spider on his silver thread, beside a clay jar with buzzing bees on a sunny African savanna"
+      },
+      "description": "Nhện Anansi, truyện cổ Tây Phi trong West African Folk-Tales của Barker và Sinclair, kể lại bằng lời của chúng tôi cho giờ đi ngủ. Chú nhện muốn mọi câu chuyện mang tên mình, và vị tù trưởng bầu trời giao cho chú ba thử thách.\n\nTrong tập này:\n- Cái hũ đầy ong vo ve\n- Con trăn và cây gậy dài\n- Con hổ muốn thấy điều tuyệt vời\n\nNguồn: W. H. Barker và Cecilia Sinclair, West African Folk-Tales\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Nhện Anansi truyện kể trước giờ ngủ cho bé, bản kể lại (theo Barker và Sinclair) (2026-12-08).mp3"
+    },
     {
       "id": "2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by",
       "title": "Anansi the Spider: Bedtime Story for Kids, Our Retelling (after Barker and Sinclair)",
