@@ -180,6 +180,10 @@ h1 .ai, h1 .hl { color: var(--accent); }
 .sc-go { grid-column: 1 / -1; justify-self: start; font-size: 14px; font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
 .show-card:hover .sc-go { color: var(--accent); }
 .hub-note { margin: 0 0 24px; color: var(--text-2); }
+/* The latest-episode box and the links row sit above the card's link layer: only their
+   controls take clicks, so a click anywhere else on the card opens the show page. */
+.sc-latest, .sc-links { pointer-events: none; }
+.sc-latest .play, .sc-title, .sc-links a { pointer-events: auto; }
 
 /* ---------- Toolbar: sticky so tabs, search and sort are always in reach ---------- */
 .toolbar {

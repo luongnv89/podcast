@@ -27,14 +27,14 @@
     { key: "marketing", name: "Marketing in AI Era Show", page: "marketing/", cover: "marketing/cover-400.jpg", cls: "marketing-show",
       tagline: "Growth and marketing ideas, made clear for the AI era.",
       links: {
-        spotify: "https://open.spotify.com/show/3xRtynbvAZP7pV1rC3O0I2",   // submitted 2026-12-08, not public yet: null hides it
+        spotify: "https://open.spotify.com/show/3xRtynbvAZP7pV1rC3O0I2",   // submitted 2026-12-08, not public yet; null hides it until it is
         apple: null,
         youtube: null,
       } },
     { key: "gazette", name: "AI Gazette Show", page: "gazette/", cover: "gazette/cover-400.jpg", cls: "gazette-show",
       tagline: "The day’s AI news, made clear for builders.",
       links: {
-        spotify: "https://open.spotify.com/show/2AggM3rMkHGmMf5epB0RrF",   // submitted 2026-12-08, not public yet: null hides it
+        spotify: "https://open.spotify.com/show/2AggM3rMkHGmMf5epB0RrF",   // submitted 2026-12-08, not public yet; null hides it until it is
         apple: null,
         youtube: null,
       } },
@@ -1380,18 +1380,20 @@
     if (location.hash.length < 2 && route([])) return;
     fetch(DATA_URL, { cache: "no-cache" })
       .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then((data) => data, () => null)   // only a failed load is "could not be loaded"
       .then((data) => {
+        if (!data) {
+          // The static links to the four show pages stay; an old tab link still goes on.
+          if (route([])) return;
+          $("hub").removeAttribute("aria-busy");
+          $("hub-note").hidden = false;
+          return;
+        }
         const all = Array.isArray(data.episodes) ? data.episodes.filter((e) => e && e.id) : [];
         if (route(all)) return;
         for (const e of all) { e.audio = resolveAudio(e.audio); e.transcript = resolve(e.transcript); }
         renderHub(all);
         addEventListener("hashchange", () => route(all));
-      })
-      .catch(() => {
-        // The static links to the four show pages stay; an old tab link still goes on.
-        if (route([])) return;
-        $("hub").removeAttribute("aria-busy");
-        $("hub-note").hidden = false;
       });
   }
 
