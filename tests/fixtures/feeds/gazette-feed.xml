@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+  <title>AI Gazette Show</title>
+  <link>https://luongnv.com/podcast/?tab=daily</link>
+  <atom:link href="https://luongnv.com/podcast/gazette/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
+  <itunes:summary>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
+  <language>en</language>
+  <lastBuildDate>Tue, 10 Nov 2026 09:00:00 +0000</lastBuildDate>
+  <itunes:author>AI Gazette Show</itunes:author>
+  <itunes:owner>
+    <itunes:name>Build Wiz AI</itunes:name>
+    <itunes:email>buildwizai@gmail.com</itunes:email>
+  </itunes:owner>
+  <itunes:image href="https://luongnv.com/podcast/gazette/cover-3000.jpg"/>
+  <image>
+    <url>https://luongnv.com/podcast/gazette/cover-3000.jpg</url>
+    <title>AI Gazette Show</title>
+    <link>https://luongnv.com/podcast/?tab=daily</link>
+  </image>
+  <itunes:category text="News">
+    <itunes:category text="Tech News"/>
+  </itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">weekly-1</guid>
+    <title>AI Weekly 8 Nov</title>
+    <link>https://luongnv.com/podcast/?tab=daily#weekly-1</link>
+    <description>The week.
+
+Written and voiced with AI.</description>
+    <content:encoded><![CDATA[<p>The week.</p><p>Written and voiced with AI.</p>]]></content:encoded>
+    <pubDate>Sun, 08 Nov 2026 07:00:00 +0000</pubDate>
+    <enclosure url="https://luongnv.com/podcast-media/weekly-1.mp3?v=00000000" length="8901" type="audio/mpeg"/>
+    <itunes:duration>1500</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <guid isPermaLink="false">daily-1</guid>
+    <title>AI Daily 6 Nov</title>
+    <link>https://luongnv.com/podcast/?tab=daily#daily-1</link>
+    <description>Models.
+
+Money.
+
+Policy.
+
+Sources:
+- Story one, Wire (https://example.com/1)
+- Story two (https://example.com/2)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Models.</p><p>Money.</p><p>Policy.</p><p>Sources:</p><ul><li>Story one, Wire: <a href="https://example.com/1">https://example.com/1</a></li><li>Story two: <a href="https://example.com/2">https://example.com/2</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Fri, 06 Nov 2026 07:00:00 +0000</pubDate>
+    <enclosure url="https://luongnv.com/podcast-media/daily-1.mp3?v=ffffffff" length="7890" type="audio/mpeg"/>
+    <itunes:duration>480</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+</channel>
+</rss>

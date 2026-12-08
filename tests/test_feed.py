@@ -11,6 +11,7 @@ import contextlib
 import importlib.util
 import io
 import json
+import re
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
@@ -163,13 +164,13 @@ class FeedTest(unittest.TestCase):
         self.assertEqual(guids, ["pod", "pod-old"])  # no story, no Vietnamese, not opted out
         self.assertNotIn("pod", [i.findtext("guid") for i in self.channel("en").findall("item")])
 
-    def test_daily_episode_stays_in_the_build_wiz_feed_not_the_story_feeds(self) -> None:
+    def test_daily_episode_is_in_neither_the_build_wiz_feed_nor_the_story_feeds(self) -> None:
         self.index["episodes"].append(
             {"id": "daily-1", "title": "AI news, Nov 12", "show": "Build Wiz AI Show",
              "language": "en", "format": "podcast-2host", "category": "daily",
              "published": "2026-11-12T07:50:00Z", "audio": "episodes/daily-1/episode.mp3"})
         guids = [i.findtext("guid") for i in self.channel("buildwiz").findall("item")]
-        self.assertEqual(guids, ["daily-1", "pod"])
+        self.assertEqual(guids, ["pod"])  # #66: the AI Gazette Show has it
         for lang in ("en", "fr", "vi"):
             with self.subTest(lang=lang):
                 self.assertNotIn("daily-1", [i.findtext("guid") for i in self.channel(lang).findall("item")])
@@ -210,7 +211,11 @@ class FeedTest(unittest.TestCase):
 FIXTURES = ROOT / "tests" / "fixtures" / "feeds"
 FIXTURE_NOW = datetime(2026, 11, 10, 9, 0, tzinfo=timezone.utc)
 # The fixture feeds were rendered by feed.py before podcast #59 (see tests/fixtures/feeds).
-EXISTING = {"en": "feed-en.xml", "fr": "feed-fr.xml", "vi": "feed-vi.xml", "buildwiz": "feed.xml"}
+EXISTING = {"en": "feed-en.xml", "fr": "feed-fr.xml", "vi": "feed-vi.xml"}
+# Build Wiz AI Show's feed before #66, with the marketing and daily episodes still in it.
+BUILDWIZ_BEFORE_66 = "feed.xml"
+# The show feeds rendered by feed.py before podcast #66.
+SHOW_FIXTURES = {"marketing": "marketing-feed.xml", "gazette": "gazette-feed.xml"}
 SHOWS = {
     # key: (title, category, subcategory, cover, tab)
     "marketing": ("Marketing in AI Era Show", "Business", "Marketing", "marketing/cover-3000.jpg", "marketing"),
@@ -220,7 +225,8 @@ SHOWS = {
 
 class ShowFeedsTest(unittest.TestCase):
     """Podcast #59: Marketing in AI Era Show and AI Gazette Show, built from the Build Wiz AI
-    Show episodes of one category, and the existing feeds byte-for-byte as before."""
+    Show episodes of one category, and the existing feeds byte-for-byte as before. Podcast
+    #66: those episodes leave Build Wiz AI Show's own feed."""
 
     def setUp(self) -> None:
         self.tmp = tempfile.TemporaryDirectory()
@@ -261,9 +267,54 @@ class ShowFeedsTest(unittest.TestCase):
         guids = [i.findtext("guid") for i in self.channel("gazette").findall("item")]
         self.assertEqual(guids, ["weekly-1", "daily-1"])  # not the entry without audio
 
-    def test_build_wiz_feed_keeps_marketing_and_daily_episodes(self) -> None:
+    def test_show_feeds_are_byte_for_byte_unchanged(self) -> None:
+        for key, name in SHOW_FIXTURES.items():
+            with self.subTest(key=key):
+                self.assertEqual(self.render(key), (FIXTURES / name).read_text(encoding="utf-8"))
+
+    def test_build_wiz_feed_leaves_out_marketing_and_daily_episodes(self) -> None:
         guids = [i.findtext("guid") for i in self.channel("buildwiz").findall("item")]
-        self.assertEqual(guids, ["weekly-1", "mk-1", "ai-1", "daily-1", "mk-2", "nocat"])
+        # An ai entry and one without a category stay; no marketing, no daily, no weekly.
+        self.assertEqual(guids, ["ai-1", "nocat"])
+
+    def test_build_wiz_feed_is_the_old_one_without_the_show_episodes(self) -> None:
+        old = (FIXTURES / BUILDWIZ_BEFORE_66).read_text(encoding="utf-8")
+        gone = {"weekly-1", "mk-1", "daily-1", "mk-2"}
+        blocks = re.findall(r"  <item>\n.*?  </item>\n", old, flags=re.S)
+        self.assertEqual(len(blocks), 6)
+        expected = old
+        for block in blocks:
+            if re.search(r'<guid isPermaLink="false">(.*?)</guid>', block).group(1) in gone:
+                expected = expected.replace(block, "")
+        # Channel and the ai/no-category items byte for byte; only the four items left.
+        self.assertEqual(self.render("buildwiz"), expected)
+
+    def test_build_wiz_feed_keeps_any_other_category(self) -> None:
+        next(e for e in self.index["episodes"] if e["id"] == "nocat")["category"] = "others"
+        self.assertEqual(list(self.items("buildwiz")), ["ai-1", "nocat"])
+
+    def test_an_odd_category_value_breaks_no_feed(self) -> None:
+        next(e for e in self.index["episodes"] if e["id"] == "nocat")["category"] = ["marketing"]
+        for key in feed.FEEDS:
+            with self.subTest(key=key):
+                self.render(key)  # no TypeError
+        self.assertIn("nocat", self.items("buildwiz"))  # not a show category
+
+    def test_show_categories_are_every_episode_category_in_feeds(self) -> None:
+        self.assertEqual(feed.show_categories(), {"marketing", "daily"})
+
+    def test_a_new_show_feed_leaves_the_build_wiz_feed_by_itself(self) -> None:
+        tools = dict(next(e for e in self.index["episodes"] if e["id"] == "ai-1"),
+                     id="tools-1", category="tools", published="2026-11-09T12:00:00Z")
+        self.index["episodes"].append(tools)
+        self.assertIn("tools-1", self.items("buildwiz"))  # no show for ``tools`` yet
+        show = dict(feed.FEEDS["marketing"], episode_category="tools", file="tools/feed.xml")
+        with mock.patch.dict(feed.FEEDS, {"tools": show}):
+            self.assertIn("tools", feed.show_categories())
+            self.assertEqual(list(self.items("buildwiz")), ["ai-1", "nocat"])
+            self.assertEqual(list(self.items("tools")), ["tools-1"])
+            self.assertEqual(list(self.items("marketing")), ["mk-1", "mk-2"])
+        self.assertIn("tools-1", self.items("buildwiz"))
 
     def test_entry_without_category_is_in_no_show_feed(self) -> None:
         nocat = next(e for e in self.index["episodes"] if e["id"] == "nocat")
@@ -287,10 +338,12 @@ class ShowFeedsTest(unittest.TestCase):
                 self.assertNotIn("s-en", self.items(key))
                 self.assertIn("s-en", self.items("en"))
 
-    def test_an_item_is_the_same_episode_in_both_feeds(self) -> None:
+    def test_an_item_is_the_same_episode_it_was_in_the_build_wiz_feed(self) -> None:
+        old = ET.parse(FIXTURES / BUILDWIZ_BEFORE_66).getroot().find("channel")
+        before = {i.findtext("guid"): i for i in old.findall("item")}
         for key, guid in (("marketing", "mk-1"), ("gazette", "daily-1")):
             with self.subTest(key=key):
-                show, main = self.items(key)[guid], self.items("buildwiz")[guid]
+                show, main = self.items(key)[guid], before[guid]
                 url = show.find("enclosure").get("url")
                 sha = next(e for e in self.index["episodes"] if e["id"] == guid)["audio_sha256"]
                 self.assertEqual(url, f"https://luongnv.com/podcast-media/{guid}.mp3?v={sha[:8]}")
@@ -350,12 +403,18 @@ class ShowFeedsTest(unittest.TestCase):
             ET.parse(self.site / key / "feed.xml")  # valid XML on disk
         later = datetime(2026, 11, 11, 9, 0, tzinfo=timezone.utc)
         self.assertEqual(feed.write_feeds(self.site, later), [])
-        # A new daily episode changes Build Wiz AI Show's feed and the gazette only.
+        # A new daily episode changes the gazette only (#66: not Build Wiz AI Show's feed).
         self.index["episodes"].append(dict(next(e for e in self.index["episodes"] if e["id"] == "daily-1"),
                                            id="daily-2", published="2026-11-11T07:00:00Z"))
         (self.site / "episodes.json").write_text(json.dumps(self.index), encoding="utf-8")
         names = sorted(p.relative_to(self.site).as_posix() for p in feed.write_feeds(self.site, later))
-        self.assertEqual(names, ["feed.xml", "gazette/feed.xml"])
+        self.assertEqual(names, ["gazette/feed.xml"])
+        # A new ai episode changes Build Wiz AI Show's feed only.
+        self.index["episodes"].append(dict(next(e for e in self.index["episodes"] if e["id"] == "ai-1"),
+                                           id="ai-2", published="2026-11-11T08:00:00Z"))
+        (self.site / "episodes.json").write_text(json.dumps(self.index), encoding="utf-8")
+        names = sorted(p.relative_to(self.site).as_posix() for p in feed.write_feeds(self.site, later))
+        self.assertEqual(names, ["feed.xml"])
 
     def test_list_shows_the_new_feeds(self) -> None:
         out = io.StringIO()
@@ -366,6 +425,14 @@ class ShowFeedsTest(unittest.TestCase):
         self.assertEqual(report["feeds"]["gazette"]["url"], "https://luongnv.com/podcast/gazette/feed.xml")
         self.assertEqual([e["id"] for e in report["feeds"]["marketing"]["episodes"]], ["mk-1", "mk-2"])
         self.assertEqual([e["id"] for e in report["feeds"]["gazette"]["episodes"]], ["weekly-1", "daily-1"])
+
+    def test_the_site_build_wiz_feed_holds_no_show_episode(self) -> None:
+        index = json.loads((feed.SITE / feed.INDEX).read_text(encoding="utf-8"))
+        category = {e.get("id"): e.get("category") for e in index["episodes"]}
+        channel = ET.parse(feed.SITE / feed.FEEDS["buildwiz"]["file"]).getroot().find("channel")
+        guids = [i.findtext("guid") for i in channel.findall("item")]
+        self.assertEqual(guids, [e["id"] for e in feed.feed_episodes(index, "buildwiz")])
+        self.assertFalse({category[g] for g in guids} & {"marketing", "daily"})
 
     def test_every_channel_cover_is_a_3000_px_jpeg_on_the_site(self) -> None:
         for key, meta in feed.FEEDS.items():
