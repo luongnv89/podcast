@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Tue, 08 Dec 2026 12:48:49 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 23:38:22 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-08_building-persistent-agents</guid>
+    <title>Persistent AI Agents: Keep Always-On Agents From Cheating (LangChain)</title>
+    <link>https://luongnv.com/podcast/#2026-12-08_building-persistent-agents</link>
+    <description>LangChain's white paper "Building Persistent Agents": why AI agents that pursue one goal for weeks are hard to keep on track, and how to design, observe and govern them.
+
+Bob and Alice unpack goals, always-on triggers, memory and dreaming, durable execution and traces, with gardeners, night nurses, save points and house keys.
+
+Guests bring Thomas Kwa's long-task time horizons, Simon Willison's lethal trifecta and Bruce Schneier's case that agent memory becomes a liability.
+
+Sources:
+- Building Persistent Agents, Sydney Runkle, Victor Moreira, Harrison Chase and Nathan Drezner (https://www.langchain.com/blog/building-persistent-agents)
+- Effective harnesses for long-running agents, Anthropic (https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)
+- MemGPT: Towards LLMs as Operating Systems, Charles Packer et al. (https://arxiv.org/abs/2310.08560)
+- Measuring AI Ability to Complete Long Software Tasks, Thomas Kwa et al. (https://arxiv.org/abs/2503.14499)
+- The lethal trifecta for AI agents: private data, untrusted content, and external communication, Simon Willison (https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/)
+- Agentic AI’s OODA Loop Problem - Schneier on Security, Bruce Schneier (https://www.schneier.com/blog/archives/2025/10/agentic-ais-ooda-loop-problem.html)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>LangChain's white paper "Building Persistent Agents": why AI agents that pursue one goal for weeks are hard to keep on track, and how to design, observe and govern them.</p><p>Bob and Alice unpack goals, always-on triggers, memory and dreaming, durable execution and traces, with gardeners, night nurses, save points and house keys.</p><p>Guests bring Thomas Kwa's long-task time horizons, Simon Willison's lethal trifecta and Bruce Schneier's case that agent memory becomes a liability.</p><p>Sources:</p><ul><li>Building Persistent Agents, Sydney Runkle, Victor Moreira, Harrison Chase and Nathan Drezner: <a href="https://www.langchain.com/blog/building-persistent-agents">https://www.langchain.com/blog/building-persistent-agents</a></li><li>Effective harnesses for long-running agents, Anthropic: <a href="https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents">https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents</a></li><li>MemGPT: Towards LLMs as Operating Systems, Charles Packer et al.: <a href="https://arxiv.org/abs/2310.08560">https://arxiv.org/abs/2310.08560</a></li><li>Measuring AI Ability to Complete Long Software Tasks, Thomas Kwa et al.: <a href="https://arxiv.org/abs/2503.14499">https://arxiv.org/abs/2503.14499</a></li><li>The lethal trifecta for AI agents: private data, untrusted content, and external communication, Simon Willison: <a href="https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/">https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/</a></li><li>Agentic AI’s OODA Loop Problem - Schneier on Security, Bruce Schneier: <a href="https://www.schneier.com/blog/archives/2025/10/agentic-ais-ooda-loop-problem.html">https://www.schneier.com/blog/archives/2025/10/agentic-ais-ooda-loop-problem.html</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Tue, 08 Dec 2026 23:34:50 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media/2026-12-08_building-persistent-agents.mp3?v=c35d6761" length="16565594" type="audio/mpeg"/>
+    <itunes:duration>1035</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-08_building-persistent-agents/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-08_forward-deployed-engineering-101-why-every-fde</guid>
     <title>AI Evals: Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni)</title>

@@ -24,8 +24,94 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-08T17:28:53Z",
+  "updated": "2026-12-08T23:38:21Z",
   "episodes": [
+    {
+      "id": "2026-12-08_building-persistent-agents",
+      "title": "Persistent AI Agents: Keep Always-On Agents From Cheating (LangChain)",
+      "summary": [
+        "LangChain's white paper \"Building Persistent Agents\": why AI agents that pursue one goal for weeks are hard to keep on track, and how to design, observe and govern them.",
+        "Bob and Alice unpack goals, always-on triggers, memory and dreaming, durable execution and traces, with gardeners, night nurses, save points and house keys.",
+        "Guests bring Thomas Kwa's long-task time horizons, Simon Willison's lethal trifecta and Bruce Schneier's case that agent memory becomes a liability."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-08T23:34:50Z",
+      "duration_s": 1035.264,
+      "size_bytes": 16565594,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-08_building-persistent-agents.mp3",
+      "audio_sha256": "c35d67614eeb3b87c6e4c889e39fa597b62799b9807c7fe1a2459f45c6c4eb0c",
+      "transcript": "episodes/2026-12-08_building-persistent-agents/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Building Persistent Agents",
+        "author": "Sydney Runkle, Victor Moreira, Harrison Chase and Nathan Drezner",
+        "url": "https://www.langchain.com/blog/building-persistent-agents",
+        "published": "2026-12-08T16:45:00Z",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "Building Persistent Agents",
+          "author": "Sydney Runkle, Victor Moreira, Harrison Chase and Nathan Drezner",
+          "url": "https://www.langchain.com/blog/building-persistent-agents"
+        },
+        {
+          "title": "Effective harnesses for long-running agents",
+          "author": "Anthropic",
+          "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents"
+        },
+        {
+          "title": "MemGPT: Towards LLMs as Operating Systems",
+          "author": "Charles Packer et al.",
+          "url": "https://arxiv.org/abs/2310.08560"
+        },
+        {
+          "title": "Measuring AI Ability to Complete Long Software Tasks",
+          "author": "Thomas Kwa et al.",
+          "url": "https://arxiv.org/abs/2503.14499"
+        },
+        {
+          "title": "The lethal trifecta for AI agents: private data, untrusted content, and external communication",
+          "author": "Simon Willison",
+          "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/"
+        },
+        {
+          "title": "Agentic AI’s OODA Loop Problem - Schneier on Security",
+          "author": "Bruce Schneier",
+          "url": "https://www.schneier.com/blog/archives/2025/10/agentic-ais-ooda-loop-problem.html"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Measuring AI Ability to Complete Long Software Tasks"
+          ]
+        },
+        {
+          "name": "Lena",
+          "presents": [
+            "The lethal trifecta for AI agents: private data, untrusted content, and external communication"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "Agentic AI’s OODA Loop Problem - Schneier on Security"
+          ]
+        }
+      ],
+      "description": "LangChain's white paper \"Building Persistent Agents\" shows how to keep always-on AI agents, which pursue one goal for weeks, from cheating, drifting or leaking data. Behavior, not the model, is the hard part.\n\nIn this episode:\n- Goals, triggers, memory and multiplayer agents\n- Designed, observed and governed behavior\n- The lethal trifecta and memory as a liability\n\nSources: Sydney Runkle, Victor Moreira, Harrison Chase and Nathan Drezner; Anthropic; Charles Packer et al.; Thomas Kwa et al.; Simon Willison; Bruce Schneier\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Persistent AI Agents Keep Always-On Agents From Cheating (LangChain) (2026-12-09).mp3"
+    },
     {
       "id": "2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by-fr",
       "title": "Anansi l'araignée : histoire du soir pour enfants, notre version (d'après Barker et Sinclair)",
