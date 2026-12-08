@@ -398,11 +398,13 @@ class CopyTitleTest(unittest.TestCase):
         self.assertLess(self.js.index("actions.append(titleBtn);"), self.js.index("actions.append(descBtn);"))
 
     def test_every_page_loads_the_bumped_assets(self) -> None:
-        for page in ("index.html", "stories/index.html", "stories/en/index.html", "stories/fr/index.html", "stories/vi/index.html"):
+        # 202612081200: the show hub and the show pages (podcast #62).
+        for page in ("index.html", "ai/index.html", "marketing/index.html", "gazette/index.html",
+                     "stories/index.html", "stories/en/index.html", "stories/fr/index.html", "stories/vi/index.html"):
             with self.subTest(page=page):
                 html = (DOCS / page).read_text(encoding="utf-8")
-                self.assertIn("site.js?v=202611191200", html)
-                self.assertIn("site.css?v=202611191200", html)
+                self.assertIn("site.js?v=202612081200", html)
+                self.assertIn("site.css?v=202612081200", html)
 
 
 if __name__ == "__main__":

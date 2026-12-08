@@ -581,29 +581,38 @@ class SiteMigrationTest(unittest.TestCase):
             self.assertTrue(audio_is_published(e), e["id"])
 
     def test_both_pages_share_the_index_and_script(self) -> None:
-        main = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+        main = (ROOT / "docs" / "ai" / "index.html").read_text(encoding="utf-8")
         stories = (ROOT / "docs" / "stories" / "index.html").read_text(encoding="utf-8")
-        self.assertIn('href="stories/en/"', main)
+        self.assertIn('href="../stories/"', main)
         self.assertNotIn('id: "bedtime"', main)
         # Both pages load the same shared script and stylesheet, with the same cache-busting version.
-        main_v = re.search(r'<script src="site\.js\?v=(\w+)"></script>', main)
+        main_v = re.search(r'<script src="\.\./site\.js\?v=(\w+)"></script>', main)
         story_v = re.search(r'<script src="\.\./site\.js\?v=(\w+)"></script>', stories)
         self.assertTrue(main_v and story_v)
         self.assertEqual(main_v.group(1), story_v.group(1))
-        self.assertIn(f'href="site.css?v={main_v.group(1)}"', main)
+        self.assertIn(f'href="../site.css?v={main_v.group(1)}"', main)
         self.assertIn(f'href="../site.css?v={main_v.group(1)}"', stories)
+        self.assertIn('data: "../episodes.json"', main)
         self.assertIn('data: "../episodes.json"', stories)
         self.assertIn("<h1>Once Upon a <span", stories)
         self.assertEqual([s["name"] for s in self.data["shows"]], [BUILD, STORY])
+        self.assertEqual([s["page"] for s in publish.SHOWS], ["ai/", "stories/"])
 
-    def test_build_wiz_tabs_include_daily_after_ai(self) -> None:
-        main = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
-        tabs = main[main.index("tabs: ["):main.index("],\n  };")]
-        self.assertEqual(re.findall(r'\{ id: "(\w+)"', tabs), ["ai", "daily", "marketing", "others"])
-        self.assertIn('{ id: "daily", label: "Daily", empty: "No daily episodes yet.",', tabs)
-        self.assertIn('"The AI news of the last day, in about eight minutes. ", ["Bob"], " and ", '
-                      '["Alice"], " unpack the stories every morning."', tabs)
-
+    def test_each_tab_is_its_own_show_page(self) -> None:
+        # The old tabs of Build Wiz AI Show's page are show pages since the hub (podcast #62):
+        # ai (and others), daily on AI Gazette Show's, marketing on Marketing in AI Era Show's.
+        for key, words in (("ai", '"Big AI ideas, made clear for builders. <strong>Bob</strong>'),
+                           ("gazette", "The AI news of the last day, in about eight minutes. <strong>Bob</strong> and "
+                                       "<strong>Alice</strong> unpack the stories every morning."),
+                           ("marketing", "Marketing, studied one source at a time.")):
+            with self.subTest(page=key):
+                html = (ROOT / "docs" / key / "index.html").read_text(encoding="utf-8")
+                self.assertIn(f'    key: "{key}",\n', html)
+                self.assertIn(words.lstrip('"'), html)
+                tabs = html[html.index("tabs: ["):html.index("],\n  };")]
+                self.assertEqual(re.findall(r'\{ id: "(\w+)"', tabs), ["all"])
+        hub = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('legacyTabs: { ai: "ai/", others: "ai/", daily: "gazette/", marketing: "marketing/", bedtime: "stories/" },', hub)
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,13 +1,65 @@
-// The episode list and player shared by the show pages. Each page sets window.SHOW_PAGE
-// before loading this file: which show it lists, its tabs and where episodes.json is.
-// Both shows share one episodes.json; an episode's show is its "show" field, and a story
-// format always belongs to the story show (the same routing as scripts/publish.py).
+// The episode list and player shared by the show pages, and the show hub (podcast #62).
+// Each page sets window.SHOW_PAGE before loading this file: which show it lists (or hub:
+// true), its tabs and where episodes.json is. Every show shares one episodes.json; an
+// episode's show is its "show" field, and a story format always belongs to the story show
+// (the same routing as scripts/publish.py). Build Wiz AI Show's episodes are listed on one
+// of three show pages by their category (showKeyOf()).
 (() => {
   "use strict";
   const BUILD_SHOW = "Build Wiz AI Show";
   const STORY_SHOW = "Once Upon a Time Show";
   const STORY_FORMATS = ["bedtime-story", "storytelling"];
   const showOf = (e) => (STORY_FORMATS.includes(e.format) || e.show === STORY_SHOW ? STORY_SHOW : BUILD_SHOW);
+
+  // ---------- The shows (podcast #62) ----------
+  // The four shows of the hub, in its order: the show page (from the site root, next to
+  // episodes.json), the hub card's cover and tagline, the class that sets the show's accent
+  // (site.css) and its podcast-app links. A link that is null (or a commented-out line) is
+  // not shown, so adding or hiding a platform is a one-line change here.
+  const SHOWS = [
+    { key: "ai", name: BUILD_SHOW, page: "ai/", cover: "cover-400.jpg", cls: "ai-show",
+      tagline: "Big AI ideas, made clear for builders.",
+      links: {
+        spotify: "https://open.spotify.com/show/5CVKgOaJSWfKlwe6KaqO7v",
+        apple: "https://podcasts.apple.com/us/podcast/build-wiz-ai-show/id1799918505",
+        youtube: "https://www.youtube.com/@BuildWizAIShow",
+      } },
+    { key: "marketing", name: "Marketing in AI Era Show", page: "marketing/", cover: "marketing/cover-400.jpg", cls: "marketing-show",
+      tagline: "Growth and marketing ideas, made clear for the AI era.",
+      links: {
+        spotify: "https://open.spotify.com/show/3xRtynbvAZP7pV1rC3O0I2",   // submitted 2026-12-08, not public yet: null hides it
+        apple: null,
+        youtube: null,
+      } },
+    { key: "gazette", name: "AI Gazette Show", page: "gazette/", cover: "gazette/cover-400.jpg", cls: "gazette-show",
+      tagline: "The day’s AI news, made clear for builders.",
+      links: {
+        spotify: "https://open.spotify.com/show/2AggM3rMkHGmMf5epB0RrF",   // submitted 2026-12-08, not public yet: null hides it
+        apple: null,
+        youtube: null,
+      } },
+    // The stories card opens the language chooser; its links are the English show's (each
+    // language page lists its own language's).
+    { key: "stories", name: STORY_SHOW, page: "stories/", cover: "stories/cover-en-400.jpg", cls: "story-show",
+      tagline: "Gentle stories for bedtime and story time, told slowly by a warm narrator.",
+      links: {
+        spotify: "https://open.spotify.com/show/3g8kuHI0MweVLBcQu4fcXt",
+        apple: "https://podcasts.apple.com/us/podcast/once-upon-a-time-show-bedtime-stories/id6831793088",
+        youtube: "https://www.youtube.com/playlist?list=PLDwD2TjN9CAQ",
+      } },
+  ];
+  const PLATFORMS = [["spotify", "Spotify"], ["apple", "Apple Podcasts"], ["youtube", "YouTube"]];
+  // Which show page lists an episode: a story is on the stories' pages; Build Wiz AI Show's
+  // marketing episodes on Marketing in AI Era Show's, its daily ones (AI Daily, the Sunday AI
+  // Weekly) on AI Gazette Show's, and every other one (ai, others, none) on its own.
+  const showKeyOf = (e) => (showOf(e) === STORY_SHOW ? "stories" : e.category === "marketing" ? "marketing" : e.category === "daily" ? "gazette" : "ai");
+  const showByKey = (key) => SHOWS.find((s) => s.key === key) || null;
+  // A show's configured platforms, in PLATFORMS order: [[label, url]], only https links.
+  const platformLinks = (s) => PLATFORMS
+    .map(([k, label]) => [label, s && s.links && typeof s.links[k] === "string" && /^https:\/\/[^\s"<>]+$/.test(s.links[k]) ? s.links[k] : null])
+    .filter(([, url]) => url);
+  // ---------- end of the shows ----------
+
   const PAGE = Object.assign({ show: BUILD_SHOW, data: "episodes.json", tabs: [], pages: {}, legacyTabs: {} }, window.SHOW_PAGE || {});
   const DATA_URL = new URL(PAGE.data, location.href);
 
@@ -135,6 +187,7 @@
   const player = $("player");
   const seek = $("p-seek");
   const qInput = $("q");
+  const tbProgress = $("tb-progress");
   let episodes = [];        // this show's episodes (every language version)
   let units = [];           // the list's rows: one episode, or one story in several languages
   let others = [];          // the other show's, only to forward their deep links
@@ -159,12 +212,15 @@
   const primaryLang = (l) => (typeof l === "string" ? l.trim().toLowerCase().split(/[-_;]/)[0] : "");
   const langOf = (e) => primaryLang(e.language) || "en";
   const storyLang = (e) => (STORY_LANGS.includes(langOf(e)) ? langOf(e) : "en");
-  const onPage = (e) => showOf(e) === PAGE.show && (!PAGE.lang || storyLang(e) === PAGE.lang);
+  // A show page of Build Wiz AI Show's episodes (SHOW_PAGE.key: ai, marketing or gazette,
+  // podcast #62) lists the episodes of that key; a story page, its show's in its language.
+  const onPage = (e) => (PAGE.key ? showKeyOf(e) === PAGE.key : showOf(e) === PAGE.show && (!PAGE.lang || storyLang(e) === PAGE.lang));
   const pageOfShow = (show, lang) => {
     const p = Object.prototype.hasOwnProperty.call(PAGE.pages, show) ? PAGE.pages[show] : null;
     return typeof p === "string" && p ? p.replace("{lang}", lang) : null;
   };
-  const pageFor = (e) => pageOfShow(showOf(e), storyLang(e));
+  // SHOW_PAGE.pages maps a show key (ai, marketing, gazette) or, as before, a show's name.
+  const pageFor = (e) => pageOfShow(showKeyOf(e), storyLang(e)) || pageOfShow(showOf(e), storyLang(e));
   const hashId = (hash) => { try { return decodeURIComponent(String(hash || "").slice(1)); } catch { return ""; } };
   // The keys the old stories page read from its query. Anything else (fbclid, utm_*, gclid)
   // is a tracking tag a share or an ad added, not a setting.
@@ -191,6 +247,34 @@
     const lang = prefer.map(primaryLang).find((l) => STORY_LANGS.includes(l)) || "en";
     const stories = pageOfShow(STORY_SHOW, lang);
     return stories ? `${stories}${query}${hash}` : null;
+  }
+  // The hub (/podcast/, podcast #62) was Build Wiz AI Show's page with tabs. Its old links go
+  // on to the show page that lists them now: #<id> to the episode's page (via episodes.json),
+  // else ?tab=<tab> to that tab's page (SHOW_PAGE.legacyTabs; an unknown tab is the old
+  // default, ai), else an old search or sort (q, sort, order) to the old default tab's page.
+  // The rest of the query (the search, the sort, tracking tags) and the hash go along; the
+  // tab is dropped. Anything else, an unknown id or tracking tags only, stays on the hub (null).
+  const ownTab = (tab) => (Object.prototype.hasOwnProperty.call(PAGE.legacyTabs, tab) && typeof PAGE.legacyTabs[tab] === "string" && PAGE.legacyTabs[tab] ? PAGE.legacyTabs[tab] : null);
+  function hubTarget(all, hash, search) {
+    let tab = null;
+    let old = false;
+    const rest = String(search || "").replace(/^\?/, "").split("&").filter((part) => {
+      if (!part) return false;
+      let key, value;
+      try {
+        const [k, ...v] = part.split("=");
+        key = decodeURIComponent(k.replace(/\+/g, " "));
+        value = decodeURIComponent(v.join("=").replace(/\+/g, " "));
+      } catch { return true; }   // kept as it is, read as nothing
+      if (key === "tab") { if (tab === null) tab = value; return false; }
+      if (OLD_QUERY.includes(key)) old = true;
+      return true;
+    });
+    const query = rest.length ? `?${rest.join("&")}` : "";
+    const id = hashId(hash);
+    const ep = id ? all.find((e) => e && e.id === id) : null;
+    const page = (ep && pageFor(ep)) || (tab !== null ? ownTab(tab) || ownTab("ai") : old ? ownTab("ai") : null);
+    return page ? `${page}${query}${hash}` : null;
   }
   // ---------- end of page routing ----------
 
@@ -1046,7 +1130,7 @@
       const artwork = [["thumb", "640x640"]]
         .map(([kind, sizes]) => { const src = artOf(ep, kind); return src ? { src, sizes, type: "image/jpeg" } : null; })
         .filter(Boolean);
-      navigator.mediaSession.metadata = new MediaMetadata({ title: ep.title, artist: PAGE.artist || (ep.hosts || []).join(" & "), album: PAGE.show, ...(artwork.length ? { artwork } : {}) });
+      navigator.mediaSession.metadata = new MediaMetadata({ title: ep.title, artist: PAGE.artist || (showOf(ep) === STORY_SHOW ? STORY_SHOW : (ep.hosts || []).join(" & ")), album: (showByKey(showKeyOf(ep)) || {}).name || PAGE.show, ...(artwork.length ? { artwork } : {}) });
     }
     showNext();
   }
@@ -1086,7 +1170,7 @@
     seek.style.setProperty("--pct", pct);
     $("p-cur").textContent = clock(t);
     $("p-dur").textContent = clock(d);
-    $("tb-progress").style.width = pct;
+    if (tbProgress) tbProgress.style.width = pct;   // the hub has no toolbar
     if (current && d) current._bar.style.width = pct;
     highlight();
     trackProgress(false);
@@ -1141,6 +1225,7 @@
   const autoBtn = el("button", { class: "autoplay", type: "button", role: "switch", id: "p-auto", "aria-checked": String(autoplay) }, [
     el("span", { class: "sw", "aria-hidden": "true" }), el("span", { text: T.autoplay }),
   ]);
+  if (PAGE.hub) autoBtn.hidden = true;   // the hub has no list: nothing plays next
   const side = el("div", { class: "p-side" });
   speedBtn.replaceWith(side);
   side.append(autoBtn, speedBtn);
@@ -1164,30 +1249,32 @@
     }
   }
 
-  // ---------- Toolbar wiring ----------
+  // ---------- Toolbar wiring (a list page; the hub has no toolbar) ----------
   let qTimer = 0;
-  qInput.addEventListener("input", () => {
-    state.q = qInput.value;
-    $("search").classList.toggle("has-q", !!state.q);
-    clearTimeout(qTimer);
-    qTimer = setTimeout(apply, 120);
-  });
-  qInput.addEventListener("keydown", (e) => {
-    if (e.key !== "Escape") return;
-    if (qInput.value) { qInput.value = ""; state.q = ""; apply(); } else qInput.blur();
-    e.stopPropagation();
-  });
-  $("search").addEventListener("click", (e) => { if (!e.target.closest("button")) qInput.focus(); });
-  $("clear-q").addEventListener("click", () => { qInput.value = ""; state.q = ""; apply(); qInput.focus(); });
-  $("sort").addEventListener("change", (e) => { state.sort = e.target.value; state.dir = SORTS[state.sort].def; apply(); });
-  $("order").addEventListener("click", () => { state.dir = state.dir === "asc" ? "desc" : "asc"; apply(); });
-  $("clear-all").addEventListener("click", clearAll);
-  addEventListener("hashchange", () => openTarget(true));
+  if (!PAGE.hub) {
+    qInput.addEventListener("input", () => {
+      state.q = qInput.value;
+      $("search").classList.toggle("has-q", !!state.q);
+      clearTimeout(qTimer);
+      qTimer = setTimeout(apply, 120);
+    });
+    qInput.addEventListener("keydown", (e) => {
+      if (e.key !== "Escape") return;
+      if (qInput.value) { qInput.value = ""; state.q = ""; apply(); } else qInput.blur();
+      e.stopPropagation();
+    });
+    $("search").addEventListener("click", (e) => { if (!e.target.closest("button")) qInput.focus(); });
+    $("clear-q").addEventListener("click", () => { qInput.value = ""; state.q = ""; apply(); qInput.focus(); });
+    $("sort").addEventListener("change", (e) => { state.sort = e.target.value; state.dir = SORTS[state.sort].def; apply(); });
+    $("order").addEventListener("click", () => { state.dir = state.dir === "asc" ? "desc" : "asc"; apply(); });
+    $("clear-all").addEventListener("click", clearAll);
+    addEventListener("hashchange", () => openTarget(true));
+  }
 
   document.addEventListener("keydown", (e) => {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     const typing = e.target.closest("input, textarea, select, [contenteditable]");
-    if (e.key === "/" && !typing) { e.preventDefault(); qInput.focus(); qInput.select(); return; }
+    if (e.key === "/" && !typing && qInput) { e.preventDefault(); qInput.focus(); qInput.select(); return; }
     if (!current || typing || e.target.closest("button, a")) return;
     if (e.code === "Space") { e.preventDefault(); toggle(current); }
     else if (e.key === "ArrowLeft") audio.currentTime = Math.max(0, audio.currentTime - 5);
@@ -1197,16 +1284,125 @@
   // Keep the sticky toolbar's height in a variable so deep-linked rows scroll clear of it.
   const toolbar = $("toolbar");
   const measure = () => {
-    document.documentElement.style.setProperty("--toolbar-h", `${toolbar.offsetHeight}px`);
+    if (toolbar) document.documentElement.style.setProperty("--toolbar-h", `${toolbar.offsetHeight}px`);
     if (player.classList.contains("is-on")) document.documentElement.style.setProperty("--player-h", `${player.offsetHeight}px`);
   };
   if ("ResizeObserver" in window) {
     const ro = new ResizeObserver(measure);
-    ro.observe(toolbar);
+    if (toolbar) ro.observe(toolbar);
     ro.observe(player);   // the "Next:" line comes and goes
   }
   addEventListener("resize", measure);
   measure();
+
+  // ---------- The hub (podcast #62) ----------
+  // One card per show (SHOWS, in order): cover, name, tagline, episode count, the latest
+  // episode with a play button (it plays in this page's player) and the show's podcast-app
+  // links. The name links to the show page and its click area covers the whole card; the
+  // play button and the links sit above it. Counts and latest episodes come from
+  // episodes.json at load, so a new episode shows without a rebuild.
+  function hubLatest(s, eps) {
+    const newest = eps.slice().sort((a, b) => (Date.parse(b.published) || 0) - (Date.parse(a.published) || 0));
+    // A story: the newest in the visitor's language (the last one picked on the site, else
+    // the browser's, else English), else the newest of any language.
+    let pool = newest;
+    if (s.key === "stories") {
+      const prefer = [store.get("lang"), ...(navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language])]
+        .map(primaryLang).find((l) => STORY_LANGS.includes(l)) || "en";
+      const mine = newest.filter((e) => storyLang(e) === prefer);
+      if (mine.length) pool = mine;
+    }
+    return pool.find((e) => e.audio) || pool[0] || null;
+  }
+
+  function hubCard(s, eps) {
+    const page = new URL(s.page, DATA_URL).href;
+    const ep = hubLatest(s, eps);
+    const n = eps.length;
+    const links = platformLinks(s);
+    let latest;
+    if (ep) {
+      const playBtn = el("button", { class: "play", type: "button", "aria-label": T.playEp(ep.title) }, [
+        svg([PLAY]), el("span", { class: "eq", "aria-hidden": "true" }, [el("b"), el("b"), el("b")]),
+      ]);
+      playBtn.addEventListener("click", () => toggle(ep));
+      if (!ep.audio) playBtn.hidden = true;
+      const lang = s.key === "stories" ? { lang: langOf(ep) } : {};
+      const bar = el("div", { class: "progress", "aria-hidden": "true" }, el("i"));
+      const pos = store.get(`pos:${ep.id}`);
+      if (pos && ep.duration_s) bar.firstChild.style.width = `${Math.min(100, (pos / ep.duration_s) * 100)}%`;
+      latest = el("div", { class: "sc-latest" }, [
+        playBtn,
+        el("div", { class: "sc-ep" }, [
+          el("span", { class: "sc-label", text: "Latest" }),
+          el("a", { class: "sc-title", href: new URL(`${pageFor(ep) || s.page}#${encodeURIComponent(ep.id)}`, location.href).href, text: ep.title, ...lang }),
+          el("span", { class: "sc-meta", text: [day(ep.published), minutes(ep.duration_s)].filter(Boolean).join(" · ") }),
+        ]),
+        bar,
+      ]);
+      Object.assign(ep, { _btn: playBtn, _bar: bar.firstChild });
+    } else {
+      latest = el("p", { class: "sc-latest sc-none", text: "No episodes yet." });
+    }
+    const li = el("li", { class: `show-card ${s.cls}`, "data-show": s.key }, [
+      el("img", { class: "sc-cover", src: new URL(s.cover, DATA_URL).href, alt: "", width: 400, height: 400, decoding: "async" }),
+      el("div", { class: "sc-head" }, [
+        el("h2", {}, el("a", { class: "sc-link", href: page, text: s.name })),
+        el("p", { class: "sc-tag", text: s.tagline }),
+        el("p", { class: "sc-count" }, [el("b", { text: String(n) }), ` ${n === 1 ? "episode" : "episodes"}`]),
+      ]),
+      latest,
+      links.length
+        ? el("p", { class: "sc-links" }, links.map(([label, url]) => el("a", { href: url, target: "_blank", rel: "noopener", "aria-label": `${s.name} on ${label}`, text: label })))
+        : null,
+      el("span", { class: "sc-go", "aria-hidden": "true", text: "All episodes →" }),
+    ]);
+    if (ep) ep._node = li;
+    return { li, ep };
+  }
+
+  function renderHub(all) {
+    const box = $("hub");
+    const cards = SHOWS.map((s) => hubCard(s, all.filter((e) => showKeyOf(e) === s.key)));
+    episodes = cards.map((c) => c.ep).filter(Boolean);
+    box.replaceChildren(...cards.map((c) => c.li));
+    box.removeAttribute("aria-busy");
+    sync();
+  }
+
+  function startHub() {
+    const route = (all) => {
+      const to = hubTarget(all, location.hash, location.search);
+      if (to) location.replace(to);
+      return !!to;
+    };
+    // An old tab or search needs no episode list: it goes on at once.
+    if (location.hash.length < 2 && route([])) return;
+    fetch(DATA_URL, { cache: "no-cache" })
+      .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then((data) => {
+        const all = Array.isArray(data.episodes) ? data.episodes.filter((e) => e && e.id) : [];
+        if (route(all)) return;
+        for (const e of all) { e.audio = resolveAudio(e.audio); e.transcript = resolve(e.transcript); }
+        renderHub(all);
+        addEventListener("hashchange", () => route(all));
+      })
+      .catch(() => {
+        // The static links to the four show pages stay; an old tab link still goes on.
+        if (route([])) return;
+        $("hub").removeAttribute("aria-busy");
+        $("hub-note").hidden = false;
+      });
+  }
+
+  // A show page's podcast-app links (SHOWS), when it has any.
+  function showLinks() {
+    const box = $("show-links");
+    const links = platformLinks(showByKey(PAGE.key));
+    if (!box || !links.length) return;
+    box.replaceChildren("Listen on ", ...links.flatMap(([label, url], i) => [i ? " · " : "", el("a", { href: url, target: "_blank", rel: "noopener", text: label })]));
+    box.hidden = false;
+  }
 
   // ---------- Load ----------
   // Media paths in episodes.json are relative to it, so a page in a subfolder resolves them.
@@ -1241,6 +1437,8 @@
     if (/^[a-z][a-z0-9+.-]*:|^[\\/]{2}/i.test(path)) return mediaUrl(path);
     return resolve(path);
   };
+  if (PAGE.hub) { startHub(); return; }
+  showLinks();
   if (!readUrl()) return;
   qInput.value = state.q;
   fetch(DATA_URL, { cache: "no-cache" })

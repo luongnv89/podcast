@@ -1,4 +1,5 @@
-/* Shared styles of the show pages (index.html, stories/index.html). */
+/* Shared styles of the hub (index.html), the show pages (ai/, marketing/, gazette/) and the
+   story pages (stories/). */
 /* Palette: the four core colors only. Gray (#6B7280) is 4.4:1 on black, so it is used
    for lines and borders only; secondary text is white at reduced opacity (about 10:1
    on black). Green is a highlight: text, lines, borders, focus rings. Never a fill. */
@@ -7,7 +8,8 @@
   --white: #FFFFFF;
   --gray: #6B7280;
   --green: #22C55E;
-  /* The page's highlight: green for Build Wiz AI Show, a soft gold for the story show. */
+  /* The page's highlight: green for Build Wiz AI Show, amber for Marketing in AI Era Show,
+     blue for AI Gazette Show (their covers' colours) and a soft gold for the story show. */
   --accent: var(--green);
   --accent-glow: rgba(34, 197, 94, .7);
   --text-2: rgba(255, 255, 255, 0.72);
@@ -25,8 +27,11 @@
   --toolbar-h: 112px;
   color-scheme: dark;
 }
-/* Once Upon a Time Show (stories/): the same page, a soft gold highlight. */
+/* Once Upon a Time Show (stories/): the same page, a soft gold highlight. The two shows made
+   of Build Wiz AI Show's episodes (podcast #62): amber and blue. Each is also a hub card's. */
 .story-show { --accent: #F2C46D; --accent-glow: rgba(242, 196, 109, .6); }
+.marketing-show { --accent: #F59E0B; --accent-glow: rgba(245, 158, 11, .6); }
+.gazette-show { --accent: #38BDF8; --accent-glow: rgba(56, 189, 248, .6); }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--toolbar-h) + 8px); scroll-padding-bottom: calc(var(--player-h) + 16px); }
@@ -85,6 +90,9 @@ h1 .ai, h1 .hl { color: var(--accent); }
   font: 700 14px/1.2 var(--display); letter-spacing: -0.01em; transition: color .15s ease;
 }
 .show-item.story { --item-accent: #F2C46D; }
+.show-item.mkt { --item-accent: #F59E0B; }
+.show-item.gz { --item-accent: #38BDF8; }
+.show-item.all { --item-accent: var(--white); }
 .show-item:first-child { padding-left: 0; }
 .show-item:hover { color: var(--white); }
 .show-item::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: -1px; height: 2px; background: transparent; }
@@ -130,6 +138,48 @@ h1 .ai, h1 .hl { color: var(--accent); }
 .choice:hover .go { color: var(--accent); }
 .listen { margin: 0 0 28px; }
 .listen .show-link { margin: 4px 0 0; }
+
+/* ---------- Hub (index.html, podcast #62): one card per show ---------- */
+/* Two columns of cards (one on a phone), each in its show's accent: the cover, the name (a
+   link whose click area covers the card), the tagline and count, the latest episode with a
+   play button, and the podcast-app links. The play button and the links sit above the
+   card's link layer. */
+.hub { list-style: none; margin: 4px 0 28px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.show-card {
+  position: relative; display: grid; grid-template-columns: 112px minmax(0, 1fr); align-content: start; gap: 14px 18px;
+  padding: 18px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--black);
+  box-shadow: var(--shadow); transition: border-color .15s ease, transform .2s ease;
+}
+.show-card:hover, .show-card:focus-within { border-color: var(--accent); }
+.show-card:hover { transform: translateY(-2px); }
+.sc-cover { display: block; width: 112px; height: 112px; border-radius: 10px; object-fit: cover; background: var(--line); }
+.sc-head { min-width: 0; }
+.show-card h2 { margin: 2px 0 4px; font: 800 22px/1.12 var(--display); letter-spacing: -0.02em; overflow-wrap: anywhere; }
+.sc-link { text-decoration: none; }
+.sc-link::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
+.sc-link:focus-visible { outline: none; }
+.sc-link:focus-visible::after { outline: 2px solid var(--accent); outline-offset: 2px; }
+.show-card:hover .sc-link { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
+.sc-tag { margin: 0; font-size: 14px; color: var(--text-2); }
+.sc-count { margin: 6px 0 0; font-size: 14px; color: var(--text-2); }
+.sc-count b { font: 700 17px/1 var(--display); color: var(--accent); }
+.sc-latest { position: relative; grid-column: 1 / -1; display: grid; grid-template-columns: 44px minmax(0, 1fr); align-items: center; gap: 12px; margin: 0; padding: 12px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.sc-none { display: block; color: var(--text-2); font-size: 14px; }
+.sc-ep { min-width: 0; display: grid; gap: 1px; }
+.sc-label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-3); }
+.sc-title { position: relative; z-index: 1; justify-self: start; max-width: 100%; font: 700 15px/1.3 var(--display); text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sc-title:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.sc-meta { font-size: 13px; color: var(--text-2); }
+.show-card.is-current .sc-latest { border-color: var(--accent); }
+.show-card.is-current .play { border-color: var(--accent); color: var(--accent); }
+.show-card.is-playing .play:not(:hover):not(:focus-visible) .eq { display: flex; }
+.show-card.is-playing .play:not(:hover):not(:focus-visible) svg { display: none; }
+.sc-links { position: relative; z-index: 1; grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.sc-links a { display: inline-flex; align-items: center; min-height: 32px; padding: 4px 11px; border: 1px solid var(--line-strong); border-radius: 999px; font-size: 13px; font-weight: 600; text-decoration: none; transition: border-color .15s ease, color .15s ease; }
+.sc-links a:hover { border-color: var(--accent); color: var(--accent); }
+.sc-go { grid-column: 1 / -1; justify-self: start; font-size: 14px; font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
+.show-card:hover .sc-go { color: var(--accent); }
+.hub-note { margin: 0 0 24px; color: var(--text-2); }
 
 /* ---------- Toolbar: sticky so tabs, search and sort are always in reach ---------- */
 .toolbar {
@@ -360,6 +410,11 @@ footer p { margin: 0 0 4px; max-width: 720px; }
 footer .keys { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px 16px; }
 footer .keys span { display: inline-flex; align-items: center; gap: 6px; }
 
+/* The five-item switcher (podcast #62) takes the short names before its long ones overflow. */
+@media (max-width: 1020px) {
+  .shows-inner.five .show-item .l-long { display: none; }
+  .shows-inner.five .show-item .l-short { display: inline; }
+}
 @media (max-width: 640px) {
   body { font-size: 15px; }
   /* The switcher: four equal columns, the icon over a short name, no group label. */
@@ -370,6 +425,15 @@ footer .keys span { display: inline-flex; align-items: center; gap: 6px; }
   .show-item::after, .show-item:first-child::after { left: 14%; right: 14%; }
   .show-item .l-long { display: none; }
   .show-item .l-short { display: inline; }
+  /* The hub's and the show pages' switcher (podcast #62): five columns (all shows, then the four). */
+  .shows-inner.five { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .shows-inner.five .show-item { min-width: 0; padding-left: 0; padding-right: 0; font-size: 11px; letter-spacing: -0.02em; }
+  .shows-inner.five .show-item .l-short { display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+  .hub { grid-template-columns: 1fr; gap: 12px; }
+  .show-card { grid-template-columns: 84px minmax(0, 1fr); gap: 12px 14px; padding: 14px; }
+  .sc-cover { width: 84px; height: 84px; }
+  .show-card h2 { font-size: 19px; }
+  .sc-tag { font-size: 13.5px; }
   .choices { grid-template-columns: 1fr; gap: 12px; }
   .choice { padding: 20px 18px 16px; gap: 4px 20px; }
   .choice .show-icon { width: 56px; height: 56px; border-radius: 14px; }

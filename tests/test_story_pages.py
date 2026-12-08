@@ -29,19 +29,28 @@ pages = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(pages)
 
 LANGS = {"en": "English", "fr": "Français", "vi": "Tiếng Việt"}
-# Every page and its URL; the current switcher item (None: the chooser is not one of them).
+# The story pages, their URL and their switcher's current item (None: the chooser is not
+# one of them). Their switcher's Build Wiz AI Show item opens its show page (podcast #62).
 PAGES = {
-    "build": (DOCS / "index.html", BASE, 0),
     "chooser": (DOCS / "stories" / "index.html", BASE + "stories/", None),
     "en": (DOCS / "stories" / "en" / "index.html", BASE + "stories/en/", 1),
     "fr": (DOCS / "stories" / "fr" / "index.html", BASE + "stories/fr/", 2),
     "vi": (DOCS / "stories" / "vi" / "index.html", BASE + "stories/vi/", 3),
 }
-SWITCHER = [BASE, BASE + "stories/en/", BASE + "stories/fr/", BASE + "stories/vi/"]
+# Every page that loads site.js (the hub and the show pages too) and its depth.
+ALL_PAGES = {
+    "hub": (DOCS / "index.html", ""),
+    "ai": (DOCS / "ai" / "index.html", "../"),
+    "marketing": (DOCS / "marketing" / "index.html", "../"),
+    "gazette": (DOCS / "gazette" / "index.html", "../"),
+    "chooser": (DOCS / "stories" / "index.html", "../"),
+    **{lang: (DOCS / "stories" / lang / "index.html", "../../") for lang in ("en", "fr", "vi")},
+}
+SWITCHER = [BASE + "ai/", BASE + "stories/en/", BASE + "stories/fr/", BASE + "stories/vi/"]
 SM = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 COVER = (ROOT / "assets" / "cover" / "stories-cover.html").read_text(encoding="utf-8")
 STORY_MARK = re.search(r'<svg viewBox="0 0 64 64" aria-hidden="true">.*?</svg>', COVER).group(0)
-BUILD_MARK = re.search(r'<a class="brand" href="\./">\s*(<svg.*?</svg>)', (DOCS / "index.html").read_text(encoding="utf-8"), re.S).group(1)
+BUILD_MARK = re.search(r'<a class="brand" href="\./">\s*(<svg.*?</svg>)', (DOCS / "ai" / "index.html").read_text(encoding="utf-8"), re.S).group(1)
 
 
 class Page(HTMLParser):
@@ -144,14 +153,13 @@ class SwitcherTest(unittest.TestCase):
 class PagesTest(unittest.TestCase):
     def test_every_page_shares_the_versioned_script_and_stylesheet(self) -> None:
         versions = set()
-        for name, (path, _, _) in PAGES.items():
+        for name, (path, depth) in ALL_PAGES.items():
             with self.subTest(page=name):
                 html = path.read_text(encoding="utf-8")
                 js = re.findall(r'<script src="((?:\.\./)*)site\.js\?v=(\w+)"></script>', html)
                 css = re.findall(r'<link rel="stylesheet" href="((?:\.\./)*)site\.css\?v=(\w+)">', html)
                 self.assertEqual(len(js), 1)
                 self.assertEqual(js, css)
-                depth = {"build": "", "chooser": "../"}.get(name, "../../")
                 self.assertEqual(js[0][0], depth)
                 versions.add(js[0][1])
                 # Google Analytics once, as before (no new tracker).
@@ -225,22 +233,20 @@ class PagesTest(unittest.TestCase):
             self.assertIn(f'<span class="badge">{lang.upper()}</span>', body)
             self.assertIn(f"<h2>{name}</h2>", body)
         self.assertIn("    chooser: true,\n", html)
-        self.assertIn('pages: { "Build Wiz AI Show": "../", "Once Upon a Time Show": "{lang}/" }', html)
+        self.assertIn('pages: { "Build Wiz AI Show": "../", "Once Upon a Time Show": "{lang}/" }', html)   # the hub forwards it on
         self.assertIn('    data: "../episodes.json",\n', html)
         self.assertIn({"rel": "canonical", "href": BASE + "stories/"}, page.links)
         # The feeds stay where they are (podcast apps know these URLs).
         feeds = [link["href"] for link in page.links if link.get("type") == "application/rss+xml"]
         self.assertEqual(feeds, [f"feed-{lang}.xml" for lang in LANGS])
 
-    def test_build_wiz_page_only_gains_the_switcher(self) -> None:
-        html = PAGES["build"][0].read_text(encoding="utf-8")
-        self.assertIn('pages: { "Once Upon a Time Show": "stories/{lang}/" },', html)
-        self.assertIn('legacyTabs: { bedtime: "stories/" },', html)
-        # The switcher replaces the old "Our story show" line.
+    def test_build_wiz_page_links_stories_to_their_language_page(self) -> None:
+        # Build Wiz AI Show's page is ai/ since the show hub (podcast #62): a story's old link
+        # there goes straight to its language page; its switcher opens the chooser.
+        html = (DOCS / "ai" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('"Once Upon a Time Show": "../stories/{lang}/" },', html)
+        self.assertIn('<a class="show-item story" href="../stories/">', html)
         self.assertNotIn("Our story show", html)
-        self.assertNotIn('<a href="stories/">', html)
-        for lang in LANGS:
-            self.assertIn(f'<a class="show-item story" href="stories/{lang}/" hreflang="{lang}">', html)
         self.assertNotIn("lang:", re.search(r"window\.SHOW_PAGE = \{.*?\};", html, re.S).group(0))
 
 
@@ -318,7 +324,8 @@ const showOf = (e) => (STORY_FORMATS.includes(e.format) || e.show === STORY_SHOW
            'const T = { illustration: (t) => `Illustration: ${t}` };\n')
 
     def run_js(self, page: dict, body: str, routing_only: bool = True, art: bool = False):
-        code = _block(self.js, "  // ---------- Which page lists an episode", "  // ---------- end of page routing")
+        code = (_block(self.js, "  // ---------- The shows (podcast #62)", "  // ---------- end of the shows")
+                + _block(self.js, "  // ---------- Which page lists an episode", "  // ---------- end of page routing"))
         if not routing_only:
             code += _block(self.js, "  const LANGS = {", "  // The version shown first")
         if art:
@@ -474,22 +481,26 @@ class SitemapAndEpisodePagesTest(unittest.TestCase):
     def test_sitemap_lists_the_chooser_and_the_three_language_pages(self) -> None:
         root = ET.fromstring(pages.render_sitemap(self.EPS))
         rows = [(u.findtext(f"{SM}loc"), u.findtext(f"{SM}lastmod")) for u in root]
-        self.assertEqual(rows[:5], [
-            (BASE, "2026-11-09"),
+        self.assertEqual(rows[:8], [
+            (BASE, "2026-11-09"),                        # the hub: the newest episode
+            (BASE + "ai/", "2026-11-09"),
+            (BASE + "marketing/", None),                 # no marketing episode: no lastmod
+            (BASE + "gazette/", None),
             (BASE + "stories/", "2026-11-07"),           # the newest story of any language
             (BASE + "stories/en/", "2026-11-05"),        # the German story is on the English page
             (BASE + "stories/fr/", "2026-11-07"),
             (BASE + "stories/vi/", None),                # no Vietnamese story: no lastmod
         ])
-        self.assertEqual(len(rows), 5 + len(self.EPS))
+        self.assertEqual(len(rows), 8 + len(self.EPS))
 
     def test_live_sitemap(self) -> None:
         locs = [u.findtext(f"{SM}loc") for u in ET.parse(DOCS / "sitemap.xml").getroot()]
-        self.assertEqual(locs[:5], [BASE, BASE + "stories/", BASE + "stories/en/", BASE + "stories/fr/", BASE + "stories/vi/"])
+        self.assertEqual(locs[:8], [BASE, BASE + "ai/", BASE + "marketing/", BASE + "gazette/",
+                                    BASE + "stories/", BASE + "stories/en/", BASE + "stories/fr/", BASE + "stories/vi/"])
 
     def test_episode_pages_link_back_to_their_language_page(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
-            for ep, page in ((self.EPS[2], "stories/fr/"), (self.EPS[3], "stories/en/"), (self.EPS[0], "")):
+            for ep, page in ((self.EPS[2], "stories/fr/"), (self.EPS[3], "stories/en/"), (self.EPS[0], "ai/")):
                 with self.subTest(id=ep["id"]):
                     html = pages.render_page(ep, self.EPS, Path(tmp))
                     self.assertIn(f'<a class="show" href="../../{page}">', html)

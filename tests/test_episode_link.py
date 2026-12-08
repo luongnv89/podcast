@@ -17,7 +17,9 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 LABELS = {"en": "Episode page", "fr": "Page de l’épisode", "vi": "Trang tập"}
 LIST_PAGES = {
-    "build": (DOCS / "index.html", "https://example.test/podcast/"),
+    "build": (DOCS / "ai" / "index.html", "https://example.test/podcast/ai/"),
+    "marketing": (DOCS / "marketing" / "index.html", "https://example.test/podcast/marketing/"),
+    "gazette": (DOCS / "gazette" / "index.html", "https://example.test/podcast/gazette/"),
     "en": (DOCS / "stories" / "en" / "index.html", "https://example.test/podcast/stories/en/"),
     "fr": (DOCS / "stories" / "fr" / "index.html", "https://example.test/podcast/stories/fr/"),
     "vi": (DOCS / "stories" / "vi" / "index.html", "https://example.test/podcast/stories/vi/"),
@@ -84,11 +86,13 @@ class CardLinkTest(unittest.TestCase):
         self.assertIn("**Episode page** link (#55)", readme)
 
     def test_every_page_loads_the_bumped_assets(self) -> None:
-        for page in ("index.html", "stories/index.html", "stories/en/index.html", "stories/fr/index.html", "stories/vi/index.html"):
+        # 202612081200: the show hub and the show pages (podcast #62).
+        for page in ("index.html", "ai/index.html", "marketing/index.html", "gazette/index.html",
+                     "stories/index.html", "stories/en/index.html", "stories/fr/index.html", "stories/vi/index.html"):
             with self.subTest(page=page):
                 html = (DOCS / page).read_text(encoding="utf-8")
-                self.assertIn("site.js?v=202611191200", html)
-                self.assertIn("site.css?v=202611191200", html)
+                self.assertIn("site.js?v=202612081200", html)
+                self.assertIn("site.css?v=202612081200", html)
 
 
 RUN = r"""
@@ -135,6 +139,8 @@ console.log(JSON.stringify({ n: actions.kids.length, tag: a.tag, attrs: a.attrs,
     def test_href_label_and_event_on_each_list_page(self) -> None:
         cases = {
             "build": ({"id": "2026-11-03_the-road-to-self-improving-software", "title": "Road", "category": "ai"}, "en"),
+            "marketing": ({"id": "2026-12-05_how-to-become-dangerously-good-at-distribution", "title": "Dist", "category": "marketing"}, "en"),
+            "gazette": ({"id": "2026-12-08_morning-edition-tuesday-8-december-2026", "title": "Daily", "category": "daily"}, "en"),
             "en": ({"id": "2026-11-10_three-little-pigs", "title": "Pigs", "format": "bedtime-story", "show": "Once Upon a Time Show", "language": "en", "story_group": "pigs"}, "en"),
             "fr": ({"id": "2026-11-10_three-little-pigs-fr", "title": "Cochons", "show": "Once Upon a Time Show", "language": "fr-FR"}, "fr"),
             "vi": ({"id": "2026-11-10_three-little-pigs-vi", "title": "Heo", "show": "Once Upon a Time Show", "language": "vi"}, "vi"),
