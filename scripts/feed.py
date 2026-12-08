@@ -11,9 +11,10 @@ Spotify then checks the feed on its own and adds new episodes (Spotify Podcast D
 Specification, "Supply Chain and Playout").
 
 Build Wiz AI Show has its own feed too, ``docs/feed.xml`` (key ``buildwiz``): every English
-Build Wiz AI Show episode on the site, for directories that ingest a feed such as YouTube
-(Studio -> Create -> New podcast -> Submit RSS feed). The show is hosted on Spotify for
-Creators, so this feed must never be submitted to Spotify: that would make a second show.
+Build Wiz AI Show episode on the site except those of a category that has its own show
+(below), for directories that ingest a feed such as YouTube (Studio -> Create -> New
+podcast -> Submit RSS feed). The show is hosted on Spotify for Creators, so this feed must
+never be submitted to Spotify: that would make a second show.
 
 Two more shows are made of Build Wiz AI Show episodes, picked by their ``category`` in
 ``episodes.json`` (podcast #59). Unlike ``docs/feed.xml``, these two feeds ARE meant for
@@ -24,8 +25,11 @@ Spotify: each is submitted once as a new show.
 - ``docs/gazette/feed.xml`` (key ``gazette``): AI Gazette Show, every English Build Wiz AI
   Show episode with ``category: daily`` (AI Daily and the Sunday AI Weekly).
 
-Their episodes stay in ``docs/feed.xml`` too, under the same ``<guid>``. An entry without a
-``category`` is in neither (``publish.py`` gives every new entry one).
+Their episodes are NOT in ``docs/feed.xml`` (podcast #66, past episodes included): that
+feed leaves out every category in ``show_categories()``, the ``episode_category`` of every
+feed in ``FEEDS``, so a new show feed is left out of it by itself. An entry with ``ai``,
+another category or none stays in ``docs/feed.xml``; one without a ``category`` is in
+neither show feed (``publish.py`` gives every new entry one).
 
 The stories are one show in three languages, and a Spotify show has one language, so
 there is one feed per language (``FEEDS``): ``docs/stories/feed-en.xml``, ``-fr`` and
@@ -92,7 +96,8 @@ GAZETTE_SHOW = "AI Gazette Show"
 
 # One feed per key. A story feed takes its show, page and category from COMMON; the
 # Build Wiz AI Show feeds set their own. ``episode_category``, when set, keeps only the
-# entries whose ``category`` is that word. ``page`` is the site page (relative to
+# entries whose ``category`` is that word, and those entries leave ``buildwiz``
+# (``show_categories()``, podcast #66). ``page`` is the site page (relative to
 # BASE_URL) the channel links to. Descriptions stay under Spotify's 600-character limit
 # (tests/test_feed.py checks it).
 FEEDS: dict[str, dict[str, str]] = {
@@ -166,7 +171,7 @@ FEEDS: dict[str, dict[str, str]] = {
         "made_with": "Written and voiced with AI",
     },
     # Two shows made of Build Wiz AI Show episodes picked by ``category`` (podcast #59).
-    # They are new shows on Spotify; the episodes stay in ``buildwiz`` too.
+    # They are new shows on Spotify; their episodes are left out of ``buildwiz`` (#66).
     "marketing": {
         "lang": "en",
         "show": PODCAST_SHOW,
@@ -221,6 +226,23 @@ def _meta(key: str) -> dict[str, str]:
     meta = {"lang": key, "show": STORY_SHOW, "page": STORY_PAGE, **COMMON}
     meta.update(FEEDS[key])
     return meta
+
+
+# The feed that leaves out every category with its own show feed (podcast #66).
+MAIN_FEED = "buildwiz"
+
+
+def show_categories() -> set[str]:
+    """Every ``category`` that has its own show feed: the ``episode_category`` of each feed
+    in ``FEEDS`` with ``MAIN_FEED``'s show and language (a show feed in another language
+    or of another show takes nothing from it). ``MAIN_FEED`` leaves these episodes out."""
+    main = _meta(MAIN_FEED)
+    return {
+        meta["episode_category"]
+        for meta in map(_meta, FEEDS)
+        if meta.get("episode_category") and (meta["show"], meta["lang"]) == (main["show"], main["lang"])
+    }
+
 
 NS = {
     "itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd",
@@ -309,10 +331,13 @@ def show_of(ep: dict[str, Any]) -> str:
 
 def feed_episodes(index: dict[str, Any], key: str) -> list[dict[str, Any]]:
     """The episodes of one feed (a show in one language, and one ``category`` when the
-    feed sets ``episode_category``), newest first."""
+    feed sets ``episode_category``; ``MAIN_FEED`` without the ``show_categories()``),
+    newest first."""
     meta = _meta(key)
     lang = meta["lang"]
     category = meta.get("episode_category")
+    # A tuple, not a set: ``in`` compares with ``==``, so an odd ``category`` (a list) never raises.
+    excluded = tuple(show_categories()) if key == MAIN_FEED else ()
     chosen = [
         e
         for e in index.get("episodes") or []
@@ -322,6 +347,7 @@ def feed_episodes(index: dict[str, Any], key: str) -> list[dict[str, Any]]:
         and show_of(e) == meta["show"]
         and (e.get("language") or "en") == lang
         and (category is None or e.get("category") == category)
+        and e.get("category") not in excluded
         and e.get("feed") is not False
     ]
     return sorted(chosen, key=lambda e: e.get("published") or "", reverse=True)

@@ -659,8 +659,13 @@ enter the code emailed to buildwizai@gmail.com → check the details and submit.
 
 https://luongnv.com/podcast/feed.xml holds every **English Build Wiz AI Show** episode on the
 site, newest first (key `buildwiz` in `FEEDS`; Vietnamese episodes and stories are left
-out). It is rebuilt with the story feeds on every publish, so a new episode reaches the
-platforms that read it by itself.
+out), **except** the `marketing` and `daily` ones, which have their own show feeds (below;
+#66, past episodes included). It is rebuilt with the story feeds on every publish, so a new
+episode reaches the platforms that read it by itself.
+
+- What is left out is every category that has its own show feed (`episode_category` in
+  `FEEDS`, `show_categories()` in `scripts/feed.py`), so a new show feed leaves this feed by
+  itself. An `ai` entry, one of another category and one without a `category` stay.
 
 - Channel: title Build Wiz AI Show, category Technology, not explicit, cover `docs/cover-3000.jpg`
   (3000 x 3000, the share cover rendered at 2.14x: `--force-device-scale-factor=2.142857`),
@@ -687,8 +692,9 @@ submitted once as a new show.
 
 - Keys `marketing` and `gazette` in `FEEDS` (`scripts/feed.py`); `episode_category` is the
   filter (`feed_episodes()`). Newest first; `"feed": false` leaves an entry out of every feed.
-- The episodes **stay in Build Wiz AI Show's feed** (`docs/feed.xml`) too, under the same guid
-  (the job id), enclosure (`?v=<sha8>`) and show notes, so current listeners see no change.
+- The episodes are **not in Build Wiz AI Show's feed** (`docs/feed.xml`) since #66, past ones
+  included. Each keeps the guid (the job id), enclosure (`?v=<sha8>`) and show notes it had
+  there.
 - An entry without a `category` is in neither feed. The publisher gives every new entry
   one (see "Tabs (categories)"); a daily job names `daily` in its `category.txt`.
 - **Fully automatic:** `publish.py` rebuilds every feed in `FEEDS` after each publish and
@@ -783,10 +789,10 @@ Marketing in AI Era Show's (`marketing/`); the stories, once the **Bedtime stori
 are on their own pages. No page has tabs any more. Each episode in `episodes.json` has one
 `category`: `ai`, `daily`, `bedtime`, `marketing` or `others` (`bedtime` is kept for the
 stories; an unknown category lands on `ai/`, as Others did). `daily` is the daily
-AI-news roundup (about eight minutes, every morning): it shares Build Wiz AI Show's feed
-(`docs/feed.xml`) and YouTube like the other tabs, is also in AI Gazette Show's feed
-(`docs/gazette/feed.xml`; `marketing` episodes are also in Marketing in AI Era Show's,
-`docs/marketing/feed.xml`), and is never guessed, so a daily job
+AI-news roundup (about eight minutes, every morning): it is in AI Gazette Show's feed
+(`docs/gazette/feed.xml`; `marketing` episodes are in Marketing in AI Era Show's,
+`docs/marketing/feed.xml`), not in Build Wiz AI Show's feed (`docs/feed.xml`, #66), and
+is never guessed, so a daily job
 names it in its `category.txt` (or `--category daily`). The publisher picks it in this order:
 
 1. `--category` (one job at a time);

@@ -1205,7 +1205,8 @@ class PublishCommandTest(Tmp):
 
     def test_publish_rebuilds_and_pushes_the_show_feeds_by_category(self) -> None:
         # Podcast #59: a daily episode reaches AI Gazette Show's feed with the publish that
-        # adds it, and stays in Build Wiz AI Show's feed; the marketing feed is rebuilt too.
+        # adds it; the marketing feed is rebuilt too. Podcast #66: it is not in Build Wiz AI
+        # Show's feed.
         (self.job / "category.txt").write_text("daily\n", encoding="utf-8")
         code, report = self.publish(self.ok)
         self.assertEqual(code, 0, report)
@@ -1219,7 +1220,7 @@ class PublishCommandTest(Tmp):
             return [item.findtext("guid") for item in root.iter("item")]
 
         self.assertEqual(guids("docs/gazette/feed.xml"), [EP])
-        self.assertEqual(guids("docs/feed.xml"), [EP])
+        self.assertEqual(guids("docs/feed.xml"), [])
         self.assertEqual(guids("docs/marketing/feed.xml"), [])
         self.assertIn(URL, _git_in(self.origin, "show", "main:docs/gazette/feed.xml"))
         self.assertEqual(_git_in(self.work, "status", "--porcelain"), "")
@@ -1230,7 +1231,15 @@ class PublishCommandTest(Tmp):
         self.assertEqual(code, 0, report)
         self.assertEqual(guids("docs/marketing/feed.xml"), [EP])
         self.assertEqual(guids("docs/gazette/feed.xml"), [])
+        self.assertEqual(guids("docs/feed.xml"), [])
+
+        # Changed to ai: back in Build Wiz AI Show's feed, out of both show feeds.
+        (self.job / "category.txt").write_text("ai\n", encoding="utf-8")
+        code, report = self.publish(self.ok)
+        self.assertEqual(code, 0, report)
         self.assertEqual(guids("docs/feed.xml"), [EP])
+        self.assertEqual(guids("docs/marketing/feed.xml"), [])
+        self.assertEqual(guids("docs/gazette/feed.xml"), [])
 
     # M1: a publish never reports a push that did not reach origin.
 
