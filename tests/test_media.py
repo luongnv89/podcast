@@ -1839,7 +1839,7 @@ class SiteAudioTest(unittest.TestCase):
     @unittest.skipUnless(shutil.which("node"), "node is not installed")
     def test_resolve_audio_in_node(self) -> None:
         start = self.js.index("  const resolve = (path)")
-        end = self.js.index("  if (!readUrl()) return;")
+        end = self.js.index("  if (PAGE.hub) { startHub(); return; }")
         script = (
             'const DATA_URL = new URL("https://luongnv.com/podcast/episodes.json");\n'
             + self.js[start:end]

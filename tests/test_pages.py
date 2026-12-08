@@ -195,11 +195,14 @@ class PageTest(unittest.TestCase):
         self.assertEqual(pages.write_pages(self.site), [])  # nothing changes on a rebuild
         tree = ET.parse(self.site / "sitemap.xml")
         locs = [u.findtext(f"{SM}loc") for u in tree.getroot()]
-        self.assertEqual(locs[:5], ["https://luongnv.com/podcast/", "https://luongnv.com/podcast/stories/",
+        # The hub, the three show pages (podcast #62), the chooser and the story pages first.
+        self.assertEqual(locs[:8], ["https://luongnv.com/podcast/", "https://luongnv.com/podcast/ai/",
+                                    "https://luongnv.com/podcast/marketing/", "https://luongnv.com/podcast/gazette/",
+                                    "https://luongnv.com/podcast/stories/",
                                     "https://luongnv.com/podcast/stories/en/", "https://luongnv.com/podcast/stories/fr/",
                                     "https://luongnv.com/podcast/stories/vi/"])
         self.assertIn("https://luongnv.com/podcast/episodes/2026-11-06_pod/", locs)
-        self.assertEqual(len(locs), 8)
+        self.assertEqual(len(locs), 11)
 
 
 class LiveSiteTest(unittest.TestCase):

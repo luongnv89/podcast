@@ -117,7 +117,8 @@ class Fixture(unittest.TestCase):
 
 
 class UnchangedPagesTest(Fixture):
-    """English story pages and Build Wiz AI Show pages are byte-identical to before #38."""
+    """English story pages and Build Wiz AI Show pages are byte-identical to before #38 (but for
+    Build Wiz AI Show's page, ai/ since the show hub, podcast #62)."""
 
     def test_english_and_build_wiz_pages_match_the_pages_before_38(self) -> None:
         expected = sorted((FIXTURE / "expected").glob("*.html"))
@@ -146,7 +147,8 @@ class UnchangedPagesTest(Fixture):
                 continue
             with self.subTest(id=ep["id"]):
                 html = (DOCS / "episodes" / ep["id"] / "index.html").read_text(encoding="utf-8")
-                self.assertIn(f'>Listen on {pages.show_of(ep)}</a>', html)
+                # The show whose page lists it (podcast #62): Marketing in AI Era Show for a marketing episode.
+                self.assertIn(f'>Listen on {pages.show_name(ep)}</a>', html)
                 self.assertIn("<footer>AI-voiced episode made with DropCast. Voices are synthetic; "
                               "each episode credits its source.</footer>", html)
                 checked += 1

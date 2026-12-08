@@ -27,7 +27,9 @@ _spec.loader.exec_module(pages)
 # Luong's words (issue #43): label and confirmation per page language.
 WORDS = {"en": ("Share", "Link copied"), "fr": ("Partager", "Lien copié"), "vi": ("Chia sẻ", "Đã sao chép liên kết")}
 LIST_PAGES = {
-    "build": DOCS / "index.html",
+    "build": DOCS / "ai" / "index.html",
+    "marketing": DOCS / "marketing" / "index.html",
+    "gazette": DOCS / "gazette" / "index.html",
     "en": DOCS / "stories" / "en" / "index.html",
     "fr": DOCS / "stories" / "fr" / "index.html",
     "vi": DOCS / "stories" / "vi" / "index.html",
@@ -231,18 +233,20 @@ class CardTest(unittest.TestCase):
         # episode pages (pages.ASSET_VERSION); 202611130200: hashtags on their own line, clean
         # credits and openers in the drafts; 202611141000: autoplay (#47), site.js and site.css
         # only, so share.js (unchanged) keeps the episode pages' version; 202611191200: Copy
-        # title (#50), site.js and site.css only again; 202611191200: Episode page link (#55), same.
+        # title (#50), site.js and site.css only again; 202611191200: Episode page link (#55), same;
+        # 202612081200: the show hub and the show pages (#62), same.
         self.assertEqual(pages.ASSET_VERSION, "202611130200")
         for name, path in LIST_PAGES.items():
             with self.subTest(page=name):
                 html = path.read_text(encoding="utf-8")
-                for old in ("202611112100", "202611122200", "202611122300", "202611130100", "202611130200", "202611141000", "202611171200"):
+                for old in ("202611112100", "202611122200", "202611122300", "202611130100", "202611130200", "202611141000",
+                            "202611171200", "202611191200"):
                     self.assertNotIn(f"site.js?v={old}", html)
                     self.assertNotIn(f"site.css?v={old}", html)
-                self.assertIn("site.js?v=202611191200", html)
-                self.assertIn("site.css?v=202611191200", html)
-                prefix = "" if name == "build" else "../../"
-                self.assertIn(f'<script src="{prefix}share.js?v={pages.ASSET_VERSION}"></script>\n<script src="{prefix}site.js?v=202611191200"></script>', html)
+                self.assertIn("site.js?v=202612081200", html)
+                self.assertIn("site.css?v=202612081200", html)
+                prefix = "../" if name in ("build", "marketing", "gazette") else "../../"
+                self.assertIn(f'<script src="{prefix}share.js?v={pages.ASSET_VERSION}"></script>\n<script src="{prefix}site.js?v=202612081200"></script>', html)
 
 
 class EpisodePageTest(unittest.TestCase):
