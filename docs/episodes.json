@@ -16,7 +16,7 @@
         "Bob",
         "Alice"
       ],
-      "page": ""
+      "page": "ai/"
     },
     {
       "name": "Once Upon a Time Show",
@@ -24,8 +24,47 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-08T06:10:45Z",
+  "updated": "2026-12-08T16:54:15Z",
   "episodes": [
+    {
+      "id": "2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by",
+      "title": "Anansi the Spider: Bedtime Story for Kids, Our Retelling (after Barker and Sinclair)",
+      "summary": [
+        "A gentle bedtime retelling of Anansi the Spider, from West African Folk-Tales by W. H. Barker and Cecilia Sinclair (1917), in our own words.",
+        "Little Anansi wants every story named after him, so the Sky Chief asks for bees, a long boa and a tiger.",
+        "With clever words, not strength, Anansi brings all three, and ever since we tell Anansi stories. A soft goodnight."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "en",
+      "format": "bedtime-story",
+      "published": "2026-12-08T16:43:36Z",
+      "duration_s": 289.394,
+      "size_bytes": 4632337,
+      "audio": "https://luongnv.com/once-upon-a-time-en-media/2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by.mp3",
+      "audio_sha256": "2910b88735a1e9489b271eea940becc3a8a447e53f825a4f702b04712a0dba5d",
+      "transcript": "episodes/2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "How We Got the Name \"Spider Tales\"",
+        "author": "W. H. Barker and Cecilia Sinclair",
+        "url": "https://surlalunefairytales.com/oldsite/books/africa/barker/howwegotspidertales.html",
+        "published": null,
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Call to Adventure\", \"Golly Gee\", \"Marty Gots a Plan\", \"Winner Winner!\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by",
+      "image": {
+        "square": "art/2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by/square.jpg",
+        "wide": "art/2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by/wide.jpg",
+        "thumb": "art/2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by/thumb.jpg",
+        "alt": "Pencil drawing of Anansi the Spider, a friendly striped spider on his silver thread, beside a clay jar with buzzing bees on a sunny African savanna"
+      },
+      "description": "Anansi the Spider, the West African folk tale from Barker and Sinclair's West African Folk-Tales, retold in our own words for bedtime. Little Anansi wants every story to carry his name, so the Sky Chief sets him three tasks.\n\nIn this episode:\n- A jar of buzzing bees\n- A boa and a long stick\n- A tiger who wants to see wonders\n\nSources: W. H. Barker and Cecilia Sinclair, West African Folk-Tales\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Anansi the Spider Bedtime Story for Kids, Our Retelling (after Barker and Sinclair) (2026-12-08).mp3"
+    },
     {
       "id": "2026-12-08_forward-deployed-engineering-101-why-every-fde",
       "title": "AI Evals: Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni)",
