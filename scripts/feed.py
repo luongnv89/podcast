@@ -96,7 +96,8 @@ GAZETTE_SHOW = "AI Gazette Show"
 
 # One feed per key. A story feed takes its show, page and category from COMMON; the
 # Build Wiz AI Show feeds set their own. ``episode_category``, when set, keeps only the
-# entries whose ``category`` is that word. ``page`` is the site page (relative to
+# entries whose ``category`` is that word, and those entries leave ``buildwiz``
+# (``show_categories()``, podcast #66). ``page`` is the site page (relative to
 # BASE_URL) the channel links to. Descriptions stay under Spotify's 600-character limit
 # (tests/test_feed.py checks it).
 FEEDS: dict[str, dict[str, str]] = {
@@ -233,8 +234,14 @@ MAIN_FEED = "buildwiz"
 
 def show_categories() -> set[str]:
     """Every ``category`` that has its own show feed: the ``episode_category`` of each feed
-    in ``FEEDS``. ``MAIN_FEED`` leaves these episodes out."""
-    return {meta["episode_category"] for meta in FEEDS.values() if meta.get("episode_category")}
+    in ``FEEDS`` with ``MAIN_FEED``'s show and language (a show feed in another language
+    or of another show takes nothing from it). ``MAIN_FEED`` leaves these episodes out."""
+    main = _meta(MAIN_FEED)
+    return {
+        meta["episode_category"]
+        for meta in map(_meta, FEEDS)
+        if meta.get("episode_category") and (meta["show"], meta["lang"]) == (main["show"], main["lang"])
+    }
 
 
 NS = {

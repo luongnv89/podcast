@@ -316,6 +316,16 @@ class ShowFeedsTest(unittest.TestCase):
             self.assertEqual(list(self.items("marketing")), ["mk-1", "mk-2"])
         self.assertIn("tools-1", self.items("buildwiz"))
 
+    def test_a_show_feed_of_another_language_or_show_takes_nothing_from_the_build_wiz_feed(self) -> None:
+        others = {
+            "ai-vi": dict(feed.FEEDS["marketing"], lang="vi", episode_category="ai", file="ai-vi/feed.xml"),
+            "bedtime": dict(feed.FEEDS["en"], episode_category="ai", file="bedtime/feed.xml"),
+        }
+        for key, meta in others.items():
+            with self.subTest(key=key), mock.patch.dict(feed.FEEDS, {key: meta}):
+                self.assertEqual(feed.show_categories(), {"marketing", "daily"})
+                self.assertEqual(list(self.items("buildwiz")), ["ai-1", "nocat"])
+
     def test_entry_without_category_is_in_no_show_feed(self) -> None:
         nocat = next(e for e in self.index["episodes"] if e["id"] == "nocat")
         self.assertNotIn("category", nocat)
@@ -432,7 +442,14 @@ class ShowFeedsTest(unittest.TestCase):
         channel = ET.parse(feed.SITE / feed.FEEDS["buildwiz"]["file"]).getroot().find("channel")
         guids = [i.findtext("guid") for i in channel.findall("item")]
         self.assertEqual(guids, [e["id"] for e in feed.feed_episodes(index, "buildwiz")])
-        self.assertFalse({category[g] for g in guids} & {"marketing", "daily"})
+        self.assertEqual(feed.show_categories(), {"marketing", "daily"})
+        self.assertFalse({category[g] for g in guids} & feed.show_categories())
+        # Every English Build Wiz AI Show entry not of a show category is in it.
+        expected = {e["id"] for e in index["episodes"]
+                    if e.get("show") == feed.PODCAST_SHOW and (e.get("language") or "en") == "en"
+                    and e.get("audio") and e.get("feed") is not False
+                    and e.get("category") not in feed.show_categories()}
+        self.assertEqual(set(guids), expected)
 
     def test_every_channel_cover_is_a_3000_px_jpeg_on_the_site(self) -> None:
         for key, meta in feed.FEEDS.items():
