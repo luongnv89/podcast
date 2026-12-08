@@ -128,7 +128,9 @@ STORY_SHOW = {
     "tagline": "Gentle stories for bedtime and story time, told slowly by a warm narrator.",
     "page": "stories/",
 }
-SHOWS = [dict(SHOW, page=""), STORY_SHOW]
+# Build Wiz AI Show's page is ai/ since the show hub (podcast #62): its marketing and daily
+# episodes are on marketing/ and gazette/ (by category, scripts/pages.py PAGE_SHOWS).
+SHOWS = [dict(SHOW, page="ai/"), STORY_SHOW]
 STORY_FORMATS = ("bedtime-story", "storytelling")
 STORY_REGISTERS = ("story", "bedtime")
 ENGINE_LABELS = {

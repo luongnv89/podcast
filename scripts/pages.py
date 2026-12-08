@@ -12,8 +12,10 @@ tags with the show's cover, ``PodcastEpisode`` JSON-LD, the audio player (the en
 ``audio``: its media site URL or release asset URL, or the page's own ``episode.mp3`` for a relative path), the full
 description, the download link, a Share button (podcast #43: the share sheet, else the
 page's URL copied) and a link back to ``#<id>`` on the page that lists it (a story's
-language page, ``stories/<lang>/``, podcast #35). A story in several languages links
-its other versions (``hreflang``). ``docs/sitemap.xml`` lists Build Wiz AI Show's page, the
+language page, ``stories/<lang>/``, podcast #35; a Build Wiz AI Show episode's show page by
+its category, ``ai/``, ``marketing/`` or ``gazette/``, podcast #62, whose name, cover and
+accent the page then uses). A story in several languages links its other versions
+(``hreflang``). ``docs/sitemap.xml`` lists the show hub (``""``), the three show pages, the
 stories' language chooser (``stories/``), the three story language pages and every episode
 page.
 
@@ -61,12 +63,25 @@ BUILD_SHOW = "Build Wiz AI Show"
 STORY_SHOW = "Once Upon a Time Show"
 STORY_FORMATS = ("bedtime-story", "storytelling")
 GA_ID = "G-FZV5YX8YPT"
+MARKETING_SHOW = "Marketing in AI Era Show"
+GAZETTE_SHOW = "AI Gazette Show"
 # A show's page lists its episodes; the stories have one page per language (podcast #35),
-# under the chooser ``stories/`` (``STORY_CHOOSER``).
+# under the chooser ``stories/`` (``STORY_CHOOSER``). Build Wiz AI Show's episodes are listed
+# on three show pages by their ``category`` (podcast #62, ``PAGE_SHOWS``), under the hub
+# (``HUB``): the same split as site.js's showKeyOf() and SHOWS.
 SHOWS = {
-    BUILD_SHOW: {"page": "", "cover": "cover.jpg", "accent": "#22C55E"},
+    BUILD_SHOW: {"page": "ai/", "cover": "cover.jpg", "accent": "#22C55E"},
     STORY_SHOW: {"page": "stories/{lang}/", "cover": "stories/cover-{lang}.jpg", "accent": "#F2C46D"},
 }
+PAGE_SHOWS = {
+    "ai": {"name": BUILD_SHOW, **SHOWS[BUILD_SHOW]},
+    "marketing": {"name": MARKETING_SHOW, "page": "marketing/", "cover": "marketing/cover-3000.jpg", "accent": "#F59E0B"},
+    "gazette": {"name": GAZETTE_SHOW, "page": "gazette/", "cover": "gazette/cover-3000.jpg", "accent": "#38BDF8"},
+}
+# The category that puts a Build Wiz AI Show episode on another show's page; any other
+# (ai, others, none) is on its own page (``ai``).
+CATEGORY_SHOWS = {"marketing": "marketing", "daily": "gazette"}
+HUB = ""
 STORY_CHOOSER = "stories/"
 LANG_NAMES = {"en": "English", "fr": "Français", "vi": "Tiếng Việt"}
 # The story languages with a page of their own; a story in any other language is listed on
@@ -251,10 +266,30 @@ def story_lang(ep: dict[str, Any]) -> str:
     return lang if lang in STORY_LANGS else "en"
 
 
+def show_key(ep: dict[str, Any]) -> str:
+    """The show page that lists the episode (podcast #62): ``stories`` for a story, else the
+    ``PAGE_SHOWS`` key of its ``category`` (``marketing``, ``gazette``, or ``ai``)."""
+    if show_of(ep) == STORY_SHOW:
+        return "stories"
+    category = ep.get("category")
+    return CATEGORY_SHOWS.get(category, "ai") if isinstance(category, str) else "ai"
+
+
 def show_page(ep: dict[str, Any]) -> str:
-    """The page (relative to the site root) that lists the episode: ``""`` for Build Wiz AI
-    Show, ``stories/<lang>/`` for a story."""
-    return SHOWS[show_of(ep)]["page"].format(lang=story_lang(ep))
+    """The page (relative to the site root) that lists the episode: ``stories/<lang>/`` for a
+    story, else its show page (``ai/``, ``marketing/`` or ``gazette/``)."""
+    if show_of(ep) == STORY_SHOW:
+        return SHOWS[STORY_SHOW]["page"].format(lang=story_lang(ep))
+    return PAGE_SHOWS[show_key(ep)]["page"]
+
+
+def show_name(ep: dict[str, Any]) -> str:
+    """The name of the show whose page lists the episode: the page's link, title and series."""
+    return STORY_SHOW if show_of(ep) == STORY_SHOW else PAGE_SHOWS[show_key(ep)]["name"]
+
+
+def show_accent(ep: dict[str, Any]) -> str:
+    return SHOWS[STORY_SHOW]["accent"] if show_of(ep) == STORY_SHOW else PAGE_SHOWS[show_key(ep)]["accent"]
 
 
 def ui_of(ep: dict[str, Any]) -> dict[str, str]:
@@ -281,10 +316,13 @@ def page_url(ep_id: str) -> str:
 
 
 def cover_url(ep: dict[str, Any], site: Path = SITE) -> str:
-    show = show_of(ep)
-    cover = SHOWS[show]["cover"].format(lang=_lang(ep))
+    """The cover of the show whose page lists the episode (a story's in its language when there
+    is one, else the English one)."""
+    if show_of(ep) != STORY_SHOW:
+        return BASE_URL + PAGE_SHOWS[show_key(ep)]["cover"]
+    cover = SHOWS[STORY_SHOW]["cover"].format(lang=_lang(ep))
     if not (site / cover).is_file():
-        cover = SHOWS[show]["cover"].format(lang="en")
+        cover = SHOWS[STORY_SHOW]["cover"].format(lang="en")
     return BASE_URL + cover
 
 
@@ -515,7 +553,7 @@ def read_transcript(ep_id: str, site: Path = SITE, speakers: tuple[str, ...] | l
 def render_page(ep: dict[str, Any], episodes: list[dict[str, Any]], site: Path = SITE) -> str:
     """The static page of one episode (``docs/episodes/<id>/index.html``)."""
     ep_id = str(ep["id"])
-    show = show_of(ep)
+    show = show_name(ep)
     lang = _lang(ep)
     ui = ui_of(ep)
     title = str(ep.get("title") or ep_id)
@@ -542,7 +580,7 @@ def render_page(ep: dict[str, Any], episodes: list[dict[str, Any]], site: Path =
     others = versions_of(ep, episodes)
     duration = _iso_duration(ep.get("duration_s"))
     minutes = _minutes(ep.get("duration_s"), ui["min"])
-    page_lang = story_lang(ep) if show == STORY_SHOW else "en"
+    page_lang = story_lang(ep) if show_of(ep) == STORY_SHOW else "en"
     spoken = [(role_name(who, page_lang), text) for who, text in read_transcript(ep_id, site, speakers_of(ep))]
 
     ld: dict[str, Any] = {
@@ -609,7 +647,7 @@ def render_page(ep: dict[str, Any], episodes: list[dict[str, Any]], site: Path =
         f"  gtag('config', '{GA_ID}');",
         "</script>",
         "<style>",
-        f"  :root {{ --accent: {SHOWS[show]['accent']}; color-scheme: dark; }}",
+        f"  :root {{ --accent: {show_accent(ep)}; color-scheme: dark; }}",
         "  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 \"Helvetica Neue\", Arial, sans-serif; }",
         "  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }",
         "  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }",
@@ -712,18 +750,20 @@ def render_page(ep: dict[str, Any], episodes: list[dict[str, Any]], site: Path =
 
 
 def render_sitemap(episodes: list[dict[str, Any]]) -> str:
-    """Build Wiz AI Show's page, the stories' chooser, the three story language pages, then
-    every episode page. A list page's ``lastmod`` is its newest episode's day (the chooser's:
+    """The show hub, the three show pages (``ai/``, ``marketing/``, ``gazette/``), the stories'
+    chooser, the three story language pages, then every episode page. A list page's
+    ``lastmod`` is its newest episode's day (the hub's: the newest episode's; the chooser's:
     the newest story's); a page with no episode has none."""
     latest: dict[str, str] = {}
     rows = []
     for ep in episodes:
         day = str(ep.get("published") or "")[:10]
-        for page in {show_page(ep), STORY_CHOOSER if show_of(ep) == STORY_SHOW else show_page(ep)}:
+        for page in {HUB, show_page(ep), STORY_CHOOSER if show_of(ep) == STORY_SHOW else show_page(ep)}:
             if day > latest.get(page, ""):
                 latest[page] = day
         rows.append((page_url(str(ep["id"])), day))
-    lists = [SHOWS[BUILD_SHOW]["page"], STORY_CHOOSER] + [SHOWS[STORY_SHOW]["page"].format(lang=lang) for lang in STORY_LANGS]
+    lists = [HUB, *(s["page"] for s in PAGE_SHOWS.values()), STORY_CHOOSER]
+    lists += [SHOWS[STORY_SHOW]["page"].format(lang=lang) for lang in STORY_LANGS]
     urls = [(BASE_URL + page, latest.get(page, "")) for page in lists] + rows
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for loc, day in urls:
