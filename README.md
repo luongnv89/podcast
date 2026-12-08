@@ -7,27 +7,31 @@
 
 # Build Wiz AI Show and Once Upon a Time Show — podcast
 
-Episodes generated with [DropCast](https://github.com/luongnv89/dropcast). The site has
-two shows, each on its own page:
+Episodes generated with [DropCast](https://github.com/luongnv89/dropcast). The home page,
+**https://luongnv.com/podcast/**, is a hub of four shows, each with its own page (see "Show
+hub and show pages (#62)"):
 
 - **Build Wiz AI Show**: a two-host conversation (Bob and Alice) about one public
   article, thread or paper, fact-checked against the source and credited in every
-  episode. Listen: **https://luongnv.com/podcast/**
+  episode. Listen: **https://luongnv.com/podcast/ai/**
+- **Marketing in AI Era Show** (**https://luongnv.com/podcast/marketing/**) and **AI Gazette
+  Show** (**https://luongnv.com/podcast/gazette/**, AI Daily and the Sunday AI Weekly): Build
+  Wiz AI Show episodes, picked by category, each with its own feed (see "Marketing in AI Era
+  Show and AI Gazette Show feeds").
 - **Once Upon a Time Show**: gentle stories for bedtime and story time, told slowly by a
   warm narrator (the `bedtime-story` and `storytelling` formats), one page per language:
   **https://luongnv.com/podcast/stories/en/**, **/fr/** and **/vi/**
   (https://luongnv.com/podcast/stories/ lets the visitor choose).
-
-Two more shows have a feed but no page of their own: **Marketing in AI Era Show** and **AI
-Gazette Show** are made of Build Wiz AI Show episodes, picked by category (see "Marketing in
-AI Era Show and AI Gazette Show feeds").
 
 ## How it updates
 
 The site is static (`docs/`), deployed by GitHub Pages from `main`
 (`.github/workflows/pages.yml`).
 
-- `docs/index.html` — Build Wiz AI Show's page (tabs, search, player).
+- `docs/index.html` — the show hub: one card per show, the latest episode of each playing in
+  place (see "Show hub and show pages (#62)").
+- `docs/ai/index.html`, `docs/marketing/index.html`, `docs/gazette/index.html` — the pages of
+  Build Wiz AI Show, Marketing in AI Era Show and AI Gazette Show (one list, search, player).
 - `docs/stories/en/index.html`, `docs/stories/fr/index.html`, `docs/stories/vi/index.html` —
   Once Upon a Time Show's pages, one per language (one list, search, player), each written
   entirely in its language (see "Story language pages and the podcast switcher").
@@ -36,13 +40,14 @@ The site is static (`docs/`), deployed by GitHub Pages from `main`
 - `docs/site.js`, `docs/site.css` — the list and player every page shares. Each page sets
   `window.SHOW_PAGE` (its show, its language for a story page, tabs, the path to
   `episodes.json` and the other pages) before loading `site.js`; they all read the same
-  `docs/episodes.json` and list only their own episodes. All five pages load them as
-  `site.js?v=<version>` / `site.css?v=<version>`: bump the version on all five whenever
+  `docs/episodes.json` and list only their own episodes. All eight pages (the hub, the three
+  show pages, the chooser and the three story language pages) load them as
+  `site.js?v=<version>` / `site.css?v=<version>`: bump the version on all eight whenever
   either file changes (GitHub Pages caches them for 10 min).
 - `docs/share.js` — the Share panel's X and LinkedIn drafts (see "Share drafts (#45)"),
-  loaded just before `site.js` by the four list pages and by every episode page, with its
+  loaded just before `site.js` by the six list pages and by every episode page, with its
   own `?v=<version>` (`ASSET_VERSION` in `scripts/pages.py`): when `share.js` changes, bump
-  it on the four list pages and in `ASSET_VERSION`, then rebuild the episode pages. A change
+  it on the six list pages and in `ASSET_VERSION`, then rebuild the episode pages. A change
   to `site.js` or `site.css` only (autoplay, #47) leaves it as it is.
 - `docs/episodes/<job id>/` — each episode's `transcript.vtt` and its own page
   `index.html` (see "Descriptions, download names and episode pages"). The MP3s are not in
@@ -398,9 +403,9 @@ opens the details; a middle or Ctrl/Cmd click opens the page), and each opened c
 buttons: a plain same-tab link to that page (`pageOf()` in `docs/site.js`, the URL the title
 uses), labelled in the page's language (“Page de l’épisode”, “Trang tập”; `episodePage` in
 `TEXT`), so a phone, where a tap on the title only opens the card, can reach it too. `docs/sitemap.xml` lists
-Build Wiz AI Show's page, the stories' chooser, the three story language pages (each with
-its newest story's day as `lastmod`) and every episode page (`render_sitemap()`,
-`scripts/pages.py:406`). Pages and sitemap are rebuilt from
+the show hub, the three show pages (`ai/`, `marketing/`, `gazette/`), the stories' chooser,
+the three story language pages (each list page with its newest episode's day as `lastmod`)
+and every episode page (`render_sitemap()` in `scripts/pages.py`). Pages and sitemap are rebuilt from
 `episodes.json` on every publish and change only when an episode does. Crawlers read
 `robots.txt` only at the domain root, which lives in the luongnv.com repository: add
 `Sitemap: https://luongnv.com/podcast/sitemap.xml` there (or submit the sitemap in Search
@@ -454,6 +459,53 @@ Backfill skips entries that already have an `image`: after a story is redrawn, r
 (`publish.py JOB --push`, which re-copies changed art), and note that podcast apps may keep the old
 picture for a while because the art URLs do not change.
 
+## Show hub and show pages (#62)
+
+`/podcast/` is a hub of four show cards (Luong's decisions in #62): **Build Wiz AI Show**,
+**Marketing in AI Era Show**, **AI Gazette Show** and **Once Upon a Time Show**. Each card
+shows the show's cover, name, tagline, episode count, its latest episode with a play button
+(it plays in the hub's own player, with the same resume points, lock-screen controls and GA4
+events as the list pages) and its Spotify / Apple Podcasts / YouTube links; the name links to
+the show page and its click area covers the card. Counts and latest episodes come from
+`docs/episodes.json` when the page loads, so a new episode shows without a rebuild.
+
+| Show | Page | Episodes | Accent |
+|---|---|---|---|
+| Build Wiz AI Show | `/podcast/ai/` | `category: ai`, `others`, none or unknown | green `#22C55E` |
+| Marketing in AI Era Show | `/podcast/marketing/` | `category: marketing` | amber `#F59E0B` |
+| AI Gazette Show | `/podcast/gazette/` | `category: daily` | blue `#38BDF8` |
+| Once Upon a Time Show | `/podcast/stories/` (chooser), `/en/`, `/fr/`, `/vi/` | the stories | gold `#F2C46D` |
+
+- **One config for the shows**: `SHOWS` in `docs/site.js` (order, name, page, card cover and
+  tagline, accent class and podcast-app links). A link that is `null` or a commented-out line
+  is not shown, so a new platform or a show going public is a one-line change; the
+  Marketing and Gazette Spotify links (submitted 2026-12-08) are there, each with a comment
+  saying how to hide it. The show pages get their links from it too (`showLinks()`); the
+  story pages keep their own per-language links. `scripts/pages.py` `PAGE_SHOWS` holds the
+  same names, pages, covers and accents for the episode pages (a test keeps them in step).
+- **Each episode is on one show page**, by its show and category (`showKeyOf()` in
+  `site.js`, `show_key()` in `scripts/pages.py`); a story format is always a story.
+  The show pages are `docs/ai/`, `docs/marketing/` and `docs/gazette/` (`SHOW_PAGE.key`),
+  with their own title, tagline, accent (`.marketing-show`, `.gazette-show` in `site.css`),
+  meta, Open Graph and `PodcastSeries` JSON-LD with their feed.
+- **Old links still work.** On the hub, `hubTarget()` sends `#<job id>` to the episode's show
+  page (`/podcast/#<daily id>` → `/podcast/gazette/#<id>`), `?tab=<tab>` to that tab's page
+  (`SHOW_PAGE.legacyTabs`: `ai` and `others` → `ai/`, `daily` → `gazette/`, `marketing` →
+  `marketing/`, `bedtime` → `stories/`; an unknown tab → `ai/`) and an old search
+  (`?q=…`, `sort`, `order`) to `ai/`. The rest of the query (the search, tracking tags such as
+  `utm_*` or `fbclid`) and the hash go along; only `tab` is dropped. An unknown id, or a link
+  with only tracking tags, stays on the hub. The feeds are unchanged and still link
+  `?tab=marketing#<id>`, `?tab=daily#<id>` and `#<id>`.
+- **Episode pages** (`docs/episodes/<id>/`) link back to their show page
+  (`../../marketing/#<id>`, `../../gazette/#<id>`, `../../ai/#<id>`, a story's language page)
+  and use that show's name, cover and accent; their GA4 `show` parameter is still the
+  episode's own `show` (Build Wiz AI Show or Once Upon a Time Show).
+- **The publisher** rebuilds the episode pages and `docs/sitemap.xml` (the hub, the three show
+  pages, the chooser, the story language pages, every episode) on every publish, as before.
+  The hub and the show pages are static files edited by hand, like the story pages.
+- A five-item switcher (All shows and the four shows) tops the hub and the show pages; the
+  story pages keep theirs, whose Build Wiz AI Show item opens `ai/`.
+
 ## Shows (publish routing)
 
 Every episode in `episodes.json` has a `show`, which picks its page. The publisher sets
@@ -472,7 +524,8 @@ The pages apply the same rule (a story format is always on a story page), so an 
 never shows up on both shows. The top-level `shows` lists both shows and their pages (the
 stories' page is the chooser, `stories/`). Each page shows the counts and minutes of its
 own episodes only. Old links follow the stories: `?tab=bedtime` and `#<story id>` on the
-main page open the story's language page.
+home page open the story's language page. Build Wiz AI Show's page is `ai/` since the show
+hub (#62), and its `marketing` and `daily` episodes are on `marketing/` and `gazette/`.
 
 ## Story language pages and the podcast switcher
 
@@ -507,7 +560,7 @@ Once Upon a Time Show has one page per language (#35): `/podcast/stories/en/`, `
   (`?fbclid=…`, `?utm_source=…`, `?gclid=…`) stays on the chooser, so a shared or
   advertised link shows the three languages. The story feeds still link `/podcast/stories/`
   and `/podcast/stories/#<id>`, so they did not change.
-- **The podcast switcher** is a bar at the top of every page (all five), in the page's
+- **The podcast switcher** is a bar at the top of the four story pages, in the page's
   markup: Build Wiz AI Show, then Once Upon a Time Show in English, Français and Tiếng
   Việt, each with its show's icon, the current page marked (`aria-current="page"`; the
   chooser marks none). Build Wiz AI Show's icon is its W-equalizer mark (green spark);
@@ -645,6 +698,8 @@ submitted once as a new show.
   episodic. Marketing in AI Era Show: category Business › Marketing, links to the
   Marketing tab (`?tab=marketing`). AI Gazette Show: category News › Tech News, links to the
   Daily tab (`?tab=daily`). Each item links to its episode on that tab (`?tab=…#<job id>`).
+  Those tabs are show pages since #62; the feeds did not change, and the hub sends these
+  links on to `/podcast/marketing/` and `/podcast/gazette/` (`hubTarget()`).
   Descriptions (under Spotify's 600-character limit) are in `FEEDS`.
 - Covers: 3000 x 3000 JPEGs, variants of Build Wiz AI Show's cover with the show's name and
   its own colour.
@@ -655,7 +710,7 @@ buildwizai@gmail.com → check the details and submit.
 
 ## Autoplay (#47)
 
-The player on Build Wiz AI Show's page and on the three story language pages has an
+The player on the three show pages (#62) and on the three story language pages has an
 **Autoplay** switch next to the speed button ("Lecture automatique" in French, "Tự động
 phát" in Vietnamese; `autoplay` in `TEXT`). It is **off** by default; the visitor's choice is
 kept in the browser (`autoplay` in localStorage, like the resume points), so a reload keeps
@@ -682,8 +737,8 @@ it. The chooser and the episode pages have no list, so no autoplay.
 
 ## Analytics (GA4 events)
 
-Every page (Build Wiz AI Show, the stories' chooser and the three story language pages)
-loads Google Analytics 4 (`G-FZV5YX8YPT`, the luongnv.com property) for page views. The shared `docs/site.js` also sends these events through the page's own `gtag`
+Every page (the show hub, the three show pages, the stories' chooser and the three story
+language pages) loads Google Analytics 4 (`G-FZV5YX8YPT`, the luongnv.com property) for page views. The shared `docs/site.js` also sends these events through the page's own `gtag`
 (DropCast #138); each episode page sends `episode_share` the same way (#43). There is no
 other tracker and no new cookie, and no personal data is sent. Every call is guarded (`typeof gtag === "function"`, inside `try`), so a blocked,
 missing or throwing `gtag` changes nothing on the page. "Once" means once per page view:
@@ -722,11 +777,12 @@ are created; then use them in the event report or an **Explore** (e.g. rows
 
 ## Tabs (categories)
 
-Build Wiz AI Show's page has four tabs: **AI podcast**, **Daily**, **Marketing** and
-**Others** (the stories, once the **Bedtime stories** tab, are on their own page, linked
-from the header). The story pages have no tabs. Each episode in `episodes.json` has one
+Since the show hub (#62) the tabs are show pages: **AI podcast** and **Others** are Build
+Wiz AI Show's page (`ai/`), **Daily** is AI Gazette Show's (`gazette/`) and **Marketing** is
+Marketing in AI Era Show's (`marketing/`); the stories, once the **Bedtime stories** tab,
+are on their own pages. No page has tabs any more. Each episode in `episodes.json` has one
 `category`: `ai`, `daily`, `bedtime`, `marketing` or `others` (`bedtime` is kept for the
-stories; on the main page an unknown category lands in Others). `daily` is the daily
+stories; an unknown category lands on `ai/`, as Others did). `daily` is the daily
 AI-news roundup (about eight minutes, every morning): it shares Build Wiz AI Show's feed
 (`docs/feed.xml`) and YouTube like the other tabs, is also in AI Gazette Show's feed
 (`docs/gazette/feed.xml`; `marketing` episodes are also in Marketing in AI Era Show's,
@@ -741,9 +797,10 @@ names it in its `category.txt` (or `--category daily`). The publisher picks it i
    → `marketing`, neither → `others`; never `daily`).
 
 To move a live episode, edit its `category` in `docs/episodes.json`, then run
-`python3 scripts/feed.py build` (the two show feeds follow the new category). Links keep
-the tab
-in the query (`?tab=marketing`); a shared episode link (`#<job id>`) opens its own tab.
+`python3 scripts/feed.py build` (the two show feeds follow the new category) and
+`python3 scripts/pages.py build` (the episode page links back to its new show page). An old
+link with a tab (`?tab=marketing`) or an episode (`#<job id>`) on the home page goes on to
+its show page.
 
 Edit `docs/` in place (the publisher adds episodes there). `.github/pages-publish.json`
 lists only the files of the first publish, so don't re-run a publish tool against a
