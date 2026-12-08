@@ -27,14 +27,14 @@
     { key: "marketing", name: "Marketing in AI Era Show", page: "marketing/", cover: "marketing/cover-400.jpg", cls: "marketing-show",
       tagline: "Growth and marketing ideas, made clear for the AI era.",
       links: {
-        spotify: "https://open.spotify.com/show/3xRtynbvAZP7pV1rC3O0I2",   // submitted 2026-12-08, not public yet; null hides it until it is
+        spotify: "https://open.spotify.com/show/3xRtynbvAZP7pV1rC3O0I2",   // null hides a link
         apple: null,
         youtube: null,
       } },
     { key: "gazette", name: "AI Gazette Show", page: "gazette/", cover: "gazette/cover-400.jpg", cls: "gazette-show",
       tagline: "The day’s AI news, made clear for builders.",
       links: {
-        spotify: "https://open.spotify.com/show/2AggM3rMkHGmMf5epB0RrF",   // submitted 2026-12-08, not public yet; null hides it until it is
+        spotify: "https://open.spotify.com/show/2AggM3rMkHGmMf5epB0RrF",   // null hides a link
         apple: null,
         youtube: null,
       } },
