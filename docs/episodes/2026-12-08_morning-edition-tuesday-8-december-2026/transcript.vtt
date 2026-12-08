@@ -1,0 +1,229 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.696
+<v Alice>An Anthropic mathematician says Claude helped crack one of number theory's biggest open problems. So where's the proof?
+
+2
+00:00:06.996 --> 00:00:12.752
+<v Bob>Plus OpenAI, Microsoft and Nvidia want your agent's skills to travel with you.
+
+3
+00:00:17.052 --> 00:00:28.810
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and this is our daily edition: the AI news of the last day, in about eight minutes.
+
+4
+00:00:29.110 --> 00:00:36.909
+<v Bob>And I'm Bob. Today's stories come from The AI Gazette, this morning's edition and yesterday afternoon's. Six stories. Let's go.
+
+5
+00:00:37.209 --> 00:00:41.223
+<v Alice>Six stories, eight minutes. Bob, keep it tight.
+
+6
+00:00:41.523 --> 00:00:43.020
+<v Bob>Tight. Mostly.
+
+7
+00:00:43.320 --> 00:00:46.057
+<v Alice>So, the lead. What's the claim?
+
+8
+00:00:46.357 --> 00:00:59.775
+<v Bob>Levent Alpöge, a mathematician at Anthropic, posted on X that he and an anonymous colleague obtained results heavily using Claude. His list starts with the abc conjecture over number fields, and goes on to Vojta's conjecture.
+
+9
+00:01:00.075 --> 00:01:02.555
+<v Alice>Big if true. Is it true?
+
+10
+00:01:02.855 --> 00:01:19.436
+<v Bob>Here's the key point: what's been released isn't a proof. The archive holds 41 Lean files, and each one contains a sorry, Lean's placeholder for a missing proof. Think of it like a cookbook with every recipe title and no recipes. The titles tell you what's promised. Not how to cook it.
+
+11
+00:01:19.736 --> 00:01:22.810
+<v Alice>A cookbook with no recipes. Bold.
+
+12
+00:01:23.110 --> 00:01:37.085
+<v Bob>And context matters. The abc conjecture dates from 1985, and its one claimed proof, from Shinichi Mochizuki in 2012, isn't accepted by most mathematicians. Alpöge says the full work comes soon, with no date.
+
+13
+00:01:37.385 --> 00:01:39.611
+<v Alice>So how will we know if it holds?
+
+14
+00:01:39.911 --> 00:01:49.800
+<v Bob>Only when the proofs come out. alphaXiv calls the release a placeholder summary, not a proof. The colleague is unnamed, and how much of the work Claude did isn't stated.
+
+15
+00:01:50.100 --> 00:01:54.834
+<v Alice>Story two is for every builder with a folder full of agent instructions.
+
+16
+00:01:55.134 --> 00:02:14.860
+<v Bob>OpenAI, Microsoft, Nvidia and Notion backed a public letter called Interoperable Context. The idea: plugins, skills and instructions reused from a single source in any agent. It names MCP, AGENTS.md, Agent Skills and Agent Plugins as foundations.
+
+17
+00:02:15.160 --> 00:02:17.095
+<v Alice>Why does that matter so much?
+
+18
+00:02:17.395 --> 00:02:29.583
+<v Bob>Imagine moving house and the movers keep your furniture. Today your setup is the furniture. This letter says you can take it with you. But conversation histories and memories can stay private, and there's no spec or timeline yet.
+
+19
+00:02:29.883 --> 00:02:31.015
+<v Alice>Who's missing?
+
+20
+00:02:31.315 --> 00:02:40.693
+<v Bob>Anthropic and Google aren't among the backers named. And a fun detail: Notion's Ivan Zhao told Bloomberg agents produced more data than human users at Notion last month.
+
+21
+00:02:40.993 --> 00:02:43.365
+<v Alice>The bots are out-writing us already?
+
+22
+00:02:43.665 --> 00:02:51.848
+<v Bob>At Notion, yes. Microsoft expects to reach that milestone by the end of the decade. And other companies are invited to join a working group.
+
+23
+00:02:52.148 --> 00:02:56.417
+<v Alice>Story three is an update. MiniMax and its M4 model.
+
+24
+00:02:56.717 --> 00:03:12.857
+<v Bob>Yesterday on AI Daily we covered the crypto flaws OpenAI and Anthropic say their models found. Now MiniMax is restricting M4's advanced cryptanalysis to qualified researchers and institutions, and delaying the open weights, according to its new safety head, Atum Li.
+
+25
+00:03:13.157 --> 00:03:15.033
+<v Alice>Why hold back the weights?
+
+26
+00:03:15.333 --> 00:03:33.354
+<v Bob>Li says its models can now rapidly speed up finding vulnerabilities. Think of it as a locksmith who learned to pick locks too fast, so the training videos go behind the counter. The repo still reads: we'll release the weights soon. And the code-breaking results are MiniMax's own claims, not independently checked.
+
+27
+00:03:33.654 --> 00:03:35.470
+<v Alice>Is anyone else doing this?
+
+28
+00:03:35.770 --> 00:03:47.245
+<v Bob>Lianhe Zaobao, citing AFP, says DeepSeek is also considering withholding the weights of its most advanced model. And the market liked it: MiniMax shares closed up 11.8 percent on Monday.
+
+29
+00:03:47.545 --> 00:03:49.933
+<v Alice>Something builders can download today?
+
+30
+00:03:50.233 --> 00:04:04.934
+<v Bob>Yes! Cohere released Transcribe 2, an open-weight speech recognition model for 14 languages under Apache 2.0. Plus a Nano version with 450 million parameters that TechCrunch says runs on consumer devices.
+
+31
+00:04:05.234 --> 00:04:06.586
+<v Alice>And is it any good?
+
+32
+00:04:06.886 --> 00:04:24.617
+<v Bob>Cohere reports an average English word error rate of 4.97 percent, against 6.72 for its March model. It's like a typist who used to slip about seven words in a hundred and now slips five. Word timestamps and language detection come built in. Those numbers are Cohere's own, though.
+
+33
+00:04:24.917 --> 00:04:28.339
+<v Alice>Open weights, small model. Nice.
+
+34
+00:04:28.639 --> 00:04:36.740
+<v Bob>Cohere also claims it's the highest-ranked open model on Hugging Face's Open ASR leaderboard. That ranking wasn't independently checked.
+
+35
+00:04:37.040 --> 00:04:40.334
+<v Alice>Money story. Who's the AI co-worker?
+
+36
+00:04:40.634 --> 00:04:53.096
+<v Bob>Viktor, a Warsaw start-up whose agent works inside Slack and Microsoft Teams. It raised 100 million dollars led by DST Global, at a 2 billion dollar valuation, ten months after launch.
+
+37
+00:04:53.396 --> 00:04:57.236
+<v Alice>Ten months. I've had sourdough starters older than that.
+
+38
+00:04:57.536 --> 00:05:15.556
+<v Bob>And it launched Viktor Jobs, for work that can take several days. Think of it as a new colleague who asks before signing anything: the company says it asks for approval before irreversible actions, like sending an external message or spending money. Its revenue figures are its own and unaudited.
+
+39
+00:05:15.856 --> 00:05:17.512
+<v Alice>How big is the team?
+
+40
+00:05:17.812 --> 00:05:24.334
+<v Bob>Just over 50 people, the company says. And it says customers have built nearly 30,000 tools with it.
+
+41
+00:05:24.634 --> 00:05:29.031
+<v Alice>Last one, the biggest industry story. Nvidia again.
+
+42
+00:05:29.331 --> 00:05:45.785
+<v Bob>House chairmen released the transcript of general counsel Tim Teter's interview, given under oath. Their highlights say he put Megaspeed on Nvidia's no-sell list in October 2025, and informed Jensen Huang right away. Huang testified on December 1st: I didn't know until later.
+
+43
+00:05:46.085 --> 00:05:48.694
+<v Alice>So two accounts that don't line up.
+
+44
+00:05:48.994 --> 00:06:03.567
+<v Bob>Right. It's like two witnesses to the same fender bender, each with a different time on their watch. And Semafor reports some board members would rather take more time than race the extended filing deadline. Huang is due before the House Intelligence Committee on Thursday.
+
+45
+00:06:03.867 --> 00:06:05.706
+<v Alice>And the filing itself?
+
+46
+00:06:06.006 --> 00:06:13.294
+<v Bob>The finance team expects to finalise it on Wednesday, according to people familiar with the matter. Nvidia declined to comment.
+
+47
+00:06:13.594 --> 00:06:17.178
+<v Alice>Quick reality check. How much of today is proven?
+
+48
+00:06:17.478 --> 00:06:31.975
+<v Bob>Less than the headlines. The abc release holds statements only, and no independent mathematician has assessed it. The pledge commits to no new standard yet. And the Semafor report rests on unnamed sources, with no board decision announced.
+
+49
+00:06:32.275 --> 00:06:35.604
+<v Alice>Claims first, evidence later. Again.
+
+50
+00:06:35.904 --> 00:06:38.885
+<v Alice>Builder's Corner. What do we do with this?
+
+51
+00:06:39.185 --> 00:06:53.456
+<v Bob>Keep your agent setup portable. Put instructions in an AGENTS.md file and package skills as Agent Skills, the formats the letter names, so they travel when you switch tools. And if you transcribe audio, try the Nano on your own machine.
+
+52
+00:06:53.756 --> 00:06:56.070
+<v Alice>Today in three lines?
+
+53
+00:06:56.370 --> 00:07:07.664
+<v Bob>One: big claims arrived without the evidence to check them. Two: fear of AI code-breaking is changing how models are released. Three: your agent setup may soon move between tools.
+
+54
+00:07:07.964 --> 00:07:12.233
+<v Alice>What I'll watch: when do the abc proofs actually come out?
+
+55
+00:07:12.533 --> 00:07:15.990
+<v Bob>And what Huang tells the House Intelligence Committee on Thursday.
+
+56
+00:07:16.290 --> 00:07:23.752
+<v Alice>Today's stories come from The AI Gazette, this morning's and yesterday afternoon's editions. Thanks to them for the reporting.
+
+57
+00:07:24.052 --> 00:07:30.063
+<v Bob>See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

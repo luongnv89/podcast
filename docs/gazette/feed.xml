@@ -7,7 +7,7 @@
   <description>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Mon, 07 Dec 2026 07:45:50 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 05:11:11 +0000</lastBuildDate>
   <itunes:author>AI Gazette Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,29 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-08_morning-edition-tuesday-8-december-2026</guid>
+    <title>Claude abc Proof Claimed, Portable Agent Pledge | AI Daily 8 Dec</title>
+    <link>https://luongnv.com/podcast/?tab=daily#2026-12-08_morning-edition-tuesday-8-december-2026</link>
+    <description>Anthropic's Levent Alpöge claims Claude-aided proofs of the abc conjecture, but has released only 41 unproved Lean statements.
+
+OpenAI, Microsoft, Nvidia and Notion pledge portable agent skills; MiniMax holds back M4; Cohere opens Transcribe 2.
+
+Plus Viktor's $100 million round and Nvidia's lawyer on the record before Huang testifies again on Thursday.
+
+Sources:
+- The AI Gazette, morning edition, Tuesday 8 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-08-morning.html)
+- The AI Gazette, afternoon edition, Monday 7 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-07-afternoon.html)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Anthropic's Levent Alpöge claims Claude-aided proofs of the abc conjecture, but has released only 41 unproved Lean statements.</p><p>OpenAI, Microsoft, Nvidia and Notion pledge portable agent skills; MiniMax holds back M4; Cohere opens Transcribe 2.</p><p>Plus Viktor's $100 million round and Nvidia's lawyer on the record before Huang testifies again on Thursday.</p><p>Sources:</p><ul><li>The AI Gazette, morning edition, Tuesday 8 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-08-morning.html">https://luongnv.com/news/reports/2026-12-08-morning.html</a></li><li>The AI Gazette, afternoon edition, Monday 7 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-07-afternoon.html">https://luongnv.com/news/reports/2026-12-07-afternoon.html</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Tue, 08 Dec 2026 05:08:01 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media/2026-12-08_morning-edition-tuesday-8-december-2026.mp3?v=d78eb0e0" length="7307793" type="audio/mpeg"/>
+    <itunes:duration>457</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-08_morning-edition-tuesday-8-december-2026/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-07_morning-edition-monday-7-december-2026</guid>
     <title>OpenAI, Anthropic Find Crypto Flaws, NSA Eyes Rules | AI Daily 7 Dec</title>
