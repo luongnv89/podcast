@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Tue, 08 Dec 2026 05:11:11 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 06:10:45 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-08_forward-deployed-engineering-101-why-every-fde</guid>
+    <title>AI Evals: Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni)</title>
+    <link>https://luongnv.com/podcast/#2026-12-08_forward-deployed-engineering-101-why-every-fde</link>
+    <description>Nicolò Tognoni's X article on forward deployed engineers: anyone can get a strong model, so the edge is putting it to work, and evals are how you prove it works.
+
+Bob and Alice unpack understand, prove and ship, graders, error analysis, an AI judge checked with two numbers, regression evals and why one run tells you little.
+
+Guests bring Shreya Shankar's research on validating AI judges, the tau-bench paper by Shunyu Yao et al. and LeadDev's skeptical look at the FDE boom.
+
+Sources:
+- Forward Deployed Engineering 101: Why Every FDE Must Master Evals, Nicolò Tognoni (@Nicolo_Tognoni) (https://x.com/Nicolo_Tognoni/status/2129944278956650498)
+- Demystifying evals for AI agents, Anthropic (https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)
+- Inside OpenAI’s Forward Deployed Engineer Role, Gregor Ojstersek (https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer)
+- Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences, Shreya Shankar et al. (https://arxiv.org/abs/2404.12272)
+- $τ$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains, Shunyu Yao et al. (https://arxiv.org/abs/2406.12045)
+- The rise of the forward-deployed engineer (FDE), Kari McMahon (https://leaddev.com/career-development/the-rise-of-the-forward-deployed-engineer-fde)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Nicolò Tognoni's X article on forward deployed engineers: anyone can get a strong model, so the edge is putting it to work, and evals are how you prove it works.</p><p>Bob and Alice unpack understand, prove and ship, graders, error analysis, an AI judge checked with two numbers, regression evals and why one run tells you little.</p><p>Guests bring Shreya Shankar's research on validating AI judges, the tau-bench paper by Shunyu Yao et al. and LeadDev's skeptical look at the FDE boom.</p><p>Sources:</p><ul><li>Forward Deployed Engineering 101: Why Every FDE Must Master Evals, Nicolò Tognoni (@Nicolo_Tognoni): <a href="https://x.com/Nicolo_Tognoni/status/2129944278956650498">https://x.com/Nicolo_Tognoni/status/2129944278956650498</a></li><li>Demystifying evals for AI agents, Anthropic: <a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents</a></li><li>Inside OpenAI’s Forward Deployed Engineer Role, Gregor Ojstersek: <a href="https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer">https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer</a></li><li>Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences, Shreya Shankar et al.: <a href="https://arxiv.org/abs/2404.12272">https://arxiv.org/abs/2404.12272</a></li><li>$τ$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains, Shunyu Yao et al.: <a href="https://arxiv.org/abs/2406.12045">https://arxiv.org/abs/2406.12045</a></li><li>The rise of the forward-deployed engineer (FDE), Kari McMahon: <a href="https://leaddev.com/career-development/the-rise-of-the-forward-deployed-engineer-fde">https://leaddev.com/career-development/the-rise-of-the-forward-deployed-engineer-fde</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Tue, 08 Dec 2026 06:04:32 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media/2026-12-08_forward-deployed-engineering-101-why-every-fde.mp3?v=9b4e7a74" length="16861928" type="audio/mpeg"/>
+    <itunes:duration>1054</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-08_forward-deployed-engineering-101-why-every-fde/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-08_morning-edition-tuesday-8-december-2026</guid>
     <title>Claude abc Proof Claimed, Portable Agent Pledge | AI Daily 8 Dec</title>

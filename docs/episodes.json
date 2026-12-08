@@ -24,8 +24,94 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-08T05:11:11Z",
+  "updated": "2026-12-08T06:10:45Z",
   "episodes": [
+    {
+      "id": "2026-12-08_forward-deployed-engineering-101-why-every-fde",
+      "title": "AI Evals: Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni)",
+      "summary": [
+        "Nicolò Tognoni's X article on forward deployed engineers: anyone can get a strong model, so the edge is putting it to work, and evals are how you prove it works.",
+        "Bob and Alice unpack understand, prove and ship, graders, error analysis, an AI judge checked with two numbers, regression evals and why one run tells you little.",
+        "Guests bring Shreya Shankar's research on validating AI judges, the tau-bench paper by Shunyu Yao et al. and LeadDev's skeptical look at the FDE boom."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-08T06:04:32Z",
+      "duration_s": 1053.784,
+      "size_bytes": 16861928,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-08_forward-deployed-engineering-101-why-every-fde.mp3",
+      "audio_sha256": "9b4e7a7430e402c5f9538481abfccfbe7354d8f30cfd6891ce8d8c5275c9985c",
+      "transcript": "episodes/2026-12-08_forward-deployed-engineering-101-why-every-fde/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Forward Deployed Engineering 101: Why Every FDE Must Master Evals",
+        "author": "Nicolò Tognoni (@Nicolo_Tognoni)",
+        "url": "https://x.com/Nicolo_Tognoni/status/2129944278956650498",
+        "published": "2026-12-07T14:21:03Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "Forward Deployed Engineering 101: Why Every FDE Must Master Evals",
+          "author": "Nicolò Tognoni (@Nicolo_Tognoni)",
+          "url": "https://x.com/Nicolo_Tognoni/status/2129944278956650498"
+        },
+        {
+          "title": "Demystifying evals for AI agents",
+          "author": "Anthropic",
+          "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+        },
+        {
+          "title": "Inside OpenAI’s Forward Deployed Engineer Role",
+          "author": "Gregor Ojstersek",
+          "url": "https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer"
+        },
+        {
+          "title": "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences",
+          "author": "Shreya Shankar et al.",
+          "url": "https://arxiv.org/abs/2404.12272"
+        },
+        {
+          "title": "$τ$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+          "author": "Shunyu Yao et al.",
+          "url": "https://arxiv.org/abs/2406.12045"
+        },
+        {
+          "title": "The rise of the forward-deployed engineer (FDE)",
+          "author": "Kari McMahon",
+          "url": "https://leaddev.com/career-development/the-rise-of-the-forward-deployed-engineer-fde"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences"
+          ]
+        },
+        {
+          "name": "Lena",
+          "presents": [
+            "$τ$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "The rise of the forward-deployed engineer (FDE)"
+          ]
+        }
+      ],
+      "description": "Nicolò Tognoni, a forward deployed engineer, explains why evals are the first skill every FDE should master. Bob and Alice show how an AI judge can look 90 percent accurate and still catch nothing.\n\nIn this episode:\n- Understand, prove and ship: what an FDE really does\n- Graders, error analysis and checking your judge with two numbers\n- Regression evals, consistency over many runs, and evals that are wrong\n\nSources: Nicolò Tognoni (@Nicolo_Tognoni); Anthropic; Gregor Ojstersek; Shreya Shankar et al.; Shunyu Yao et al.; Kari McMahon\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI Evals Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni) (2026-12-08).mp3"
+    },
     {
       "id": "2026-12-08_morning-edition-tuesday-8-december-2026",
       "title": "Claude abc Proof Claimed, Portable Agent Pledge | AI Daily 8 Dec",

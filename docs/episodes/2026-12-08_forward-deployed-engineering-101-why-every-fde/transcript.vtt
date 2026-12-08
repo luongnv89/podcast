@@ -1,0 +1,437 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.508
+<v Bob>How can an AI judge be 90 percent accurate and still catch nothing at all?
+
+2
+00:00:04.808 --> 00:00:10.629
+<v Alice>And why does the fastest growing role in tech come down to proving that an agent really works?
+
+3
+00:00:14.929 --> 00:00:23.959
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm the one asking the questions.
+
+4
+00:00:24.259 --> 00:00:40.492
+<v Alice>And I'm Alice! Today's source is an X article by Nicolò Tognoni, a forward deployed engineer himself: "Forward Deployed Engineering 101: Why Every FDE Must Master Evals". It's part one of a series that gets you ready for the role.
+
+5
+00:00:40.792 --> 00:00:43.482
+<v Bob>So what's the big idea, in one breath?
+
+6
+00:00:43.782 --> 00:00:56.051
+<v Alice>Strong models are now available to almost everyone. So the difference between two companies is no longer who has the model. It's who puts it to work well, and he says the first skill for that job is evals.
+
+7
+00:00:56.351 --> 00:01:00.191
+<v Bob>If everyone has the same models, where does the difference come from?
+
+8
+00:01:00.491 --> 00:01:16.011
+<v Alice>From the last step, and he says it's harder than it sounds. Someone has to learn how a team really works, connect the agent to the systems that already run the business, and make sure it does the job reliably. That person is the Forward Deployed Engineer.
+
+9
+00:01:16.311 --> 00:01:19.048
+<v Bob>So it's basically a fancy integrator?
+
+10
+00:01:19.348 --> 00:01:32.430
+<v Alice>More than that. Picture a new piano delivered to a concert hall: anyone can buy one, but someone has to tune it to that room. The model is the piano, and the FDE puts it to work well inside one company.
+
+11
+00:01:32.730 --> 00:01:36.744
+<v Bob>And is the role actually in demand, or is it just a buzzword?
+
+12
+00:01:37.044 --> 00:01:54.488
+<v Alice>He quotes Lenny calling forward deployed engineering the fastest growing role in tech. And in Gregor Ojstersek's Engineering Leadership interview with Colin Jarvis, Global Head of Forward Deployed Engineering at OpenAI, the team started with 2 people and has grown to around 140.
+
+13
+00:01:54.788 --> 00:02:05.269
+<v Bob>Lenny! That's Lenny Rachitsky, whose report we unpacked in our tech job market episode, where FDE openings were up 4.6 times in a year, to around 1,500.
+
+14
+00:02:05.569 --> 00:02:15.381
+<v Alice>Same trend, another angle. The interview adds that OpenAI recently started a separate OpenAI Deployment Company, which has grown to about 200 people.
+
+15
+00:02:15.681 --> 00:02:18.499
+<v Bob>And where did the job title come from in the first place?
+
+16
+00:02:18.799 --> 00:02:28.862
+<v Alice>The term started at Palantir, and he likes how Chad Wahl puts it: forward deployed engineering is a verb, not a noun. Something you do, close to the problem.
+
+17
+00:02:29.162 --> 00:02:34.581
+<v Bob>A verb, not a noun, I like that. So what does the work look like, day to day?
+
+18
+00:02:34.881 --> 00:02:49.240
+<v Alice>He splits it into three parts: understand, prove and ship. Understand means you sit with the teams, map how work really gets done, and find where an agent can help. You also decide where an agent should NOT be used.
+
+19
+00:02:49.540 --> 00:02:51.657
+<v Bob>And what does prove mean here?
+
+20
+00:02:51.957 --> 00:03:10.535
+<v Alice>You show the customer that the agent works, with evidence and not with a good feeling. That's where evals live. Then ship: start with one small workflow in the customer's own environment, get it working, add more, and give the agent more autonomy step by step, as trust grows.
+
+21
+00:03:10.835 --> 00:03:13.451
+<v Bob>Can you give me a picture for those three steps?
+
+22
+00:03:13.751 --> 00:03:30.751
+<v Alice>Think of a new chef joining a busy restaurant. First she watches how the kitchen really runs, then she cooks one dish the regulars approve, and only then does she get more of the menu. Watching is understand, the approved dish is prove, and the growing menu is ship.
+
+23
+00:03:31.051 --> 00:03:33.486
+<v Bob>Which of the three do people get wrong?
+
+24
+00:03:33.786 --> 00:03:48.486
+<v Alice>People mostly learn the first and the third, he says, but the second is where projects are won or lost. In the interview, Colin Jarvis describes an FDE spending a full day with a payments team, then building tests from what they learned.
+
+25
+00:03:48.786 --> 00:03:52.080
+<v Bob>Okay, so why are evals the center of all this?
+
+26
+00:03:52.380 --> 00:04:02.350
+<v Alice>Because sooner or later every customer asks the same question: how do you know it works? A demo answers with a feeling. Evals answer with EVIDENCE.
+
+27
+00:04:02.650 --> 00:04:08.371
+<v Bob>The difference between "it looked good on Tuesday" and "we can put this in front of our people".
+
+28
+00:04:08.671 --> 00:04:22.519
+<v Alice>Exactly. Anthropic's guide, "Demystifying evals for AI agents", describes teams without them as "flying blind". They wait for complaints, reproduce manually, fix the bug, and hope nothing else regressed.
+
+29
+00:04:22.819 --> 00:04:25.208
+<v Bob>That sounds exhausting, honestly.
+
+30
+00:04:25.508 --> 00:04:36.627
+<v Alice>It's like playing whack-a-mole in the dark: you only find the mole after it has bitten someone. Evals turn the lights on, so problems and behavior changes become visible before users see them.
+
+31
+00:04:36.927 --> 00:04:41.580
+<v Bob>Before we go deeper, give me the vocabulary. What exactly is an eval?
+
+32
+00:04:41.880 --> 00:04:58.333
+<v Alice>A test for an AI system, with grading logic applied to the result. A trial is one attempt at a task, and a grader scores what the agent did. Anthropic's guide adds the transcript, the full record of a trial, and the outcome, the final state of the environment.
+
+33
+00:04:58.633 --> 00:05:00.859
+<v Bob>Which of those words matters most?
+
+34
+00:05:01.159 --> 00:05:13.863
+<v Alice>The difference between transcript and outcome. A flight-booking agent might say "Your flight has been booked" at the end, Anthropic writes, but the outcome is whether a reservation exists in the database.
+
+35
+00:05:14.163 --> 00:05:17.681
+<v Bob>So it says my flight is booked, and nothing is booked?
+
+36
+00:05:17.981 --> 00:05:28.717
+<v Alice>It's like a waiter who tells you your order is in, while the ticket never reached the kitchen. The waiter's words are the transcript, the ticket is the outcome, so always grade the outcome.
+
+37
+00:05:29.017 --> 00:05:31.917
+<v Bob>So who, or what, does the grading?
+
+38
+00:05:32.217 --> 00:05:51.266
+<v Alice>Three kinds of graders, and good evals mix them. Code graders, like tests and checks on the final state, are fast, cheap and objective, but brittle. Model graders score against a rubric and need calibrating against humans, and human experts are the gold standard, but slow and expensive.
+
+39
+00:05:51.566 --> 00:05:53.363
+<v Bob>How do I pick between the three?
+
+40
+00:05:53.663 --> 00:06:11.528
+<v Alice>Think of a school exam: a machine scans the multiple-choice sheet, an assistant marks the essays, and the head teacher re-marks a few. That's code, model and human. And the study guide's rule: if it's an if and else, use code; if it needs judgment, use an LLM.
+
+41
+00:06:11.828 --> 00:06:14.647
+<v Bob>Where do the eval tasks themselves come from?
+
+42
+00:06:14.947 --> 00:06:26.623
+<v Alice>From what the business actually cares about. Ask the person who does this work today what a great result looks like, write it down, and repeat that for a few more cases. Then you can hold the agent to it.
+
+43
+00:06:26.923 --> 00:06:30.299
+<v Bob>How many tasks before it's worth anything? Hundreds?
+
+44
+00:06:30.599 --> 00:06:43.588
+<v Alice>Anthropic says teams delay building evals because they think they need hundreds. In reality, 20 to 50 simple tasks drawn from real failures is a great start, taken from your bug tracker and support queue.
+
+45
+00:06:43.888 --> 00:06:47.437
+<v Bob>Only twenty tasks? Okay, that sounds doable.
+
+46
+00:06:47.737 --> 00:07:04.098
+<v Alice>Grade what the agent produced, not the path it took, and give partial credit, like a maths teacher who gives marks for the working. Anthropic's example: a support agent that verifies the customer but fails the refund is meaningfully better than one that fails immediately.
+
+47
+00:07:04.398 --> 00:07:08.458
+<v Bob>Then comes the step the study guide calls the most important, right?
+
+48
+00:07:08.758 --> 00:07:22.560
+<v Alice>Error analysis. Before you build any judge or dashboard, look at what the agent actually does: run it on a diverse set of realistic inputs. Then read around 100 traces and write quick notes on what went wrong.
+
+49
+00:07:22.860 --> 00:07:25.999
+<v Bob>A hundred traces, all read by hand?
+
+50
+00:07:26.299 --> 00:07:38.358
+<v Alice>By hand. Then group the notes into a few failure modes, count each one, and rank them by how often they happen and how much they matter. Stop when new traces stop showing new kinds of errors.
+
+51
+00:07:38.658 --> 00:07:41.066
+<v Bob>What's the everyday picture for that loop?
+
+52
+00:07:41.366 --> 00:07:59.549
+<v Alice>Imagine sorting a mountain of laundry. You pick up every piece, sort it into piles, see which pile is tallest, and wash that one first. The piles are your failure modes, the tallest tells you which eval to build first, and the ranked list is something concrete to show the customer.
+
+53
+00:07:59.849 --> 00:08:04.072
+<v Bob>Some failures need judgment, though. Is that where an AI judge comes in?
+
+54
+00:08:04.372 --> 00:08:17.198
+<v Alice>Right, an LLM judge, built carefully. Use pass or fail instead of a 1 to 5 scale, because it's easier to check and to explain. Label real examples yourself, and write the judge prompt from them.
+
+55
+00:08:17.498 --> 00:08:27.341
+<v Bob>Pass or fail again! In our Claude Code verification episode, we compared it to a driving test: the examiner doesn't hand you a vague score, you pass or you fail.
+
+56
+00:08:27.641 --> 00:08:33.745
+<v Alice>Same spirit. Now the part people skip: measure the judge with two numbers, not one.
+
+57
+00:08:34.045 --> 00:08:37.467
+<v Bob>Why two? One accuracy number feels simpler.
+
+58
+00:08:37.767 --> 00:08:50.546
+<v Alice>Picture a smoke alarm that never beeps: right on every quiet day, useless on the day of the fire. That's a judge that always says pass: if failures are rare, it looks 90 percent accurate and catches nothing.
+
+59
+00:08:50.846 --> 00:08:56.010
+<v Bob>Ninety percent accurate, and completely useless. That's our opening question answered!
+
+60
+00:08:56.310 --> 00:09:10.494
+<v Alice>So check how often the judge correctly passes good work, and how often it correctly catches bad work. In the guide's example, a first attempt caught only 22.2 percent of real failures, until the prompt was improved.
+
+61
+00:09:10.794 --> 00:09:15.145
+<v Bob>Maya, you've looked at who checks these judges. What does the research say?
+
+62
+00:09:15.445 --> 00:09:30.314
+<v Maya>Shreya Shankar and colleagues tackle it in a paper on arXiv, "Who Validates the Validators?". Their warning: LLM-generated evaluators "simply inherit all the problems of the LLMs they evaluate, requiring further human validation".
+
+63
+00:09:30.614 --> 00:09:33.103
+<v Bob>So even the judge needs a judge.
+
+64
+00:09:33.403 --> 00:09:48.462
+<v Maya>In a way, yes. Their tool, EvalGen, asks humans to grade a subset of outputs, then uses those grades to pick the judge versions that better align with people. It's like checking a new bathroom scale against a known weight before you trust it every morning.
+
+65
+00:09:48.762 --> 00:09:57.931
+<v Alice>And Anthropic adds a practical trick: give the judge a way out, like returning "Unknown" when it doesn't have enough information, so it doesn't make up a verdict.
+
+66
+00:09:58.231 --> 00:10:01.908
+<v Bob>Once the judge works, how do you organize all these tests?
+
+67
+00:10:02.208 --> 00:10:21.634
+<v Alice>Into two kinds of suites, in Anthropic's guide. Capability evals ask what the agent can do well, and should start at a low pass rate, giving the team a hill to climb. Regression evals ask if it still handles the tasks it used to, and should have a nearly 100 percent pass rate: a decline signals something is broken.
+
+68
+00:10:21.934 --> 00:10:24.624
+<v Bob>So when do you run the regression ones?
+
+69
+00:10:24.924 --> 00:10:39.927
+<v Alice>Before every release, whenever the prompt, the tools or the model change. Think of it as a pilot's pre-flight checklist: boring, and never skipped. And a capability eval that passes most of the time graduates into the regression suite.
+
+70
+00:10:40.227 --> 00:10:43.939
+<v Bob>Then there's this pass to the power k idea. What's that about?
+
+71
+00:10:44.239 --> 00:11:02.817
+<v Alice>Agents aren't deterministic, so one run tells you little. Pass at k is the chance of at least one correct answer in k tries, and pass to the power k is the chance that all k tries succeed. With a 75 percent success rate per trial, passing three trials in a row is about 42 percent.
+
+72
+00:11:03.117 --> 00:11:08.413
+<v Bob>Wait, from 75 down to 42, just by asking three times?
+
+73
+00:11:08.713 --> 00:11:21.574
+<v Alice>It's like a basketball free throw: making one shot in three tries is easy, making all three in a row is the real test. For an agent that works with real customers, pass to the power k is usually the number that matters.
+
+74
+00:11:21.874 --> 00:11:25.459
+<v Bob>Lena, you brought the benchmark this idea comes from.
+
+75
+00:11:25.759 --> 00:11:40.587
+<v Lena>Yes, the tau-bench paper by Shunyu Yao and colleagues, on arXiv: it emulates conversations between a simulated user and an agent with domain tools and policy rules. It grades by comparing the database state at the end with the goal state.
+
+76
+00:11:40.887 --> 00:11:44.316
+<v Bob>So it grades the outcome, the reservation in the database.
+
+77
+00:11:44.616 --> 00:12:00.245
+<v Lena>Exactly. The paper proposed the pass to the power k metric to measure reliability over multiple trials. Even state-of-the-art function calling agents succeeded on under 50 percent of the tasks, and in retail, pass to the power eight was under 25 percent.
+
+78
+00:12:00.545 --> 00:12:03.793
+<v Bob>Okay, but what if the eval itself is broken?
+
+79
+00:12:04.093 --> 00:12:27.831
+<v Alice>It happens: an eval is only as good as its tasks and graders. In Anthropic's case, Opus 4.5 scored 42 percent on CORE-Bench until a researcher found rigid grading that penalized 96.12 when it expected a longer decimal, plus ambiguous specs. After fixing the bugs and loosening the scaffold, it jumped to 95 percent.
+
+80
+00:12:28.131 --> 00:12:32.291
+<v Bob>From 42 to 95, and the agent never changed?
+
+81
+00:12:32.591 --> 00:12:51.297
+<v Alice>The agent was fine; the eval was broken, like a teacher's answer key full of typos. And Eugene Yan looked at twelve public evals and found evidence that the grader failed correct work in eight of them. So read your transcripts: they tell you whether the agent made a mistake or your grader rejected a good answer.
+
+82
+00:12:51.597 --> 00:12:55.402
+<v Bob>Say I'm convinced. How do I actually learn all this?
+
+83
+00:12:55.702 --> 00:13:15.941
+<v Alice>He lays out a 30 day plan from the study guide. Week one, error analysis on a small agent; week two, two or three code based evals for the biggest problems. Week three, an LLM judge with proper splits, and week four, a suite that runs automatically, kept alive with a little maintenance every week.
+
+84
+00:13:16.241 --> 00:13:18.757
+<v Bob>That's a lot to fit into one month.
+
+85
+00:13:19.057 --> 00:13:38.100
+<v Alice>It's like learning to drive: an empty car park first, then quiet streets, then the motorway. Traces and small evals first, the judge next, the automated suite last. It matches Colin Jarvis's advice in the interview: pick a practical benchmark and ask where the system is failing.
+
+86
+00:13:38.400 --> 00:13:40.417
+<v Bob>And where does the people side come in?
+
+87
+00:13:40.717 --> 00:13:56.056
+<v Alice>All along the way. Take your results to someone who isn't technical: what the agent does well, where it fails, and what you'd fix first. Communication is half of the job, he says, and a clear eval report is the best way to practice it.
+
+88
+00:13:56.356 --> 00:14:01.190
+<v Bob>Time for the other side. Sam, you're skeptical about this whole FDE boom?
+
+89
+00:14:01.490 --> 00:14:17.386
+<v Sam>Somewhat. Kari McMahon's piece in LeadDev calls it the hottest job in tech, for now. Demand is real, but she reports Palantir's global head of commercial, Ted Mabrey, saying every copy of the model he'd encountered was "a half measure."
+
+90
+00:14:17.686 --> 00:14:20.934
+<v Bob>Ouch, a half measure. What else worries people?
+
+91
+00:14:21.234 --> 00:14:32.353
+<v Sam>The cost. Chris Slovak of Unframe says companies are adding expensive, hard-to-find humans to replace humans, which, in his words, "doesn't seem very sustainable".
+
+92
+00:14:32.653 --> 00:14:35.746
+<v Bob>And what about the engineers doing the job?
+
+93
+00:14:36.046 --> 00:14:53.939
+<v Sam>Burnout: an OpenAI job spec asks for up to 50 percent travel. Piotr Kraus, an ex-Palantir FDE, says the constant travel makes the role susceptible to burnout a lot earlier than others. It's like a touring musician: great shows, but living out of a suitcase wears you down.
+
+94
+00:14:54.239 --> 00:15:04.081
+<v Alice>The interview backs that up. New joiners are told to expect around 50 percent of their time on site, and some people in the UAE are there around 80 percent of the time.
+
+95
+00:15:04.381 --> 00:15:08.697
+<v Bob>And on the evals side? Is knowing success before you build realistic?
+
+96
+00:15:08.997 --> 00:15:27.018
+<v Alice>Not entirely. Shankar's paper found what it calls criteria drift: users need criteria to grade outputs, but grading outputs helps users define criteria. So my take: his advice to know what success looks like before you build anything is a starting point, not a finished spec.
+
+97
+00:15:27.318 --> 00:15:32.655
+<v Bob>Let's make it practical. Builder's Corner: what's one thing a listener can do this week?
+
+98
+00:15:32.955 --> 00:15:43.773
+<v Alice>Run the first step of his plan on any agent you have. Pull a set of real transcripts, around 100 traces if you have them, read each one, and write a quick note on what went wrong.
+
+99
+00:15:44.073 --> 00:15:46.891
+<v Bob>And then what do I do with all those notes?
+
+100
+00:15:47.191 --> 00:16:04.957
+<v Alice>Group them into a few failure modes, count them, and fix the biggest one first. Then turn that failure into a test that runs before every release, so it can't quietly come back. As Anthropic puts it, failures become test cases, and test cases prevent regressions.
+
+101
+00:16:05.257 --> 00:16:08.934
+<v Bob>No new tool needed, then, just some honest reading.
+
+102
+00:16:09.234 --> 00:16:27.255
+<v Alice>Three things to remember: the model is no longer the edge, putting it to work well is. The job is understand, prove and ship, and evals are how you prove it. And grade the outcome, read the transcripts, check your judge with two numbers, and run your regression suite before every release.
+
+103
+00:16:27.555 --> 00:16:29.872
+<v Bob>What's still open after all this?
+
+104
+00:16:30.172 --> 00:16:44.403
+<v Alice>My open question is whether the boom lasts: in Sam's source, Chris Slovak expects frameworks to emerge and enterprises to bring the role in-house. If that happens, I think the eval skills travel with the people, whatever the title.
+
+105
+00:16:44.703 --> 00:16:48.288
+<v Bob>And whether judges keep up as the agents get more capable.
+
+106
+00:16:48.588 --> 00:16:59.928
+<v Alice>Hamel Husain, quoted in the article, bets they matter more: verification and evals are going to be what is left as agents become more capable. Part two of the series comes next.
+
+107
+00:17:00.228 --> 00:17:07.776
+<v Bob>Thanks to Nicolò Tognoni for his article on forward deployed engineering and evals, and to Maya, Lena and Sam for joining us.
+
+108
+00:17:08.076 --> 00:17:22.231
+<v Alice>And thanks to Anthropic for "Demystifying evals for AI agents", and to Gregor Ojstersek for his interview in Engineering Leadership. Thanks also to Shreya Shankar and colleagues, Shunyu Yao and colleagues, and Kari McMahon at LeadDev.
+
+109
+00:17:22.531 --> 00:17:27.184
+<v Bob>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

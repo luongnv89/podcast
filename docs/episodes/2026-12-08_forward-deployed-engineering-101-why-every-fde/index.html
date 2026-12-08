@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Evals: Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni) | Build Wiz AI Show</title>
+<meta name="description" content="Nicolò Tognoni, a forward deployed engineer, explains why evals are the first skill every FDE should master. Bob and Alice show how an AI judge can look 90 percent accurate and still catch nothing.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-08_forward-deployed-engineering-101-why-every-fde/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-08_forward-deployed-engineering-101-why-every-fde/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="AI Evals: Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni)">
+<meta property="og:description" content="Nicolò Tognoni, a forward deployed engineer, explains why evals are the first skill every FDE should master. Bob and Alice show how an AI judge can look 90 percent accurate and still catch nothing.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-08_forward-deployed-engineering-101-why-every-fde/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media/2026-12-08_forward-deployed-engineering-101-why-every-fde.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Evals: Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni)">
+<meta name="twitter:description" content="Nicolò Tognoni, a forward deployed engineer, explains why evals are the first skill every FDE should master. Bob and Alice show how an AI judge can look 90 percent accurate and still catch nothing.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "AI Evals: Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni)",
+ "description": "Nicolò Tognoni, a forward deployed engineer, explains why evals are the first skill every FDE should master. Bob and Alice show how an AI judge can look 90 percent accurate and still catch nothing.\n\nIn this episode:\n- Understand, prove and ship: what an FDE really does\n- Graders, error analysis and checking your judge with two numbers\n- Regression evals, consistency over many runs, and evals that are wrong\n\nSources: Nicolò Tognoni (@Nicolo_Tognoni); Anthropic; Gregor Ojstersek; Shreya Shankar et al.; Shunyu Yao et al.; Kari McMahon\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-08_forward-deployed-engineering-101-why-every-fde/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media/2026-12-08_forward-deployed-engineering-101-why-every-fde.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT17M34S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/"
+ },
+ "datePublished": "2026-12-08T06:04:32Z",
+ "timeRequired": "PT17M34S",
+ "isBasedOn": "https://x.com/Nicolo_Tognoni/status/2129944278956650498"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../">Build Wiz AI Show</a>
+  <h1 id="title">AI Evals: Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni)</h1>
+  <p class="meta"><span class="dur">18 min</span> · <time datetime="2026-12-08T06:04:32Z">2026-12-08</time> · English</p>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media/2026-12-08_forward-deployed-engineering-101-why-every-fde.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Nicolò Tognoni, a forward deployed engineer, explains why evals are the first skill every FDE should master. Bob and Alice show how an AI judge can look 90 percent accurate and still catch nothing.
+
+In this episode:
+- Understand, prove and ship: what an FDE really does
+- Graders, error analysis and checking your judge with two numbers
+- Regression evals, consistency over many runs, and evals that are wrong
+
+Sources: Nicolò Tognoni (@Nicolo_Tognoni); Anthropic; Gregor Ojstersek; Shreya Shankar et al.; Shunyu Yao et al.; Kari McMahon
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../#2026-12-08_forward-deployed-engineering-101-why-every-fde">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media/2026-12-08_forward-deployed-engineering-101-why-every-fde.mp3" download="Build Wiz AI Show - AI Evals Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni) (2026-12-08).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="AI Evals: Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Nicolò Tognoni, a forward deployed engineer, explains why evals are the first skill every FDE should master. Bob and Alice show how an AI judge can look 90 percent accurate and still catch nothing.
+
+In this episode:
+- Understand, prove and ship: what an FDE really does
+- Graders, error analysis and checking your judge with two numbers
+- Regression evals, consistency over many runs, and evals that are wrong
+
+Sources: Nicolò Tognoni (@Nicolo_Tognoni); Anthropic; Gregor Ojstersek; Shreya Shankar et al.; Shunyu Yao et al.; Kari McMahon
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://x.com/Nicolo_Tognoni/status/2129944278956650498" rel="noopener">Forward Deployed Engineering 101: Why Every FDE Must Master Evals</a> by Nicolò Tognoni (@Nicolo_Tognoni)</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Bob:</strong> How can an AI judge be 90 percent accurate and still catch nothing at all?</p>
+    <p><strong>Alice:</strong> And why does the fastest growing role in tech come down to proving that an agent really works?</p>
+    <p><strong>Bob:</strong> Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm the one asking the questions.</p>
+    <p><strong>Alice:</strong> And I'm Alice! Today's source is an X article by Nicolò Tognoni, a forward deployed engineer himself: "Forward Deployed Engineering 101: Why Every FDE Must Master Evals". It's part one of a series that gets you ready for the role.</p>
+    <p><strong>Bob:</strong> So what's the big idea, in one breath?</p>
+    <p><strong>Alice:</strong> Strong models are now available to almost everyone. So the difference between two companies is no longer who has the model. It's who puts it to work well, and he says the first skill for that job is evals.</p>
+    <p><strong>Bob:</strong> If everyone has the same models, where does the difference come from?</p>
+    <p><strong>Alice:</strong> From the last step, and he says it's harder than it sounds. Someone has to learn how a team really works, connect the agent to the systems that already run the business, and make sure it does the job reliably. That person is the Forward Deployed Engineer.</p>
+    <p><strong>Bob:</strong> So it's basically a fancy integrator?</p>
+    <p><strong>Alice:</strong> More than that. Picture a new piano delivered to a concert hall: anyone can buy one, but someone has to tune it to that room. The model is the piano, and the FDE puts it to work well inside one company.</p>
+    <p><strong>Bob:</strong> And is the role actually in demand, or is it just a buzzword?</p>
+    <p><strong>Alice:</strong> He quotes Lenny calling forward deployed engineering the fastest growing role in tech. And in Gregor Ojstersek's Engineering Leadership interview with Colin Jarvis, Global Head of Forward Deployed Engineering at OpenAI, the team started with 2 people and has grown to around 140.</p>
+    <p><strong>Bob:</strong> Lenny! That's Lenny Rachitsky, whose report we unpacked in our tech job market episode, where FDE openings were up 4.6 times in a year, to around 1,500.</p>
+    <p><strong>Alice:</strong> Same trend, another angle. The interview adds that OpenAI recently started a separate OpenAI Deployment Company, which has grown to about 200 people.</p>
+    <p><strong>Bob:</strong> And where did the job title come from in the first place?</p>
+    <p><strong>Alice:</strong> The term started at Palantir, and he likes how Chad Wahl puts it: forward deployed engineering is a verb, not a noun. Something you do, close to the problem.</p>
+    <p><strong>Bob:</strong> A verb, not a noun, I like that. So what does the work look like, day to day?</p>
+    <p><strong>Alice:</strong> He splits it into three parts: understand, prove and ship. Understand means you sit with the teams, map how work really gets done, and find where an agent can help. You also decide where an agent should NOT be used.</p>
+    <p><strong>Bob:</strong> And what does prove mean here?</p>
+    <p><strong>Alice:</strong> You show the customer that the agent works, with evidence and not with a good feeling. That's where evals live. Then ship: start with one small workflow in the customer's own environment, get it working, add more, and give the agent more autonomy step by step, as trust grows.</p>
+    <p><strong>Bob:</strong> Can you give me a picture for those three steps?</p>
+    <p><strong>Alice:</strong> Think of a new chef joining a busy restaurant. First she watches how the kitchen really runs, then she cooks one dish the regulars approve, and only then does she get more of the menu. Watching is understand, the approved dish is prove, and the growing menu is ship.</p>
+    <p><strong>Bob:</strong> Which of the three do people get wrong?</p>
+    <p><strong>Alice:</strong> People mostly learn the first and the third, he says, but the second is where projects are won or lost. In the interview, Colin Jarvis describes an FDE spending a full day with a payments team, then building tests from what they learned.</p>
+    <p><strong>Bob:</strong> Okay, so why are evals the center of all this?</p>
+    <p><strong>Alice:</strong> Because sooner or later every customer asks the same question: how do you know it works? A demo answers with a feeling. Evals answer with EVIDENCE.</p>
+    <p><strong>Bob:</strong> The difference between "it looked good on Tuesday" and "we can put this in front of our people".</p>
+    <p><strong>Alice:</strong> Exactly. Anthropic's guide, "Demystifying evals for AI agents", describes teams without them as "flying blind". They wait for complaints, reproduce manually, fix the bug, and hope nothing else regressed.</p>
+    <p><strong>Bob:</strong> That sounds exhausting, honestly.</p>
+    <p><strong>Alice:</strong> It's like playing whack-a-mole in the dark: you only find the mole after it has bitten someone. Evals turn the lights on, so problems and behavior changes become visible before users see them.</p>
+    <p><strong>Bob:</strong> Before we go deeper, give me the vocabulary. What exactly is an eval?</p>
+    <p><strong>Alice:</strong> A test for an AI system, with grading logic applied to the result. A trial is one attempt at a task, and a grader scores what the agent did. Anthropic's guide adds the transcript, the full record of a trial, and the outcome, the final state of the environment.</p>
+    <p><strong>Bob:</strong> Which of those words matters most?</p>
+    <p><strong>Alice:</strong> The difference between transcript and outcome. A flight-booking agent might say "Your flight has been booked" at the end, Anthropic writes, but the outcome is whether a reservation exists in the database.</p>
+    <p><strong>Bob:</strong> So it says my flight is booked, and nothing is booked?</p>
+    <p><strong>Alice:</strong> It's like a waiter who tells you your order is in, while the ticket never reached the kitchen. The waiter's words are the transcript, the ticket is the outcome, so always grade the outcome.</p>
+    <p><strong>Bob:</strong> So who, or what, does the grading?</p>
+    <p><strong>Alice:</strong> Three kinds of graders, and good evals mix them. Code graders, like tests and checks on the final state, are fast, cheap and objective, but brittle. Model graders score against a rubric and need calibrating against humans, and human experts are the gold standard, but slow and expensive.</p>
+    <p><strong>Bob:</strong> How do I pick between the three?</p>
+    <p><strong>Alice:</strong> Think of a school exam: a machine scans the multiple-choice sheet, an assistant marks the essays, and the head teacher re-marks a few. That's code, model and human. And the study guide's rule: if it's an if and else, use code; if it needs judgment, use an LLM.</p>
+    <p><strong>Bob:</strong> Where do the eval tasks themselves come from?</p>
+    <p><strong>Alice:</strong> From what the business actually cares about. Ask the person who does this work today what a great result looks like, write it down, and repeat that for a few more cases. Then you can hold the agent to it.</p>
+    <p><strong>Bob:</strong> How many tasks before it's worth anything? Hundreds?</p>
+    <p><strong>Alice:</strong> Anthropic says teams delay building evals because they think they need hundreds. In reality, 20 to 50 simple tasks drawn from real failures is a great start, taken from your bug tracker and support queue.</p>
+    <p><strong>Bob:</strong> Only twenty tasks? Okay, that sounds doable.</p>
+    <p><strong>Alice:</strong> Grade what the agent produced, not the path it took, and give partial credit, like a maths teacher who gives marks for the working. Anthropic's example: a support agent that verifies the customer but fails the refund is meaningfully better than one that fails immediately.</p>
+    <p><strong>Bob:</strong> Then comes the step the study guide calls the most important, right?</p>
+    <p><strong>Alice:</strong> Error analysis. Before you build any judge or dashboard, look at what the agent actually does: run it on a diverse set of realistic inputs. Then read around 100 traces and write quick notes on what went wrong.</p>
+    <p><strong>Bob:</strong> A hundred traces, all read by hand?</p>
+    <p><strong>Alice:</strong> By hand. Then group the notes into a few failure modes, count each one, and rank them by how often they happen and how much they matter. Stop when new traces stop showing new kinds of errors.</p>
+    <p><strong>Bob:</strong> What's the everyday picture for that loop?</p>
+    <p><strong>Alice:</strong> Imagine sorting a mountain of laundry. You pick up every piece, sort it into piles, see which pile is tallest, and wash that one first. The piles are your failure modes, the tallest tells you which eval to build first, and the ranked list is something concrete to show the customer.</p>
+    <p><strong>Bob:</strong> Some failures need judgment, though. Is that where an AI judge comes in?</p>
+    <p><strong>Alice:</strong> Right, an LLM judge, built carefully. Use pass or fail instead of a 1 to 5 scale, because it's easier to check and to explain. Label real examples yourself, and write the judge prompt from them.</p>
+    <p><strong>Bob:</strong> Pass or fail again! In our Claude Code verification episode, we compared it to a driving test: the examiner doesn't hand you a vague score, you pass or you fail.</p>
+    <p><strong>Alice:</strong> Same spirit. Now the part people skip: measure the judge with two numbers, not one.</p>
+    <p><strong>Bob:</strong> Why two? One accuracy number feels simpler.</p>
+    <p><strong>Alice:</strong> Picture a smoke alarm that never beeps: right on every quiet day, useless on the day of the fire. That's a judge that always says pass: if failures are rare, it looks 90 percent accurate and catches nothing.</p>
+    <p><strong>Bob:</strong> Ninety percent accurate, and completely useless. That's our opening question answered!</p>
+    <p><strong>Alice:</strong> So check how often the judge correctly passes good work, and how often it correctly catches bad work. In the guide's example, a first attempt caught only 22.2 percent of real failures, until the prompt was improved.</p>
+    <p><strong>Bob:</strong> Maya, you've looked at who checks these judges. What does the research say?</p>
+    <p><strong>Maya:</strong> Shreya Shankar and colleagues tackle it in a paper on arXiv, "Who Validates the Validators?". Their warning: LLM-generated evaluators "simply inherit all the problems of the LLMs they evaluate, requiring further human validation".</p>
+    <p><strong>Bob:</strong> So even the judge needs a judge.</p>
+    <p><strong>Maya:</strong> In a way, yes. Their tool, EvalGen, asks humans to grade a subset of outputs, then uses those grades to pick the judge versions that better align with people. It's like checking a new bathroom scale against a known weight before you trust it every morning.</p>
+    <p><strong>Alice:</strong> And Anthropic adds a practical trick: give the judge a way out, like returning "Unknown" when it doesn't have enough information, so it doesn't make up a verdict.</p>
+    <p><strong>Bob:</strong> Once the judge works, how do you organize all these tests?</p>
+    <p><strong>Alice:</strong> Into two kinds of suites, in Anthropic's guide. Capability evals ask what the agent can do well, and should start at a low pass rate, giving the team a hill to climb. Regression evals ask if it still handles the tasks it used to, and should have a nearly 100 percent pass rate: a decline signals something is broken.</p>
+    <p><strong>Bob:</strong> So when do you run the regression ones?</p>
+    <p><strong>Alice:</strong> Before every release, whenever the prompt, the tools or the model change. Think of it as a pilot's pre-flight checklist: boring, and never skipped. And a capability eval that passes most of the time graduates into the regression suite.</p>
+    <p><strong>Bob:</strong> Then there's this pass to the power k idea. What's that about?</p>
+    <p><strong>Alice:</strong> Agents aren't deterministic, so one run tells you little. Pass at k is the chance of at least one correct answer in k tries, and pass to the power k is the chance that all k tries succeed. With a 75 percent success rate per trial, passing three trials in a row is about 42 percent.</p>
+    <p><strong>Bob:</strong> Wait, from 75 down to 42, just by asking three times?</p>
+    <p><strong>Alice:</strong> It's like a basketball free throw: making one shot in three tries is easy, making all three in a row is the real test. For an agent that works with real customers, pass to the power k is usually the number that matters.</p>
+    <p><strong>Bob:</strong> Lena, you brought the benchmark this idea comes from.</p>
+    <p><strong>Lena:</strong> Yes, the tau-bench paper by Shunyu Yao and colleagues, on arXiv: it emulates conversations between a simulated user and an agent with domain tools and policy rules. It grades by comparing the database state at the end with the goal state.</p>
+    <p><strong>Bob:</strong> So it grades the outcome, the reservation in the database.</p>
+    <p><strong>Lena:</strong> Exactly. The paper proposed the pass to the power k metric to measure reliability over multiple trials. Even state-of-the-art function calling agents succeeded on under 50 percent of the tasks, and in retail, pass to the power eight was under 25 percent.</p>
+    <p><strong>Bob:</strong> Okay, but what if the eval itself is broken?</p>
+    <p><strong>Alice:</strong> It happens: an eval is only as good as its tasks and graders. In Anthropic's case, Opus 4.5 scored 42 percent on CORE-Bench until a researcher found rigid grading that penalized 96.12 when it expected a longer decimal, plus ambiguous specs. After fixing the bugs and loosening the scaffold, it jumped to 95 percent.</p>
+    <p><strong>Bob:</strong> From 42 to 95, and the agent never changed?</p>
+    <p><strong>Alice:</strong> The agent was fine; the eval was broken, like a teacher's answer key full of typos. And Eugene Yan looked at twelve public evals and found evidence that the grader failed correct work in eight of them. So read your transcripts: they tell you whether the agent made a mistake or your grader rejected a good answer.</p>
+    <p><strong>Bob:</strong> Say I'm convinced. How do I actually learn all this?</p>
+    <p><strong>Alice:</strong> He lays out a 30 day plan from the study guide. Week one, error analysis on a small agent; week two, two or three code based evals for the biggest problems. Week three, an LLM judge with proper splits, and week four, a suite that runs automatically, kept alive with a little maintenance every week.</p>
+    <p><strong>Bob:</strong> That's a lot to fit into one month.</p>
+    <p><strong>Alice:</strong> It's like learning to drive: an empty car park first, then quiet streets, then the motorway. Traces and small evals first, the judge next, the automated suite last. It matches Colin Jarvis's advice in the interview: pick a practical benchmark and ask where the system is failing.</p>
+    <p><strong>Bob:</strong> And where does the people side come in?</p>
+    <p><strong>Alice:</strong> All along the way. Take your results to someone who isn't technical: what the agent does well, where it fails, and what you'd fix first. Communication is half of the job, he says, and a clear eval report is the best way to practice it.</p>
+    <p><strong>Bob:</strong> Time for the other side. Sam, you're skeptical about this whole FDE boom?</p>
+    <p><strong>Sam:</strong> Somewhat. Kari McMahon's piece in LeadDev calls it the hottest job in tech, for now. Demand is real, but she reports Palantir's global head of commercial, Ted Mabrey, saying every copy of the model he'd encountered was "a half measure."</p>
+    <p><strong>Bob:</strong> Ouch, a half measure. What else worries people?</p>
+    <p><strong>Sam:</strong> The cost. Chris Slovak of Unframe says companies are adding expensive, hard-to-find humans to replace humans, which, in his words, "doesn't seem very sustainable".</p>
+    <p><strong>Bob:</strong> And what about the engineers doing the job?</p>
+    <p><strong>Sam:</strong> Burnout: an OpenAI job spec asks for up to 50 percent travel. Piotr Kraus, an ex-Palantir FDE, says the constant travel makes the role susceptible to burnout a lot earlier than others. It's like a touring musician: great shows, but living out of a suitcase wears you down.</p>
+    <p><strong>Alice:</strong> The interview backs that up. New joiners are told to expect around 50 percent of their time on site, and some people in the UAE are there around 80 percent of the time.</p>
+    <p><strong>Bob:</strong> And on the evals side? Is knowing success before you build realistic?</p>
+    <p><strong>Alice:</strong> Not entirely. Shankar's paper found what it calls criteria drift: users need criteria to grade outputs, but grading outputs helps users define criteria. So my take: his advice to know what success looks like before you build anything is a starting point, not a finished spec.</p>
+    <p><strong>Bob:</strong> Let's make it practical. Builder's Corner: what's one thing a listener can do this week?</p>
+    <p><strong>Alice:</strong> Run the first step of his plan on any agent you have. Pull a set of real transcripts, around 100 traces if you have them, read each one, and write a quick note on what went wrong.</p>
+    <p><strong>Bob:</strong> And then what do I do with all those notes?</p>
+    <p><strong>Alice:</strong> Group them into a few failure modes, count them, and fix the biggest one first. Then turn that failure into a test that runs before every release, so it can't quietly come back. As Anthropic puts it, failures become test cases, and test cases prevent regressions.</p>
+    <p><strong>Bob:</strong> No new tool needed, then, just some honest reading.</p>
+    <p><strong>Alice:</strong> Three things to remember: the model is no longer the edge, putting it to work well is. The job is understand, prove and ship, and evals are how you prove it. And grade the outcome, read the transcripts, check your judge with two numbers, and run your regression suite before every release.</p>
+    <p><strong>Bob:</strong> What's still open after all this?</p>
+    <p><strong>Alice:</strong> My open question is whether the boom lasts: in Sam's source, Chris Slovak expects frameworks to emerge and enterprises to bring the role in-house. If that happens, I think the eval skills travel with the people, whatever the title.</p>
+    <p><strong>Bob:</strong> And whether judges keep up as the agents get more capable.</p>
+    <p><strong>Alice:</strong> Hamel Husain, quoted in the article, bets they matter more: verification and evals are going to be what is left as agents become more capable. Part two of the series comes next.</p>
+    <p><strong>Bob:</strong> Thanks to Nicolò Tognoni for his article on forward deployed engineering and evals, and to Maya, Lena and Sam for joining us.</p>
+    <p><strong>Alice:</strong> And thanks to Anthropic for "Demystifying evals for AI agents", and to Gregor Ojstersek for his interview in Engineering Leadership. Thanks also to Shreya Shankar and colleagues, Shunyu Yao and colleagues, and Kari McMahon at LeadDev.</p>
+    <p><strong>Bob:</strong> That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-08_forward-deployed-engineering-101-why-every-fde/", "title": "AI Evals: Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-08_forward-deployed-engineering-101-why-every-fde", "episode_title": "AI Evals: Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-12-08_forward-deployed-engineering-101-why-every-fde", "title": "AI Evals: Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni)", "summary": ["Nicolò Tognoni's X article on forward deployed engineers: anyone can get a strong model, so the edge is putting it to work, and evals are how you prove it works.", "Bob and Alice unpack understand, prove and ship, graders, error analysis, an AI judge checked with two numbers, regression evals and why one run tells you little.", "Guests bring Shreya Shankar's research on validating AI judges, the tau-bench paper by Shunyu Yao et al. and LeadDev's skeptical look at the FDE boom."], "description": "Nicolò Tognoni, a forward deployed engineer, explains why evals are the first skill every FDE should master. Bob and Alice show how an AI judge can look 90 percent accurate and still catch nothing.\n\nIn this episode:\n- Understand, prove and ship: what an FDE really does\n- Graders, error analysis and checking your judge with two numbers\n- Regression evals, consistency over many runs, and evals that are wrong\n\nSources: Nicolò Tognoni (@Nicolo_Tognoni); Anthropic; Gregor Ojstersek; Shreya Shankar et al.; Shunyu Yao et al.; Kari McMahon\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "Forward Deployed Engineering 101: Why Every FDE Must Master Evals", "author": "Nicolò Tognoni (@Nicolo_Tognoni)", "url": "https://x.com/Nicolo_Tognoni/status/2129944278956650498", "kind": "x"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>
