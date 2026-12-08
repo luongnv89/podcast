@@ -24,8 +24,47 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-08T16:57:35Z",
+  "updated": "2026-12-08T17:28:53Z",
   "episodes": [
+    {
+      "id": "2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by-fr",
+      "title": "Anansi l'araignée : histoire du soir pour enfants, notre version (d'après Barker et Sinclair)",
+      "summary": [
+        "Anansi l'araignée, un conte d'Afrique de l'Ouest tiré de West African Folk-Tales de W. H. Barker et Cecilia Sinclair (1917), notre version pour le soir.",
+        "La petite Anansi veut que toutes les histoires portent son nom : Nyankupon lui demande des abeilles, un boa et un tigre.",
+        "Avec sa tête plutôt qu'avec sa force, Anansi rapporte les trois, et depuis, on raconte les histoires d'Anansi. Bonne nuit."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "fr",
+      "format": "bedtime-story",
+      "published": "2026-12-08T17:25:15Z",
+      "duration_s": 361.552,
+      "size_bytes": 5786752,
+      "audio": "https://luongnv.com/once-upon-a-time-fr-media/2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by-fr.mp3",
+      "audio_sha256": "8e064b9f3451ad1096cda967b3aa248f955c2a14ddefec608630a830504e0f79",
+      "transcript": "episodes/2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by-fr/transcript.vtt",
+      "voices": "OpenRouter · microsoft/mai-voice-2.1-flash",
+      "source": {
+        "title": "How We Got the Name \"Spider Tales\"",
+        "author": "W. H. Barker and Cecilia Sinclair",
+        "url": "https://surlalunefairytales.com/oldsite/books/africa/barker/howwegotspidertales.html",
+        "published": null,
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Call to Adventure\", \"Golly Gee\", \"Marty Gots a Plan\", \"Winner Winner!\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by",
+      "image": {
+        "square": "art/2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by/square.jpg",
+        "wide": "art/2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by/wide.jpg",
+        "thumb": "art/2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by/thumb.jpg",
+        "alt": "Pencil drawing of Anansi the Spider, a friendly striped spider on his silver thread, beside a clay jar with buzzing bees on a sunny African savanna"
+      },
+      "description": "Anansi l'araignée, conte d'Afrique de l'Ouest tiré de West African Folk-Tales de Barker et Sinclair, notre version pour le coucher. Anansi veut que les histoires portent son nom : le chef du ciel lui confie trois missions.\n\nDans cet épisode :\n- Une jarre d'abeilles\n- Un boa et un bâton\n- Un tigre curieux\n\nSources : W. H. Barker et Cecilia Sinclair, West African Folk-Tales\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Anansi l'araignée histoire du soir pour enfants, notre version (d'après Barker et Sinclair) (2026-12-08).mp3"
+    },
     {
       "id": "2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by-vi",
       "title": "Nhện Anansi: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Barker và Sinclair)",
