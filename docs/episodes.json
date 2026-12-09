@@ -24,8 +24,42 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-08T23:38:21Z",
+  "updated": "2026-12-09T06:18:34Z",
   "episodes": [
+    {
+      "id": "2026-12-09_afternoon-edition-tuesday-8-december-2026",
+      "title": "Microsoft Seeks AI Safety Law, NYT Sues Over Grok | AI Daily 9 Dec",
+      "summary": [
+        "Microsoft's Brad Smith asks Congress for an AI safety law by mid-2027, with power to halt dangerous model releases.",
+        "The New York Times sues SpaceXSI over Grok; Britain moves to cover standalone chatbots; a BBC test beat guardrails.",
+        "Plus Instinct's agent orders from DoorDash by text, and Japan plans 20 GW of new AI data-centre capacity."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-09T06:11:45Z",
+      "duration_s": 518.18,
+      "size_bytes": 8292089,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-09_afternoon-edition-tuesday-8-december-2026.mp3",
+      "audio_sha256": "4ac7d607ef6ef413e43522e7d1e0dce6b84354d239203723802271ff09c46591",
+      "transcript": "episodes/2026-12-09_afternoon-edition-tuesday-8-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, afternoon edition, Tuesday 8 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-08-afternoon.html",
+        "published": "2026-12-07T23:59:23+01:00",
+        "kind": "article"
+      },
+      "description": "Microsoft president Brad Smith asks Congress for an AI safety law in the first half of 2027 that would let the government halt dangerous model releases. The New York Times sues SpaceXSI, the former xAI, over Grok. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Microsoft's five-step plan and know-your-customer checks at cloud providers\n- Britain's chatbot consultation and a BBC test of chatbot guardrails\n- Instinct's DoorDash agent and Japan's 20 GW data-centre plan\n\nSources: The AI Gazette (afternoon edition)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Microsoft Seeks AI Safety Law, NYT Sues Over Grok AI Daily 9 Dec (2026-12-09).mp3"
+    },
     {
       "id": "2026-12-08_building-persistent-agents",
       "title": "Persistent AI Agents: Keep Always-On Agents From Cheating (LangChain)",
