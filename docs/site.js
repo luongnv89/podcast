@@ -27,16 +27,16 @@
     { key: "marketing", name: "Marketing in AI Era Show", page: "marketing/", cover: "marketing/cover-400.jpg", cls: "marketing-show",
       tagline: "Growth and marketing ideas, made clear for the AI era.",
       links: {
-        spotify: "https://open.spotify.com/show/3xRtynbvAZP7pV1rC3O0I2",   // null hides a link
-        apple: null,
-        youtube: null,
+        spotify: "https://open.spotify.com/show/3xRtynbvAZP7pV1rC3O0I2",
+        apple: "https://podcasts.apple.com/us/podcast/marketing-in-ai-era-show/id6844449746",
+        youtube: "https://www.youtube.com/playlist?list=PLORMRoM967vo",
       } },
     { key: "gazette", name: "AI Gazette Show", page: "gazette/", cover: "gazette/cover-400.jpg", cls: "gazette-show",
       tagline: "The day’s AI news, made clear for builders.",
       links: {
-        spotify: "https://open.spotify.com/show/2AggM3rMkHGmMf5epB0RrF",   // null hides a link
-        apple: null,
-        youtube: null,
+        spotify: "https://open.spotify.com/show/2AggM3rMkHGmMf5epB0RrF",
+        apple: "https://podcasts.apple.com/us/podcast/ai-gazette-show/id6844449876",
+        youtube: "https://www.youtube.com/playlist?list=PLWY24YBvjtEg",
       } },
     // The stories card opens the language chooser; its links are the English show's (each
     // language page lists its own language's).
