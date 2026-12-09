@@ -165,9 +165,17 @@ return {
             ["Apple Podcasts", "https://podcasts.apple.com/us/podcast/build-wiz-ai-show/id1799918505"],
             ["YouTube", "https://www.youtube.com/@BuildWizAIShow"],
         ])
-        # Only Spotify is known for the two new shows (submitted, not public yet).
-        self.assertEqual(live["marketing"], [["Spotify", "https://open.spotify.com/show/3xRtynbvAZP7pV1rC3O0I2"]])
-        self.assertEqual(live["gazette"], [["Spotify", "https://open.spotify.com/show/2AggM3rMkHGmMf5epB0RrF"]])
+        # The two newer shows: Spotify, Apple Podcasts and YouTube (listed 2026-12-09).
+        self.assertEqual(live["marketing"], [
+            ["Spotify", "https://open.spotify.com/show/3xRtynbvAZP7pV1rC3O0I2"],
+            ["Apple Podcasts", "https://podcasts.apple.com/us/podcast/marketing-in-ai-era-show/id6844449746"],
+            ["YouTube", "https://www.youtube.com/playlist?list=PLORMRoM967vo"],
+        ])
+        self.assertEqual(live["gazette"], [
+            ["Spotify", "https://open.spotify.com/show/2AggM3rMkHGmMf5epB0RrF"],
+            ["Apple Podcasts", "https://podcasts.apple.com/us/podcast/ai-gazette-show/id6844449876"],
+            ["YouTube", "https://www.youtube.com/playlist?list=PLWY24YBvjtEg"],
+        ])
         # The stories card: the English show's links, the same as the English page's.
         en = (DOCS / "stories" / "en" / "index.html").read_text(encoding="utf-8")
         self.assertEqual([url for _, url in live["stories"]],
