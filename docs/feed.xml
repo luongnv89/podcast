@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Tue, 08 Dec 2026 23:38:22 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 06:04:14 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,31 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-09_ai-safety-can-t-wait</guid>
+    <title>AI Safety Law: Why Big Tech Wants AI Tested Before Release (Microsoft)</title>
+    <link>https://luongnv.com/podcast/#2026-12-09_ai-safety-can-t-wait</link>
+    <description>Why would Microsoft want government safety tests before AI ships? Its white paper "AI Safety Can't Wait" proposes laws for frontier AI.
+
+Bob and Alice unpack this year's agent incidents, government testing, legal limits on self-improving AI, KYC for compute, safety brakes and incident response.
+
+Guests bring Janet Egan and Lennart Heim's KYC paper, David Goldman's CNN analysis and Ben Brooks's case that the rules favour closed models.
+
+Sources:
+- AI Safety Can't Wait, Microsoft
+- Oversight for Frontier AI through a Know-Your-Customer Scheme for Compute Providers, Janet Egan and Lennart Heim (https://arxiv.org/abs/2310.13625)
+- Microsoft calls for urgent action to legally restrict AI before a ‘crisis’, David Goldman (https://www.cnn.com/2026/12/08/tech/microsoft-ai-law)
+- Precaution Shouldn't Keep Open-Source AI Behind the Frontier, Ben Brooks (https://ai-frontiers.org/articles/frontier-ai-should-be-open-source)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Why would Microsoft want government safety tests before AI ships? Its white paper "AI Safety Can't Wait" proposes laws for frontier AI.</p><p>Bob and Alice unpack this year's agent incidents, government testing, legal limits on self-improving AI, KYC for compute, safety brakes and incident response.</p><p>Guests bring Janet Egan and Lennart Heim's KYC paper, David Goldman's CNN analysis and Ben Brooks's case that the rules favour closed models.</p><p>Sources:</p><ul><li>AI Safety Can't Wait, Microsoft</li><li>Oversight for Frontier AI through a Know-Your-Customer Scheme for Compute Providers, Janet Egan and Lennart Heim: <a href="https://arxiv.org/abs/2310.13625">https://arxiv.org/abs/2310.13625</a></li><li>Microsoft calls for urgent action to legally restrict AI before a ‘crisis’, David Goldman: <a href="https://www.cnn.com/2026/12/08/tech/microsoft-ai-law">https://www.cnn.com/2026/12/08/tech/microsoft-ai-law</a></li><li>Precaution Shouldn't Keep Open-Source AI Behind the Frontier, Ben Brooks: <a href="https://ai-frontiers.org/articles/frontier-ai-should-be-open-source">https://ai-frontiers.org/articles/frontier-ai-should-be-open-source</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Thu, 10 Dec 2026 00:23:08 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media/2026-12-09_ai-safety-can-t-wait.mp3?v=fd4eb6cd" length="15489768" type="audio/mpeg"/>
+    <itunes:duration>968</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-09_ai-safety-can-t-wait/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-08_building-persistent-agents</guid>
     <title>Persistent AI Agents: Keep Always-On Agents From Cheating (LangChain)</title>

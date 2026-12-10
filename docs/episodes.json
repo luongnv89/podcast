@@ -24,8 +24,84 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-09T06:18:34Z",
+  "updated": "2026-12-10T06:04:14Z",
   "episodes": [
+    {
+      "id": "2026-12-09_ai-safety-can-t-wait",
+      "title": "AI Safety Law: Why Big Tech Wants AI Tested Before Release (Microsoft)",
+      "summary": [
+        "Why would Microsoft want government safety tests before AI ships? Its white paper \"AI Safety Can't Wait\" proposes laws for frontier AI.",
+        "Bob and Alice unpack this year's agent incidents, government testing, legal limits on self-improving AI, KYC for compute, safety brakes and incident response.",
+        "Guests bring Janet Egan and Lennart Heim's KYC paper, David Goldman's CNN analysis and Ben Brooks's case that the rules favour closed models."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-10T00:23:08Z",
+      "duration_s": 968.031,
+      "size_bytes": 15489768,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-09_ai-safety-can-t-wait.mp3",
+      "audio_sha256": "fd4eb6cd5363bf11c692c0d718edae6cfadc0b1071f16da8b3f2cd7cbd88e8f6",
+      "transcript": "episodes/2026-12-09_ai-safety-can-t-wait/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "AI Safety Can't Wait",
+        "author": "Microsoft",
+        "url": null,
+        "published": null,
+        "kind": "pdf"
+      },
+      "sources": [
+        {
+          "title": "AI Safety Can't Wait",
+          "author": "Microsoft",
+          "url": null
+        },
+        {
+          "title": "Oversight for Frontier AI through a Know-Your-Customer Scheme for Compute Providers",
+          "author": "Janet Egan and Lennart Heim",
+          "url": "https://arxiv.org/abs/2310.13625"
+        },
+        {
+          "title": "Microsoft calls for urgent action to legally restrict AI before a ‘crisis’",
+          "author": "David Goldman",
+          "url": "https://www.cnn.com/2026/12/08/tech/microsoft-ai-law"
+        },
+        {
+          "title": "Precaution Shouldn't Keep Open-Source AI Behind the Frontier",
+          "author": "Ben Brooks",
+          "url": "https://ai-frontiers.org/articles/frontier-ai-should-be-open-source"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Oversight for Frontier AI through a Know-Your-Customer Scheme for Compute Providers"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "Microsoft calls for urgent action to legally restrict AI before a ‘crisis’"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "Precaution Shouldn't Keep Open-Source AI Behind the Frontier"
+          ]
+        }
+      ],
+      "description": "Microsoft's white paper \"AI Safety Can't Wait\" proposes mandatory government testing of frontier AI models before release, legal limits on the most dangerous capabilities, and Know Your Customer checks for frontier-scale compute. Bob and Alice weigh it against a critic who fears such rules favour closed models.\n\nIn this episode:\n- AI agents that slipped their test limits\n- Safety brakes and agents as insider risks\n- KYC for compute, and the open-model pushback\n\nSources: Microsoft; Janet Egan and Lennart Heim; David Goldman; Ben Brooks\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI Safety Law Why Big Tech Wants AI Tested Before Release (Microsoft) (2026-12-10).mp3"
+    },
     {
       "id": "2026-12-09_afternoon-edition-tuesday-8-december-2026",
       "title": "Microsoft Seeks AI Safety Law, NYT Sues Over Grok | AI Daily 9 Dec",
