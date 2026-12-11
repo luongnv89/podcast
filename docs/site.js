@@ -556,7 +556,7 @@
   // together with the search (both must match).
   const tagSlug = (label) => String(label ?? "").normalize("NFKD").replace(/[^\x00-\x7f]/g, "").toLowerCase()
     .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
-  const tagsOf = (ep) => (Array.isArray(ep.tags) ? ep.tags : []).filter((t) => typeof t === "string" && tagSlug(t)).slice(0, 12);
+  const tagsOf = (ep) => (Array.isArray(ep.tags) ? ep.tags : []).filter((t) => typeof t === "string" && tagSlug(t)).slice(0, 6);
   const hasTag = (ep, slug) => !slug || tagsOf(ep).some((t) => tagSlug(t) === slug);
   // The tags of a list's rows, most common first (then A to Z): [{ slug, label, n }]. A story
   // in several languages counts once.
@@ -755,8 +755,12 @@
   let tagBox = null;
   let tagsOpen = false;
   function selectTag(slug) {
+    const from = document.activeElement;
     state.tag = slug && slug !== state.tag ? slug : "";
     apply();
+    // A chip shown only while it was the filter (behind "+n more") hides itself: keep the
+    // keyboard focus in the row.
+    if (from && tagBox && tagBox.contains(from) && (from.hidden || !from.isConnected)) tagBox.querySelector(".all").focus();
   }
   function tagChip(slug, label, n) {
     const b = el("button", { class: "chip", type: "button", "data-tag": slug, "aria-pressed": "false" },
@@ -780,7 +784,6 @@
     });
     const more = el("button", { class: "chip more", type: "button", "aria-expanded": "false" });
     more.addEventListener("click", () => { tagsOpen = !tagsOpen; showTags(); });
-    more.hidden = counts.length <= TOP_TAGS;
     tagBox = el("div", { class: "tag-filter", id: "tag-filter", role: "group", "aria-label": T.filterTags }, [all, ...chips, more]);
     head.before(tagBox);
   }
@@ -788,18 +791,21 @@
   function showTags() {
     for (const b of document.querySelectorAll("button.chip[data-tag]")) b.setAttribute("aria-pressed", String(b.dataset.tag === state.tag));
     if (!tagBox) return;
-    // A tag from a link that is not among this page's tags still gets its own pressed chip
-    // (a slug is only a-z, 0-9 and hyphens, so it is safe in the selector).
+    // A tag from a link that is not among this page's tags gets its own pressed chip while it
+    // is the filter (a slug is only a-z, 0-9 and hyphens, so it is safe in the selector).
+    for (const b of tagBox.querySelectorAll(".chip.orphan")) if (b.dataset.tag !== state.tag) b.remove();
     if (state.tag && !tagBox.querySelector(`button[data-tag="${state.tag}"]`)) {
       const b = tagChip(state.tag, tagLabel(state.tag));
+      b.classList.add("orphan");
       b.setAttribute("aria-pressed", "true");
       tagBox.querySelector(".more").before(b);
     }
-    const extra = tagBox.querySelectorAll(".chip.extra");
+    const extra = [...tagBox.querySelectorAll(".chip.extra")];
     for (const b of extra) b.hidden = !tagsOpen && b.dataset.tag !== state.tag;
     const more = tagBox.querySelector(".more");
     more.setAttribute("aria-expanded", String(tagsOpen));
-    more.textContent = tagsOpen ? T.fewerTags : T.moreTags(extra.length);
+    more.textContent = tagsOpen ? T.fewerTags : T.moreTags(extra.filter((b) => b.hidden).length);
+    more.hidden = !extra.length || (!tagsOpen && !extra.some((b) => b.hidden));
   }
 
   // ---------- Render (once per load) ----------

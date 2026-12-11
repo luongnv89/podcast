@@ -1642,10 +1642,8 @@ def episode_entry(
         entry["description"], entry["description_source"] = fallback_description(entry), "generated"
     entry["file_name"] = entry_file_name(entry, _mapping(run.get("delivery")).get("file_name"))
     # Tags (podcast #69): from the vocabulary (scripts/tags.py, offline), with the job's
-    # tags.txt, else the override already in episodes.json, applied on top.
-    entry.update(_tags().entry_tags(
-        dict(entry, tags_override=(known.get(episode_id) or {}).get("tags_override")), job
-    ))
+    # tags.txt (if any) applied on top.
+    entry.update(_tags().entry_tags(entry, job))
     if media_note:
         entry["_media_note"] = media_note
     # A copy left in docs/ from before the move (podcast #30) is removed by main() only

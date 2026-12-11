@@ -28,8 +28,9 @@ an entry with no tag at all gets its category's ``fallback`` (``AI``, ``AI News`
 A job folder can hold ``tags.txt``, read by ``publish.py`` when it publishes the job (and by
 ``backfill`` when the job is in ``--jobs``): one tag per line, ``+Tag`` or ``Tag`` adds it (first,
 in the file's order, a vocabulary label in its own case, any other text as written), ``-Tag``
-removes it, ``#`` starts a comment. The entry keeps it as ``tags_override`` (``add`` and
-``remove`` lists), so a backfill on a machine without the job folder still applies it.
+removes it, ``#`` at the start of a line or after a space starts a comment. The entry keeps it
+as ``tags_override`` (``add`` and ``remove`` lists), so a backfill on a machine without the job
+folder still applies it; where the job folder is, it decides (no ``tags.txt``, no override).
 
 On the site a tag's URL form is its slug (``slug()``: lower case, accents dropped, every run of
 other characters one hyphen): ``?tag=ai-agents`` on a show page (``docs/site.js`` tagSlug()).
@@ -123,6 +124,11 @@ class Vocabulary:
         self.redundant: dict[str, list[str]] = {k: list(v) for k, v in (data.get("redundant") or {}).items()}
         for label in [*self.fallback.values(), *(t for v in self.redundant.values() for t in v)]:
             self.labels.setdefault(slug(label), label)
+        for scope in self.tags.values():
+            for label, _, implies in scope:
+                unknown = [t for t in implies if slug(t) not in self.labels]
+                if unknown:
+                    raise ValueError(f"tags.json: {label!r} implies {unknown}, which is not a tag")
 
     def label(self, text: str) -> str:
         """A vocabulary label in its own case, else the text as written (trimmed)."""
@@ -209,17 +215,29 @@ def scores(entry: dict[str, Any], vocab: Vocabulary | None = None) -> list[tuple
     return [(label, score, where) for label, (score, _, _, where) in ranked]
 
 
+def _category(entry: dict[str, Any]) -> str:
+    return entry["category"] if isinstance(entry.get("category"), str) else ""
+
+
+def fallback(entry: dict[str, Any], vocab: Vocabulary | None = None) -> str:
+    """The tag of an entry that has none: its category's (a story's: ``story``), else ``ai``'s."""
+    vocab = vocab or vocabulary()
+    return (vocab.fallback.get("story" if is_story(entry) else _category(entry))
+            or vocab.fallback.get(_category(entry)) or vocab.fallback.get("ai") or "AI")
+
+
+def _ranked(entry: dict[str, Any], vocab: Vocabulary) -> list[str]:
+    """Every matching tag, best first, without the category's redundant ones (unless only
+    those match)."""
+    ranked = [label for label, _, _ in scores(entry, vocab)]
+    skip = {slug(t) for t in vocab.redundant.get(_category(entry), [])}
+    return [t for t in ranked if slug(t) not in skip] or ranked
+
+
 def extract(entry: dict[str, Any], vocab: Vocabulary | None = None) -> list[str]:
     """The entry's tags from its text alone (no override): 1 to ``MAX_TAGS`` labels."""
     vocab = vocab or vocabulary()
-    category = entry.get("category") if isinstance(entry.get("category"), str) else ""
-    ranked = [label for label, _, _ in scores(entry, vocab)]
-    skip = {slug(t) for t in vocab.redundant.get(category, [])}
-    kept = [t for t in ranked if slug(t) not in skip] or ranked
-    if not kept:
-        fallback = vocab.fallback.get("story" if is_story(entry) else category) or vocab.fallback.get(category)
-        kept = [fallback or vocab.fallback.get("ai") or "AI"]
-    return kept[:MAX_TAGS]
+    return (_ranked(entry, vocab) or [fallback(entry, vocab)])[:MAX_TAGS]
 
 
 def parse_override(text: str, vocab: Vocabulary | None = None) -> dict[str, list[str]] | None:
@@ -228,7 +246,7 @@ def parse_override(text: str, vocab: Vocabulary | None = None) -> dict[str, list
     add: list[str] = []
     remove: list[str] = []
     for raw in text.splitlines():
-        line = raw.split("#", 1)[0].strip()
+        line = re.split(r"(?:^|\s)#", raw, maxsplit=1)[0].strip()   # "C#" is a tag, " # x" a comment
         if not line:
             continue
         sign, rest = (line[0], line[1:]) if line[0] in "+-" else ("+", line)
@@ -261,8 +279,9 @@ def _valid_override(value: Any) -> dict[str, list[str]] | None:
 def episode_tags(
     entry: dict[str, Any], override: dict[str, list[str]] | None = None, vocab: Vocabulary | None = None
 ) -> list[str]:
-    """The entry's tags with ``override`` applied: added tags first, removed ones dropped,
-    at most ``MAX_TAGS``; never empty (the category's fallback, unless the override removed it)."""
+    """The entry's tags with ``override`` applied: added tags first, then the found ones but
+    the removed ones, at most ``MAX_TAGS``. Never empty: when everything is removed, the
+    category's fallback (even if that was removed too)."""
     vocab = vocab or vocabulary()
     override = _valid_override(override)
     if not override:
@@ -270,21 +289,23 @@ def episode_tags(
     removed = {slug(t) for t in override["remove"]}
     out: list[str] = []
     seen: set[str] = set()
-    ranked = [label for label, _, _ in scores(entry, vocab)]
-    for label in [*(vocab.label(t) for t in override["add"]), *extract(entry, vocab), *ranked]:
+    for label in [*(vocab.label(t) for t in override["add"]), *_ranked(entry, vocab)]:
         key = slug(label)
         if key and key not in removed and key not in seen:
             seen.add(key)
             out.append(label)
-    return out[:MAX_TAGS] or extract(entry, vocab)[:1]
+    return out[:MAX_TAGS] or [fallback(entry, vocab)]
 
 
 def entry_tags(entry: dict[str, Any], job: Path | None = None, vocab: Vocabulary | None = None) -> dict[str, Any]:
-    """``tags`` (and ``tags_override`` when there is one) for an entry: the job's ``tags.txt``
-    when the job folder is here, else the entry's own ``tags_override``."""
+    """``tags`` (and ``tags_override`` when there is one) for an entry. When the job folder is
+    here it decides: its ``tags.txt``, or no override without one (deleting the file clears it).
+    Elsewhere the entry's own ``tags_override`` is kept."""
     vocab = vocab or vocabulary()
-    override = read_override(job, vocab) if job is not None and job.is_dir() else None
-    override = override or _valid_override(entry.get("tags_override"))
+    if job is not None and job.is_dir():
+        override = read_override(job, vocab)
+    else:
+        override = _valid_override(entry.get("tags_override"))
     out: dict[str, Any] = {"tags": episode_tags(entry, override, vocab)}
     if override:
         out["tags_override"] = override

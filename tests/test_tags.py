@@ -157,6 +157,8 @@ class ExtractionTest(unittest.TestCase):
         self.assertEqual(dict((t, s) for t, s, _ in tags.scores(src, V))["Aesop"], 5)
 
     def test_vocabulary_errors(self) -> None:
+        with self.assertRaises(ValueError):   # implies a tag that does not exist
+            tags.Vocabulary({"groups": [{"name": "x", "scope": "story", "tags": {"Aesop": {"aliases": [], "implies": ["Fables"]}}}]})
         with self.assertRaises(ValueError):
             tags.Vocabulary({"groups": [{"name": "x", "scope": "web", "tags": {}}]})
         with self.assertRaises(ValueError):
@@ -180,8 +182,8 @@ class ExtractionTest(unittest.TestCase):
 
 class OverrideTest(unittest.TestCase):
     def test_parse(self) -> None:
-        text = "# hand fixes\n+openai\nMy Topic  # kept as written\n-Video\n\n+OpenAI\n-  \n"
-        self.assertEqual(tags.parse_override(text, V), {"add": ["OpenAI", "My Topic"], "remove": ["Video"]})
+        text = "# hand fixes\n+openai\nMy Topic  # kept as written\n-Video\n\n+OpenAI\n-  \n+C#\n"
+        self.assertEqual(tags.parse_override(text, V), {"add": ["OpenAI", "My Topic", "C#"], "remove": ["Video"]})
         self.assertIsNone(tags.parse_override("# nothing\n\n", V))
 
     def test_apply(self) -> None:
@@ -193,9 +195,17 @@ class OverrideTest(unittest.TestCase):
         many = ep("AI agents, Meta, OpenAI, Claude, evals, security, startups and video")
         got = tags.episode_tags(many, {"add": ["Zeta"], "remove": ["AI"]}, V)
         self.assertEqual(got, ["Zeta", "AI Agents", "Meta", "OpenAI", "Anthropic", "Evals"])
-        # Removing every tag still leaves one; a malformed override is ignored.
-        self.assertEqual(tags.episode_tags(ep("Video"), {"remove": ["Video"]}, V), ["Video"])
+        # Removing every tag leaves the category's fallback (even a removed one); a malformed
+        # override is ignored.
+        self.assertEqual(tags.episode_tags(ep("Video"), {"remove": ["Video"]}, V), ["AI"])
+        self.assertEqual(tags.episode_tags(ep("Video", category="daily"), {"remove": ["Video", "AI News"]}, V), ["AI News"])
         self.assertEqual(tags.episode_tags(e, {"add": "nope"}, V), tags.extract(e, V))
+
+    def test_redundant_tags_stay_out(self) -> None:
+        mkt = ep("Marketing growth with video", category="marketing")
+        self.assertEqual(tags.extract(mkt, V), ["Video"])
+        self.assertEqual(tags.episode_tags(mkt, {"add": ["Sales"]}, V), ["Sales", "Video"])
+        self.assertEqual(tags.episode_tags(mkt, {"add": ["Marketing"]}, V), ["Marketing", "Video"])
 
     def test_job_file_and_kept_override(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -207,8 +217,12 @@ class OverrideTest(unittest.TestCase):
             self.assertEqual(got["tags_override"], {"add": ["Zeta"], "remove": ["Startups"]})
             self.assertEqual(got["tags"][0], "Zeta")
             self.assertNotIn("Startups", got["tags"])
-            # Without the job folder, the entry's own override is applied.
-            self.assertEqual(tags.entry_tags(dict(e, tags_override=got["tags_override"]), job / "gone"), got)
+            # Without the job folder, the entry's own override is applied; with it, the folder
+            # decides (no tags.txt, no override).
+            kept = dict(e, tags_override=got["tags_override"])
+            self.assertEqual(tags.entry_tags(kept, job / "gone"), got)
+            (job / "tags.txt").unlink()
+            self.assertEqual(tags.entry_tags(kept, job), {"tags": tags.extract(e)})
 
 
 class BackfillTest(unittest.TestCase):
@@ -255,9 +269,13 @@ class BackfillTest(unittest.TestCase):
         tags.backfill(self.site, self.jobs)
         a = self.saved()["episodes"][0]
         self.assertEqual((a["tags"], a["tags_override"]), (["AI Agents"], {"add": [], "remove": ["OpenAI"]}))
-        # The file is gone later: the kept override still applies.
+        # Without the job folder the kept override still applies; deleting the file drops it.
+        self.assertEqual(tags.backfill(self.site, self.jobs / "elsewhere"), (False, []))
         (self.jobs / "a" / "tags.txt").unlink()
-        self.assertEqual(tags.backfill(self.site, self.jobs), (False, []))
+        self.assertTrue(tags.backfill(self.site, self.jobs)[0])
+        a = self.saved()["episodes"][0]
+        self.assertEqual(a["tags"], ["OpenAI", "AI Agents"])
+        self.assertNotIn("tags_override", a)
 
     def test_cli(self) -> None:
         out = subprocess.run(["python3", str(ROOT / "scripts" / "tags.py"), "show", "nope"], capture_output=True,
@@ -306,10 +324,12 @@ class PublishWritesTagsTest(unittest.TestCase):
         entry = self.entry()
         self.assertEqual(entry["tags"], ["Field Notes", "AI Agents", "OpenAI", "Evals"])
         self.assertEqual(entry["tags_override"], {"add": ["Field Notes"], "remove": ["Security"]})
-        # Published again from a folder without tags.txt: the override in episodes.json is kept.
+        # Published again after tags.txt is deleted: the override is gone.
         publish.update_index(self.site, [entry])
         (self.job / "tags.txt").unlink()
-        self.assertEqual(self.entry()["tags"], entry["tags"])
+        again = self.entry()
+        self.assertEqual(again["tags"], ["AI Agents", "OpenAI", "Evals", "Security"])
+        self.assertNotIn("tags_override", again)
 
 
 class LiveDataTest(unittest.TestCase):

@@ -805,8 +805,10 @@ them offline, with no model and no network, so the same entry always gets the sa
   `Bedtime Story`); `Marketing` is left off Marketing in AI Era Show's episodes, which are
   all about it.
 - **Hand fixes.** A job folder can hold `tags.txt`, one tag per line: `+Tag` (or `Tag`) adds
-  it first, `-Tag` removes it, `#` starts a comment. The publisher keeps it in the entry as
-  `tags_override`, so a later backfill keeps it too.
+  it first, `-Tag` removes it, `#` (at the start of a line or after a space) starts a comment.
+  The publisher keeps it in the entry as `tags_override`, so a backfill on a machine without
+  the job folder keeps it; where the job folder is, the file decides (delete it and publish
+  or backfill again to drop the override).
 - **Publish and backfill.** `publish.py` writes `tags` for each episode it publishes;
   `publish.py --backfill` and `tags.py backfill` recompute them for every entry (only `tags`
   changes; a second run changes nothing).
