@@ -63,7 +63,10 @@
       },
       "description": "The Tale of Peter Rabbit by Beatrix Potter, retold in our own words for bedtime: a naughty little rabbit slips into Mr. McGregor's garden and has to find his way home. A gentle story about the comfort of home.\n\nIn this episode:\n- Peter squeezes under the garden gate\n- Lost shoes, a gooseberry net and a watering can\n- Home under the fir tree, with camomile tea\n\nSources: Beatrix Potter, The Tale of Peter Rabbit (1902), Project Gutenberg\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - The Tale of Peter Rabbit Bedtime Story for Kids, Our Retelling (after Beatrix Potter) (2026-12-11).mp3"
+      "file_name": "Once Upon a Time Show - The Tale of Peter Rabbit Bedtime Story for Kids, Our Retelling (after Beatrix Potter) (2026-12-11).mp3",
+      "tags": [
+        "Bedtime Story"
+      ]
     },
     {
       "id": "2026-12-11_morning-edition-friday-11-december-2026",
@@ -198,9 +201,9 @@
         "AI Safety",
         "Microsoft",
         "AI Policy",
-        "Superintelligence",
         "Compute",
-        "Research"
+        "AI Agents",
+        "Self-Improving AI"
       ]
     },
     {
@@ -333,10 +336,8 @@
       "tags": [
         "AI Agents",
         "LangChain",
-        "Simon Willison",
-        "Research",
-        "Memory",
-        "Sydney Runkle"
+        "Sydney Runkle",
+        "Memory"
       ]
     },
     {
@@ -561,8 +562,8 @@
       "file_name": "Build Wiz AI Show - AI Evals Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni) (2026-12-08).mp3",
       "tags": [
         "Evals",
-        "Research",
-        "Anthropic"
+        "Nicolò Tognoni",
+        "Research"
       ]
     },
     {
@@ -839,8 +840,7 @@
       "tags": [
         "Microsoft",
         "Satya Nadella",
-        "Open Source",
-        "Evals"
+        "Open Source"
       ]
     },
     {
@@ -1087,8 +1087,7 @@
         "Math",
         "Research",
         "Anthropic",
-        "AI Agents",
-        "Microsoft"
+        "AI Agents"
       ]
     },
     {
@@ -1311,10 +1310,8 @@
       "tags": [
         "AI Agents",
         "Greg Isenberg",
-        "Anthropic",
-        "Memory",
         "Evals",
-        "Hamel Husain"
+        "Anthropic"
       ]
     },
     {
@@ -1700,9 +1697,9 @@
         "Coding Agents",
         "Zach Lloyd",
         "AI Agents",
-        "Simon Willison",
         "Self-Improving AI",
-        "Security"
+        "Security",
+        "Video"
       ]
     },
     {
@@ -1980,10 +1977,7 @@
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - P vs NP for Engineers Three Worlds, and the Math Is Moving (tarunyaa) (2026-12-01).mp3",
       "tags": [
-        "Math",
-        "Scott Aaronson",
-        "Anthropic",
-        "OpenAI"
+        "Math"
       ]
     },
     {
@@ -2124,8 +2118,7 @@
         "Anthropic",
         "Cryptography",
         "Quantum Computing",
-        "Research",
-        "Scott Aaronson"
+        "Research"
       ]
     },
     {
@@ -2216,9 +2209,7 @@
       "tags": [
         "Cryptography",
         "Anthropic",
-        "Quantum Computing",
-        "Scott Aaronson",
-        "Research"
+        "Quantum Computing"
       ]
     },
     {
@@ -2299,7 +2290,6 @@
       "tags": [
         "Cryptography",
         "Anthropic",
-        "Scott Aaronson",
         "Research"
       ]
     },
@@ -2386,9 +2376,7 @@
       "tags": [
         "Anthropic",
         "Quantum Computing",
-        "Cryptography",
-        "Scott Aaronson",
-        "Research"
+        "Cryptography"
       ]
     },
     {
@@ -2571,9 +2559,7 @@
         "Anthropic",
         "Dario Amodei",
         "AI Safety",
-        "Superintelligence",
-        "AI Policy",
-        "Self-Improving AI"
+        "AI Policy"
       ]
     },
     {
@@ -2707,8 +2693,7 @@
         "AI Agents",
         "Compute",
         "Google",
-        "Self-Improving AI",
-        "Coding Agents"
+        "Self-Improving AI"
       ]
     },
     {
@@ -2905,7 +2890,6 @@
         "Addy Osmani",
         "Automation",
         "Microsoft",
-        "Ethan Mollick",
         "Coding Agents"
       ]
     },
@@ -3049,7 +3033,7 @@
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - Commanding Attention 5 Triggers and the Purple Cow (Ryan) (2026-11-28).mp3",
       "tags": [
-        "Psychology"
+        "Marketing"
       ]
     },
     {
@@ -3272,7 +3256,8 @@
       "tags": [
         "Sales",
         "Startups",
-        "Y Combinator"
+        "Y Combinator",
+        "Alex Vacca"
       ]
     },
     {
@@ -3509,8 +3494,7 @@
         "AI Agents",
         "Agent Skills",
         "Uber",
-        "Evals",
-        "Hamel Husain"
+        "Evals"
       ]
     },
     {
@@ -3563,8 +3547,7 @@
         "OpenAI",
         "Math",
         "AI Agents",
-        "Security",
-        "Investing"
+        "Security"
       ]
     },
     {
@@ -3895,8 +3878,7 @@
         "AI Safety",
         "Perplexity",
         "Open Source",
-        "Microsoft",
-        "Google"
+        "Microsoft"
       ]
     },
     {
@@ -3988,8 +3970,7 @@
         "Superintelligence",
         "Math",
         "Alexandr Wang",
-        "Anthropic",
-        "Self-Improving AI"
+        "Anthropic"
       ]
     },
     {
@@ -4079,10 +4060,9 @@
       "file_name": "Build Wiz AI Show - Agent Platform 2027 The Agentic OS Blueprint (John Suh) (2026-11-22).mp3",
       "tags": [
         "AI Agents",
-        "Simon Willison",
+        "John Suh",
         "Prompting",
-        "Security",
-        "Anthropic"
+        "Security"
       ]
     },
     {
@@ -4198,8 +4178,7 @@
       "tags": [
         "AI Agents",
         "Research",
-        "Self-Improving AI",
-        "Compute"
+        "Self-Improving AI"
       ]
     },
     {
@@ -4251,9 +4230,7 @@
         "AI Agents",
         "Security",
         "Coding Agents",
-        "Prompting",
-        "Math",
-        "Nvidia"
+        "Prompting"
       ]
     },
     {
@@ -4343,10 +4320,7 @@
       "file_name": "Build Wiz AI Show - Knowledge Factory How AI Agents Learn Your Company (Harrison Chase) (2026-11-22).mp3",
       "tags": [
         "AI Agents",
-        "Harrison Chase",
-        "Memory",
-        "Anthropic",
-        "Simon Willison"
+        "Harrison Chase"
       ]
     },
     {
@@ -4722,10 +4696,7 @@
       "file_name": "Build Wiz AI Show - Bitter Lesson's Sweet Side Keep Control of AI Code (Thariq Shihipar) (2026-11-20).mp3",
       "tags": [
         "Coding Agents",
-        "Thariq Shihipar",
-        "Ethan Mollick",
-        "Simon Willison",
-        "AI Agents"
+        "Thariq Shihipar"
       ]
     },
     {
@@ -4867,6 +4838,7 @@
       "file_name": "Build Wiz AI Show - Ad Copywriting The 4 Sales Every Ad Must Make (Derick Carneiro) (2026-11-20).mp3",
       "tags": [
         "Advertising",
+        "Derick Carneiro",
         "Sales",
         "Copywriting",
         "Psychology"
@@ -5109,8 +5081,7 @@
         "Investing",
         "Google",
         "AI Agents",
-        "Security",
-        "Microsoft"
+        "Security"
       ]
     },
     {
@@ -5203,8 +5174,8 @@
         "Anthropic",
         "Evals",
         "Addy Osmani",
-        "METR",
-        "Security"
+        "Security",
+        "AI Agents"
       ]
     },
     {
@@ -5285,7 +5256,6 @@
       "tags": [
         "Automation",
         "Lauren Tan",
-        "Ethan Mollick",
         "Prompting",
         "Security"
       ]
@@ -5367,9 +5337,9 @@
       "file_name": "Build Wiz AI Show - Self-Improvement Memory How Agent Harnesses Keep Improving (Google) (2026-11-18).mp3",
       "tags": [
         "Self-Improving AI",
-        "Memory",
         "AI Agents",
         "Google",
+        "Xin Yu",
         "Evals"
       ]
     },
@@ -5504,10 +5474,8 @@
       "file_name": "Build Wiz AI Show - Proactive AI Agents Memory, UX and the Human Bottleneck (LangChain) (2026-11-17).mp3",
       "tags": [
         "AI Agents",
-        "Memory",
         "LangChain",
-        "Sydney Runkle",
-        "Prompting"
+        "Sydney Runkle"
       ]
     },
     {
@@ -5720,9 +5688,8 @@
       "tags": [
         "Go-to-Market",
         "Sales",
-        "Prompting",
-        "Investing",
-        "Careers"
+        "Kenny Damian",
+        "Prompting"
       ]
     },
     {
@@ -5805,8 +5772,7 @@
         "Meta",
         "Creators",
         "The Boring Marketer",
-        "Video",
-        "Sales"
+        "Video"
       ]
     },
     {
@@ -5859,8 +5825,7 @@
         "OpenAI",
         "Apple",
         "AI Agents",
-        "Anthropic",
-        "Open Source"
+        "Anthropic"
       ]
     },
     {
@@ -5939,9 +5904,7 @@
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - LLMs 101 Tokens, KV Cache and Running Models Locally (Ahmad Osman) (2026-11-17).mp3",
       "tags": [
-        "LLMs",
-        "Simon Willison",
-        "Memory"
+        "LLMs"
       ]
     },
     {
@@ -5993,9 +5956,7 @@
         "Alibaba",
         "Cursor",
         "Security",
-        "Nvidia",
-        "Coding Agents",
-        "Anthropic"
+        "Nvidia"
       ]
     },
     {
@@ -6076,8 +6037,8 @@
       "tags": [
         "AI Agents",
         "Security",
+        "Josh Rosen",
         "Anthropic",
-        "Simon Willison",
         "Coding Agents",
         "Prompting"
       ]
@@ -6162,8 +6123,7 @@
         "Lauren Tan",
         "AI Agents",
         "Security",
-        "xAI",
-        "Prompting"
+        "xAI"
       ]
     },
     {
@@ -6806,9 +6766,9 @@
         "AI Agents",
         "Olivia Moore",
         "a16z",
-        "Anthropic",
         "Perplexity",
-        "Amazon"
+        "Amazon",
+        "Anthropic"
       ]
     },
     {
@@ -6947,9 +6907,7 @@
       "audio_sha256": "a18d4c8d3fe26a99991c476768b9291e19065363a517f60074d7fe2863f622b2",
       "tags": [
         "Careers",
-        "Lenny Rachitsky",
-        "LLMs",
-        "Anthropic"
+        "Lenny Rachitsky"
       ]
     },
     {
@@ -7032,8 +6990,7 @@
         "Advertising",
         "Coding Agents",
         "Startups",
-        "Video",
-        "Anthropic"
+        "Video"
       ]
     },
     {
@@ -7246,9 +7203,8 @@
       "tags": [
         "Product Launch",
         "Growth",
-        "Video",
-        "Social Media",
-        "Startups"
+        "Kyle Jeong",
+        "Video"
       ]
     },
     {
@@ -7329,9 +7285,7 @@
       "tags": [
         "AI Agents",
         "Startups",
-        "The Boring Marketer",
-        "Anthropic",
-        "Sales"
+        "The Boring Marketer"
       ]
     },
     {
@@ -7368,7 +7322,8 @@
       "file_name": "Build Wiz AI Show - Practical Security Guide for Developers, November 2026 (Jack Cable) (2026-11-09).mp3",
       "audio_sha256": "8af44fda89447d2655b9fa59d6311712a608bc9fab85e2ac08ba188e4edbc143",
       "tags": [
-        "Security"
+        "Security",
+        "Jack Cable"
       ]
     },
     {
@@ -7578,7 +7533,7 @@
       "file_name": "Build Wiz AI Show - Meet Build Wiz AI Show How Our AI Podcast Is Made and Fact-Checked (2026-11-09).mp3",
       "audio_sha256": "1d87c6a1d2263d7ca5537bfb45173b872b3555ebf0cb5ea5b5e4df26bab7235b",
       "tags": [
-        "Anthropic"
+        "AI"
       ]
     },
     {
@@ -7659,9 +7614,7 @@
       "tags": [
         "Startups",
         "AI Agents",
-        "Greg Isenberg",
-        "Sales",
-        "Ethan Mollick"
+        "Greg Isenberg"
       ]
     },
     {
@@ -7741,9 +7694,9 @@
       "audio_sha256": "07837a7b0750d1bd0c62ae1ed6318dc9dbb626c1ff512d98963577324cdf7087",
       "tags": [
         "Software Factories",
+        "Dex Horthy",
         "Coding Agents",
         "AI Agents",
-        "Dex Horthy",
         "METR"
       ]
     },
@@ -7827,8 +7780,8 @@
         "Anthropic",
         "Lance Martin",
         "Evals",
-        "Hamel Husain",
-        "Ethan Mollick"
+        "METR",
+        "Research"
       ]
     },
     {
@@ -7898,10 +7851,8 @@
       "tags": [
         "Creators",
         "Startups",
-        "Social Media",
-        "Careers",
-        "Video",
-        "Advertising"
+        "Mau Baron",
+        "Social Media"
       ]
     },
     {
