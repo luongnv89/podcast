@@ -87,12 +87,13 @@ class CardLinkTest(unittest.TestCase):
 
     def test_every_page_loads_the_bumped_assets(self) -> None:
         # 202612081200: the show hub and the show pages (podcast #62).
+        # 202612111800: the overflow media repo (podcast #70).
         for page in ("index.html", "ai/index.html", "marketing/index.html", "gazette/index.html",
                      "stories/index.html", "stories/en/index.html", "stories/fr/index.html", "stories/vi/index.html"):
             with self.subTest(page=page):
                 html = (DOCS / page).read_text(encoding="utf-8")
-                self.assertIn("site.js?v=202612081200", html)
-                self.assertIn("site.css?v=202612081200", html)
+                self.assertIn("site.js?v=202612111800", html)
+                self.assertIn("site.css?v=202612111800", html)
 
 
 RUN = r"""
