@@ -13,12 +13,26 @@ the title, the summary, the description (without its show tagline and music cred
 sources (titles and authors; a story's source address too). No model and no network: the
 same entry always gets the same tags.
 
-A tag scores by where it is found: title 8, summary 4, description 2, sources 1 (summed; a tag
-found only in the sources is not enough, ``MIN_SCORE``), and the best scores win, ties going
-to the tag found first in the text, then to the vocabulary's order. A hyphenated word is one
+A tag scores by where it is found: title 8, summary 4, description 2, sources 1, summed, and
+the best scores win, ties going to the tag found first in the text, then to the vocabulary's
+order. A tag needs ``MIN_SCORE``: 4 on a podcast episode (a title or summary hit, the
+description alone is not enough), 2 on a story (a tag found only in the sources is never
+enough); a tag can ask for more (``"min_score"``). A podcast episode's description is read
+without its ``Sources:`` line (``Nguồn:``, ``Sources :``; ``description_labels.json``), which only
+repeats the sources; a story keeps it (its author tags come from there).
+
+People (a ``"kind": "person"`` group) are tagged on a podcast episode only when they are in
+the title or among the main source's authors (``source.author``), and the lead author (the
+first one listed) scores ``AUTHOR_BONUS`` more unless already in the title, so the person a
+guest quotes in passing is not a tag but the episode's author is. AI Gazette Show (``daily``) is exempt: the people in the
+news are the story. A lead author who is a person but not in the vocabulary is tagged too, by
+name (``author_tag()``: ``"Nicolò Tognoni (@Nicolo_Tognoni)"`` gives ``Nicolò Tognoni``), unless
+the name is one word (``Ahmad``) or reads as an organisation (``LangChain``, ``Uber
+Engineering``, ``The AI Gazette``). A hyphenated word is one
 word (``Meta`` does not match ``Meta-Harness``). A tag can imply others (``Aesop`` implies
 ``Fable``), ranked just after it, or leave its own label out of its phrases
-(``"match_label": false``: the word "research" alone does not tag Research). Build Wiz
+(``"match_label": false``: the word "research" alone does not tag Research), or name phrases
+that never count as it (``"unless": ["white paper"]``: a white paper is not Research). Build Wiz
 AI Show episodes (ai, marketing, daily) are tagged from the ``podcast`` groups, stories from
 the ``story`` groups, in English whatever their language, so the story pages can filter too.
 A category's ``redundant`` tags (``Marketing`` on Marketing in AI Era Show) are left out, and
@@ -69,13 +83,40 @@ OVERRIDE_FILE = "tags.txt"
 MAX_TAGS = 6
 MAX_LABEL = 40
 WEIGHTS = {"title": 8, "summary": 4, "description": 2, "sources": 1}
-# A tag found only in the sources (a guest's article title, say) is not enough on its own.
-MIN_SCORE = 2
+# A tag found only in the sources (a guest's article title, say) is not enough on its own, and
+# on a podcast episode the description alone is not enough either.
+MIN_SCORE = {"podcast": 4, "story": 2}
+# The main source's lead author, matched by a person tag (or the author's own tag).
+AUTHOR_BONUS = 4
+DAILY = "daily"
 STORY_SHOW = "Once Upon a Time Show"
 STORY_FORMATS = ("bedtime-story", "storytelling")
 # The description's lines that are not about the episode: the show's tagline (with the site's
 # address) and the music credit, in each language (publish.py last_line(), _music_line()).
 _BOILERPLATE = re.compile(r"luongnv\.com/podcast|^\s*(?:music|musique|nhạc)\s*:", re.I)
+
+
+def _sources_line() -> re.Pattern[str]:
+    """The description's ``Sources:`` line in each language (``description_labels.json``),
+    singular or plural, with or without a space before the colon."""
+    words = {"sources", "nguồn"}
+    with contextlib.suppress(OSError, ValueError, AttributeError):
+        labels = json.loads(Path(__file__).with_name("description_labels.json").read_text(encoding="utf-8"))
+        words |= {str(v.get("sources", "")).strip(" :").lower() for v in labels["labels"].values()} - {""}
+    alts = sorted({re.escape(w[:-1]) + "s?" if w.endswith("s") else re.escape(w) for w in words}, reverse=True)
+    return re.compile(rf"^\s*(?:{'|'.join(alts)})\s*:", re.I)
+
+
+_SOURCES_LINE = _sources_line()
+# Words that make an author name an organisation, or a name at all (``Victor In Public``).
+_ORG_WORDS = {
+    "ai", "show", "podcast", "gazette", "letter", "newsletter", "news", "engineering", "team", "blog",
+    "labs", "lab", "inc", "llc", "ltd", "corp", "company", "group", "institute", "university", "research",
+    "capital", "ventures", "foundation", "press", "media", "studio", "studios", "magazine", "journal",
+    "times", "weekly", "daily", "academy", "school", "agency", "partners", "network", "official", "hq",
+}
+_NOT_NAME_WORDS = {"the", "of", "in", "for", "on", "at", "and", "to", "by", "with", "from", "a", "an"}
+_PARTICLES = {"de", "da", "di", "du", "del", "della", "van", "von", "der", "den", "le", "la", "bin", "al"}
 
 
 def slug(label: Any) -> str:
@@ -106,6 +147,9 @@ class Vocabulary:
     def __init__(self, data: dict[str, Any]) -> None:
         self.tags: dict[str, list[tuple[str, list[re.Pattern[str]], list[str]]]] = {"podcast": [], "story": []}
         self.labels: dict[str, str] = {}  # slug -> label, every scope
+        self.kind: dict[str, str] = {}  # label -> its group's kind ("person", "organisation"), if any
+        self.min_score: dict[str, float] = {}  # label -> its own minimum score, if it has one
+        self.unless: dict[str, list[re.Pattern[str]]] = {}  # label -> phrases that never count as it
         for group in data.get("groups") or []:
             scope = group.get("scope")
             if scope not in self.tags:
@@ -113,8 +157,18 @@ class Vocabulary:
             for label, spec in (group.get("tags") or {}).items():
                 aliases = spec.get("aliases", []) if isinstance(spec, dict) else spec
                 implies = spec.get("implies", []) if isinstance(spec, dict) else []
-                if not slug(label) or not isinstance(aliases, list) or not isinstance(implies, list):
+                minimum = spec.get("min_score", 0) if isinstance(spec, dict) else 0
+                unless = spec.get("unless", []) if isinstance(spec, dict) else []
+                if (not slug(label) or not isinstance(aliases, list) or not isinstance(implies, list)
+                        or not isinstance(unless, list)
+                        or isinstance(minimum, bool) or not isinstance(minimum, (int, float))):
                     raise ValueError(f"tags.json: tag {label!r} is malformed")
+                if unless:
+                    self.unless[label] = [_phrase(u) for u in unless if isinstance(u, str) and u.strip("= ")]
+                if isinstance(group.get("kind"), str):
+                    self.kind[label] = group["kind"]
+                if minimum:
+                    self.min_score[label] = minimum
                 # The label is a phrase too, unless the tag says not, or names its exact case ("=Meta").
                 own = [] if (isinstance(spec, dict) and spec.get("match_label") is False) or f"={label}" in aliases else [label]
                 phrases = [_phrase(a) for a in dict.fromkeys([*own, *aliases]) if isinstance(a, str) and a.strip("= ")]
@@ -166,15 +220,18 @@ def _url_words(url: Any) -> str:
 
 
 def fields(entry: dict[str, Any]) -> dict[str, str]:
-    """The entry's text per field, as matched."""
+    """The entry's text per field, as matched. A podcast episode's description without its
+    ``Sources:`` line (a story keeps it), neither with the tagline nor the music credit."""
+    story = is_story(entry)
     description = "\n".join(
-        line for line in str(entry.get("description") or "").splitlines() if not _BOILERPLATE.search(line)
+        line for line in str(entry.get("description") or "").splitlines()
+        if not _BOILERPLATE.search(line) and (story or not _SOURCES_LINE.match(line))
     )
     sources: list[str] = []
     main = entry.get("source") if isinstance(entry.get("source"), dict) else {}
     for src in [main, *(s for s in entry.get("sources") or [] if isinstance(s, dict))]:
         sources += _strings(src.get("title")) + _strings(src.get("author"))
-        if is_story(entry):
+        if story:
             sources.append(_url_words(src.get("url")))
     return {
         "title": _norm(entry.get("title")),
@@ -182,6 +239,52 @@ def fields(entry: dict[str, Any]) -> dict[str, str]:
         "description": _norm(description),
         "sources": _norm(" \n ".join(sources)),
     }
+
+
+def _main_authors(entry: dict[str, Any]) -> str:
+    """The main source's author field (``source``, else the first of ``sources``), as matched."""
+    main = entry.get("source") if isinstance(entry.get("source"), dict) else None
+    if main is None:
+        main = next((s for s in entry.get("sources") or [] if isinstance(s, dict)), {})
+    return _norm(" ".join(_strings(main.get("author"))[:1]))
+
+
+def lead_author(entry: dict[str, Any]) -> str:
+    """The first author listed on the main source, with their handle if any:
+    ``"A (@a), B and C"`` -> ``"A (@a)"``, ``"A et al."`` -> ``"A"``."""
+    first = re.split(r"\s*(?:[,;&]|\band\b|\bet al\b\.?)\s*", _main_authors(entry), maxsplit=1)[0]
+    return first.strip()
+
+
+def author_tag(entry: dict[str, Any], vocab: Vocabulary | None = None) -> str | None:
+    """The lead author's name as a tag, for a podcast episode whose lead author is a person
+    who is not in the vocabulary: 2 to 4 capitalised words, no handle (``"Nicolò Tognoni
+    (@Nicolo_Tognoni)"`` -> ``"Nicolò Tognoni"``). None for a one-word name (``Ahmad``), an
+    organisation (``LangChain``, ``Uber Engineering``, ``The AI Gazette``, an organisation tag's
+    name) or a vocabulary tag (a person tag then matches the lead author itself)."""
+    vocab = vocab or vocabulary()
+    if is_story(entry):
+        return None
+    lead = lead_author(entry)
+    name = _norm(re.sub(r"\([^)]*\)|@\w+", " ", lead)).strip(" .,-")
+    words = name.split(" ")
+    if not 2 <= len(words) <= 4 or len(name) > MAX_LABEL:
+        return None
+    if name.isupper() or name.islower():
+        name = " ".join(w if w.lower() in _PARTICLES else w[:1].upper() + w[1:].lower() for w in words)
+        words = name.split(" ")
+    for word in words:
+        low = word.lower()
+        if low in _ORG_WORDS or low in _NOT_NAME_WORDS or not re.fullmatch(r"[^\W\d_][^\W\d_.'’-]*(?:[.'’-][^\W\d_]*)*\.?", word):
+            return None
+        if not word[0].isupper() and low not in _PARTICLES:
+            return None
+    if slug(name) in vocab.labels:
+        return None
+    for label, phrases, _ in vocab.tags["podcast"]:
+        if vocab.kind.get(label) in ("person", "organisation") and any(p.search(lead) for p in phrases):
+            return None
+    return name
 
 
 def scores(entry: dict[str, Any], vocab: Vocabulary | None = None) -> list[tuple[str, float, list[str]]]:
@@ -194,15 +297,33 @@ def scores(entry: dict[str, Any], vocab: Vocabulary | None = None) -> list[tuple
     for name, value in text.items():
         offsets[name] = at
         at += len(value) + 1
-    for order, (label, phrases, implies) in enumerate(vocab.tags[scope]):
+    candidates = list(vocab.tags[scope])
+    people = {label for label, _, _ in candidates if vocab.kind.get(label) == "person"} if scope == "podcast" else set()
+    own = author_tag(entry, vocab)
+    if own:
+        candidates.append((own, [_phrase(own)], []))
+        people.add(own)
+    authors, lead = _main_authors(entry), lead_author(entry)
+    for order, (label, phrases, implies) in enumerate(candidates):
         score, first, where = 0.0, at, []
         for name, value in text.items():
+            for u in vocab.unless.get(label, []):   # "white paper" is not a paper (same offsets)
+                value = u.sub(lambda m: " " * len(m.group()), value)
             hits = [m.start() for p in phrases for m in [p.search(value)] if m]
             if hits:
                 score += WEIGHTS[name]
                 first = min(first, offsets[name] + min(hits))
                 where.append(name)
-        if score < MIN_SCORE:
+        if label in people and score:
+            if any(p.search(lead) for p in phrases) or label == own:
+                # The lead author ranks above the people they quote and is never under the
+                # minimum; one named in the title already is, and keeps the title's rank.
+                score += 0 if "title" in where else AUTHOR_BONUS
+                where.append("lead author")
+            elif ("title" not in where and _category(entry) != DAILY
+                  and not any(p.search(authors) for p in phrases)):
+                continue   # a person quoted in passing, not the episode's subject
+        if score < max(MIN_SCORE[scope], vocab.min_score.get(label, 0)):
             continue
         if label not in found or (-score, first) < (-found[label][0], found[label][1]):
             found[label] = (score, first, order, where)

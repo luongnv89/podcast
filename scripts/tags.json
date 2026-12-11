@@ -2,7 +2,8 @@
   "_about": [
     "The tag vocabulary of scripts/tags.py (podcast #69). Each group maps a tag's label (display case, as shown on the site) to the phrases that give an episode that tag.",
     "A label is always one of its own phrases. Phrases match whole words, case-insensitively, so 'AI' never matches inside 'paid'; a hyphenated word is one word ('Meta' does not match 'Meta-Harness'). A phrase that starts with '=' matches its exact case only ('=Meta' is the company, not the word 'meta'); a tag with its own label in that form ({\"Meta\": [\"=Meta\"]}) matches the label in that case only too.",
-    "A tag written as an object can also imply other tags: {\"aliases\": [...], \"implies\": [\"Fable\"]} (an implied tag ranks just below the tag that implies it), or leave its own label out of its phrases: \"match_label\": false (the word 'research' alone is too common to tag Research).",
+    "A tag written as an object can also imply other tags: {\"aliases\": [...], \"implies\": [\"Fable\"]} (an implied tag ranks just below the tag that implies it), leave its own label out of its phrases: \"match_label\": false (the word 'research' alone is too common to tag Research), ask for a higher score than the scope's minimum: \"min_score\": 4 (a title or summary hit), or name phrases that never count as it: \"unless\": [\"white paper\"].",
+    "kind: 'person' marks the people group (on a podcast episode a person is a tag only from the title or the main source's authors; the lead author scores more), 'organisation' the organisations (an author whose name matches one is never tagged as a person).",
     "scope: 'podcast' groups tag Build Wiz AI Show episodes (ai, marketing, daily), 'story' groups tag Once Upon a Time Show stories, in English whatever the story's language.",
     "fallback: the tag an episode gets by its category when nothing else matches. redundant: tags left out for a category whose whole show is about them (unless nothing else is left).",
     "To add a tag: add a line to a group, run `python3 scripts/tags.py backfill` then `python3 scripts/pages.py build`, and check the result."
@@ -24,17 +25,17 @@
         "LLMs": ["llm", "llms", "language model", "language models", "tokens", "kv cache", "running models locally", "local models"],
         "Fine-Tuning": ["fine-tuning", "fine tuning", "fine-tune", "fine-tuned", "post-training"],
         "Prompting": ["prompt", "prompts", "prompting", "prompt engineering", "system prompt"],
-        "Memory": ["memory", "memories", "continual learning"],
+        "Memory": {"match_label": false, "aliases": ["agent memory", "memory layer", "long-term memory", "memories", "continual learning"]},
         "Self-Improving AI": ["self-improving", "self-improvement", "recursive self-improvement", "improves itself"],
-        "Superintelligence": ["superintelligence", "agi", "artificial general intelligence", "frontier ai"],
+        "Superintelligence": ["superintelligence", "agi", "artificial general intelligence"],
         "Security": ["security", "cybersecurity", "vulnerability", "vulnerabilities", "zero-day", "hacking", "hackers", "breach", "exploit", "sql injection", "prompt injection", "sandbox", "sandboxes", "key leak", "leaked key"],
         "Cryptography": ["cryptography", "cryptographic", "encryption", "post-quantum", "lattice", "lattices", "=LWE", "=SIS", "=SVP", "=GapSVP", "ml-kem", "crypto flaws"],
         "Quantum Computing": ["quantum", "quantum computer", "quantum computers", "quantum computing"],
         "Math": {"match_label": false, "aliases": ["mathematics", "mathematician", "mathematicians", "math proof", "math proofs", "math claim", "math problem", "math problems", "theorem", "conjecture", "abc proof", "riemann", "poincaré", "p vs np", "p=np", "mathlib"]},
-        "Research": {"match_label": false, "aliases": ["research paper", "research papers", "researchers", "paper", "papers", "white paper", "arxiv"]},
-        "Investing": ["investing", "investor", "investors", "stocks", "stock market", "selloff", "sell-off", "bubble", "=IPO", "valuation", "market cap"],
+        "Research": {"match_label": false, "min_score": 4, "aliases": ["research paper", "research papers", "paper", "papers", "arxiv"], "unless": ["white paper", "white papers"]},
+        "Investing": ["investing", "stocks", "stock market", "selloff", "sell-off", "bubble", "=IPO", "valuation", "market cap"],
         "Startups": ["startup", "startups", "founder", "founders", "y combinator", "venture capital", "one-person", "solo founder", "roll-up", "roll-ups", "roll ups", "ai business", "online business", "one-person business"],
-        "Careers": ["career", "careers", "job market", "jobs", "hiring", "layoffs", "engineering manager"],
+        "Careers": ["career", "careers", "job market", "hiring market", "layoffs", "engineering manager"],
         "Automation": ["automation", "automate", "automated", "automations"],
         "Compute": ["compute", "gpu", "gpus", "chip", "chips", "semiconductor", "semiconductors", "data center", "data centers", "datacenter", "blackwell"],
         "Robotics": ["robot", "robots", "robotics", "humanoid", "humanoids"],
@@ -45,7 +46,7 @@
         "Copywriting": ["copywriting", "copywriter", "headline", "headlines"],
         "Video": ["video", "videos", "reels", "trial reels", "youtube", "tiktok", "shorts"],
         "Storytelling": ["storytelling", "narrative", "narratives", "story arc"],
-        "Sales": ["sales", "selling", "first 100 customers", "customers", "cold email"],
+        "Sales": ["sales", "selling", "first 100 customers", "cold email", "sales rep", "sales reps"],
         "Social Media": ["social media", "instagram", "linkedin", "twitter", "posting", "grow on x", "posts on x"],
         "Creators": ["creator", "creators", "creator economy", "influencer", "influencers", "=UGC", "user-generated content"],
         "Psychology": ["psychology", "cognitive bias", "cognitive biases", "persuasion"],
@@ -54,6 +55,7 @@
     },
     {
       "name": "organisations",
+      "kind": "organisation",
       "scope": "podcast",
       "tags": {
         "OpenAI": ["openai", "chatgpt", "=GPT", "gpt-5", "gpt-6", "gpt-6.2", "sora", "sam altman"],
@@ -88,6 +90,7 @@
     },
     {
       "name": "people",
+      "kind": "person",
       "scope": "podcast",
       "tags": {
         "Addy Osmani": ["addy osmani", "addyosmani"],

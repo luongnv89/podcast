@@ -106,10 +106,12 @@ class ExtractionTest(unittest.TestCase):
 
     def test_ranking_title_then_summary_then_description(self) -> None:
         e = ep("Startups now", ["Evals matter.", "Also OpenAI."], "Security first. OpenAI again.")
-        self.assertEqual(tags.extract(e, V), ["Startups", "OpenAI", "Evals", "Security"])
+        # Security is in the description only: not enough on a podcast episode (MIN_SCORE 4).
+        self.assertEqual(tags.extract(e, V), ["Startups", "OpenAI", "Evals"])
         got = {t: (s, where) for t, s, where in tags.scores(e, V)}
         self.assertEqual(got["OpenAI"], (6, ["summary", "description"]))
         self.assertEqual(got["Startups"], (8, ["title"]))
+        self.assertNotIn("Security", got)
         # A tie goes to the one found first in the text.
         self.assertEqual(tags.extract(ep("Video and security"), V)[:2], ["Video", "Security"])
         self.assertEqual(tags.extract(ep("Security and video"), V)[:2], ["Security", "Video"])
@@ -178,6 +180,174 @@ class ExtractionTest(unittest.TestCase):
             for label, _, implies in scope:
                 for implied in implies:
                     self.assertIn(implied, labels, f"{label} implies an unknown tag")
+
+
+# The people and organisations of a podcast vocabulary, as tags.json marks them.
+VP = tags.Vocabulary({
+    "groups": [
+        {"name": "topics", "scope": "podcast", "tags": {
+            "AI Agents": ["ai agents", "agents"], "Evals": ["evals"], "Memory": ["memories"],
+            "Research": {"match_label": False, "min_score": 9, "aliases": ["paper", "papers"],
+                         "unless": ["white paper"]}}},
+        {"name": "organisations", "kind": "organisation", "scope": "podcast", "tags": {
+            "Anthropic": ["anthropic"], "LangChain": ["langchain"], "Uber": ["uber", "uber engineering"],
+            "Hugging Face": ["hugging face"]}},
+        {"name": "people", "kind": "person", "scope": "podcast", "tags": {
+            "Sydney Runkle": ["sydney runkle"], "Harrison Chase": ["harrison chase"],
+            "Simon Willison": ["simon willison"], "Jensen Huang": ["jensen huang"], "Dex Horthy": ["dex horthy", "dexhorthy"]}},
+        {"name": "story", "scope": "story", "tags": {"Aesop": ["aesop"]}},
+    ],
+    "fallback": {"ai": "AI", "daily": "AI News", "story": "Bedtime Story"},
+})
+
+# A description as publish.py writes it: hook, "In this episode", Sources, tagline.
+REAL = ("LangChain's guide shows how to keep always-on AI agents on track.\n\n"
+        "In this episode:\n- Goals, triggers and memories\n- Designed and observed behaviour\n\n"
+        "{label} Sydney Runkle and Harrison Chase; Anthropic; Simon Willison\n"
+        "Big AI ideas, made clear for builders. luongnv.com/podcast")
+
+
+def src(author: str, title: str = "A post") -> dict:
+    return {"source": {"title": title, "author": author}, "sources": [{"title": title, "author": author}]}
+
+
+class SourcesLineTest(unittest.TestCase):
+    def test_podcast_description_is_read_without_its_sources_line(self) -> None:
+        for label in ("Sources:", "Source:", "Sources :", "Nguồn:", "SOURCES:"):
+            with self.subTest(label=label):
+                e = ep("Persistent agents", ["Why always-on agents drift."], REAL.format(label=label),
+                       **src("Someone"))
+                text = tags.fields(e)["description"]
+                self.assertNotIn("Anthropic", text)
+                self.assertIn("In this episode", text)
+                self.assertIn("memories", text)
+                # Anthropic and Simon Willison only in the Sources line: no tag (they were 2 + 0 + ...).
+                got = [t for t, _, _ in tags.scores(e, VP)]
+                self.assertEqual(got, ["AI Agents"])
+
+    def test_a_story_keeps_its_sources_line(self) -> None:
+        story = ep("The Lion and the Mouse", description="A tale.\n\nSources: Aesop's Fables\nMusic: X",
+                   category="bedtime", format="bedtime-story", show="Once Upon a Time Show")
+        self.assertIn("Aesop", tags.fields(story)["description"])
+        self.assertEqual(tags.extract(story, VP), ["Aesop"])   # description only: 2 is a story's minimum
+
+    def test_minimum_score_per_scope_and_per_tag(self) -> None:
+        self.assertEqual(tags.MIN_SCORE, {"podcast": 4, "story": 2})
+        self.assertEqual(tags.extract(ep("Plain", description="Evals and agents."), VP), ["AI"])
+        self.assertEqual(tags.extract(ep("Plain", ["Evals."]), VP), ["Evals"])
+        # Research asks for 9 here: a title hit alone (8) is not enough, a title and a summary are.
+        self.assertEqual(tags.extract(ep("Ten papers"), VP), ["AI"])
+        self.assertEqual(tags.extract(ep("Ten papers", ["The paper."]), VP), ["Research"])
+        # A white paper is not a paper.
+        self.assertEqual(tags.extract(ep("A white paper", ["The white paper."]), VP), ["AI"])
+        with self.assertRaises(ValueError):
+            tags.Vocabulary({"groups": [{"name": "x", "scope": "podcast", "tags": {"X": {"aliases": [], "min_score": "4"}}}]})
+        with self.assertRaises(ValueError):
+            tags.Vocabulary({"groups": [{"name": "x", "scope": "podcast", "tags": {"X": {"aliases": [], "unless": "y"}}}]})
+
+
+class PeopleTest(unittest.TestCase):
+    def test_a_quoted_guest_is_not_a_tag(self) -> None:
+        e = ep("Persistent agents", ["Guests bring Simon Willison's lethal trifecta."], **src("Someone"))
+        self.assertNotIn("Simon Willison", tags.extract(e, VP))
+        # ...unless they are in the title,
+        e = ep("Simon Willison on agents", ["Simon Willison's lethal trifecta."], **src("Someone"))
+        self.assertIn("Simon Willison", tags.extract(e, VP))
+        # ...or on AI Gazette Show, where the people in the news are the story.
+        news = ep("Plain", ["Jensen Huang before Congress."], category="daily", **src("The AI Gazette"))
+        self.assertEqual(tags.extract(news, VP), ["Jensen Huang"])
+        self.assertNotIn("Jensen Huang", tags.extract(dict(news, category="ai"), VP))
+
+    def test_the_lead_author_scores_more_than_a_co_author(self) -> None:
+        authors = "Sydney Runkle, Victor Moreira, Harrison Chase and Nathan Drezner"
+        e = ep("Building persistent agents", ["Agents that run for weeks.", "Harrison Chase adds memories."],
+               REAL.format(label="Sources:"), **src(authors))
+        got = {t: (s, where) for t, s, where in tags.scores(e, VP)}
+        # Sydney Runkle is only in the sources (1), plus the lead author's bonus.
+        self.assertEqual(got["Sydney Runkle"], (1 + tags.AUTHOR_BONUS, ["sources", "lead author"]))
+        # Harrison Chase, a co-author, may be a tag (summary 4 + sources 1), without the bonus.
+        self.assertEqual(got["Harrison Chase"], (5, ["summary", "sources"]))
+        self.assertNotIn("Simon Willison", got)
+        ranked = tags.extract(e, VP)
+        self.assertLess(ranked.index("AI Agents"), ranked.index("Sydney Runkle"))
+        # A co-author found only in the sources is not enough.
+        e2 = ep("Building persistent agents", ["Agents that run for weeks."], **src(authors))
+        self.assertEqual(tags.extract(e2, VP), ["AI Agents", "Sydney Runkle"])
+
+    def test_lead_author_in_the_title_keeps_the_title_rank(self) -> None:
+        e = ep("Evals for agents (Sydney Runkle)", ["Evals, by Sydney Runkle."],
+               **src("Sydney Runkle (@sydneyrunkle)", title="On evals"))
+        got = {t: (s, w) for t, s, w in tags.scores(e, VP)}
+        # Title 8 + summary 4 + sources 1, no bonus: a tie with Evals, which comes first in the title.
+        self.assertEqual(got["Sydney Runkle"], (13, ["title", "summary", "sources", "lead author"]))
+        self.assertEqual(tags.extract(e, VP), ["Evals", "Sydney Runkle", "AI Agents"])
+
+    def test_lead_author_by_handle(self) -> None:
+        e = ep("Why software factories fail", ["Agents need specs."], **src("dex (@dexhorthy)"))
+        self.assertEqual(tags.extract(e, VP), ["Dex Horthy", "AI Agents"])   # 1 + bonus 4, then summary 4
+
+
+class AuthorTagTest(unittest.TestCase):
+    CASES = {
+        "Nicolò Tognoni (@Nicolo_Tognoni)": "Nicolò Tognoni",   # handle in brackets
+        "Jane Example": "Jane Example",                          # single author
+        "Ada Lovelace, Alan Turing and Grace Hopper": "Ada Lovelace",   # first listed only
+        "Ada Lovelace and Alan Turing": "Ada Lovelace",
+        "Ada Lovelace & Alan Turing": "Ada Lovelace",
+        "Xin Yu et al.": "Xin Yu",
+        "Xin Yu et al": "Xin Yu",
+        "GREG EXAMPLE (@greg)": "Greg Example",                  # shouting fixed, deterministically
+        "Ludwig van Beethoven": "Ludwig van Beethoven",
+        "Noah (@antibearthesis)": None,                          # a bare first name is a poor tag
+        "tarunyaa (@tarunyaa_)": None,
+        "Microsoft": None,                                       # organisations
+        "LangChain": None,
+        "Uber Engineering (@UberEng)": None,
+        "The AI Gazette": None,
+        "The Kobeissi Letter (@KobeissiLetter)": None,
+        "Build Wiz AI Show": None,
+        "Hugging Face": None,                                    # an organisation tag
+        "Victor In Public (@victorinpublic)": None,              # not a name
+        "The Startup Ideas Podcast (SIP) 🧃 (@startupideaspod)": None,
+        "Sydney Runkle (@sydneyrunkle)": None,                   # in the vocabulary: its own tag
+        "dex (@dexhorthy)": None,
+        "Agent 007": None,
+        "": None,
+    }
+
+    def test_names(self) -> None:
+        for author, want in self.CASES.items():
+            with self.subTest(author=author):
+                self.assertEqual(tags.author_tag(ep("T", **src(author)), VP), want)
+        self.assertIsNone(tags.author_tag(ep("T"), VP))   # no source at all
+        self.assertEqual(tags.lead_author(ep("T", **src("A B (@ab), C D"))), "A B (@ab)")
+
+    def test_the_author_is_tagged_and_the_same_every_time(self) -> None:
+        e = ep("Why evals fail", ["Evals that judge nothing."], **src("Nicolò Tognoni (@Nicolo_Tognoni)"))
+        self.assertEqual(tags.extract(e, VP), ["Evals", "Nicolò Tognoni"])
+        self.assertEqual([tags.extract(e, VP) for _ in range(3)], [["Evals", "Nicolò Tognoni"]] * 3)
+        got = {t: (s, w) for t, s, w in tags.scores(e, VP)}
+        self.assertEqual(got["Nicolò Tognoni"], (1 + tags.AUTHOR_BONUS, ["sources", "lead author"]))
+        # Not on a story, whose author is a story tag or nothing.
+        story = dict(e, category="bedtime", format="bedtime-story", show="Once Upon a Time Show")
+        self.assertIsNone(tags.author_tag(story, VP))
+        self.assertNotIn("Nicolò Tognoni", tags.extract(story, VP))
+
+    def test_live_vocabulary_trims(self) -> None:
+        live = tags.vocabulary()
+        self.assertEqual(live.kind["Simon Willison"], "person")
+        self.assertEqual(live.kind["LangChain"], "organisation")
+        for summary, tag in (("KV cache, the model's working memory.", "Memory"),
+                             ("Rules for frontier AI labs.", "Superintelligence"),
+                             ("Our customers love it.", "Sales"),
+                             ("Researchers at a lab found it.", "Research"),
+                             ("LangChain's white paper on agents.", "Research"),
+                             ("Investors cheer, jobs and hiring too.", "Investing"),
+                             ("Investors cheer, jobs and hiring too.", "Careers")):
+            with self.subTest(summary=summary, tag=tag):
+                self.assertNotIn(tag, tags.extract(ep("Plain", [summary]), live))
+        self.assertIn("Memory", tags.extract(ep("Plain", ["Agent memory that lasts."]), live))
+        self.assertIn("Research", tags.extract(ep("Plain", ["The paper proves it."]), live))
 
 
 class OverrideTest(unittest.TestCase):
@@ -316,19 +486,20 @@ class PublishWritesTagsTest(unittest.TestCase):
     def test_tags_written(self) -> None:
         entry = self.entry()
         # AI agents is in the title, the summary and the description; OpenAI in the title only.
-        self.assertEqual(entry["tags"], ["AI Agents", "OpenAI", "Evals", "Security"])
+        # The source's author, a person not in the vocabulary, is tagged too.
+        self.assertEqual(entry["tags"], ["AI Agents", "OpenAI", "Evals", "Security", "Jane Example"])
         self.assertNotIn("tags_override", entry)
 
     def test_override_file_and_republish(self) -> None:
         (self.job / "tags.txt").write_text("+Field Notes\n-Security\n", encoding="utf-8")
         entry = self.entry()
-        self.assertEqual(entry["tags"], ["Field Notes", "AI Agents", "OpenAI", "Evals"])
+        self.assertEqual(entry["tags"], ["Field Notes", "AI Agents", "OpenAI", "Evals", "Jane Example"])
         self.assertEqual(entry["tags_override"], {"add": ["Field Notes"], "remove": ["Security"]})
         # Published again after tags.txt is deleted: the override is gone.
         publish.update_index(self.site, [entry])
         (self.job / "tags.txt").unlink()
         again = self.entry()
-        self.assertEqual(again["tags"], ["AI Agents", "OpenAI", "Evals", "Security"])
+        self.assertEqual(again["tags"], ["AI Agents", "OpenAI", "Evals", "Security", "Jane Example"])
         self.assertNotIn("tags_override", again)
 
 
