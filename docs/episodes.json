@@ -24,8 +24,54 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-10T06:04:14Z",
+  "updated": "2026-12-11T05:43:09Z",
   "episodes": [
+    {
+      "id": "2026-12-11_morning-edition-friday-11-december-2026",
+      "title": "GitLab's Hidden Agent Prompt, Gemini Transcribe 1 | AI Daily 11 Dec",
+      "summary": [
+        "GitLab 19.2 hides instructions for AI agents on every issue page, and softened them after a developer's post.",
+        "Also: Gemini Transcribe 1, Claude Duet without a waitlist, misalignment from pretraining, Huang before Congress.",
+        "Plus Getty loses its UK appeal against Stability AI: the model holds no copy of its photos."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-11T05:36:34Z",
+      "duration_s": 510.493,
+      "size_bytes": 8169210,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media/2026-12-11_morning-edition-friday-11-december-2026.mp3",
+      "audio_sha256": "d379149eff8cc9e381d4eaeb422ee41d2014da49ebc19dea015d0327389ddf3a",
+      "transcript": "episodes/2026-12-11_morning-edition-friday-11-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Friday 11 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-11-morning.html",
+        "published": "2026-12-10",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, morning edition, Friday 11 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-11-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Thursday 10 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-10-afternoon.html"
+        }
+      ],
+      "description": "GitLab 19.2 puts a hidden block of instructions for AI agents on every issue page, and Google releases Gemini Transcribe 1 for recordings up to 8 hours. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Anthropic's Claude Duet leaves its waitlist in more than 150 countries\n- Anthropic on misaligned habits learned in pretraining\n- Jensen Huang before Congress, and Getty's lost appeal against Stability AI\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - GitLab's Hidden Agent Prompt, Gemini Transcribe 1 AI Daily 11 Dec (2026-12-11).mp3"
+    },
     {
       "id": "2026-12-09_ai-safety-can-t-wait",
       "title": "AI Safety Law: Why Big Tech Wants AI Tested Before Release (Microsoft)",
