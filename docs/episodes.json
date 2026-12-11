@@ -24,7 +24,7 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-11T19:18:55Z",
+  "updated": "2026-12-11T19:23:07Z",
   "episodes": [
     {
       "id": "2026-12-11_the-tale-of-peter-rabbit-vi",
@@ -64,6 +64,45 @@
       "description": "Thỏ Peter của Beatrix Potter, kể lại bằng lời của chúng tôi cho giờ đi ngủ. Chú thỏ nghịch ngợm lẻn vào vườn của ông McGregor rồi phải tìm đường về nhà.\n\nTrong tập này:\n- Peter lách qua khe dưới cổng vườn\n- Đôi giày bị rơi, tấm lưới và cái bình tưới\n- Về nhà dưới gốc thông, với tách trà hoa cúc\n\nNguồn: Beatrix Potter, The Tale of Peter Rabbit (1902), Project Gutenberg\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
       "description_source": "description.txt",
       "file_name": "Once Upon a Time Show - Thỏ Peter truyện kể trước giờ ngủ cho bé, bản kể lại (theo Beatrix Potter) (2026-12-11).mp3"
+    },
+    {
+      "id": "2026-12-11_the-tale-of-peter-rabbit-fr",
+      "title": "Pierre Lapin : histoire du soir pour enfants, notre version (d'après Beatrix Potter)",
+      "summary": [
+        "Pierre Lapin, le conte de Beatrix Potter (1902), notre version pour le soir, d'après le texte de Project Gutenberg.",
+        "Pierre se faufile sous la barrière du jardin de monsieur McGregor, perd ses chaussures et sa veste, et se perd.",
+        "Grâce aux moineaux, il retrouve la barrière, rentre sous le grand sapin et boit sa camomille. Bonne nuit."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "fr",
+      "format": "bedtime-story",
+      "published": "2026-12-11T19:10:07Z",
+      "duration_s": 525.096,
+      "size_bytes": 8403626,
+      "audio": "https://luongnv.com/once-upon-a-time-fr-media/2026-12-11_the-tale-of-peter-rabbit-fr.mp3",
+      "audio_sha256": "b6c60739a0e251f1fa38bd45ba97452f340e0d3b90945ea1135855d6f414ce78",
+      "transcript": "episodes/2026-12-11_the-tale-of-peter-rabbit-fr/transcript.vtt",
+      "voices": "OpenRouter · microsoft/mai-voice-2.1-flash",
+      "source": {
+        "title": "The Tale of Peter Rabbit",
+        "author": "Beatrix Potter",
+        "url": "https://www.gutenberg.org/cache/epub/14838/pg14838-images.html",
+        "published": "2005-01-30",
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Call to Adventure\", \"Marty Gots a Plan\", \"Touching Moments Four - Melody\", \"Winner Winner!\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-11_the-tale-of-peter-rabbit",
+      "image": {
+        "square": "art/2026-12-11_the-tale-of-peter-rabbit/square.jpg",
+        "wide": "art/2026-12-11_the-tale-of-peter-rabbit/wide.jpg",
+        "thumb": "art/2026-12-11_the-tale-of-peter-rabbit/thumb.jpg",
+        "alt": "Pencil drawing of Peter Rabbit in his blue jacket with brass buttons, holding a radish beside Mr. McGregor's garden gate."
+      },
+      "description": "Pierre Lapin, le conte de Beatrix Potter, notre version pour le coucher. Un petit lapin désobéissant se faufile chez monsieur McGregor et doit retrouver sa maison.\n\nDans cet épisode :\n- Pierre se glisse sous la barrière\n- Chaussures perdues, filet et arrosoir\n- Le retour sous le grand sapin\n\nSources : Beatrix Potter, The Tale of Peter Rabbit (1902), Project Gutenberg\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Pierre Lapin histoire du soir pour enfants, notre version (d'après Beatrix Potter) (2026-12-11).mp3"
     },
     {
       "id": "2026-12-11_the-tale-of-peter-rabbit",

@@ -7,7 +7,7 @@
   <description>Des histoires du soir tout en douceur pour les enfants, racontées lentement par une voix chaleureuse. Chaque épisode reprend un conte classique du domaine public (Cendrillon, Hansel et Gretel, le roi Midas et d'autres) avec des mots simples, une petite musique entre les scènes et une bonne nuit tout en calme. Les contes sont adaptés pour le coucher : rien de trop effrayant. Textes et voix sont créés avec l'IA, et chaque épisode cite sa source et sa musique. Aussi en anglais et en vietnamien.</description>
   <itunes:summary>Des histoires du soir tout en douceur pour les enfants, racontées lentement par une voix chaleureuse. Chaque épisode reprend un conte classique du domaine public (Cendrillon, Hansel et Gretel, le roi Midas et d'autres) avec des mots simples, une petite musique entre les scènes et une bonne nuit tout en calme. Les contes sont adaptés pour le coucher : rien de trop effrayant. Textes et voix sont créés avec l'IA, et chaque épisode cite sa source et sa musique. Aussi en anglais et en vietnamien.</itunes:summary>
   <language>fr</language>
-  <lastBuildDate>Tue, 08 Dec 2026 17:28:53 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 19:23:10 +0000</lastBuildDate>
   <itunes:author>Once Upon a Time Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,30 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-11_the-tale-of-peter-rabbit-fr</guid>
+    <title>Pierre Lapin : histoire du soir pour enfants, notre version (d'après Beatrix Potter)</title>
+    <link>https://luongnv.com/podcast/stories/#2026-12-11_the-tale-of-peter-rabbit-fr</link>
+    <description>Pierre Lapin, le conte de Beatrix Potter (1902), notre version pour le soir, d'après le texte de Project Gutenberg.
+
+Pierre se faufile sous la barrière du jardin de monsieur McGregor, perd ses chaussures et sa veste, et se perd.
+
+Grâce aux moineaux, il retrouve la barrière, rentre sous le grand sapin et boit sa camomille. Bonne nuit.
+
+Source: The Tale of Peter Rabbit, Beatrix Potter (https://www.gutenberg.org/cache/epub/14838/pg14838-images.html)
+
+Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Call to Adventure", "Marty Gots a Plan", "Touching Moments Four - Melody", "Winner Winner!", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)
+
+Écrit et lu avec l'IA (OpenRouter · microsoft/mai-voice-2.1-flash).</description>
+    <content:encoded><![CDATA[<p>Pierre Lapin, le conte de Beatrix Potter (1902), notre version pour le soir, d'après le texte de Project Gutenberg.</p><p>Pierre se faufile sous la barrière du jardin de monsieur McGregor, perd ses chaussures et sa veste, et se perd.</p><p>Grâce aux moineaux, il retrouve la barrière, rentre sous le grand sapin et boit sa camomille. Bonne nuit.</p><p>Source: The Tale of Peter Rabbit, Beatrix Potter: <a href="https://www.gutenberg.org/cache/epub/14838/pg14838-images.html">https://www.gutenberg.org/cache/epub/14838/pg14838-images.html</a></p><p>Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Call to Adventure", "Marty Gots a Plan", "Touching Moments Four - Melody", "Winner Winner!", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)</p><p>Écrit et lu avec l'IA (OpenRouter · microsoft/mai-voice-2.1-flash).</p>]]></content:encoded>
+    <pubDate>Fri, 11 Dec 2026 19:10:07 +0000</pubDate>
+    <enclosure url="https://luongnv.com/once-upon-a-time-fr-media/2026-12-11_the-tale-of-peter-rabbit-fr.mp3?v=b6c60739" length="8403626" type="audio/mpeg"/>
+    <itunes:duration>525</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://luongnv.com/podcast/art/2026-12-11_the-tale-of-peter-rabbit/square.jpg"/>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-11_the-tale-of-peter-rabbit-fr/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by-fr</guid>
     <title>Anansi l'araignée : histoire du soir pour enfants, notre version (d'après Barker et Sinclair)</title>
