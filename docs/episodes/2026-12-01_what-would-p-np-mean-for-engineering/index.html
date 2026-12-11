@@ -73,6 +73,10 @@
   .btn.is-done { border-color: var(--accent); color: var(--accent); }
   .btn[hidden] { display: none; }
   .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 16px; }
+  .tags a { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.86); text-decoration: none; }
+  .tags a:hover { border-color: var(--accent); color: var(--accent); }
+  .tags a:focus-visible { border-radius: 999px; }
   footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
   .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
   .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
@@ -84,6 +88,7 @@
   <a class="show" href="../../ai/">Build Wiz AI Show</a>
   <h1 id="title">P vs NP for Engineers: Three Worlds, and the Math Is Moving (tarunyaa)</h1>
   <p class="meta"><span class="dur">19 min</span> · <time datetime="2026-12-01T08:33:49Z">2026-12-01</time> · English</p>
+  <ul class="tags" aria-label="Tags"><li><a href="../../ai/?tag=math">Math</a></li><li><a href="../../ai/?tag=scott-aaronson">Scott Aaronson</a></li><li><a href="../../ai/?tag=anthropic">Anthropic</a></li><li><a href="../../ai/?tag=openai">OpenAI</a></li></ul>
   <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media/2026-12-01_what-would-p-np-mean-for-engineering.mp3" aria-labelledby="title"></audio>
   <p class="desc" id="description">tarunyaa&#x27;s X article asks what P vs NP would mean for engineering, as OpenAI and Anthropic report AI-assisted results on three-SAT, VP vs VNP and matrix multiplication. Scott Aaronson feels a proof is not far; Lance Fortnow says it is far out of reach.
 
