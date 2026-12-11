@@ -24,8 +24,47 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-11T05:43:09Z",
+  "updated": "2026-12-11T18:00:52Z",
   "episodes": [
+    {
+      "id": "2026-12-11_the-tale-of-peter-rabbit",
+      "title": "The Tale of Peter Rabbit: Bedtime Story for Kids, Our Retelling (after Beatrix Potter)",
+      "summary": [
+        "A gentle bedtime retelling of The Tale of Peter Rabbit by Beatrix Potter (1902), in our own words, from Project Gutenberg.",
+        "Naughty Peter slips under the gate into Mr. McGregor's garden, loses his shoes and jacket, and gets lost.",
+        "With help from friendly sparrows he finds the gate, runs home to the fir tree and gets camomile tea. A soft goodnight."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "en",
+      "format": "bedtime-story",
+      "published": "2026-12-11T17:46:35Z",
+      "duration_s": 417.408,
+      "size_bytes": 6680381,
+      "audio": "https://luongnv.com/once-upon-a-time-en-media/2026-12-11_the-tale-of-peter-rabbit.mp3",
+      "audio_sha256": "9257cc45339b141a4d136b6ae591584137d78c78f7ec88ff85a1e5ad963bcebf",
+      "transcript": "episodes/2026-12-11_the-tale-of-peter-rabbit/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The Tale of Peter Rabbit",
+        "author": "Beatrix Potter",
+        "url": "https://www.gutenberg.org/cache/epub/14838/pg14838-images.html",
+        "published": "2005-01-30",
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Call to Adventure\", \"Marty Gots a Plan\", \"Touching Moments Four - Melody\", \"Winner Winner!\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-11_the-tale-of-peter-rabbit",
+      "image": {
+        "square": "art/2026-12-11_the-tale-of-peter-rabbit/square.jpg",
+        "wide": "art/2026-12-11_the-tale-of-peter-rabbit/wide.jpg",
+        "thumb": "art/2026-12-11_the-tale-of-peter-rabbit/thumb.jpg",
+        "alt": "Pencil drawing of Peter Rabbit in his blue jacket with brass buttons, holding a radish beside Mr. McGregor's garden gate."
+      },
+      "description": "The Tale of Peter Rabbit by Beatrix Potter, retold in our own words for bedtime: a naughty little rabbit slips into Mr. McGregor's garden and has to find his way home. A gentle story about the comfort of home.\n\nIn this episode:\n- Peter squeezes under the garden gate\n- Lost shoes, a gooseberry net and a watering can\n- Home under the fir tree, with camomile tea\n\nSources: Beatrix Potter, The Tale of Peter Rabbit (1902), Project Gutenberg\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - The Tale of Peter Rabbit Bedtime Story for Kids, Our Retelling (after Beatrix Potter) (2026-12-11).mp3"
+    },
     {
       "id": "2026-12-11_morning-edition-friday-11-december-2026",
       "title": "GitLab's Hidden Agent Prompt, Gemini Transcribe 1 | AI Daily 11 Dec",

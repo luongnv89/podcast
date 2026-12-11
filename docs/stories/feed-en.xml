@@ -7,7 +7,7 @@
   <description>Gentle bedtime stories for children, told slowly by a warm narrator. Each episode retells a classic, public-domain tale (Cinderella, Hansel and Gretel, King Midas and more) in simple words, with soft music between the scenes and a calm goodnight at the end. The tales are adapted for bedtime, so nothing is too scary. Scripts and voices are made with AI, and every episode credits its source and its music. Also in French and Vietnamese.</description>
   <itunes:summary>Gentle bedtime stories for children, told slowly by a warm narrator. Each episode retells a classic, public-domain tale (Cinderella, Hansel and Gretel, King Midas and more) in simple words, with soft music between the scenes and a calm goodnight at the end. The tales are adapted for bedtime, so nothing is too scary. Scripts and voices are made with AI, and every episode credits its source and its music. Also in French and Vietnamese.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Tue, 08 Dec 2026 16:54:15 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 18:00:52 +0000</lastBuildDate>
   <itunes:author>Once Upon a Time Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,30 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-11_the-tale-of-peter-rabbit</guid>
+    <title>The Tale of Peter Rabbit: Bedtime Story for Kids, Our Retelling (after Beatrix Potter)</title>
+    <link>https://luongnv.com/podcast/stories/#2026-12-11_the-tale-of-peter-rabbit</link>
+    <description>A gentle bedtime retelling of The Tale of Peter Rabbit by Beatrix Potter (1902), in our own words, from Project Gutenberg.
+
+Naughty Peter slips under the gate into Mr. McGregor's garden, loses his shoes and jacket, and gets lost.
+
+With help from friendly sparrows he finds the gate, runs home to the fir tree and gets camomile tea. A soft goodnight.
+
+Source: The Tale of Peter Rabbit, Beatrix Potter (https://www.gutenberg.org/cache/epub/14838/pg14838-images.html)
+
+Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Call to Adventure", "Marty Gots a Plan", "Touching Moments Four - Melody", "Winner Winner!", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>A gentle bedtime retelling of The Tale of Peter Rabbit by Beatrix Potter (1902), in our own words, from Project Gutenberg.</p><p>Naughty Peter slips under the gate into Mr. McGregor's garden, loses his shoes and jacket, and gets lost.</p><p>With help from friendly sparrows he finds the gate, runs home to the fir tree and gets camomile tea. A soft goodnight.</p><p>Source: The Tale of Peter Rabbit, Beatrix Potter: <a href="https://www.gutenberg.org/cache/epub/14838/pg14838-images.html">https://www.gutenberg.org/cache/epub/14838/pg14838-images.html</a></p><p>Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Call to Adventure", "Marty Gots a Plan", "Touching Moments Four - Melody", "Winner Winner!", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)</p><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Fri, 11 Dec 2026 17:46:35 +0000</pubDate>
+    <enclosure url="https://luongnv.com/once-upon-a-time-en-media/2026-12-11_the-tale-of-peter-rabbit.mp3?v=9257cc45" length="6680381" type="audio/mpeg"/>
+    <itunes:duration>417</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://luongnv.com/podcast/art/2026-12-11_the-tale-of-peter-rabbit/square.jpg"/>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-11_the-tale-of-peter-rabbit/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by</guid>
     <title>Anansi the Spider: Bedtime Story for Kids, Our Retelling (after Barker and Sinclair)</title>
