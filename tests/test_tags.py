@@ -481,6 +481,7 @@ class SiteFilesTest(unittest.TestCase):
         self.assertIn('.chip[aria-pressed="true"]', css)
         self.assertIn(".chip:focus-visible", css)
         self.assertIn(".ep-tags { position: relative; z-index: 1;", css)   # above the title's click layer
+        self.assertIn("      chips,\n      svg([\"M6 9l6 6 6-6\"], \"chev\"),", JS)   # a grid row of their own
 
     def test_feeds_do_not_carry_tags(self) -> None:
         for feed in [DOCS / "feed.xml", *(DOCS / "stories").glob("feed-*.xml"), *DOCS.glob("*/feed.xml")]:

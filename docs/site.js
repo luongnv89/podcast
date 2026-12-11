@@ -890,6 +890,7 @@
     const thumbUrl = artOf(ep, "thumb");
     const thumb = thumbUrl ? el("img", { class: "thumb", src: thumbUrl, alt: "", loading: "lazy", decoding: "async", width: 64, height: 64 }) : null;
     // Its tags (podcast #69): each one filters the list by that tag (the filter row's buttons).
+    // A row of their own under the title (site.css), so a phone gives them the card's width.
     const tagList = tagsOf(ep);
     const chips = tagList.length
       ? el("ul", { class: "ep-tags", "aria-label": T.tags }, tagList.map((t) => el("li", {}, tagChip(tagSlug(t), t))))
@@ -897,7 +898,8 @@
     const rowEl = el("div", { class: thumb ? "ep-row has-art" : "ep-row" }, [
       playBtn,
       thumb,
-      el("div", { class: "ep-head" }, [el("h3", {}, toggleBtn), meta, chips, langs]),
+      el("div", { class: "ep-head" }, [el("h3", {}, toggleBtn), meta, langs]),
+      chips,
       svg(["M6 9l6 6 6-6"], "chev"),
     ]);
 

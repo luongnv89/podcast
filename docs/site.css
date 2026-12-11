@@ -327,7 +327,8 @@ mark { background: none; color: var(--accent); text-decoration-line: underline; 
 .chip .n { font-weight: 400; color: var(--text-3); }
 .chip[aria-pressed="true"] .n { color: var(--accent); }
 .chip[hidden] { display: none; }
-.ep-tags { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 8px 0 0; padding: 0; }
+.ep-tags { position: relative; z-index: 1; grid-row: 2; grid-column: 2 / -2; display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: -8px 0 0; padding: 0; }
+.ep-row.has-art .ep-tags { grid-column: 3 / -2; }
 .ep-tags li { display: contents; }
 .tag-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
 .tag-filter .chip { min-height: 34px; padding: 4px 12px; font-size: 13px; }
@@ -486,6 +487,8 @@ footer .keys span { display: inline-flex; align-items: center; gap: 6px; }
   .lang .l-long { display: none; }
   .lang .l-short { display: inline; }
   .ep-detail { padding: 0 12px 14px 12px; }
+  /* A card's tags use the card's width, under the thumbnail too (podcast #69). */
+  .ep-tags, .ep-row.has-art .ep-tags { grid-column: 2 / -1; margin-top: -4px; }
   /* The tag filter: one row that scrolls sideways, edge to edge (podcast #69). */
   .tag-filter { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 calc(-1 * var(--gutter)) 12px; padding: 0 var(--gutter) 2px; }
   .tag-filter::-webkit-scrollbar { display: none; }
