@@ -24,7 +24,7 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-11T18:00:52Z",
+  "updated": "2026-12-11T19:09:18Z",
   "episodes": [
     {
       "id": "2026-12-11_the-tale-of-peter-rabbit",
@@ -110,6 +110,92 @@
       "description": "GitLab 19.2 puts a hidden block of instructions for AI agents on every issue page, and Google releases Gemini Transcribe 1 for recordings up to 8 hours. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Anthropic's Claude Duet leaves its waitlist in more than 150 countries\n- Anthropic on misaligned habits learned in pretraining\n- Jensen Huang before Congress, and Getty's lost appeal against Stability AI\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - GitLab's Hidden Agent Prompt, Gemini Transcribe 1 AI Daily 11 Dec (2026-12-11).mp3"
+    },
+    {
+      "id": "2026-12-10_a-masterclass-on-video-storytelling",
+      "title": "Launch Video Storytelling: Why the Product Waits 54 Seconds (Tuan Le)",
+      "summary": [
+        "Tuan Le's X article \"A Masterclass On Video Storytelling\": why a launch video kept its product off screen for 54 seconds, and five beats to plan yours.",
+        "Bob and Alice unpack before, break, climb, turn and land, with Kenn Adams' story spine and the peak-end rule, plus makeover shows, driving lessons and fireworks.",
+        "Guests bring Paul J Zak on tension and attention, Ed Yong on weak oxytocin science, and Peter Suderman on how a beat sheet made movies feel the same."
+      ],
+      "category": "marketing",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-10T23:38:28Z",
+      "duration_s": 911.398,
+      "size_bytes": 14583631,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-10_a-masterclass-on-video-storytelling.mp3",
+      "audio_sha256": "a70bab3536ca3f4c6e9112b27f88709668bd609eb0eae9d9afdfba79f74d20d2",
+      "transcript": "episodes/2026-12-10_a-masterclass-on-video-storytelling/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "A Masterclass On Video Storytelling",
+        "author": "Tuan Le (@tuanle)",
+        "url": "https://x.com/tuanle/status/2131047760195670502",
+        "published": "2026-12-10T15:25:53Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "A Masterclass On Video Storytelling",
+          "author": "Tuan Le (@tuanle)",
+          "url": "https://x.com/tuanle/status/2131047760195670502"
+        },
+        {
+          "title": "Back to the Story Spine",
+          "author": "Kenn Adams",
+          "url": "https://www.aerogrammestudio.com/2013/06/05/back-to-the-story-spine/"
+        },
+        {
+          "title": "Duration neglect in retrospective evaluations of affective episodes.",
+          "author": "B L Fredrickson and D Kahneman",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8355141/"
+        },
+        {
+          "title": "Why Inspiring Stories Make Us React: The Neuroscience of Narrative",
+          "author": "Paul J Zak",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4445577/"
+        },
+        {
+          "title": "The Weak Science Behind the Wrongly Named Moral Molecule",
+          "author": "Ed Yong",
+          "url": "https://www.theatlantic.com/science/archive/2015/11/the-weak-science-of-the-wrongly-named-moral-molecule/415581/"
+        },
+        {
+          "title": "Why Does Every Movie Released These Days Feel Exactly the Same? This Book.",
+          "author": "Peter Suderman",
+          "url": "https://slate.com/culture/2013/07/hollywood-and-blake-snyders-screenwriting-book-save-the-cat.html"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Why Inspiring Stories Make Us React: The Neuroscience of Narrative"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "Why Does Every Movie Released These Days Feel Exactly the Same? This Book."
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "The Weak Science Behind the Wrongly Named Moral Molecule"
+          ]
+        }
+      ],
+      "description": "Tuan Le shows why a launch video kept its product off screen for 54 seconds, and the five story beats (before, break, climb, turn and land) behind videos people can't stop watching. Bob and Alice test his arc against the story spine and the peak-end rule.\n\nIn this episode:\n- Start at the opposite of your ending\n- Bring the product in at the turn\n- End on the peak and cut the outro\n- When a story structure turns into a formula\n\nSources: Tuan Le (@tuanle); Kenn Adams; B L Fredrickson and D Kahneman; Paul J Zak; Ed Yong; Peter Suderman\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Launch Video Storytelling Why the Product Waits 54 Seconds (Tuan Le) (2026-12-11).mp3"
     },
     {
       "id": "2026-12-09_ai-safety-can-t-wait",
