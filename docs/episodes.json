@@ -24,8 +24,47 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-11T18:00:52Z",
+  "updated": "2026-12-11T19:18:55Z",
   "episodes": [
+    {
+      "id": "2026-12-11_the-tale-of-peter-rabbit-vi",
+      "title": "Thỏ Peter: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Beatrix Potter)",
+      "summary": [
+        "Thỏ Peter của Beatrix Potter (1902), kể lại bằng lời của chúng tôi, theo bản trên Project Gutenberg.",
+        "Chú thỏ Peter lách vào vườn của ông McGregor, làm rơi giày, mất áo khoác và bị lạc.",
+        "Được chim sẻ cổ vũ, chú tìm ra cổng, chạy về nhà dưới gốc thông và uống trà hoa cúc. Chúc bé ngủ ngon."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "vi",
+      "format": "bedtime-story",
+      "published": "2026-12-11T19:12:41Z",
+      "duration_s": 397.688,
+      "size_bytes": 6364831,
+      "audio": "https://luongnv.com/once-upon-a-time-vi-media/2026-12-11_the-tale-of-peter-rabbit-vi.mp3",
+      "audio_sha256": "e7b71aaaf592645d9dfb096684a7a6bce9c4689ee95d1beb67fb01954a32c329",
+      "transcript": "episodes/2026-12-11_the-tale-of-peter-rabbit-vi/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The Tale of Peter Rabbit",
+        "author": "Beatrix Potter",
+        "url": "https://www.gutenberg.org/cache/epub/14838/pg14838-images.html",
+        "published": "2005-01-30",
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Call to Adventure\", \"Marty Gots a Plan\", \"Touching Moments Four - Melody\", \"Winner Winner!\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-11_the-tale-of-peter-rabbit",
+      "image": {
+        "square": "art/2026-12-11_the-tale-of-peter-rabbit/square.jpg",
+        "wide": "art/2026-12-11_the-tale-of-peter-rabbit/wide.jpg",
+        "thumb": "art/2026-12-11_the-tale-of-peter-rabbit/thumb.jpg",
+        "alt": "Pencil drawing of Peter Rabbit in his blue jacket with brass buttons, holding a radish beside Mr. McGregor's garden gate."
+      },
+      "description": "Thỏ Peter của Beatrix Potter, kể lại bằng lời của chúng tôi cho giờ đi ngủ. Chú thỏ nghịch ngợm lẻn vào vườn của ông McGregor rồi phải tìm đường về nhà.\n\nTrong tập này:\n- Peter lách qua khe dưới cổng vườn\n- Đôi giày bị rơi, tấm lưới và cái bình tưới\n- Về nhà dưới gốc thông, với tách trà hoa cúc\n\nNguồn: Beatrix Potter, The Tale of Peter Rabbit (1902), Project Gutenberg\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Thỏ Peter truyện kể trước giờ ngủ cho bé, bản kể lại (theo Beatrix Potter) (2026-12-11).mp3"
+    },
     {
       "id": "2026-12-11_the-tale-of-peter-rabbit",
       "title": "The Tale of Peter Rabbit: Bedtime Story for Kids, Our Retelling (after Beatrix Potter)",
@@ -67,6 +106,97 @@
       "tags": [
         "Bedtime Story"
       ]
+    },
+    {
+      "id": "2026-12-11_how-to-master-the-game-of-money",
+      "title": "Financial Freedom: Count Your Months, Not Your Money (@antibearthesis)",
+      "summary": [
+        "Noah's X article \"How to master the game of money\" measures wealth in months of freedom, not dollars, through seven principles and a yearly Wealth Day.",
+        "Bessembinder's 4% finding, Morningstar's investor return gap and a buying-time study back him; a critic of the best-days chart and Japan's long slump push back.",
+        "Builder's Corner: count your months of freedom this week. Education, not financial advice."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-11T10:06:25Z",
+      "duration_s": 1089.072,
+      "size_bytes": 17426591,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-11_how-to-master-the-game-of-money.mp3",
+      "audio_sha256": "bb22d754b233b8bc838ef9fdec2028a6e5d145d8d361ff1d737f451802e44ecc",
+      "transcript": "episodes/2026-12-11_how-to-master-the-game-of-money/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "How to master the game of money",
+        "author": "Noah (@antibearthesis)",
+        "url": "https://x.com/antibearthesis/status/2130369758831034744",
+        "published": "2026-12-08T18:31:45Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "How to master the game of money",
+          "author": "Noah (@antibearthesis)",
+          "url": "https://x.com/antibearthesis/status/2130369758831034744"
+        },
+        {
+          "title": "Do Stocks Outperform Treasury Bills?",
+          "author": "Hendrik Bessembinder",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2900447"
+        },
+        {
+          "title": "The Returns Gap Shows Investors Can't Stop Chasing Performance",
+          "author": "James Comtois",
+          "url": "https://www.institutionalinvestor.com/article/investors-know-they-shouldnt-chase-performance-return-gap-shows-they-do"
+        },
+        {
+          "title": "How to Build and Use an Effective Emergency Fund",
+          "author": "Rajeev Dhir",
+          "url": "https://www.investopedia.com/terms/e/emergency_fund.asp"
+        },
+        {
+          "title": "Buying time promotes happiness",
+          "author": "Whillans et al.",
+          "url": "https://www.pnas.org/doi/10.1073/pnas.1706541114"
+        },
+        {
+          "title": "Missing the best days is (still) a myth–and why it matters",
+          "author": "Adam Koos",
+          "url": "https://proactiveadvisormagazine.com/missing-the-best-days-is-still-a-myth-and-why-it-matters"
+        },
+        {
+          "title": "Japan’s stock market drought: should investors be spooked?",
+          "author": "Proinsias O'Mahony",
+          "url": "https://www.irishtimes.com/business/personal-finance/japan-s-stock-market-drought-should-investors-be-spooked-1.3304077"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Buying time promotes happiness"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "Missing the best days is (still) a myth–and why it matters"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "Japan’s stock market drought: should investors be spooked?"
+          ]
+        }
+      ],
+      "description": "Noah (@antibearthesis) argues in \"How to master the game of money\" that wealth is the number of months you can say no. Bob and Alice unpack his seven principles and Wealth Day, with research and critics. Education, not financial advice.\n\nIn this episode:\n- Why 4% of companies made the market's net gain\n- Months of freedom and the Crash Letter\n- The best-days debate and Japan's slump\n\nSources: Noah (@antibearthesis); Hendrik Bessembinder; James Comtois; Rajeev Dhir; Buying time promotes happiness; Adam Koos; Proinsias O'Mahony\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Financial Freedom Count Your Months, Not Your Money (@antibearthesis) (2026-12-11).mp3"
     },
     {
       "id": "2026-12-11_morning-edition-friday-11-december-2026",
@@ -121,6 +251,92 @@
         "Anthropic",
         "AI Safety"
       ]
+    },
+    {
+      "id": "2026-12-10_a-masterclass-on-video-storytelling",
+      "title": "Launch Video Storytelling: Why the Product Waits 54 Seconds (Tuan Le)",
+      "summary": [
+        "Tuan Le's X article \"A Masterclass On Video Storytelling\": why a launch video kept its product off screen for 54 seconds, and five beats to plan yours.",
+        "Bob and Alice unpack before, break, climb, turn and land, with Kenn Adams' story spine and the peak-end rule, plus makeover shows, driving lessons and fireworks.",
+        "Guests bring Paul J Zak on tension and attention, Ed Yong on weak oxytocin science, and Peter Suderman on how a beat sheet made movies feel the same."
+      ],
+      "category": "marketing",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-10T23:38:28Z",
+      "duration_s": 911.398,
+      "size_bytes": 14583631,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-10_a-masterclass-on-video-storytelling.mp3",
+      "audio_sha256": "a70bab3536ca3f4c6e9112b27f88709668bd609eb0eae9d9afdfba79f74d20d2",
+      "transcript": "episodes/2026-12-10_a-masterclass-on-video-storytelling/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "A Masterclass On Video Storytelling",
+        "author": "Tuan Le (@tuanle)",
+        "url": "https://x.com/tuanle/status/2131047760195670502",
+        "published": "2026-12-10T15:25:53Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "A Masterclass On Video Storytelling",
+          "author": "Tuan Le (@tuanle)",
+          "url": "https://x.com/tuanle/status/2131047760195670502"
+        },
+        {
+          "title": "Back to the Story Spine",
+          "author": "Kenn Adams",
+          "url": "https://www.aerogrammestudio.com/2013/06/05/back-to-the-story-spine/"
+        },
+        {
+          "title": "Duration neglect in retrospective evaluations of affective episodes.",
+          "author": "B L Fredrickson and D Kahneman",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8355141/"
+        },
+        {
+          "title": "Why Inspiring Stories Make Us React: The Neuroscience of Narrative",
+          "author": "Paul J Zak",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4445577/"
+        },
+        {
+          "title": "The Weak Science Behind the Wrongly Named Moral Molecule",
+          "author": "Ed Yong",
+          "url": "https://www.theatlantic.com/science/archive/2015/11/the-weak-science-of-the-wrongly-named-moral-molecule/415581/"
+        },
+        {
+          "title": "Why Does Every Movie Released These Days Feel Exactly the Same? This Book.",
+          "author": "Peter Suderman",
+          "url": "https://slate.com/culture/2013/07/hollywood-and-blake-snyders-screenwriting-book-save-the-cat.html"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Why Inspiring Stories Make Us React: The Neuroscience of Narrative"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "Why Does Every Movie Released These Days Feel Exactly the Same? This Book."
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "The Weak Science Behind the Wrongly Named Moral Molecule"
+          ]
+        }
+      ],
+      "description": "Tuan Le shows why a launch video kept its product off screen for 54 seconds, and the five story beats (before, break, climb, turn and land) behind videos people can't stop watching. Bob and Alice test his arc against the story spine and the peak-end rule.\n\nIn this episode:\n- Start at the opposite of your ending\n- Bring the product in at the turn\n- End on the peak and cut the outro\n- When a story structure turns into a formula\n\nSources: Tuan Le (@tuanle); Kenn Adams; B L Fredrickson and D Kahneman; Paul J Zak; Ed Yong; Peter Suderman\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Launch Video Storytelling Why the Product Waits 54 Seconds (Tuan Le) (2026-12-11).mp3"
     },
     {
       "id": "2026-12-09_ai-safety-can-t-wait",

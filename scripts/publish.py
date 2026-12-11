@@ -9,7 +9,8 @@ Usage:
     python3 scripts/publish.py --repoint-audio [--dry-run | --push]  # release URLs to the media sites
 
 For each delivered DropCast job it puts ``episode.mp3`` on the GitHub Pages site of the media
-repo of its show and language (podcast #33; ``MEDIA_REPOS``, or ``$PODCAST_MEDIA_REPO_OVERRIDE``):
+repo of its show and language (podcast #33; ``MEDIA_REPOS``, or ``$PODCAST_MEDIA_REPO_OVERRIDE``;
+an episode already on a full repo, ``MEDIA_REPOS_FULL``, keeps its URL when its bytes are the same):
 ``<job id>.mp3`` at the root of that repo's checkout (``$PODCAST_MEDIA_CHECKOUTS/<repo name>``,
 default ``~/workspace/media/<repo name>``, cloned over SSH when missing), committed and pushed
 to its ``main``. It then waits (up to ``$PODCAST_MEDIA_WAIT`` seconds, default 600) until
@@ -310,14 +311,21 @@ def _copy(src: Path, dest: Path) -> bool:
 # (spaces become dots, accents and parentheses are dropped), so the asset is named after the
 # id, which it keeps as is. ``audio_sha256`` (the MP3's SHA-256) versions the feeds' URLs
 # and lets a re-publish of the same bytes skip the upload.
-# One media repo per show and language (Luong, 2026-11-10). A story in another language
-# goes to the English stories repo (with a note). ``PODCAST_MEDIA_REPO_OVERRIDE`` sends
-# every upload to one repo (tests, emergencies); site.js only plays the four repos below.
+# One media repo per show and language (Luong, 2026-11-10): the repo that takes its new
+# uploads. A story in another language goes to the English stories repo (with a note).
+# ``PODCAST_MEDIA_REPO_OVERRIDE`` sends every upload to one repo (tests, emergencies);
+# site.js only plays the four repos below and the full ones in ``MEDIA_REPOS_FULL``.
 MEDIA_REPOS: dict[tuple[str, str | None], str] = {
-    ("Build Wiz AI Show", None): "luongnv89/buildwiz-ai-show-media",  # every language
+    ("Build Wiz AI Show", None): "luongnv89/buildwiz-ai-show-media-2",  # every language
     ("Once Upon a Time Show", "en"): "luongnv89/once-upon-a-time-en-media",
     ("Once Upon a Time Show", "fr"): "luongnv89/once-upon-a-time-fr-media",
     ("Once Upon a Time Show", "vi"): "luongnv89/once-upon-a-time-vi-media",
+}
+# A media repo whose Pages site is full (GitHub Pages' 1 GB site limit) -> the repo that
+# took over its new uploads (podcast #70). A full repo is never written to again; its
+# episodes keep their URLs (``entry_media_repo()``, ``episode_entry()``).
+MEDIA_REPOS_FULL: dict[str, str] = {
+    "luongnv89/buildwiz-ai-show-media": "luongnv89/buildwiz-ai-show-media-2",  # full since 2026-12-11
 }
 MEDIA_FALLBACK = MEDIA_REPOS[("Once Upon a Time Show", "en")]
 MEDIA_REPO_ENV = "PODCAST_MEDIA_REPO_OVERRIDE"
@@ -356,10 +364,36 @@ def media_repo(show: Any, language: Any) -> tuple[str, str | None]:
     return MEDIA_FALLBACK, f"no media repo for {STORY_SHOW['name']} in {lang!r}: uploaded to {MEDIA_FALLBACK}"
 
 
+def full_media_repos(repo: str) -> set[str]:
+    """The full repos (``MEDIA_REPOS_FULL``) whose new uploads ``repo`` took over, directly
+    or through another full repo."""
+    older: set[str] = set()
+    todo = [repo]
+    while todo:
+        newer = todo.pop()
+        for full, successor in MEDIA_REPOS_FULL.items():
+            if successor == newer and full not in older:
+                older.add(full)
+                todo.append(full)
+    return older
+
+
+def audio_repo(audio: Any) -> str | None:
+    """The repo of a media site or release asset URL (``pages_url()``, ``audio_url()``), else None."""
+    parts = pages_audio(audio) or release_audio(audio)
+    return parts[0] if parts else None
+
+
 def entry_media_repo(entry: dict[str, Any]) -> tuple[str, str | None]:
-    """``media_repo()`` of an ``episodes.json`` entry (a story format is always a story)."""
+    """``media_repo()`` of an ``episodes.json`` entry (a story format is always a story),
+    except that an entry whose ``audio`` is already on a full repo of that show
+    (``full_media_repos()``) keeps that repo (podcast #70)."""
     story = entry.get("show") == STORY_SHOW["name"] or entry.get("format") in STORY_FORMATS
-    return media_repo(STORY_SHOW["name"] if story else SHOW["name"], entry.get("language"))
+    repo, note = media_repo(STORY_SHOW["name"] if story else SHOW["name"], entry.get("language"))
+    on = audio_repo(entry.get("audio"))
+    if on and on in full_media_repos(repo):
+        return on, None
+    return repo, note
 
 
 def asset_name(episode_id: str) -> str:
@@ -1534,19 +1568,25 @@ def episode_entry(
     # An index that is there but unreadable stops the job here, before any upload.
     known = {e.get("id"): e for e in (read_index(site / INDEX) or {}).get("episodes") or []
              if isinstance(e, dict)}
-    # The MP3 goes to GitHub Releases (podcast #30), never into docs/: the repo of the
-    # episode's show and language.
+    # The MP3 goes to the media site of the episode's show and language (podcast #30,
+    # #33), never into docs/. An episode already on a full repo of that show (podcast #70)
+    # keeps its URL when the bytes are the same: nothing is uploaded or written there. New
+    # bytes go to the show's current repo, never to a full one.
     show = episode_show(job, script)
     repo, media_note = media_repo(show, script.get("language") or "en")
     audio_sha256 = _sha256(episode)
-    uploaded = upload_audio(
-        (media or MEDIA_BACKEND)(repo),
-        episode_id,
-        title,
-        episode,
-        audio_sha256,
-        (known.get(episode_id) or {}).get("audio_sha256"),
-    )
+    before = known.get(episode_id) or {}
+    if audio_repo(before.get("audio")) in full_media_repos(repo) and before.get("audio_sha256") == audio_sha256:
+        uploaded = {"url": before["audio"], "asset": asset_name(episode_id), "uploaded": False}
+    else:
+        uploaded = upload_audio(
+            (media or MEDIA_BACKEND)(repo),
+            episode_id,
+            title,
+            episode,
+            audio_sha256,
+            before.get("audio_sha256"),
+        )
     changed: list[Path] = []
     transcript = None
     if run.get("transcript") and (job / run["transcript"]).is_file():

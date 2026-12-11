@@ -7,7 +7,7 @@
   <description>Những câu chuyện nhẹ nhàng trước giờ ngủ cho bé, được kể chậm rãi bằng một giọng kể ấm áp. Mỗi tập kể lại một truyện cổ kinh điển thuộc phạm vi công cộng (Cô bé Lọ Lem, Hansel và Gretel, Vua Midas và nhiều truyện khác) bằng lời lẽ đơn giản, có nhạc nhẹ giữa các cảnh và lời chúc ngủ ngon êm dịu ở cuối. Truyện được kể lại cho hợp với giờ đi ngủ, không có gì quá đáng sợ. Lời kể và giọng đọc được tạo bằng AI, và mỗi tập đều ghi rõ nguồn truyện và nhạc. Có cả bản tiếng Anh và tiếng Pháp.</description>
   <itunes:summary>Những câu chuyện nhẹ nhàng trước giờ ngủ cho bé, được kể chậm rãi bằng một giọng kể ấm áp. Mỗi tập kể lại một truyện cổ kinh điển thuộc phạm vi công cộng (Cô bé Lọ Lem, Hansel và Gretel, Vua Midas và nhiều truyện khác) bằng lời lẽ đơn giản, có nhạc nhẹ giữa các cảnh và lời chúc ngủ ngon êm dịu ở cuối. Truyện được kể lại cho hợp với giờ đi ngủ, không có gì quá đáng sợ. Lời kể và giọng đọc được tạo bằng AI, và mỗi tập đều ghi rõ nguồn truyện và nhạc. Có cả bản tiếng Anh và tiếng Pháp.</itunes:summary>
   <language>vi</language>
-  <lastBuildDate>Tue, 08 Dec 2026 16:57:35 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 19:18:56 +0000</lastBuildDate>
   <itunes:author>Once Upon a Time Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,30 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-11_the-tale-of-peter-rabbit-vi</guid>
+    <title>Thỏ Peter: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Beatrix Potter)</title>
+    <link>https://luongnv.com/podcast/stories/#2026-12-11_the-tale-of-peter-rabbit-vi</link>
+    <description>Thỏ Peter của Beatrix Potter (1902), kể lại bằng lời của chúng tôi, theo bản trên Project Gutenberg.
+
+Chú thỏ Peter lách vào vườn của ông McGregor, làm rơi giày, mất áo khoác và bị lạc.
+
+Được chim sẻ cổ vũ, chú tìm ra cổng, chạy về nhà dưới gốc thông và uống trà hoa cúc. Chúc bé ngủ ngon.
+
+Nguồn: The Tale of Peter Rabbit, Beatrix Potter (https://www.gutenberg.org/cache/epub/14838/pg14838-images.html)
+
+Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Call to Adventure", "Marty Gots a Plan", "Touching Moments Four - Melody", "Winner Winner!", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)
+
+Viết và đọc bằng AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Thỏ Peter của Beatrix Potter (1902), kể lại bằng lời của chúng tôi, theo bản trên Project Gutenberg.</p><p>Chú thỏ Peter lách vào vườn của ông McGregor, làm rơi giày, mất áo khoác và bị lạc.</p><p>Được chim sẻ cổ vũ, chú tìm ra cổng, chạy về nhà dưới gốc thông và uống trà hoa cúc. Chúc bé ngủ ngon.</p><p>Nguồn: The Tale of Peter Rabbit, Beatrix Potter: <a href="https://www.gutenberg.org/cache/epub/14838/pg14838-images.html">https://www.gutenberg.org/cache/epub/14838/pg14838-images.html</a></p><p>Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Call to Adventure", "Marty Gots a Plan", "Touching Moments Four - Melody", "Winner Winner!", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)</p><p>Viết và đọc bằng AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Fri, 11 Dec 2026 19:12:41 +0000</pubDate>
+    <enclosure url="https://luongnv.com/once-upon-a-time-vi-media/2026-12-11_the-tale-of-peter-rabbit-vi.mp3?v=e7b71aaa" length="6364831" type="audio/mpeg"/>
+    <itunes:duration>398</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://luongnv.com/podcast/art/2026-12-11_the-tale-of-peter-rabbit/square.jpg"/>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-11_the-tale-of-peter-rabbit-vi/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by-vi</guid>
     <title>Nhện Anansi: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Barker và Sinclair)</title>

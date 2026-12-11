@@ -97,10 +97,18 @@ and language (`MEDIA_REPOS` in `scripts/publish.py`):
 
 | Show | Language | Media repo | Audio URL |
 |---|---|---|---|
-| Build Wiz AI Show | any | [`luongnv89/buildwiz-ai-show-media`](https://github.com/luongnv89/buildwiz-ai-show-media) | `https://luongnv.com/buildwiz-ai-show-media/<id>.mp3` |
+| Build Wiz AI Show | any | [`luongnv89/buildwiz-ai-show-media-2`](https://github.com/luongnv89/buildwiz-ai-show-media-2) | `https://luongnv.com/buildwiz-ai-show-media-2/<id>.mp3` |
+| Build Wiz AI Show (full, before 2026-12-11) | any | [`luongnv89/buildwiz-ai-show-media`](https://github.com/luongnv89/buildwiz-ai-show-media) | `https://luongnv.com/buildwiz-ai-show-media/<id>.mp3` |
 | Once Upon a Time Show | en | [`luongnv89/once-upon-a-time-en-media`](https://github.com/luongnv89/once-upon-a-time-en-media) | `https://luongnv.com/once-upon-a-time-en-media/<id>.mp3` |
 | Once Upon a Time Show | fr | [`luongnv89/once-upon-a-time-fr-media`](https://github.com/luongnv89/once-upon-a-time-fr-media) | `https://luongnv.com/once-upon-a-time-fr-media/<id>.mp3` |
 | Once Upon a Time Show | vi | [`luongnv89/once-upon-a-time-vi-media`](https://github.com/luongnv89/once-upon-a-time-vi-media) | `https://luongnv.com/once-upon-a-time-vi-media/<id>.mp3` |
+
+**Overflow repo (#70, 2026-12-11).** `buildwiz-ai-show-media` went over GitHub Pages' 1 GB
+site limit (94 MP3s, about 1,057 MB; its deploys timed out), so new Build Wiz AI Show
+episodes go to `buildwiz-ai-show-media-2`. The full repo is listed in `MEDIA_REPOS_FULL`
+and is never written to again: its episodes keep their URLs, and re-publishing one with the
+same bytes (`audio_sha256`) uploads nothing. Only an episode whose MP3 changed moves to the
+new repo. When `-2` fills up too, add `-3` the same way (and to site.js's `MEDIA_REPO`).
 
 A story in any other language goes to the English stories repo (the publish report says
 so in `notes`). The show is picked as everywhere else (`episode_show()`: a story format is

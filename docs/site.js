@@ -1532,7 +1532,7 @@
   // Media paths in episodes.json are relative to it, so a page in a subfolder resolves them.
   const resolve = (path) => (typeof path === "string" && path ? new URL(path, DATA_URL).href : path);
   // The episode audio is a file on the GitHub Pages site of its show/language media repo
-  // (podcast #33; publish.py MEDIA_REPOS, pages_url()): an absolute URL is used only when,
+  // (podcast #33, #70: publish.py MEDIA_REPOS and MEDIA_REPOS_FULL, pages_url()): an absolute URL is used only when,
   // after parsing, its origin is https://luongnv.com and its path is exactly
   // /<media repo>/<id>.mp3 (PAGES_PATH), or, until every entry is re-pointed, its origin is
   // https://github.com and its path is exactly
@@ -1543,9 +1543,9 @@
   // host, path or repo, a javascript: or data: URL) is dropped, and an episode without
   // audio gets no Play or Download button. Cross-origin `download` attributes are ignored,
   // so the download name is the file's.
-  const MEDIA_REPO = "(?:buildwiz-ai-show|once-upon-a-time-(?:en|fr|vi))-media";
+  const MEDIA_REPO = "(?:buildwiz-ai-show-media(?:-2)?|once-upon-a-time-(?:en|fr|vi)-media)";
   const PAGES_PATH = new RegExp(`^\\/${MEDIA_REPO}\\/[A-Za-z0-9][A-Za-z0-9._-]*\\.mp3$`);
-  const MEDIA_PATH = /^\/luongnv89\/(?:buildwiz-ai-show|once-upon-a-time-(?:en|fr|vi))-media\/releases\/download\/([A-Za-z0-9][A-Za-z0-9._-]*)\/([A-Za-z0-9][A-Za-z0-9._-]*)\.mp3$/;
+  const MEDIA_PATH = /^\/luongnv89\/(?:buildwiz-ai-show-media(?:-2)?|once-upon-a-time-(?:en|fr|vi)-media)\/releases\/download\/([A-Za-z0-9][A-Za-z0-9._-]*)\/([A-Za-z0-9][A-Za-z0-9._-]*)\.mp3$/;
   const mediaUrl = (path) => {
     if (/%2e|%2f|%5c|\.\.|\\/i.test(path)) return null;
     let url;

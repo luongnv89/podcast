@@ -7,7 +7,7 @@
   <description>Growth and marketing ideas, made clear for the AI era. Each episode takes one source, an article, a study or a talk on marketing, distribution, content or sales, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Growth and marketing ideas, made clear for the AI era. Each episode takes one source, an article, a study or a talk on marketing, distribution, content or sales, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Mon, 07 Dec 2026 07:45:50 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 19:09:18 +0000</lastBuildDate>
   <itunes:author>Marketing in AI Era Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,33 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-10_a-masterclass-on-video-storytelling</guid>
+    <title>Launch Video Storytelling: Why the Product Waits 54 Seconds (Tuan Le)</title>
+    <link>https://luongnv.com/podcast/?tab=marketing#2026-12-10_a-masterclass-on-video-storytelling</link>
+    <description>Tuan Le's X article "A Masterclass On Video Storytelling": why a launch video kept its product off screen for 54 seconds, and five beats to plan yours.
+
+Bob and Alice unpack before, break, climb, turn and land, with Kenn Adams' story spine and the peak-end rule, plus makeover shows, driving lessons and fireworks.
+
+Guests bring Paul J Zak on tension and attention, Ed Yong on weak oxytocin science, and Peter Suderman on how a beat sheet made movies feel the same.
+
+Sources:
+- A Masterclass On Video Storytelling, Tuan Le (@tuanle) (https://x.com/tuanle/status/2131047760195670502)
+- Back to the Story Spine, Kenn Adams (https://www.aerogrammestudio.com/2013/06/05/back-to-the-story-spine/)
+- Duration neglect in retrospective evaluations of affective episodes., B L Fredrickson and D Kahneman (https://pubmed.ncbi.nlm.nih.gov/8355141/)
+- Why Inspiring Stories Make Us React: The Neuroscience of Narrative, Paul J Zak (https://pmc.ncbi.nlm.nih.gov/articles/PMC4445577/)
+- The Weak Science Behind the Wrongly Named Moral Molecule, Ed Yong (https://www.theatlantic.com/science/archive/2015/11/the-weak-science-of-the-wrongly-named-moral-molecule/415581/)
+- Why Does Every Movie Released These Days Feel Exactly the Same? This Book., Peter Suderman (https://slate.com/culture/2013/07/hollywood-and-blake-snyders-screenwriting-book-save-the-cat.html)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Tuan Le's X article "A Masterclass On Video Storytelling": why a launch video kept its product off screen for 54 seconds, and five beats to plan yours.</p><p>Bob and Alice unpack before, break, climb, turn and land, with Kenn Adams' story spine and the peak-end rule, plus makeover shows, driving lessons and fireworks.</p><p>Guests bring Paul J Zak on tension and attention, Ed Yong on weak oxytocin science, and Peter Suderman on how a beat sheet made movies feel the same.</p><p>Sources:</p><ul><li>A Masterclass On Video Storytelling, Tuan Le (@tuanle): <a href="https://x.com/tuanle/status/2131047760195670502">https://x.com/tuanle/status/2131047760195670502</a></li><li>Back to the Story Spine, Kenn Adams: <a href="https://www.aerogrammestudio.com/2013/06/05/back-to-the-story-spine/">https://www.aerogrammestudio.com/2013/06/05/back-to-the-story-spine/</a></li><li>Duration neglect in retrospective evaluations of affective episodes., B L Fredrickson and D Kahneman: <a href="https://pubmed.ncbi.nlm.nih.gov/8355141/">https://pubmed.ncbi.nlm.nih.gov/8355141/</a></li><li>Why Inspiring Stories Make Us React: The Neuroscience of Narrative, Paul J Zak: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4445577/">https://pmc.ncbi.nlm.nih.gov/articles/PMC4445577/</a></li><li>The Weak Science Behind the Wrongly Named Moral Molecule, Ed Yong: <a href="https://www.theatlantic.com/science/archive/2015/11/the-weak-science-of-the-wrongly-named-moral-molecule/415581/">https://www.theatlantic.com/science/archive/2015/11/the-weak-science-of-the-wrongly-named-moral-molecule/415581/</a></li><li>Why Does Every Movie Released These Days Feel Exactly the Same? This Book., Peter Suderman: <a href="https://slate.com/culture/2013/07/hollywood-and-blake-snyders-screenwriting-book-save-the-cat.html">https://slate.com/culture/2013/07/hollywood-and-blake-snyders-screenwriting-book-save-the-cat.html</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Thu, 10 Dec 2026 23:38:28 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-10_a-masterclass-on-video-storytelling.mp3?v=a70bab35" length="14583631" type="audio/mpeg"/>
+    <itunes:duration>911</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-10_a-masterclass-on-video-storytelling/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-05_how-to-become-dangerously-good-at-distribution</guid>
     <title>Distribution: Why Ordinary Products Beat Better Ones (Vibe Marketer)</title>

@@ -234,8 +234,9 @@ class CardTest(unittest.TestCase):
         # credits and openers in the drafts; 202611141000: autoplay (#47), site.js and site.css
         # only, so share.js (unchanged) keeps the episode pages' version; 202611191200: Copy
         # title (#50), site.js and site.css only again; 202611191200: Episode page link (#55), same;
-        # 202612081200: the show hub and the show pages (#62), same; 202612111800: episode tags and the
-        # tag filter (#69), same.
+        # 202612081200: the show hub and the show pages (#62), same.
+        # 202612111800: the overflow media repo buildwiz-ai-show-media-2 (#70), same.
+        # 202612111800: episode tags and the tag filter (#69), same.
         self.assertEqual(pages.ASSET_VERSION, "202611130200")
         for name, path in LIST_PAGES.items():
             with self.subTest(page=name):
