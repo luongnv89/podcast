@@ -403,8 +403,8 @@ class CopyTitleTest(unittest.TestCase):
                      "stories/index.html", "stories/en/index.html", "stories/fr/index.html", "stories/vi/index.html"):
             with self.subTest(page=page):
                 html = (DOCS / page).read_text(encoding="utf-8")
-                self.assertIn("site.js?v=202612081200", html)
-                self.assertIn("site.css?v=202612081200", html)
+                self.assertIn("site.js?v=202612111800", html)
+                self.assertIn("site.css?v=202612111800", html)
 
 
 if __name__ == "__main__":

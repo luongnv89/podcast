@@ -358,7 +358,7 @@ class IllustrationTest(EpisodeCreditsTest):
             {"id": self.GROUP, "story_group": self.GROUP, "description": "d", "file_name": "f.mp3"},
             {"id": f"{self.GROUP}-fr", "story_group": self.GROUP, "description": "d", "file_name": "f.mp3"},
             {"id": f"{self.GROUP}-en", "story_group": self.GROUP, "description": "d", "file_name": "f.mp3"},
-            {"id": "pod", "description": "d", "file_name": "f.mp3"},
+            {"id": "pod", "description": "d", "file_name": "f.mp3", "tags": ["AI"]},  # tagged already (#69)
         ]
         _write(self.site / "episodes.json", {"version": 1, "episodes": episodes})
         art: list[Path] = []

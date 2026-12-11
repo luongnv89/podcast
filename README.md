@@ -80,7 +80,9 @@ By hand:
 python3 scripts/publish.py ~/dropcast/jobs/2026-11-03_some-episode --push
 python3 scripts/publish.py --all            # every delivered job, no git
 python3 scripts/publish.py ~/dropcast/jobs/2026-11-03_some-episode --category marketing
-python3 scripts/publish.py --backfill [--push]   # descriptions, names, story art, feeds, pages
+python3 scripts/publish.py --backfill [--push]   # descriptions, names, tags, story art, feeds, pages
+python3 scripts/tags.py backfill [--dry-run]     # recompute every entry's tags (then pages.py build)
+python3 scripts/tags.py show <job id>            # an entry's tags and why
 python3 scripts/publish.py --repoint-audio --dry-run   # list entries still on release URLs, check their Pages URLs
 python3 scripts/publish.py --repoint-audio [--push]    # point them at the media sites
 python3 scripts/publish.py --migrate-audio --dry-run   # list the MP3s still in docs/
@@ -780,6 +782,44 @@ Custom definitions → Create custom dimension** (scope "Event"): at least `epis
 `percent`, `from_language`, `to_language`, `method`, `trigger` and `enabled`. Dimensions only fill in from the day they
 are created; then use them in the event report or an **Explore** (e.g. rows
 `episode_title`, columns `percent`, filter on `episode_progress`).
+
+## Tags (#69)
+
+Every entry in `docs/episodes.json` has `tags`: 1 to 6 topics, companies and people
+(`"AI Agents"`, `"OpenAI"`, `"Addy Osmani"`; a story's are story tags in English whatever its
+language: `"Fable"`, `"Aesop"`, `"Animals"`), most relevant first. `scripts/tags.py` finds
+them offline, with no model and no network, so the same entry always gets the same tags:
+
+- **Vocabulary.** `scripts/tags.json` maps each tag's label (display case) to the phrases
+  that give it, in groups: topics, organisations and people for Build Wiz AI Show's episodes
+  (ai, marketing, daily), story genres, authors and themes for the stories. Phrases match
+  whole words, case-insensitively (`AI` never matches inside `paid`; a hyphenated word is one
+  word); `=Meta` matches that exact case only. A tag can imply others (`Aesop` implies
+  `Fable`) or leave its own label out (`"match_label": false`). To add a tag, add a line,
+  run `python3 scripts/tags.py backfill` and `python3 scripts/pages.py build`, and check the
+  result with `python3 scripts/tags.py show <id>`.
+- **Ranking.** A tag scores 8 when it is in the title, 4 in the summary, 2 in the
+  description (without the show tagline and music credit) and 1 in the sources (summed); a
+  tag found only in the sources is not enough. The best 6 win, ties going to the one found
+  first. An entry with none gets its category's fallback (`AI`, `AI News`, `Marketing`,
+  `Bedtime Story`); `Marketing` is left off Marketing in AI Era Show's episodes, which are
+  all about it.
+- **Hand fixes.** A job folder can hold `tags.txt`, one tag per line: `+Tag` (or `Tag`) adds
+  it first, `-Tag` removes it, `#` starts a comment. The publisher keeps it in the entry as
+  `tags_override`, so a later backfill keeps it too.
+- **Publish and backfill.** `publish.py` writes `tags` for each episode it publishes;
+  `publish.py --backfill` and `tags.py backfill` recompute them for every entry (only `tags`
+  changes; a second run changes nothing).
+
+On the site, each episode card shows its tags as buttons, and each show page (`ai/`,
+`marketing/`, `gazette/`, `stories/<lang>/`) has a tag filter row above the list: **All**,
+then the page's most common tags with their counts (12, the rest behind **+n more**).
+Pressing a tag (in the row or on a card) shows only the episodes with it, together with the
+search (both must match; the search reads the tags too); pressing it again, **All** or
+**Clear all** shows every episode. The filter is in the URL as the tag's slug (lower case,
+accents dropped, hyphens: `?tag=ai-agents`), so a filtered page can be shared; the stories'
+chooser passes it on to the language page. Each episode page lists its tags as links to its
+show page filtered by each one. The feeds do not carry tags.
 
 ## Tabs (categories)
 

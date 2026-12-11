@@ -30,7 +30,9 @@ under a collapsed ``<details>`` "Transcript" heading in the page's language, one
 run of lines by the same speaker, the speaker's name in bold (a generic role such as
 ``Narrator`` in the page's language, ``ROLE_NAMES``), no timestamps
 (``transcript_paragraphs()``). A page without that file has no transcript block. Every page
-also has Copy title and Copy description buttons (podcast #50) after Share.
+also has Copy title and Copy description buttons (podcast #50) after Share, and its ``tags``
+(podcast #69) under the title as links to its show page filtered by each one
+(``<show page>?tag=<slug>``, the slug of ``tag_slug()``).
 
 A story's page is in the story's language (podcast #38): every word around the episode's
 own text comes from ``UI``, French or Vietnamese for a story listed on those pages. Every
@@ -51,6 +53,7 @@ import argparse
 import json
 import re
 import sys
+import unicodedata
 from html import escape, unescape
 from pathlib import Path
 from typing import Any
@@ -115,6 +118,7 @@ UI = {
         "title_copied": "Copied",
         "copy_desc": "Copy description",
         "desc_copied": "Copied",
+        "tags": "Tags",
         "footer": "AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.",
     },
     "fr": {
@@ -134,6 +138,7 @@ UI = {
         "title_copied": "Copié",
         "copy_desc": "Copier la description",
         "desc_copied": "Copiée",
+        "tags": "Thèmes",
         "footer": "Histoire réalisée avec DropCast et lue par une voix de synthèse. "
         "Chaque histoire cite le texte dont elle s’inspire.",
     },
@@ -154,6 +159,7 @@ UI = {
         "title_copied": "Đã sao chép",
         "copy_desc": "Sao chép mô tả",
         "desc_copied": "Đã sao chép",
+        "tags": "Chủ đề",
         "footer": "Truyện này được làm bằng DropCast và kể bằng giọng đọc nhân tạo. Mỗi truyện đều ghi nguồn văn bản gốc.",
     },
 }
@@ -245,7 +251,25 @@ ASSET_VERSION = "202611130200"
 DRAFT_FIELDS = ("id", "title", "summary", "description", "format", "show", "language", "category")
 DRAFT_SOURCE_FIELDS = ("title", "author", "url", "kind")
 SITEMAP = "sitemap.xml"
+MAX_TAGS = 6
 _SAFE_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*")
+
+
+def tag_slug(label: Any) -> str:
+    """A tag's URL form (podcast #69), the same as scripts/tags.py slug() and site.js tagSlug():
+    lower case, accents dropped, every run of other characters one hyphen."""
+    text = unicodedata.normalize("NFKD", str(label or "")).encode("ascii", "ignore").decode("ascii")
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def tags_of(ep: dict[str, Any]) -> list[tuple[str, str]]:
+    """The entry's tags as (label, slug), at most ``MAX_TAGS``, each once."""
+    out: list[tuple[str, str]] = []
+    for label in ep.get("tags") if isinstance(ep.get("tags"), list) else []:
+        slug = tag_slug(label) if isinstance(label, str) else ""
+        if slug and slug not in {s for _, s in out}:
+            out.append((label.strip(), slug))
+    return out[:MAX_TAGS]
 
 
 def show_of(ep: dict[str, Any]) -> str:
@@ -582,6 +606,7 @@ def render_page(ep: dict[str, Any], episodes: list[dict[str, Any]], site: Path =
     minutes = _minutes(ep.get("duration_s"), ui["min"])
     page_lang = story_lang(ep) if show_of(ep) == STORY_SHOW else "en"
     spoken = [(role_name(who, page_lang), text) for who, text in read_transcript(ep_id, site, speakers_of(ep))]
+    tags = tags_of(ep)
 
     ld: dict[str, Any] = {
         "@context": "https://schema.org",
@@ -666,6 +691,16 @@ def render_page(ep: dict[str, Any], episodes: list[dict[str, Any]], site: Path =
         "  .btn.is-done { border-color: var(--accent); color: var(--accent); }",
         "  .btn[hidden] { display: none; }",
         "  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }",
+        *(
+            [
+                "  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 16px; }",
+                "  .tags a { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.86); text-decoration: none; }",
+                "  .tags a:hover { border-color: var(--accent); color: var(--accent); }",
+                "  .tags a:focus-visible { border-radius: 999px; }",
+            ]
+            if tags
+            else []
+        ),
         "  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }",
         *(
             ["  .hero { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; margin: 16px 0 0; background: #111; }"]
@@ -705,6 +740,16 @@ def render_page(ep: dict[str, Any], episodes: list[dict[str, Any]], site: Path =
             if x
         )
         + "</p>",
+        # Its tags (podcast #69): each links to its show page filtered by that tag.
+        *(
+            [
+                f'  <ul class="tags" aria-label="{e(ui["tags"])}">'
+                + "".join(f'<li><a href="../../{e(show_page(ep))}?tag={e(slug)}">{e(label)}</a></li>' for label, slug in tags)
+                + "</ul>"
+            ]
+            if tags
+            else []
+        ),
         f'  <audio controls preload="none" src="{e(player_src)}" aria-labelledby="title"></audio>',
         f'  <p class="desc" id="description">{e(description or hook)}</p>',
         '  <p class="actions">',
