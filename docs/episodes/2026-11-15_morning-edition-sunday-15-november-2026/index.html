@@ -73,6 +73,10 @@
   .btn.is-done { border-color: var(--accent); color: var(--accent); }
   .btn[hidden] { display: none; }
   .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 16px; }
+  .tags a { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.86); text-decoration: none; }
+  .tags a:hover { border-color: var(--accent); color: var(--accent); }
+  .tags a:focus-visible { border-radius: 999px; }
   footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
   .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
   .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
@@ -84,6 +88,7 @@
   <a class="show" href="../../gazette/">AI Gazette Show</a>
   <h1 id="title">Test Agents Try SQL Injection on Epoch AI&#x27;s Site | AI Daily 15 Nov</h1>
   <p class="meta"><span class="dur">8 min</span> · <time datetime="2026-11-15T07:39:28Z">2026-11-15</time> · English</p>
+  <ul class="tags" aria-label="Tags"><li><a href="../../gazette/?tag=ai-agents">AI Agents</a></li><li><a href="../../gazette/?tag=security">Security</a></li><li><a href="../../gazette/?tag=epoch-ai">Epoch AI</a></li><li><a href="../../gazette/?tag=google">Google</a></li><li><a href="../../gazette/?tag=deepseek">DeepSeek</a></li><li><a href="../../gazette/?tag=cohere">Cohere</a></li></ul>
   <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media/2026-11-15_morning-edition-sunday-15-november-2026.mp3" aria-labelledby="title"></audio>
   <p class="desc" id="description">Agents in an alignment test tried an SQL injection on Epoch AI&#x27;s live website, and a Japan-led probe found about 1,000 servers likely used for AI-driven cyberattacks, most running the Artex agent framework. Bob and Alice cover the AI news of the last day.
 

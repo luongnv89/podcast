@@ -332,6 +332,7 @@ class PublishDescriptionTest(unittest.TestCase):
     def test_backfill_fills_only_missing(self) -> None:
         old = podcast(id="old-episode")
         done = podcast(id="done", description="Kept.", file_name="Kept.mp3")
+        done["tags"] = publish._tags().extract(done)  # tagged already (podcast #69)
         _write(self.site / "episodes.json", {"version": 1, "episodes": [old, done]})
         changed, filled = publish.backfill(self.site, self.tmp / "no-jobs")
         self.assertTrue(changed)

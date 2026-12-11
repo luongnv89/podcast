@@ -69,9 +69,13 @@ Each entry also gets ``description`` (the copy-paste podcast description, at mos
 characters: the job's ``description.txt``, else the one already in ``episodes.json``, else
 one generated from the summary, sources and show tagline) and ``file_name`` (the download
 name ``<Show> - <Title> (<YYYY-MM-DD>).mp3``: ``run.json`` ``delivery.file_name``, else
-rebuilt with the same rule), DropCast #161/#163. After every publish the episode pages
+rebuilt with the same rule), DropCast #161/#163, and ``tags`` (podcast #69): 1 to 6 topics,
+companies and people from the vocabulary in ``scripts/tags.json`` (``scripts/tags.py``,
+offline), adjusted by the job's optional ``tags.txt`` (``+Tag`` adds, ``-Tag`` removes; kept
+as ``tags_override``). After every publish the episode pages
 (``docs/episodes/<id>/index.html``) and ``docs/sitemap.xml`` are rebuilt
-(``scripts/pages.py``). ``--backfill`` fills both keys for older entries and rebuilds them.
+(``scripts/pages.py``). ``--backfill`` fills both keys for older entries, recomputes every
+entry's tags and rebuilds them.
 
 A story's illustration (one per story, shared by its language versions) comes from the
 job's ``illustration/`` folder (``wide.jpg``, ``square.jpg``, ``thumb.jpg``, optional
@@ -1677,6 +1681,9 @@ def episode_entry(
     else:
         entry["description"], entry["description_source"] = fallback_description(entry), "generated"
     entry["file_name"] = entry_file_name(entry, _mapping(run.get("delivery")).get("file_name"))
+    # Tags (podcast #69): from the vocabulary (scripts/tags.py, offline), with the job's
+    # tags.txt (if any) applied on top.
+    entry.update(_tags().entry_tags(entry, job))
     if media_note:
         entry["_media_note"] = media_note
     # A copy left in docs/ from before the move (podcast #30) is removed by main() only
@@ -2059,6 +2066,17 @@ def _load_script(name: str) -> Any:
     return module
 
 
+_TAGS: Any = None
+
+
+def _tags() -> Any:
+    """scripts/tags.py (podcast #69), loaded once."""
+    global _TAGS
+    if _TAGS is None:
+        _TAGS = _load_script("tags")
+    return _TAGS
+
+
 def _rebuild_feeds(report: dict[str, Any], site: Path | None = None) -> list[Path]:
     """Rewrite the RSS feeds (scripts/feed.py); a failure is recorded as ``feed_error``
     (never raised); a publish then removes and pushes nothing."""
@@ -2083,7 +2101,8 @@ def backfill(
     site: Path, jobs_root: Path, art_changed: list[Path] | None = None
 ) -> tuple[bool, list[dict[str, Any]]]:
     """Give every ``episodes.json`` entry without one a ``description``, a ``file_name``
-    and (when its story has one) an ``image``.
+    and (when its story has one) an ``image``, and recompute every entry's ``tags``
+    (``scripts/tags.py``, podcast #69).
 
     A job folder still on this machine (``jobs_root/<id>``) gives its ``description.txt``
     and ``run.json`` ``delivery.file_name`` when usable; otherwise the description is
@@ -2128,6 +2147,14 @@ def backfill(
                 entry["image"] = image
                 done["image"] = image["wide"].rsplit("/", 1)[0]
                 art.extend(f for f in files if f not in art)
+        # Tags (podcast #69) are recomputed for every entry, so a vocabulary change reaches
+        # them all: the job's tags.txt when the job is here, else the entry's tags_override.
+        tagged = _tags().entry_tags(entry, job)
+        if tagged != {k: entry[k] for k in ("tags", "tags_override") if k in entry}:
+            if "tags_override" not in tagged:
+                entry.pop("tags_override", None)
+            entry.update(tagged)
+            done["tags"] = tagged["tags"]
         if len(done) > 1:
             filled.append(done)
     if art_changed is not None:

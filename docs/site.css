@@ -312,6 +312,27 @@ mark { background: none; color: var(--accent); text-decoration-line: underline; 
 .lang[aria-pressed="true"] { color: var(--accent); box-shadow: inset 0 -2px 0 var(--accent); }
 .lang:focus-visible { outline-offset: -2px; }
 .lang .l-short { display: none; }
+/* Tags (podcast #69): small pill buttons. On a card they sit above the title's row-wide click
+   layer; the filter row above the list wraps on a wide screen and scrolls sideways on a phone.
+   The active tag (aria-pressed) takes the show's accent. */
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 28px; padding: 2px 10px;
+  border: 1px solid var(--line-strong); border-radius: 999px; background: transparent; cursor: pointer;
+  font-size: 12px; font-weight: 600; line-height: 1.2; color: var(--text-2); white-space: nowrap;
+  transition: color .15s ease, border-color .15s ease, background-color .15s ease;
+}
+.chip:hover { color: var(--white); border-color: var(--white); }
+.chip:focus-visible { border-radius: 999px; }
+.chip[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); background: rgba(255,255,255,.04); }
+.chip .n { font-weight: 400; color: var(--text-3); }
+.chip[aria-pressed="true"] .n { color: var(--accent); }
+.chip[hidden] { display: none; }
+.ep-tags { position: relative; z-index: 1; grid-row: 2; grid-column: 2 / -2; display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: -8px 0 0; padding: 0; }
+.ep-row.has-art .ep-tags { grid-column: 3 / -2; }
+.ep-tags li { display: contents; }
+.tag-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.tag-filter .chip { min-height: 34px; padding: 4px 12px; font-size: 13px; }
+.tag-filter .more { border-style: dashed; }
 .chev { width: 20px; height: 20px; fill: none; stroke: var(--text-2); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s ease, stroke .15s ease; }
 .ep-row:hover .chev { stroke: var(--white); }
 .ep.is-open .chev { transform: rotate(180deg); }
@@ -466,6 +487,12 @@ footer .keys span { display: inline-flex; align-items: center; gap: 6px; }
   .lang .l-long { display: none; }
   .lang .l-short { display: inline; }
   .ep-detail { padding: 0 12px 14px 12px; }
+  /* A card's tags use the card's width, under the thumbnail too (podcast #69). */
+  .ep-tags, .ep-row.has-art .ep-tags { grid-column: 2 / -1; margin-top: -4px; }
+  /* The tag filter: one row that scrolls sideways, edge to edge (podcast #69). */
+  .tag-filter { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 calc(-1 * var(--gutter)) 12px; padding: 0 var(--gutter) 2px; }
+  .tag-filter::-webkit-scrollbar { display: none; }
+  .tag-filter .chip { flex: none; }
   .player .wrap { grid-template-columns: auto minmax(0, 1fr); }
   .p-side { grid-column: 2; justify-self: end; margin-top: -4px; gap: 6px; }
   .p-back, .p-fwd { display: none; }

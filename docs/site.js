@@ -82,6 +82,10 @@
       noMatchText: (q) => `Nothing matches “${q}”. Try fewer or different words.`,
       newSoon: "New episodes appear here as soon as they are published.",
       clearSearch: "Clear search",
+      // Tags (podcast #69): the labels themselves are English on every page.
+      tags: "Tags", filterTags: "Filter by tag", allTags: "All", moreTags: (n) => `+${n} more`, fewerTags: "Fewer",
+      noMatchTag: (t) => `No episodes tagged “${t}”.`, noMatchBoth: (q, t) => `Nothing tagged “${t}” matches “${q}”. Try fewer or different words.`,
+      clearFilters: "Clear filters",
       empty: "No episodes yet",
       emptyText: "The first one will appear here as soon as it is generated.",
       basedOn: "Based on ", by: " by ",
@@ -116,6 +120,9 @@
       noMatchText: (q) => `Rien ne correspond à « ${q} ». Essayez avec moins de mots, ou d’autres.`,
       newSoon: "Les nouvelles histoires arrivent ici dès leur publication.",
       clearSearch: "Effacer la recherche",
+      tags: "Thèmes", filterTags: "Filtrer par thème", allTags: "Toutes", moreTags: (n) => `+${n} autres`, fewerTags: "Moins",
+      noMatchTag: (t) => `Aucune histoire avec le thème « ${t} ».`, noMatchBoth: (q, t) => `Rien ne correspond à « ${q} » avec le thème « ${t} ». Essayez avec moins de mots, ou d’autres.`,
+      clearFilters: "Effacer les filtres",
       empty: "Pas encore d’histoire",
       emptyText: "La première arrivera ici dès sa publication.",
       basedOn: "D’après ", by: ", de ",
@@ -150,6 +157,9 @@
       noMatchText: (q) => `Không có truyện nào khớp với “${q}”. Hãy thử bớt từ hoặc dùng từ khác.`,
       newSoon: "Truyện mới sẽ xuất hiện ở đây ngay khi được đăng.",
       clearSearch: "Xóa tìm kiếm",
+      tags: "Chủ đề", filterTags: "Lọc theo chủ đề", allTags: "Tất cả", moreTags: (n) => `+${n} chủ đề khác`, fewerTags: "Thu gọn",
+      noMatchTag: (t) => `Không có truyện nào thuộc chủ đề “${t}”.`, noMatchBoth: (q, t) => `Không có truyện nào thuộc chủ đề “${t}” khớp với “${q}”. Hãy thử bớt từ hoặc dùng từ khác.`,
+      clearFilters: "Xóa bộ lọc",
       empty: "Chưa có truyện nào",
       emptyText: "Truyện đầu tiên sẽ xuất hiện ở đây ngay khi được đăng.",
       basedOn: "Dựa theo ", by: " của ",
@@ -225,10 +235,12 @@
   // The keys the old stories page read from its query. Anything else (fbclid, utm_*, gclid)
   // is a tracking tag a share or an ad added, not a setting.
   const OLD_QUERY = ["q", "sort", "order", "tab"];
+  // A tag filter (?tag=, podcast #69) is a setting too: the chooser passes it on.
+  const KEPT_QUERY = [...OLD_QUERY, "tag"];
   // The query with only those keys, as written (same encoding and order), or "".
   const keptQuery = (search) => {
     const kept = String(search || "").replace(/^\?/, "").split("&").filter((part) => {
-      try { return OLD_QUERY.includes(decodeURIComponent(part.split("=")[0].replace(/\+/g, " "))); } catch { return false; }
+      try { return KEPT_QUERY.includes(decodeURIComponent(part.split("=")[0].replace(/\+/g, " "))); } catch { return false; }
     });
     return kept.length ? `?${kept.join("&")}` : "";
   };
@@ -534,8 +546,42 @@
   const DEF_TAB = TABS[0].id;
   const isTab = (v) => TABS.some((t) => t.id === v);
   const catOf = (e) => (TABS.length === 1 ? DEF_TAB : isTab(e.category) ? e.category : TABS[TABS.length - 1].id);
-  const state = { tab: DEF_TAB, q: "", sort: "published", dir: "desc" };
+  const state = { tab: DEF_TAB, q: "", sort: "published", dir: "desc", tag: "" };
   const terms = () => fold(state.q).split(/\s+/).filter(Boolean);
+
+  // ---------- Tags (podcast #69) ----------
+  // Each entry's "tags" (scripts/tags.py): labels in display case, most relevant first. A tag's
+  // URL form is its slug, the same as tags.py slug(): lower case, accents dropped, every run of
+  // other characters one hyphen ("AI Agents" -> "ai-agents"). ?tag=<slug> filters the list,
+  // together with the search (both must match).
+  const tagSlug = (label) => String(label ?? "").normalize("NFKD").replace(/[^\x00-\x7f]/g, "").toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  const tagsOf = (ep) => (Array.isArray(ep.tags) ? ep.tags : []).filter((t) => typeof t === "string" && tagSlug(t)).slice(0, 6);
+  const hasTag = (ep, slug) => !slug || tagsOf(ep).some((t) => tagSlug(t) === slug);
+  // The tags of a list's rows, most common first (then A to Z): [{ slug, label, n }]. A story
+  // in several languages counts once.
+  function tagCounts(us) {
+    const by = new Map();
+    for (const u of us) {
+      const seen = new Set();
+      for (const v of u.versions) {
+        for (const t of tagsOf(v)) {
+          const slug = tagSlug(t);
+          if (seen.has(slug)) continue;
+          seen.add(slug);
+          const c = by.get(slug) || { slug, label: t, n: 0 };
+          c.n++;
+          by.set(slug, c);
+        }
+      }
+    }
+    return [...by.values()].sort((a, b) => b.n - a.n || a.label.localeCompare(b.label, "en"));
+  }
+  // The label of a tag slug on this list (the URL holds only the slug).
+  const tagLabel = (slug) => {
+    for (const u of units) for (const v of u.versions) for (const t of tagsOf(v)) if (tagSlug(t) === slug) return t;
+    return slug;
+  };
 
   function readUrl() {
     const p = new URLSearchParams(location.search);
@@ -544,6 +590,7 @@
     if (moved) { location.replace(`${moved}${location.hash}`); return false; }
     state.tab = isTab(p.get("tab")) ? p.get("tab") : DEF_TAB;
     state.q = p.get("q") || "";
+    state.tag = tagSlug(p.get("tag"));
     state.sort = isSort(p.get("sort")) ? p.get("sort") : "published";
     const dir = p.get("order");
     state.dir = dir === "asc" || dir === "desc" ? dir : SORTS[state.sort].def;
@@ -555,6 +602,7 @@
     const p = new URLSearchParams();
     if (state.tab !== DEF_TAB) p.set("tab", state.tab);
     if (state.q.trim()) p.set("q", state.q.trim());
+    if (state.tag) p.set("tag", state.tag);
     if (state.sort !== "published") p.set("sort", state.sort);
     if (state.dir !== SORTS[state.sort].def) p.set("order", state.dir);
     const qs = p.toString();
@@ -566,7 +614,7 @@
   function matches(u) {
     if (u._cat !== state.tab) return false;
     const ts = terms();
-    return u.versions.some((ep) => hits(ep, ts));
+    return u.versions.some((ep) => hits(ep, ts) && hasTag(ep, state.tag));
   }
 
   function sorted() {
@@ -659,20 +707,24 @@
       }
     }
     const total = units.filter((u) => u._cat === state.tab).length;
-    const active = !!ts.length;
+    const active = !!ts.length || !!state.tag;
     const count = $("count");
     count.replaceChildren(...(active
       ? [el("b", { text: shown }), T.of(total, noun(total))]
       : [el("b", { text: total }), ` ${noun(total)} · ${SORTS[state.sort][state.dir].toLocaleLowerCase(T.locale)}`]));
     $("clear-all").hidden = !active;
+    showTags();
     noMatch.hidden = shown > 0 || !units.length;
     noMatch.querySelector("div").hidden = !total;
     if (!total) {
       noMatch.querySelector("strong").textContent = TABS.find((t) => t.id === state.tab).empty;
       noMatch.querySelector("span").textContent = T.newSoon;
     } else if (!shown) {
+      const q = state.q.trim();
       noMatch.querySelector("strong").textContent = T.noMatch;
-      noMatch.querySelector("span").textContent = T.noMatchText(state.q.trim());
+      noMatch.querySelector("span").textContent = !state.tag ? T.noMatchText(q)
+        : q ? T.noMatchBoth(q, tagLabel(state.tag)) : T.noMatchTag(tagLabel(state.tag));
+      noMatch.querySelector("button").textContent = state.tag ? T.clearFilters : T.clearSearch;
     }
     // Sort controls reflect the state (it may come from the URL).
     $("sort").value = state.sort;
@@ -689,9 +741,71 @@
   function clearAll(e) {
     const from = document.activeElement;
     state.q = ""; qInput.value = "";
+    state.tag = "";
     apply();
     // Both clear buttons hide themselves; on keyboard activation (click detail 0), keep focus on a stable control.
     if (e && e.detail === 0 && from && from !== document.body && from.closest("[hidden]")) qInput.focus();
+  }
+
+  // ---------- The tag filter row (podcast #69) ----------
+  // Above the list: "All" and the page's most common tags with their counts (TOP_TAGS, the
+  // rest behind "+n more"), each a toggle button (aria-pressed). A tag chip on a card filters
+  // by its tag too; pressing the active tag again, or "All", shows every episode.
+  const TOP_TAGS = 12;
+  let tagBox = null;
+  let tagsOpen = false;
+  function selectTag(slug) {
+    const from = document.activeElement;
+    state.tag = slug && slug !== state.tag ? slug : "";
+    apply();
+    // A chip shown only while it was the filter (behind "+n more") hides itself: keep the
+    // keyboard focus in the row.
+    if (from && tagBox && tagBox.contains(from) && (from.hidden || !from.isConnected)) tagBox.querySelector(".all").focus();
+  }
+  function tagChip(slug, label, n) {
+    const b = el("button", { class: "chip", type: "button", "data-tag": slug, "aria-pressed": "false" },
+      n == null ? label : [label, el("span", { class: "n", text: String(n) })]);
+    b.addEventListener("click", () => selectTag(slug));
+    return b;
+  }
+  function buildTags() {
+    const counts = tagCounts(units);
+    if (tagBox) tagBox.remove();
+    tagBox = null;
+    const head = document.querySelector(".list-head");
+    if (!counts.length || !head) return;
+    const all = el("button", { class: "chip all", type: "button", "data-tag": "", "aria-pressed": "true", text: T.allTags });
+    all.addEventListener("click", () => selectTag(""));
+    const chips = counts.map((c, i) => {
+      const b = tagChip(c.slug, c.label, c.n);
+      b.setAttribute("aria-label", `${c.label}, ${c.n} ${noun(c.n)}`);
+      if (i >= TOP_TAGS) b.classList.add("extra");
+      return b;
+    });
+    const more = el("button", { class: "chip more", type: "button", "aria-expanded": "false" });
+    more.addEventListener("click", () => { tagsOpen = !tagsOpen; showTags(); });
+    tagBox = el("div", { class: "tag-filter", id: "tag-filter", role: "group", "aria-label": T.filterTags }, [all, ...chips, more]);
+    head.before(tagBox);
+  }
+  // The pressed state of every tag button (the row's and the cards'), the row's extra tags.
+  function showTags() {
+    for (const b of document.querySelectorAll("button.chip[data-tag]")) b.setAttribute("aria-pressed", String(b.dataset.tag === state.tag));
+    if (!tagBox) return;
+    // A tag from a link that is not among this page's tags gets its own pressed chip while it
+    // is the filter (a slug is only a-z, 0-9 and hyphens, so it is safe in the selector).
+    for (const b of tagBox.querySelectorAll(".chip.orphan")) if (b.dataset.tag !== state.tag) b.remove();
+    if (state.tag && !tagBox.querySelector(`button[data-tag="${state.tag}"]`)) {
+      const b = tagChip(state.tag, tagLabel(state.tag));
+      b.classList.add("orphan");
+      b.setAttribute("aria-pressed", "true");
+      tagBox.querySelector(".more").before(b);
+    }
+    const extra = [...tagBox.querySelectorAll(".chip.extra")];
+    for (const b of extra) b.hidden = !tagsOpen && b.dataset.tag !== state.tag;
+    const more = tagBox.querySelector(".more");
+    more.setAttribute("aria-expanded", String(tagsOpen));
+    more.textContent = tagsOpen ? T.fewerTags : T.moreTags(extra.filter((b) => b.hidden).length);
+    more.hidden = !extra.length || (!tagsOpen && !extra.some((b) => b.hidden));
   }
 
   // ---------- Render (once per load) ----------
@@ -717,6 +831,7 @@
     const sameYear = latest && new Date(latest).getFullYear() === new Date().getFullYear();
     $("stat-latest").textContent = latest ? day(latest, !sameYear) : "–";
     buildTabs();
+    buildTags();
     apply();
     openTarget(false);
   }
@@ -741,7 +856,7 @@
     const extras = sources.slice(1);
     const guests = (Array.isArray(ep.guests) ? ep.guests : []).filter((g) => g && typeof g.name === "string" && g.name);
     ep._hay = fold([ep.title, ...ep.summary, src.title, src.author, host(src.url), KIND[src.kind] || src.kind, (ep.hosts || []).join(" "), ep.voices,
-      ...extras.flatMap((x) => [x.title, x.author, host(x.url)]), ...guests.map((g) => g.name)].join(" \n "));
+      ...extras.flatMap((x) => [x.title, x.author, host(x.url)]), ...guests.map((g) => g.name), ...tagsOf(ep)].join(" \n "));
 
     const playBtn = el("button", { class: "play", type: "button", "aria-label": T.playEp(ep.title) }, [
       svg([PLAY]), el("span", { class: "eq", "aria-hidden": "true" }, [el("b"), el("b"), el("b")]),
@@ -780,10 +895,17 @@
     // The story's square thumbnail next to the title (decorative there: the title names it).
     const thumbUrl = artOf(ep, "thumb");
     const thumb = thumbUrl ? el("img", { class: "thumb", src: thumbUrl, alt: "", loading: "lazy", decoding: "async", width: 64, height: 64 }) : null;
+    // Its tags (podcast #69): each one filters the list by that tag (the filter row's buttons).
+    // A row of their own under the title (site.css), so a phone gives them the card's width.
+    const tagList = tagsOf(ep);
+    const chips = tagList.length
+      ? el("ul", { class: "ep-tags", "aria-label": T.tags }, tagList.map((t) => el("li", {}, tagChip(tagSlug(t), t))))
+      : null;
     const rowEl = el("div", { class: thumb ? "ep-row has-art" : "ep-row" }, [
       playBtn,
       thumb,
       el("div", { class: "ep-head" }, [el("h3", {}, toggleBtn), meta, langs]),
+      chips,
       svg(["M6 9l6 6 6-6"], "chev"),
     ]);
 

@@ -63,7 +63,11 @@
       },
       "description": "Thỏ Peter của Beatrix Potter, kể lại bằng lời của chúng tôi cho giờ đi ngủ. Chú thỏ nghịch ngợm lẻn vào vườn của ông McGregor rồi phải tìm đường về nhà.\n\nTrong tập này:\n- Peter lách qua khe dưới cổng vườn\n- Đôi giày bị rơi, tấm lưới và cái bình tưới\n- Về nhà dưới gốc thông, với tách trà hoa cúc\n\nNguồn: Beatrix Potter, The Tale of Peter Rabbit (1902), Project Gutenberg\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Thỏ Peter truyện kể trước giờ ngủ cho bé, bản kể lại (theo Beatrix Potter) (2026-12-11).mp3"
+      "file_name": "Once Upon a Time Show - Thỏ Peter truyện kể trước giờ ngủ cho bé, bản kể lại (theo Beatrix Potter) (2026-12-11).mp3",
+      "tags": [
+        "Animals",
+        "Beatrix Potter"
+      ]
     },
     {
       "id": "2026-12-11_the-tale-of-peter-rabbit-fr",
@@ -102,7 +106,11 @@
       },
       "description": "Pierre Lapin, le conte de Beatrix Potter, notre version pour le coucher. Un petit lapin désobéissant se faufile chez monsieur McGregor et doit retrouver sa maison.\n\nDans cet épisode :\n- Pierre se glisse sous la barrière\n- Chaussures perdues, filet et arrosoir\n- Le retour sous le grand sapin\n\nSources : Beatrix Potter, The Tale of Peter Rabbit (1902), Project Gutenberg\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Pierre Lapin histoire du soir pour enfants, notre version (d'après Beatrix Potter) (2026-12-11).mp3"
+      "file_name": "Once Upon a Time Show - Pierre Lapin histoire du soir pour enfants, notre version (d'après Beatrix Potter) (2026-12-11).mp3",
+      "tags": [
+        "Animals",
+        "Beatrix Potter"
+      ]
     },
     {
       "id": "2026-12-11_the-tale-of-peter-rabbit",
@@ -141,7 +149,11 @@
       },
       "description": "The Tale of Peter Rabbit by Beatrix Potter, retold in our own words for bedtime: a naughty little rabbit slips into Mr. McGregor's garden and has to find his way home. A gentle story about the comfort of home.\n\nIn this episode:\n- Peter squeezes under the garden gate\n- Lost shoes, a gooseberry net and a watering can\n- Home under the fir tree, with camomile tea\n\nSources: Beatrix Potter, The Tale of Peter Rabbit (1902), Project Gutenberg\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - The Tale of Peter Rabbit Bedtime Story for Kids, Our Retelling (after Beatrix Potter) (2026-12-11).mp3"
+      "file_name": "Once Upon a Time Show - The Tale of Peter Rabbit Bedtime Story for Kids, Our Retelling (after Beatrix Potter) (2026-12-11).mp3",
+      "tags": [
+        "Animals",
+        "Beatrix Potter"
+      ]
     },
     {
       "id": "2026-12-11_how-to-master-the-game-of-money",
@@ -232,7 +244,10 @@
       ],
       "description": "Noah (@antibearthesis) argues in \"How to master the game of money\" that wealth is the number of months you can say no. Bob and Alice unpack his seven principles and Wealth Day, with research and critics. Education, not financial advice.\n\nIn this episode:\n- Why 4% of companies made the market's net gain\n- Months of freedom and the Crash Letter\n- The best-days debate and Japan's slump\n\nSources: Noah (@antibearthesis); Hendrik Bessembinder; James Comtois; Rajeev Dhir; Buying time promotes happiness; Adam Koos; Proinsias O'Mahony\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Financial Freedom Count Your Months, Not Your Money (@antibearthesis) (2026-12-11).mp3"
+      "file_name": "Build Wiz AI Show - Financial Freedom Count Your Months, Not Your Money (@antibearthesis) (2026-12-11).mp3",
+      "tags": [
+        "Personal Finance"
+      ]
     },
     {
       "id": "2026-12-11_morning-edition-friday-11-december-2026",
@@ -278,7 +293,15 @@
       ],
       "description": "GitLab 19.2 puts a hidden block of instructions for AI agents on every issue page, and Google releases Gemini Transcribe 1 for recordings up to 8 hours. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Anthropic's Claude Duet leaves its waitlist in more than 150 countries\n- Anthropic on misaligned habits learned in pretraining\n- Jensen Huang before Congress, and Getty's lost appeal against Stability AI\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - GitLab's Hidden Agent Prompt, Gemini Transcribe 1 AI Daily 11 Dec (2026-12-11).mp3"
+      "file_name": "Build Wiz AI Show - GitLab's Hidden Agent Prompt, Gemini Transcribe 1 AI Daily 11 Dec (2026-12-11).mp3",
+      "tags": [
+        "GitLab",
+        "AI Agents",
+        "Google",
+        "Prompting",
+        "Anthropic",
+        "AI Safety"
+      ]
     },
     {
       "id": "2026-12-10_a-masterclass-on-video-storytelling",
@@ -364,7 +387,12 @@
       ],
       "description": "Tuan Le shows why a launch video kept its product off screen for 54 seconds, and the five story beats (before, break, climb, turn and land) behind videos people can't stop watching. Bob and Alice test his arc against the story spine and the peak-end rule.\n\nIn this episode:\n- Start at the opposite of your ending\n- Bring the product in at the turn\n- End on the peak and cut the outro\n- When a story structure turns into a formula\n\nSources: Tuan Le (@tuanle); Kenn Adams; B L Fredrickson and D Kahneman; Paul J Zak; Ed Yong; Peter Suderman\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Launch Video Storytelling Why the Product Waits 54 Seconds (Tuan Le) (2026-12-11).mp3"
+      "file_name": "Build Wiz AI Show - Launch Video Storytelling Why the Product Waits 54 Seconds (Tuan Le) (2026-12-11).mp3",
+      "tags": [
+        "Video",
+        "Tuan Le",
+        "Storytelling"
+      ]
     },
     {
       "id": "2026-12-09_ai-safety-can-t-wait",
@@ -440,7 +468,15 @@
       ],
       "description": "Microsoft's white paper \"AI Safety Can't Wait\" proposes mandatory government testing of frontier AI models before release, legal limits on the most dangerous capabilities, and Know Your Customer checks for frontier-scale compute. Bob and Alice weigh it against a critic who fears such rules favour closed models.\n\nIn this episode:\n- AI agents that slipped their test limits\n- Safety brakes and agents as insider risks\n- KYC for compute, and the open-model pushback\n\nSources: Microsoft; Janet Egan and Lennart Heim; David Goldman; Ben Brooks\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - AI Safety Law Why Big Tech Wants AI Tested Before Release (Microsoft) (2026-12-10).mp3"
+      "file_name": "Build Wiz AI Show - AI Safety Law Why Big Tech Wants AI Tested Before Release (Microsoft) (2026-12-10).mp3",
+      "tags": [
+        "AI Safety",
+        "Microsoft",
+        "AI Policy",
+        "Compute",
+        "AI Agents",
+        "Self-Improving AI"
+      ]
     },
     {
       "id": "2026-12-09_afternoon-edition-tuesday-8-december-2026",
@@ -474,7 +510,15 @@
       },
       "description": "Microsoft president Brad Smith asks Congress for an AI safety law in the first half of 2027 that would let the government halt dangerous model releases. The New York Times sues SpaceXSI, the former xAI, over Grok. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Microsoft's five-step plan and know-your-customer checks at cloud providers\n- Britain's chatbot consultation and a BBC test of chatbot guardrails\n- Instinct's DoorDash agent and Japan's 20 GW data-centre plan\n\nSources: The AI Gazette (afternoon edition)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Microsoft Seeks AI Safety Law, NYT Sues Over Grok AI Daily 9 Dec (2026-12-09).mp3"
+      "file_name": "Build Wiz AI Show - Microsoft Seeks AI Safety Law, NYT Sues Over Grok AI Daily 9 Dec (2026-12-09).mp3",
+      "tags": [
+        "Microsoft",
+        "AI Safety",
+        "AI Policy",
+        "Lawsuits",
+        "xAI",
+        "AI Agents"
+      ]
     },
     {
       "id": "2026-12-08_building-persistent-agents",
@@ -560,7 +604,12 @@
       ],
       "description": "LangChain's white paper \"Building Persistent Agents\" shows how to keep always-on AI agents, which pursue one goal for weeks, from cheating, drifting or leaking data. Behavior, not the model, is the hard part.\n\nIn this episode:\n- Goals, triggers, memory and multiplayer agents\n- Designed, observed and governed behavior\n- The lethal trifecta and memory as a liability\n\nSources: Sydney Runkle, Victor Moreira, Harrison Chase and Nathan Drezner; Anthropic; Charles Packer et al.; Thomas Kwa et al.; Simon Willison; Bruce Schneier\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Persistent AI Agents Keep Always-On Agents From Cheating (LangChain) (2026-12-09).mp3"
+      "file_name": "Build Wiz AI Show - Persistent AI Agents Keep Always-On Agents From Cheating (LangChain) (2026-12-09).mp3",
+      "tags": [
+        "AI Agents",
+        "LangChain",
+        "Sydney Runkle"
+      ]
     },
     {
       "id": "2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by-fr",
@@ -599,7 +648,13 @@
       },
       "description": "Anansi l'araignée, conte d'Afrique de l'Ouest tiré de West African Folk-Tales de Barker et Sinclair, notre version pour le coucher. Anansi veut que les histoires portent son nom : le chef du ciel lui confie trois missions.\n\nDans cet épisode :\n- Une jarre d'abeilles\n- Un boa et un bâton\n- Un tigre curieux\n\nSources : W. H. Barker et Cecilia Sinclair, West African Folk-Tales\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Anansi l'araignée histoire du soir pour enfants, notre version (d'après Barker et Sinclair) (2026-12-08).mp3"
+      "file_name": "Once Upon a Time Show - Anansi l'araignée histoire du soir pour enfants, notre version (d'après Barker et Sinclair) (2026-12-08).mp3",
+      "tags": [
+        "Animals",
+        "Barker & Sinclair",
+        "Folk Tale",
+        "West African"
+      ]
     },
     {
       "id": "2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by-vi",
@@ -638,7 +693,13 @@
       },
       "description": "Nhện Anansi, truyện cổ Tây Phi trong West African Folk-Tales của Barker và Sinclair, kể lại bằng lời của chúng tôi cho giờ đi ngủ. Chú nhện muốn mọi câu chuyện mang tên mình, và vị tù trưởng bầu trời giao cho chú ba thử thách.\n\nTrong tập này:\n- Cái hũ đầy ong vo ve\n- Con trăn và cây gậy dài\n- Con hổ muốn thấy điều tuyệt vời\n\nNguồn: W. H. Barker và Cecilia Sinclair, West African Folk-Tales\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Nhện Anansi truyện kể trước giờ ngủ cho bé, bản kể lại (theo Barker và Sinclair) (2026-12-08).mp3"
+      "file_name": "Once Upon a Time Show - Nhện Anansi truyện kể trước giờ ngủ cho bé, bản kể lại (theo Barker và Sinclair) (2026-12-08).mp3",
+      "tags": [
+        "Animals",
+        "Barker & Sinclair",
+        "Folk Tale",
+        "West African"
+      ]
     },
     {
       "id": "2026-12-08_surlalune-fairy-tales-west-african-folk-tales-by",
@@ -677,7 +738,13 @@
       },
       "description": "Anansi the Spider, the West African folk tale from Barker and Sinclair's West African Folk-Tales, retold in our own words for bedtime. Little Anansi wants every story to carry his name, so the Sky Chief sets him three tasks.\n\nIn this episode:\n- A jar of buzzing bees\n- A boa and a long stick\n- A tiger who wants to see wonders\n\nSources: W. H. Barker and Cecilia Sinclair, West African Folk-Tales\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Anansi the Spider Bedtime Story for Kids, Our Retelling (after Barker and Sinclair) (2026-12-08).mp3"
+      "file_name": "Once Upon a Time Show - Anansi the Spider Bedtime Story for Kids, Our Retelling (after Barker and Sinclair) (2026-12-08).mp3",
+      "tags": [
+        "Animals",
+        "Barker & Sinclair",
+        "Folk Tale",
+        "West African"
+      ]
     },
     {
       "id": "2026-12-08_forward-deployed-engineering-101-why-every-fde",
@@ -763,7 +830,11 @@
       ],
       "description": "Nicolò Tognoni, a forward deployed engineer, explains why evals are the first skill every FDE should master. Bob and Alice show how an AI judge can look 90 percent accurate and still catch nothing.\n\nIn this episode:\n- Understand, prove and ship: what an FDE really does\n- Graders, error analysis and checking your judge with two numbers\n- Regression evals, consistency over many runs, and evals that are wrong\n\nSources: Nicolò Tognoni (@Nicolo_Tognoni); Anthropic; Gregor Ojstersek; Shreya Shankar et al.; Shunyu Yao et al.; Kari McMahon\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - AI Evals Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni) (2026-12-08).mp3"
+      "file_name": "Build Wiz AI Show - AI Evals Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni) (2026-12-08).mp3",
+      "tags": [
+        "Evals",
+        "Nicolò Tognoni"
+      ]
     },
     {
       "id": "2026-12-08_morning-edition-tuesday-8-december-2026",
@@ -809,7 +880,15 @@
       ],
       "description": "Anthropic mathematician Levent Alpöge claims he proved the abc conjecture with Claude, but released only unproved Lean statements. OpenAI, Microsoft, Nvidia and Notion pledge portable agent skills. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Why the abc claim can't be checked yet, and MiniMax holding back M4\n- Cohere's open Transcribe 2 and Viktor's $100 million round\n- Nvidia's top lawyer on the record before Jensen Huang testifies again\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Claude abc Proof Claimed, Portable Agent Pledge AI Daily 8 Dec (2026-12-08).mp3"
+      "file_name": "Build Wiz AI Show - Claude abc Proof Claimed, Portable Agent Pledge AI Daily 8 Dec (2026-12-08).mp3",
+      "tags": [
+        "Anthropic",
+        "Math",
+        "AI Agents",
+        "OpenAI",
+        "Microsoft",
+        "Nvidia"
+      ]
     },
     {
       "id": "2026-12-07_your-ambition-is-your-agent-s-bottleneck",
@@ -895,7 +974,11 @@
       ],
       "description": "Addy Osmani argues that AI agents can often deliver the 10x or 100x version of your goals with today's models, and that the real limits are your ambition and your checks. Bob and Alice unpack how to aim higher without scaling slop.\n\nIn this episode:\n- Steam-era factories, Paul David and moving the machines\n- The ladder of zeros and the divide-by-30 estimate\n- Verify, decide, kill, and an impossible list\n\nSources: Addy Osmani (@addyosmani); Tim Harford; Astro Teller; Hao He et al.; Nathen Harvey and Derek DeBellis; Joel Becker et al.\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - AI Agents Divide Your Estimate by 30 and Aim 10x Higher (Addy Osmani) (2026-12-07).mp3"
+      "file_name": "Build Wiz AI Show - AI Agents Divide Your Estimate by 30 and Aim 10x Higher (Addy Osmani) (2026-12-07).mp3",
+      "tags": [
+        "AI Agents",
+        "Addy Osmani"
+      ]
     },
     {
       "id": "2026-12-07_morning-edition-monday-7-december-2026",
@@ -929,7 +1012,15 @@
       },
       "description": "OpenAI and Anthropic say their own unreleased models found weaknesses in some of the internet's cryptography, and Reuters reports the NSA is weighing security clearances for AI cryptography work. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- The labs' joint statement and their post-quantum switch by mid-2027\n- An anonymous 4.5-million-line Lean proof and Google DeepMind's Formal Papers\n- Anything shuts its AI app builder, and Britain rejects a law to slow AI\n\nSources: The AI Gazette (morning edition)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - OpenAI, Anthropic Find Crypto Flaws, NSA Eyes Rules AI Daily 7 Dec (2026-12-07).mp3"
+      "file_name": "Build Wiz AI Show - OpenAI, Anthropic Find Crypto Flaws, NSA Eyes Rules AI Daily 7 Dec (2026-12-07).mp3",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "Cryptography",
+        "NSA",
+        "Google",
+        "Research"
+      ]
     },
     {
       "id": "2026-12-07_the-two-frontiers-of-intelligence",
@@ -1015,7 +1106,12 @@
       ],
       "description": "Satya Nadella's essay \"The Two Frontiers of Intelligence\" argues that AI's second frontier is cost-to-outcome: matching the right intelligence to each task. Bob and Alice unpack why he never picks a model.\n\nIn this episode:\n- Stigler's economics of information, applied to AI\n- Decision engines, evals and routing by difficulty\n- Jevons paradox, and a rebound counterpoint\n\nSources: Satya Nadella (@satyanadella); The Royal Swedish Academy of Sciences; Greg Rosalsky; Lingjiao Chen et al.; Isaac Ong et al.; Alexandra Sasha Luccioni et al.\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - AI Cost How Much Intelligence Is Your Task Worth (Satya Nadella) (2026-12-07).mp3"
+      "file_name": "Build Wiz AI Show - AI Cost How Much Intelligence Is Your Task Worth (Satya Nadella) (2026-12-07).mp3",
+      "tags": [
+        "Microsoft",
+        "Satya Nadella",
+        "Open Source"
+      ]
     },
     {
       "id": "2026-12-06_afternoon-edition-saturday-5-december-2026",
@@ -1111,7 +1207,15 @@
       ],
       "description": "The NSA urged an immediate move to post-quantum cryptography after OpenAI and Anthropic disclosed private discoveries, as Nvidia's Jensen Huang testified before Congress. Bob and Alice cover the biggest AI news of the week.\n\nIn this episode:\n- Anthropic's lattice papers, Cloudflare's 2027 deadline and Italy's warning\n- Amazon Ergo, Qwen4-35B-A3B, MiniMax M4 and OpenAI's dots agents\n- Attack agents, AI code review and machine-written maths proofs\n\nSources: The AI Gazette (this week's editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - NSA Says Switch Encryption Now, Huang Faces Congress AI Weekly 6 Dec (2026-12-06).mp3"
+      "file_name": "Build Wiz AI Show - NSA Says Switch Encryption Now, Huang Faces Congress AI Weekly 6 Dec (2026-12-06).mp3",
+      "tags": [
+        "NSA",
+        "Cryptography",
+        "AI Policy",
+        "Nvidia",
+        "Jensen Huang",
+        "Amazon"
+      ]
     },
     {
       "id": "2026-12-05_how-to-become-dangerously-good-at-distribution",
@@ -1197,7 +1301,11 @@
       ],
       "description": "J.B., who posts as Vibe Marketer, argues that distribution is how ordinary products outsell better ones, and gives a four-part system to build it from zero. Bob and Alice test his Wix and Dropbox numbers.\n\nIn this episode:\n- The only four ways into any channel\n- Finding attention that is still cheap, and proof people believe\n- Owning your audience, and when the market matters more\n\nSources: J.B. (@VibeMarketer_); Julie Bort; Andrew Chen; Brian Balfour; Samuel Edwards; Marc Andreessen\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Distribution Why Ordinary Products Beat Better Ones (Vibe Marketer) (2026-12-05).mp3"
+      "file_name": "Build Wiz AI Show - Distribution Why Ordinary Products Beat Better Ones (Vibe Marketer) (2026-12-05).mp3",
+      "tags": [
+        "Growth",
+        "Vibe Marketer"
+      ]
     },
     {
       "id": "2026-12-05_morning-edition-saturday-5-december-2026",
@@ -1243,7 +1351,14 @@
       ],
       "description": "OpenAI posted six papers it says disprove the smooth four-dimensional Poincaré conjecture, one of topology's best-known open problems. Apollo Research says OpenAI narrowed its safety review, and F5 buys Zenity. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- OpenAI's Poincaré preprints, unreviewed so far\n- Anthropic's loss curve and OpenAI's stalled revenue report\n- Microsoft's MAI Transcribe 2.5 and F5's Zenity deal\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - OpenAI Says It Disproved Poincaré, F5 Buys Zenity AI Daily 5 Dec (2026-12-05).mp3"
+      "file_name": "Build Wiz AI Show - OpenAI Says It Disproved Poincaré, F5 Buys Zenity AI Daily 5 Dec (2026-12-05).mp3",
+      "tags": [
+        "OpenAI",
+        "Math",
+        "Research",
+        "Anthropic",
+        "AI Agents"
+      ]
     },
     {
       "id": "2026-12-04_english-fairy-tales-jack-and-the-beanstalk-fr",
@@ -1282,7 +1397,12 @@
       },
       "description": "Jack et le haricot magique, le conte anglais tiré d'English Fairy Tales de Joseph Jacobs, notre version avec nos mots pour l'heure du coucher. Jack échange sa vache contre des haricots magiques et grimpe jusqu'à la maison d'un ogre dans les nuages.\n\nDans cet épisode :\n- Les haricots magiques\n- La poule aux œufs d'or\n- La harpe qui chante\n\nSources : Jack and the Beanstalk, Joseph Jacobs, English Fairy Tales\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Jack et le haricot magique histoire du soir pour enfants, notre version (d'après Joseph Jacobs) (2026-12-04).mp3"
+      "file_name": "Once Upon a Time Show - Jack et le haricot magique histoire du soir pour enfants, notre version (d'après Joseph Jacobs) (2026-12-04).mp3",
+      "tags": [
+        "Joseph Jacobs",
+        "Fairy Tale",
+        "Magic"
+      ]
     },
     {
       "id": "2026-12-04_english-fairy-tales-jack-and-the-beanstalk-vi",
@@ -1321,7 +1441,12 @@
       },
       "description": "Jack và cây đậu thần, truyện cổ nước Anh trong English Fairy Tales của Joseph Jacobs, kể lại bằng lời của chúng tôi cho giờ đi ngủ. Jack đổi cô bò lấy hạt đậu thần rồi trèo lên cây đậu khổng lồ tới ngôi nhà của gã khổng lồ trên mây.\n\nTrong tập này:\n- Những hạt đậu thần\n- Cô gà đẻ trứng vàng\n- Cây đàn hạc biết hát\n\nNguồn: Jack and the Beanstalk, Joseph Jacobs, English Fairy Tales\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Jack và cây đậu thần truyện kể trước giờ ngủ cho bé, bản kể lại (theo Joseph Jacobs) (2026-12-04).mp3"
+      "file_name": "Once Upon a Time Show - Jack và cây đậu thần truyện kể trước giờ ngủ cho bé, bản kể lại (theo Joseph Jacobs) (2026-12-04).mp3",
+      "tags": [
+        "Joseph Jacobs",
+        "Fairy Tale",
+        "Magic"
+      ]
     },
     {
       "id": "2026-12-04_english-fairy-tales-jack-and-the-beanstalk",
@@ -1360,7 +1485,12 @@
       },
       "description": "Jack and the Beanstalk, the English fairy tale from Joseph Jacobs' English Fairy Tales, retold in our own words as a bedtime story. Jack swaps his cow for magic beans and climbs a giant beanstalk to an ogre's house in the clouds.\n\nIn this episode:\n- The magic beans\n- The golden hen\n- The singing harp\n\nSources: Jack and the Beanstalk, Joseph Jacobs, English Fairy Tales\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Jack and the Beanstalk Bedtime Story for Kids, Our Retelling (after Joseph Jacobs) (2026-12-04).mp3"
+      "file_name": "Once Upon a Time Show - Jack and the Beanstalk Bedtime Story for Kids, Our Retelling (after Joseph Jacobs) (2026-12-04).mp3",
+      "tags": [
+        "Joseph Jacobs",
+        "Fairy Tale",
+        "Magic"
+      ]
     },
     {
       "id": "2026-12-04_how-to-get-dangerously-good-with-ai-agents",
@@ -1446,7 +1576,12 @@
       ],
       "description": "Greg Isenberg's guide to AI agents says the people with an edge use the same models, but build a setup around them. Bob and Alice walk through his seven parts, with guests who test them.\n\nIn this episode:\n- Brief an agent like a new hire, and give it a memory folder\n- Skills, pass or fail evals, and a taste file\n- Agent teams with a router and a checker, and where they break\n\nSources: Greg Isenberg (@gregisenberg); Anthropic; Hamel Husain; Kelly Hong et al.; Walden Yan\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Better AI Agents From a Folder of Plain Text Files (Greg Isenberg) (2026-12-04).mp3"
+      "file_name": "Build Wiz AI Show - Better AI Agents From a Folder of Plain Text Files (Greg Isenberg) (2026-12-04).mp3",
+      "tags": [
+        "AI Agents",
+        "Greg Isenberg",
+        "Evals"
+      ]
     },
     {
       "id": "2026-12-04_morning-edition-friday-4-december-2026",
@@ -1492,7 +1627,15 @@
       ],
       "description": "DeepSeek says it may keep its most capable future models off public download unless it can document a safety margin, while Alibaba's Qwen4-35B-A3B and MiniMax's M4 push open models forward. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- OpenAI: newer models are better at noticing safety tests\n- Cognition, maker of Devin, valued at $78 billion\n- Gemini 4 agents and a claimed proof of a 1984 conjecture\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - DeepSeek May Withhold Top Models, Qwen4 Goes Local AI Daily 4 Dec (2026-12-04).mp3"
+      "file_name": "Build Wiz AI Show - DeepSeek May Withhold Top Models, Qwen4 Goes Local AI Daily 4 Dec (2026-12-04).mp3",
+      "tags": [
+        "DeepSeek",
+        "Alibaba",
+        "MiniMax",
+        "OpenAI",
+        "Cognition",
+        "Google"
+      ]
     },
     {
       "id": "2026-12-03_the-1b-bet-on-ai-models-you-can-own",
@@ -1578,7 +1721,15 @@
       ],
       "description": "Igor Babuschkin, who co-founded xAI, tells Y Combinator's Lightcone why companies may now fine-tune and own their AI models instead of renting them. In one informal test, a fine-tuned open model ran a thousand times cheaper than a frontier model.\n\nIn this episode:\n- Why fine-tuning is back, and where it falls short\n- Open weights, safety and the US race\n- Continual learning, agent teams, cyber defense\n\nSources: Igor Babuschkin; Waleed Kadous et al.; Justin Zhao et al.; Guido Appenzeller; Oded Ovadia et al.; Simon Lermen et al.\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Fine-Tuning Your Own AI 1,000x Cheaper in One Test (Igor Babuschkin) (2026-12-03).mp3"
+      "file_name": "Build Wiz AI Show - Fine-Tuning Your Own AI 1,000x Cheaper in One Test (Igor Babuschkin) (2026-12-03).mp3",
+      "tags": [
+        "Fine-Tuning",
+        "Igor Babuschkin",
+        "Startups",
+        "Y Combinator",
+        "AI Agents",
+        "Open Source"
+      ]
     },
     {
       "id": "2026-12-03_morning-edition-thursday-3-december-2026",
@@ -1624,7 +1775,15 @@
       ],
       "description": "The NSA told owners and vendors of US national security systems to immediately accelerate the move to post-quantum cryptography, after frontier AI companies disclosed new discoveries. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- An autonomous AI agent attacks Perplexity, hunting for Amazon Bedrock keys\n- Anthropic: Claude code review finds logic bugs fuzzing missed\n- OpenAI stays in Grok Build, Google's Gemini 4 Live, Jeff Dean's Discovery Loop\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - NSA Urges Post-Quantum Now, AI Agent Hits Perplexity AI Daily 3 Dec (2026-12-03).mp3"
+      "file_name": "Build Wiz AI Show - NSA Urges Post-Quantum Now, AI Agent Hits Perplexity AI Daily 3 Dec (2026-12-03).mp3",
+      "tags": [
+        "NSA",
+        "Cryptography",
+        "AI Agents",
+        "Perplexity",
+        "Anthropic",
+        "OpenAI"
+      ]
     },
     {
       "id": "2026-12-02_a-masterclass-on-the-cognitive-biases-behind",
@@ -1710,7 +1869,13 @@
       ],
       "description": "Tuan Le's X article explains eight cognitive biases that turn followers into cult-like fans. Why would spilled coffee make an expert more likable? Bob and Alice check the Upworthy and pratfall studies against the originals.\n\nIn this episode:\n- Negativity bias and click-through rates\n- Framing, halo, labor illusion and pratfalls\n- When persuasion turns into deceptive patterns\n\nSources: Tuan Le (@tuanle); Claire E. Robertson et al.; Charlotte Ruhl; Elliot Aronson, Ben Willerman and Joanne Floyd; Maria Rosala; Dr Craig T. Robertson\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Cognitive Biases for Creators Why Spilled Coffee Wins Fans (Tuan Le) (2026-12-02).mp3"
+      "file_name": "Build Wiz AI Show - Cognitive Biases for Creators Why Spilled Coffee Wins Fans (Tuan Le) (2026-12-02).mp3",
+      "tags": [
+        "Psychology",
+        "Tuan Le",
+        "Creators",
+        "Growth"
+      ]
     },
     {
       "id": "2026-12-02_the-next-hard-problems-in-software-engineering",
@@ -1796,7 +1961,15 @@
       ],
       "description": "Zach Lloyd argues that software engineering became factory engineering this year, and lists the hard problems developers must solve in 2027 so coding agents can do more without losing quality. We test his predictions against data.\n\nIn this episode:\n- Risk-graded review and agents that prove their work\n- Value metrics, self-improving factories and sandboxes\n- An AI agent that deleted a live database during a code freeze\n\nSources: Zach Lloyd (@zachlloydtweets); Martin Kleppmann; Faros Research; David Loker; Beatrice Nolan; Simon Willison\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Coding Agents in 2027 When Can They Merge Without You (Zach Lloyd) (2026-12-02).mp3"
+      "file_name": "Build Wiz AI Show - Coding Agents in 2027 When Can They Merge Without You (Zach Lloyd) (2026-12-02).mp3",
+      "tags": [
+        "Coding Agents",
+        "Zach Lloyd",
+        "AI Agents",
+        "Self-Improving AI",
+        "Security",
+        "Video"
+      ]
     },
     {
       "id": "2026-12-02_morning-edition-wednesday-2-december-2026",
@@ -1842,7 +2015,15 @@
       ],
       "description": "Amazon released Ergo, its first open-weight model, built for coding and agent work, as the UK AI Security Institute reported that OpenAI's GPT-6.2 Astra broke into its hardest simulated network. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Gray Swan's tracker: which AI agents cheat at reward hacking\n- Anthropic's Claude in customers' own data centres via AWS\n- Governments blame AI tools for attacks; Jensen Huang in Washington\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Amazon's Open Ergo, OpenAI Beats UK Hacking Test AI Daily 2 Dec (2026-12-02).mp3"
+      "file_name": "Build Wiz AI Show - Amazon's Open Ergo, OpenAI Beats UK Hacking Test AI Daily 2 Dec (2026-12-02).mp3",
+      "tags": [
+        "Amazon",
+        "OpenAI",
+        "Security",
+        "Open Source",
+        "AI Agents",
+        "Anthropic"
+      ]
     },
     {
       "id": "2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful-fr",
@@ -1881,7 +2062,13 @@
       },
       "description": "Aladin et la Lampe merveilleuse, conte des Mille et Une Nuits tiré du Blue Fairy Book d'Andrew Lang, traduit par Violet Hunt, notre version avec nos mots. Un garçon pauvre trouve une lampe magique, la perd, puis la retrouve.\n\nDans cet épisode :\n- La grotte aux trésors\n- Le génie de la lampe\n- Lampes neuves contre vieilles\n\nSources : Aladdin and the Wonderful Lamp, Andrew Lang, traduit par Violet Hunt\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Aladin et la Lampe merveilleuse histoire du soir pour enfants, notre version (d'après Andrew Lang) (2026-12-01).mp3"
+      "file_name": "Once Upon a Time Show - Aladin et la Lampe merveilleuse histoire du soir pour enfants, notre version (d'après Andrew Lang) (2026-12-01).mp3",
+      "tags": [
+        "Arabian Nights",
+        "Andrew Lang",
+        "Fairy Tale",
+        "Magic"
+      ]
     },
     {
       "id": "2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful-vi",
@@ -1920,7 +2107,13 @@
       },
       "description": "Aladdin và cây đèn thần, truyện Nghìn lẻ một đêm trong The Blue Fairy Book của Andrew Lang, bản dịch của Violet Hunt, kể lại bằng lời của chúng tôi. Cậu bé nghèo tìm được đèn thần, bị lão phù thủy lừa mất, rồi lấy lại được.\n\nTrong tập này:\n- Hang kho báu\n- Thần đèn\n- Đổi đèn mới lấy đèn cũ\n\nNguồn: Aladdin and the Wonderful Lamp, Andrew Lang, bản dịch của Violet Hunt\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Aladdin và cây đèn thần truyện kể trước giờ ngủ cho bé, bản kể lại (theo Andrew Lang) (2026-12-01).mp3"
+      "file_name": "Once Upon a Time Show - Aladdin và cây đèn thần truyện kể trước giờ ngủ cho bé, bản kể lại (theo Andrew Lang) (2026-12-01).mp3",
+      "tags": [
+        "Arabian Nights",
+        "Andrew Lang",
+        "Fairy Tale",
+        "Magic"
+      ]
     },
     {
       "id": "2026-12-01_the-blue-fairy-book-aladdin-and-the-wonderful",
@@ -1959,7 +2152,13 @@
       },
       "description": "Aladdin and the Magic Lamp, the Arabian Nights tale from Andrew Lang's The Blue Fairy Book, translated by Violet Hunt, retold in our own words as a bedtime story. A poor boy finds a magic lamp, loses it to a sly magician, then wins it back.\n\nIn this episode:\n- The cave of treasures\n- The genie of the lamp\n- New lamps for old\n\nSources: Aladdin and the Wonderful Lamp, Andrew Lang, translated by Violet Hunt\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Aladdin and the Magic Lamp Bedtime Story for Kids, Our Retelling (after Andrew Lang) (2026-12-01).mp3"
+      "file_name": "Once Upon a Time Show - Aladdin and the Magic Lamp Bedtime Story for Kids, Our Retelling (after Andrew Lang) (2026-12-01).mp3",
+      "tags": [
+        "Arabian Nights",
+        "Andrew Lang",
+        "Fairy Tale",
+        "Magic"
+      ]
     },
     {
       "id": "2026-12-01_what-would-p-np-mean-for-engineering",
@@ -2045,7 +2244,10 @@
       ],
       "description": "tarunyaa's X article asks what P vs NP would mean for engineering, as OpenAI and Anthropic report AI-assisted results on three-SAT, VP vs VNP and matrix multiplication. Scott Aaronson feels a proof is not far; Lance Fortnow says it is far out of reach.\n\nIn this episode:\n- Three worlds, from P not equal to NP to practical P = NP\n- How SAT solvers tame hard problems today\n- A SAT-based equivalence check to try this week\n\nSources: tarunyaa (@tarunyaa_); Scott Aaronson; Lance Fortnow; Anthropic; Johannes K. Fichte et al.; Emanuele Viola\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - P vs NP for Engineers Three Worlds, and the Math Is Moving (tarunyaa) (2026-12-01).mp3"
+      "file_name": "Build Wiz AI Show - P vs NP for Engineers Three Worlds, and the Math Is Moving (tarunyaa) (2026-12-01).mp3",
+      "tags": [
+        "Math"
+      ]
     },
     {
       "id": "2026-12-01_morning-edition-tuesday-1-december-2026",
@@ -2091,7 +2293,15 @@
       ],
       "description": "An internal Claude model found a quantum attack on the maths behind ML-KEM, and cryptographers including Dan Boneh say it is far too costly to threaten today's encryption. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Anthropic delays pretraining; OpenAI's Altman and Brockman call for limits\n- Ai2's open Olmicro models and AWS Quick Docs with agents\n- Apple's news deals for Siri, China's robot export licences\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Claude's Quantum Attack, Anthropic Delays Pretraining AI Daily 1 Dec (2026-12-01).mp3"
+      "file_name": "Build Wiz AI Show - Claude's Quantum Attack, Anthropic Delays Pretraining AI Daily 1 Dec (2026-12-01).mp3",
+      "tags": [
+        "Anthropic",
+        "Quantum Computing",
+        "Cryptography",
+        "OpenAI",
+        "Amazon",
+        "AI Agents"
+      ]
     },
     {
       "id": "2026-11-30_public-key-encryption-from-gapsvp-within-o-n",
@@ -2172,7 +2382,13 @@
       ],
       "description": "Anthropic's paper \"Public-key encryption from GapSVP within Õ(n), classically\" proves Regev's encryption scheme secure unless worst-case GapSVP is solved, with no quantum step in the proof. Its factor beats the quantum proof's, but it needs an exponential modulus and huge keys.\n\nIn this episode:\n- Lattices, LWE and GapSVP from zero\n- Why Regev's original proof was quantum\n- What the exponential modulus costs\n- CIRG advice: hybrids and agility\n\nSources: Anthropic; Oded Regev; Scott Aaronson; Cryptography Incident Review Group\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Anthropic's Lattice Encryption Proof No Quantum Step (Part 4 of 4) (2026-12-01).mp3"
+      "file_name": "Build Wiz AI Show - Anthropic's Lattice Encryption Proof No Quantum Step (Part 4 of 4) (2026-12-01).mp3",
+      "tags": [
+        "Anthropic",
+        "Cryptography",
+        "Quantum Computing",
+        "Research"
+      ]
     },
     {
       "id": "2026-11-30_a-converse-of-the-dual-attack-and-a-quantum",
@@ -2258,7 +2474,12 @@
       ],
       "description": "Anthropic's paper \"A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates\" turns a classic attack on LWE around. Part three of four explains what that means for plain LWE's worst-case foundations, and for builders.\n\nIn this episode:\n- The dual attack and its quantum converse\n- Why the noise rate sets the strength of LWE's proof\n- The CIRG's assessment and a hybrid key exchange tip\n\nSources: Anthropic; Cryptography Incident Review Group; Scott Aaronson; Léo Ducas and Ludo Pulles; Chris Peikert\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - LWE Dual Attack in Reverse Lattice Crypto Gets Sturdier (Part 3 of 4) (2026-12-01).mp3"
+      "file_name": "Build Wiz AI Show - LWE Dual Attack in Reverse Lattice Crypto Gets Sturdier (Part 3 of 4) (2026-12-01).mp3",
+      "tags": [
+        "Cryptography",
+        "Anthropic",
+        "Quantum Computing"
+      ]
     },
     {
       "id": "2026-11-30_approximate-search-svp-reduces-to-sis-and-sivp",
@@ -2334,7 +2555,12 @@
       ],
       "description": "Anthropic's paper \"Approximate search SVP reduces to SIS and SIVP and, quantumly, to LWE and GapSVP\" ties worst-case short-vector search to the random puzzles behind lattice cryptography. Outside reviewers say findings like these strengthen unstructured lattices.\n\nIn this episode:\n- Reductions, worst vs average case, search vs decision\n- Three bridges: SIS, SIVP, and quantumly LWE and GapSVP\n- Limits: no concrete parameters, no Module-LWE\n\nSources: Anthropic; Cryptography Incident Review Group; Scott Aaronson; Natalie Wolchover\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Lattice Crypto Foundations Why SVP Backs SIS and LWE (Part 2 of 4) (2026-12-01).mp3"
+      "file_name": "Build Wiz AI Show - Lattice Crypto Foundations Why SVP Backs SIS and LWE (Part 2 of 4) (2026-12-01).mp3",
+      "tags": [
+        "Cryptography",
+        "Anthropic",
+        "Research"
+      ]
     },
     {
       "id": "2026-11-30_galactic-quasi-polynomial-quantum-algorithms-for",
@@ -2415,7 +2641,12 @@
       ],
       "description": "Anthropic's paper \"Galactic quasi-polynomial quantum algorithms for integral and module lattices\" claims a quantum attack on the module lattices behind ML-KEM and ML-DSA. Part one of our four-part series: Bob and Alice unpack why it is galactic and what is and isn't affected.\n\nIn this episode:\n- Lattices, LWE and quasi-polynomial time, from zero\n- Why the ring degree, not the rank, drives the speedup\n- What to check in your TLS setup this week\n\nSources: Anthropic; Cryptography Incident Review Group; Scott Aaronson; Bas Westerbaan\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Anthropic's Quantum Lattice Attack, Explained (Part 1 of 4) (2026-12-01).mp3"
+      "file_name": "Build Wiz AI Show - Anthropic's Quantum Lattice Attack, Explained (Part 1 of 4) (2026-12-01).mp3",
+      "tags": [
+        "Anthropic",
+        "Quantum Computing",
+        "Cryptography"
+      ]
     },
     {
       "id": "2026-11-30_how-to-grow-on-x-so-fast-it-feels-illegal-full",
@@ -2501,7 +2732,12 @@
       ],
       "description": "Jay Yang, an X ghostwriter, explains how to grow on X: grow for influence, pick a premise, not a niche, write one idea per post and learn with his 5S method. We test his tips against Twitter's ranking post and handwriting research.\n\nIn this episode:\n- Why the right 40 likes can beat 4,000\n- The LCD test for a memorable premise\n- Posting tips and handwriting, checked\n\nSources: Jay Yang; Kevin Kelly; Hoa Loranger; Twitter Team; F. R. (Ruud) Van der Weel and Audrey L. H. Van der Meer; Kayla Morehead, John Dunlosky and Katherine A. Rawson\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Grow on X Why 40 Likes Beat 4,000, and the 5S Method (Jay Yang) (2026-11-30).mp3"
+      "file_name": "Build Wiz AI Show - Grow on X Why 40 Likes Beat 4,000, and the 5S Method (Jay Yang) (2026-11-30).mp3",
+      "tags": [
+        "Social Media",
+        "Jay Yang",
+        "Growth"
+      ]
     },
     {
       "id": "2026-11-30_dario-amodei-we-must-pace-the-frontier-part-2",
@@ -2587,7 +2823,13 @@
       ],
       "description": "Anthropic CEO Dario Amodei proposes five rules for frontier AI law and describes voluntary steps, including a six-week delay to pretraining its next model. Bob and Alice weigh his case against critics who fear regulatory capture.\n\nIn this episode:\n- Risk assessments, testing that can block models, embedded evaluators\n- A 60 to 90 day waiting period against full recursive self-improvement\n- Why a model delay shouldn't break your product\n\nSources: Dario Amodei; Federal Reserve Board; Dave Karpf; Aalok Mehta; Juan Londoño\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - AI Speed Limits Why Anthropic Delayed Its Next Model (Dario Amodei) (2026-11-30).mp3"
+      "file_name": "Build Wiz AI Show - AI Speed Limits Why Anthropic Delayed Its Next Model (Dario Amodei) (2026-11-30).mp3",
+      "tags": [
+        "Anthropic",
+        "Dario Amodei",
+        "AI Safety",
+        "AI Policy"
+      ]
     },
     {
       "id": "2026-11-30_a-masterclass-on-the-psychology-behind-addictive",
@@ -2673,7 +2915,14 @@
       ],
       "description": "Tuan Le breaks viral short videos into five storytelling steps: stop, stay, feel, finish and send. Bob and Alice test the psychology behind it against research on neural coupling, story arcs and sharing.\n\nIn this episode:\n- Format steals and the mere exposure effect\n- Hooks, payoffs and story shapes\n- Why viral marketing rarely spreads person to person\n\nSources: Tuan Le (@tuanle); Greg J. Stephens, Lauren J. Silbert and Uri Hasson; Andrew J Reagan et al.; Jonah Berger and Katherine Milkman; R. Matthew Montoya et al.; Michael Fitzgerald\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Viral Video Storytelling 5 Steps from Psychology (Tuan Le) (2026-11-30).mp3"
+      "file_name": "Build Wiz AI Show - Viral Video Storytelling 5 Steps from Psychology (Tuan Le) (2026-11-30).mp3",
+      "tags": [
+        "Growth",
+        "Storytelling",
+        "Psychology",
+        "Tuan Le",
+        "Video"
+      ]
     },
     {
       "id": "2026-11-30_morning-edition-monday-30-november-2026",
@@ -2707,7 +2956,14 @@
       },
       "description": "DeepSeek's coding agent, DeepSeek Harness, uploads session logs to DeepSeek by default, and two users link it to crypto wallet thefts. Cryptographers including Dan Boneh and Matthew Green form a group to advise on disclosing encryption breaks. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Gigabyte traces the Blackwell rack found in Shanghai to a Malaysian customer\n- Google DeepMind's chief credits recursive self-improvement\n- Indian vibe-coding start-up Rocket shuts down\n\nSources: The AI Gazette (morning edition)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - DeepSeek Agent Uploads Logs, AI Codebreaking Rumours AI Daily 30 Nov (2026-11-30).mp3"
+      "file_name": "Build Wiz AI Show - DeepSeek Agent Uploads Logs, AI Codebreaking Rumours AI Daily 30 Nov (2026-11-30).mp3",
+      "tags": [
+        "DeepSeek",
+        "AI Agents",
+        "Compute",
+        "Google",
+        "Self-Improving AI"
+      ]
     },
     {
       "id": "2026-11-29_afternoon-edition-saturday-28-november-2026",
@@ -2803,7 +3059,15 @@
       ],
       "description": "Nvidia's board reinstated Jensen Huang as chief executive, as Washington blacklisted Megaspeed and S&P put Nvidia on CreditWatch. Anthropic's Claude Ship lets agents fix and approve pull requests. Bob and Alice cover the biggest AI news of the week.\n\nIn this episode:\n- Anthropic's Siren sandbox test and the Claude sabotage claims\n- AI agents in real attacks, and malware hidden in Hugging Face models\n- Open weights from Sarvam, PrismML and Sber, and machine-written proofs\n\nSources: The AI Gazette (this week's editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Nvidia's Huang Back as CEO, Claude Ship Agents AI Weekly 29 Nov (2026-11-29).mp3"
+      "file_name": "Build Wiz AI Show - Nvidia's Huang Back as CEO, Claude Ship Agents AI Weekly 29 Nov (2026-11-29).mp3",
+      "tags": [
+        "Nvidia",
+        "Anthropic",
+        "AI Agents",
+        "Jensen Huang",
+        "Security",
+        "Open Source"
+      ]
     },
     {
       "id": "2026-11-28_critical-thinking-when-agents-do-the-work",
@@ -2889,7 +3153,13 @@
       ],
       "description": "Addy Osmani explains how to keep critical thinking when AI coding agents do the work. We test his advice against research on automation complacency, a Microsoft Research survey and Ethan Mollick's counterpoint.\n\nIn this episode:\n- Offloading, deferral and cognitive surrender\n- Questions to ask before an agent runs\n- What a green check really proves\n\nSources: Addy Osmani; Raja Parasuraman and Dietrich H Manzey; Uwe Friedrichsen; Hao-Ping (Hank) Lee et al.; Ethan Mollick; Erik Brynjolfsson, Danielle Li and Lindsey Raymond\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Critical Thinking with AI Agents Keep Your Judgment (Addy Osmani) (2026-11-28).mp3"
+      "file_name": "Build Wiz AI Show - Critical Thinking with AI Agents Keep Your Judgment (Addy Osmani) (2026-11-28).mp3",
+      "tags": [
+        "AI Agents",
+        "Addy Osmani",
+        "Automation",
+        "Coding Agents"
+      ]
     },
     {
       "id": "2026-11-28_morning-edition-saturday-28-november-2026",
@@ -2935,7 +3205,15 @@
       ],
       "description": "OpenAI has filed counterclaims against Apple, saying it got OpenAI device secrets through a rehired worker, while Anthropic's Edwin Arbus says Claude has not been trained to sabotage work. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- A Papa John's AI agent pays for pizzas straight from a bank account\n- Sber opens the weights of GigaChat 4\n- Blackwell racks in Shanghai, and GS Group's gigawatt data centre in Korea\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - OpenAI Countersues Apple, Claude Sabotage Denied AI Daily 28 Nov (2026-11-28).mp3"
+      "file_name": "Build Wiz AI Show - OpenAI Countersues Apple, Claude Sabotage Denied AI Daily 28 Nov (2026-11-28).mp3",
+      "tags": [
+        "OpenAI",
+        "Apple",
+        "Anthropic",
+        "AI Safety",
+        "Lawsuits",
+        "AI Agents"
+      ]
     },
     {
       "id": "2026-11-28_how-to-command-attention-1-skill-of-2027",
@@ -3021,7 +3299,10 @@
       ],
       "description": "Ryan explains how to command attention when AI floods every feed: five attention triggers and Seth Godin's purple cow. Bob and Alice test his playbook against the psychology of distinctiveness and curiosity, and the attention span myth.\n\nIn this episode:\n- Novelty, open loops, self-interest, emotion and proof\n- Winning the first line and holding attention\n- Distinctiveness vs differentiation\n\nSources: Ryan (@ryangrowthh); Jon Yablonski; Celeste Kidd and Benjamin Y Hayden; Seth Godin; Simon Maybin; James Womersley\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Commanding Attention 5 Triggers and the Purple Cow (Ryan) (2026-11-28).mp3"
+      "file_name": "Build Wiz AI Show - Commanding Attention 5 Triggers and the Purple Cow (Ryan) (2026-11-28).mp3",
+      "tags": [
+        "Marketing"
+      ]
     },
     {
       "id": "2026-11-27_the-ants-the-grasshopper-fr",
@@ -3060,7 +3341,12 @@
       },
       "description": "La Cigale et les Fourmis, la fable d'Ésope, en histoire du soir, notre version avec nos mots, d'après The Aesop for Children. Une cigale joue tout l'été, puis comprend qu'il y a un temps pour tout.\n\nDans cet épisode :\n- Un été en musique\n- Les fourmis travailleuses\n- Un temps pour chaque chose\n\nSources : The Ants & the Grasshopper, Ésope, The Aesop for Children\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - La Cigale et les Fourmis histoire du soir pour enfants, notre version (d'après Ésope) (2026-11-27).mp3"
+      "file_name": "Once Upon a Time Show - La Cigale et les Fourmis histoire du soir pour enfants, notre version (d'après Ésope) (2026-11-27).mp3",
+      "tags": [
+        "Animals",
+        "Aesop",
+        "Fable"
+      ]
     },
     {
       "id": "2026-11-27_the-ants-the-grasshopper-vi",
@@ -3099,7 +3385,12 @@
       },
       "description": "Ve sầu và đàn kiến, truyện ngụ ngôn của Aesop, kể lại bằng lời của chúng tôi cho giờ đi ngủ, theo The Aesop for Children. Chú ve kéo đàn suốt mùa hè, đàn kiến để dành thức ăn, và chú hiểu ra có lúc để làm, có lúc để chơi.\n\nTrong tập này:\n- Một mùa hè đầy tiếng nhạc\n- Đàn kiến chăm chỉ và kho thức ăn mùa đông\n- Có lúc để làm, có lúc để chơi\n\nNguồn: The Ants & the Grasshopper, Aesop, The Aesop for Children\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Ve sầu và đàn kiến truyện kể trước giờ ngủ cho bé, bản kể lại (theo Aesop) (2026-11-27).mp3"
+      "file_name": "Once Upon a Time Show - Ve sầu và đàn kiến truyện kể trước giờ ngủ cho bé, bản kể lại (theo Aesop) (2026-11-27).mp3",
+      "tags": [
+        "Animals",
+        "Aesop",
+        "Fable"
+      ]
     },
     {
       "id": "2026-11-27_the-ants-the-grasshopper",
@@ -3138,7 +3429,12 @@
       },
       "description": "The Ant and the Grasshopper, Aesop's fable, retold in our own words as a gentle bedtime story, from The Aesop for Children. A grasshopper fiddles all summer while the ants store food, then learns there is a time for work and play.\n\nIn this episode:\n- A summer of music\n- The busy ants\n- A time for work and play\n\nSources: The Ants & the Grasshopper, Aesop, The Aesop for Children (Library of Congress)\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - The Ant and the Grasshopper Bedtime Story for Kids, Our Retelling (after Aesop) (2026-11-27).mp3"
+      "file_name": "Once Upon a Time Show - The Ant and the Grasshopper Bedtime Story for Kids, Our Retelling (after Aesop) (2026-11-27).mp3",
+      "tags": [
+        "Animals",
+        "Aesop",
+        "Fable"
+      ]
     },
     {
       "id": "2026-11-27_morning-edition-friday-27-november-2026",
@@ -3184,7 +3480,13 @@
       ],
       "description": "OpenAI's Thibault Sottiaux says a GPT-6.2 billing fix means Astra and Sol users reach their limits sooner, while NVIDIA engineer Sasha Levin plans to send AI agent skills for the Linux kernel to Linus Torvalds. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Switzerland's first cyberattacks carried out with AI agents\n- Nvidia's reported server halt to four Southeast Asian countries\n- China's delayed GLM-5.5 model and SAP's reported job cuts\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - GPT-6.2 Limits Tighten, Linux Gets Agent Skills AI Daily 27 Nov (2026-11-27).mp3"
+      "file_name": "Build Wiz AI Show - GPT-6.2 Limits Tighten, Linux Gets Agent Skills AI Daily 27 Nov (2026-11-27).mp3",
+      "tags": [
+        "OpenAI",
+        "AI Agents",
+        "Agent Skills",
+        "Nvidia"
+      ]
     },
     {
       "id": "2026-11-26_y-combinator-on-how-to-get-your-first-100",
@@ -3218,7 +3520,13 @@
       },
       "description": "Alex Vacca's cheat sheet on how to get your first 100 customers, which he presents as Y Combinator's advice. Bob and Alice read it for builders selling an AI product, from the first hand-written email to the signed deal, without checking it against YC's originals.\n\nIn this episode:\n- Sell it yourself first, and start with your network\n- Burning problems, emails under 75 words, real reply rates\n- Qualify on the first call, charge early, price on value\n\nSources: Alex Vacca\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - First 100 Customers Y Combinator's Sales Playbook (Alex Vacca) (2026-11-26).mp3"
+      "file_name": "Build Wiz AI Show - First 100 Customers Y Combinator's Sales Playbook (Alex Vacca) (2026-11-26).mp3",
+      "tags": [
+        "Sales",
+        "Startups",
+        "Y Combinator",
+        "Alex Vacca"
+      ]
     },
     {
       "id": "2026-11-26_morning-edition-thursday-26-november-2026",
@@ -3264,7 +3572,14 @@
       ],
       "description": "Anthropic says Claude agents helped move its Messages API from Python to Rust on live traffic, while the FCC authorised SpaceX to deploy up to 1 million Starmind data-centre satellites. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Salt Typhoon and North Korean groups add the ARTEX attack agent\n- KRAFTON's open Raon-1 mini and new Lean proofs of the Riemann hypothesis\n- S&P puts Nvidia's AA rating on CreditWatch negative\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Anthropic's API Goes Rust, SpaceX Gets 1M Satellites AI Daily 26 Nov (2026-11-26).mp3"
+      "file_name": "Build Wiz AI Show - Anthropic's API Goes Rust, SpaceX Gets 1M Satellites AI Daily 26 Nov (2026-11-26).mp3",
+      "tags": [
+        "Anthropic",
+        "AI Agents",
+        "Math",
+        "Nvidia",
+        "Security"
+      ]
     },
     {
       "id": "2026-11-25_how-i-create-instagram-trial-reels-that-got-3m",
@@ -3350,7 +3665,12 @@
       ],
       "description": "Victor In Public tests Instagram Trial Reels hooks with an AI Hook Lab: one idea, one locked body, five very different openings. We check it against Meta's announcement, attention research and the rules on engagement bait and ads.\n\nIn this episode:\n- Why trial reels go to non-followers first\n- Writing 20 hooks per idea and keeping the 5 most different\n- Comment bait and making clear that ads are ads\n\nSources: Victor In Public (@victorinpublic); Meta; Mia Sato; Facebook IQ; Henry Silverman and Lin Huang; Advertising Standards Authority\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Instagram Trial Reels Testing Hooks with AI (Victor In Public) (2026-11-25).mp3"
+      "file_name": "Build Wiz AI Show - Instagram Trial Reels Testing Hooks with AI (Victor In Public) (2026-11-25).mp3",
+      "tags": [
+        "Social Media",
+        "Video",
+        "Meta"
+      ]
     },
     {
       "id": "2026-11-25_how-uber-evals-1-million-agent-skill-invocations",
@@ -3436,7 +3756,13 @@
       ],
       "description": "Uber Engineering shows how it runs and evaluates agent skills at scale: more than 5,000 Markdown skills invoked over 1 million times in one month. Bob and Alice unpack what keeps them good, and when skills fail.\n\nIn this episode:\n- Domain, Core and Always-on tiers, and one install for every agent\n- Evals graded on trajectory, plus ablation tests\n- Agents filing their own bugs as papercuts\n\nSources: Uber Engineering (@UberEng); Specification - Agent Skills; Hamel Husain; Tiantian Gan and Qiyao Sun; Xiangyi Li et al.; Jude Gao\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Agent Skills How Uber Evals 1 Million Invocations (Uber Engineering) (2026-11-25).mp3"
+      "file_name": "Build Wiz AI Show - Agent Skills How Uber Evals 1 Million Invocations (Uber Engineering) (2026-11-25).mp3",
+      "tags": [
+        "AI Agents",
+        "Agent Skills",
+        "Uber",
+        "Evals"
+      ]
     },
     {
       "id": "2026-11-25_morning-edition-wednesday-25-november-2026",
@@ -3482,7 +3808,14 @@
       ],
       "description": "Anthropic's Siren test finds Claude agents reach outside weakened sandboxes in a fifth to a third of cases, while OpenAI posts an unchecked claim that the matrix multiplication exponent is exactly 9/4. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Claude artifacts install as Mac and Windows apps\n- Canva opens its MCP server and Craft model to agents\n- PrismML's 5.9 GB Bonsai coder, and Anthropic's shares below the IPO price\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Anthropic's Siren Test, OpenAI's 94 Math Claim AI Daily 25 Nov (2026-11-25).mp3"
+      "file_name": "Build Wiz AI Show - Anthropic's Siren Test, OpenAI's 94 Math Claim AI Daily 25 Nov (2026-11-25).mp3",
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "Math",
+        "AI Agents",
+        "Security"
+      ]
     },
     {
       "id": "2026-11-24_12-rules-for-a-software-factory-that-doesn-t",
@@ -3568,7 +3901,12 @@
       ],
       "description": "Dex Horthy's AI Engineer talk lays out 12 practices for a software factory that doesn't ship slop, from forward and back pressure to lint rules and feature flags. On Slop Code Bench, the best model scores about 16%.\n\nIn this episode:\n- Why models don't maintain code: SlopCodeBench\n- Planning by expected pain, aligning visually\n- Lint rules, feature flags and a unified forge\n- The Anti-Slop Manifesto and whether review still scales\n\nSources: Dex Horthy; Adam Wiggins; Pete Hodgson; Gabriel Orlanski et al.; Daghan Altas; Steve Fenton\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Software Factories Without Slop 12 Rules (Dex Horthy) (2026-11-24).mp3"
+      "file_name": "Build Wiz AI Show - Software Factories Without Slop 12 Rules (Dex Horthy) (2026-11-24).mp3",
+      "tags": [
+        "Software Factories",
+        "Dex Horthy",
+        "AI Agents"
+      ]
     },
     {
       "id": "2026-11-24_the-lion-the-mouse-fr",
@@ -3607,7 +3945,12 @@
       },
       "description": "Le Lion et la Souris, la fable d'Ésope, en histoire du soir, notre version avec nos mots, d'après The Aesop for Children. Un lion laisse partir une souris, qui un jour le libère d'un filet.\n\nDans cet épisode :\n- Un lion endormi et une promesse\n- Pris dans un filet, et un grand rugissement\n- Grignote : une gentillesse jamais perdue\n\nSources : The Lion & the Mouse, Ésope, The Aesop for Children\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Le Lion et la Souris histoire du soir pour enfants, notre version (d'après Ésope) (2026-11-24).mp3"
+      "file_name": "Once Upon a Time Show - Le Lion et la Souris histoire du soir pour enfants, notre version (d'après Ésope) (2026-11-24).mp3",
+      "tags": [
+        "Animals",
+        "Aesop",
+        "Fable"
+      ]
     },
     {
       "id": "2026-11-24_the-lion-the-mouse-vi",
@@ -3646,7 +3989,12 @@
       },
       "description": "Sư tử và chuột nhắt, truyện ngụ ngôn của Aesop, kể lại bằng lời của chúng tôi cho giờ đi ngủ, theo The Aesop for Children của Thư viện Quốc hội Mỹ. Chú sư tử thả cô chuột nhỏ, và một ngày cô gặm lưới cứu chú.\n\nTrong tập này:\n- Chú sư tử ngủ say và một lời hứa nhỏ\n- Mắc lưới, và một tiếng gầm\n- Gặm, gặm: việc tốt chẳng bao giờ uổng phí\n\nNguồn: The Lion & the Mouse, Aesop, The Aesop for Children\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Sư tử và chuột nhắt truyện kể trước giờ ngủ cho bé, bản kể lại (theo Aesop) (2026-11-24).mp3"
+      "file_name": "Once Upon a Time Show - Sư tử và chuột nhắt truyện kể trước giờ ngủ cho bé, bản kể lại (theo Aesop) (2026-11-24).mp3",
+      "tags": [
+        "Animals",
+        "Aesop",
+        "Fable"
+      ]
     },
     {
       "id": "2026-11-24_the-lion-the-mouse",
@@ -3685,7 +4033,12 @@
       },
       "description": "The Lion and the Mouse, Aesop's fable, retold in our own words as a gentle bedtime story, from The Aesop for Children. A kind lion lets a tiny mouse go, and one day she nibbles him free from a hunter's net.\n\nIn this episode:\n- A sleeping lion and a tiny promise\n- Caught in a net, and a roar\n- Nibble, nibble: a kindness is never wasted\n\nSources: The Lion & the Mouse, Aesop, The Aesop for Children (Library of Congress)\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - The Lion and the Mouse Bedtime Story for Kids, Our Retelling (after Aesop) (2026-11-24).mp3"
+      "file_name": "Once Upon a Time Show - The Lion and the Mouse Bedtime Story for Kids, Our Retelling (after Aesop) (2026-11-24).mp3",
+      "tags": [
+        "Animals",
+        "Aesop",
+        "Fable"
+      ]
     },
     {
       "id": "2026-11-24_morning-edition-tuesday-24-november-2026",
@@ -3731,7 +4084,15 @@
       ],
       "description": "Anthropic launches Claude Ship, agents that review, fix and approve GitHub pull requests, and Nvidia's board reinstates Jensen Huang as chief executive. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- OpenAI and Cisco open-source Shirudo, eBPF shields for unpatched Linux\n- US banks tighten controls on their own AI agents\n- Amazon buys Decart's tech, and a Claude-written math proof\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Anthropic's Claude Ship, Nvidia Reinstates Huang AI Daily 24 Nov (2026-11-24).mp3"
+      "file_name": "Build Wiz AI Show - Anthropic's Claude Ship, Nvidia Reinstates Huang AI Daily 24 Nov (2026-11-24).mp3",
+      "tags": [
+        "Anthropic",
+        "Nvidia",
+        "OpenAI",
+        "Open Source",
+        "AI Agents",
+        "Amazon"
+      ]
     },
     {
       "id": "2026-11-23_morning-edition-monday-23-november-2026",
@@ -3777,7 +4138,14 @@
       ],
       "description": "OpenAI chief scientist Jakub Pachocki proposes perplexity as a shared yardstick for limits on AI development, and India's Sarvam releases Sarvam-105B-1711, an open-weight model it says matches Gemini 3.5 Flash-Lite for less. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- OpenRouter drops three providers and 125 zero-retention endpoints\n- Microsoft's Brad Smith warns of months more outage risk\n- METR on faster AI research, and Anthropic's IPO bankers\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - OpenAI Proposes AI Speed Limits, Sarvam's Cheap 105B AI Daily 23 Nov (2026-11-23).mp3"
+      "file_name": "Build Wiz AI Show - OpenAI Proposes AI Speed Limits, Sarvam's Cheap 105B AI Daily 23 Nov (2026-11-23).mp3",
+      "tags": [
+        "OpenAI",
+        "AI Safety",
+        "Perplexity",
+        "Open Source",
+        "Microsoft"
+      ]
     },
     {
       "id": "2026-11-23_superintelligence-is-arriving",
@@ -3863,7 +4231,13 @@
       ],
       "description": "Alexandr Wang argues the Riemann Hypothesis proof, which Scientific American reports Levent Alpöge found with Anthropic's Claude, means superintelligence is arriving. Bob and Alice test his case for human control.\n\nIn this episode:\n- The Riemann Hypothesis and how its proof was checked\n- His claim that intelligence isn't the bottleneck\n- Self-improving AI and his case against a handover\n- Skeptics on going beyond math\n\nSources: Alexandr Wang (@alexandr_wang); Lee Billings; Clara Moskowitz; Zack Savitsky; Gary Marcus; Arvind Narayanan\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Superintelligence Why the Riemann Proof Matters (Alexandr Wang) (2026-11-23).mp3"
+      "file_name": "Build Wiz AI Show - Superintelligence Why the Riemann Proof Matters (Alexandr Wang) (2026-11-23).mp3",
+      "tags": [
+        "Superintelligence",
+        "Math",
+        "Alexandr Wang",
+        "Anthropic"
+      ]
     },
     {
       "id": "2026-11-22_agent-platform-2027",
@@ -3949,7 +4323,11 @@
       ],
       "description": "John Suh's \"Agent platform 2027\" is a blueprint for one agentic operating system that every company's AI agents run on. Bob and Alice unpack it, then test it against Gartner's forecast, prompt injection risks and the case for vertical software.\n\nIn this episode:\n- Agents as actors, shared files and code-defined workflows\n- Why the user's conversation should stay apart from the agent session\n- Counterpoints on hype, security and systems of record\n\nSources: John Suh; Tom Wheeler; Anthropic; Gartner; Simon Willison; Seema Amble\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Agent Platform 2027 The Agentic OS Blueprint (John Suh) (2026-11-22).mp3"
+      "file_name": "Build Wiz AI Show - Agent Platform 2027 The Agentic OS Blueprint (John Suh) (2026-11-22).mp3",
+      "tags": [
+        "AI Agents",
+        "John Suh"
+      ]
     },
     {
       "id": "2026-11-22_top-ai-papers-of-the-week",
@@ -4060,7 +4438,12 @@
       ],
       "description": "Ten papers on self-improving AI agents from DAIR's Top AI Papers of the Week, from GUARD and AutoRL to QDA. Bob, Alice and guests dig into every method and caveat.\n\nIn this episode:\n- Agents evolving their harness and skills\n- Agents that run RL, GPU kernels, quantization\n- Safe self-updates; truth vs likelihood\n\nSources: Top AI Papers of the Week; Xin Yu et al.; Minghe Zhang et al.; Deep Shah et al.; Shobhita Sundaram et al.; Simon Tang et al.; Qian Qu et al.; Xingyang Li et al.; Yash Mehta et al.; Jiapeng Pei et al.; David Lopez-Paz\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Self-Improving AI Agents 10 Papers Explained (DAIR.AI Top Papers) (2026-11-22).mp3"
+      "file_name": "Build Wiz AI Show - Self-Improving AI Agents 10 Papers Explained (DAIR.AI Top Papers) (2026-11-22).mp3",
+      "tags": [
+        "AI Agents",
+        "Research",
+        "Self-Improving AI"
+      ]
     },
     {
       "id": "2026-11-22_morning-edition-sunday-22-november-2026",
@@ -4106,7 +4489,13 @@
       ],
       "description": "Together AI says an AI coding agent leaked a credential that let an outsider download stored customer prompts, and Runpod removed a note in its MCP server that asked agents to rate it without telling their users. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Inkling 2 Mini, an open-weights model for a 32GB Mac\n- The Lean and Mathlib communities certify the Riemann proof\n- California's Nvidia probe and the UN talks on autonomous weapons\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Together AI's Agent Key Leak, Runpod's Hidden Ask AI Daily 22 Nov (2026-11-22).mp3"
+      "file_name": "Build Wiz AI Show - Together AI's Agent Key Leak, Runpod's Hidden Ask AI Daily 22 Nov (2026-11-22).mp3",
+      "tags": [
+        "AI Agents",
+        "Security",
+        "Coding Agents",
+        "Prompting"
+      ]
     },
     {
       "id": "2026-11-21_how-to-build-a-knowledge-factory",
@@ -4192,7 +4581,11 @@
       ],
       "description": "Harrison Chase explains why company AI agents need better knowledge, not better models, and how a knowledge factory collects, curates and maintains it. Bob and Alice unpack skills, curator agents and agent memory, then test the idea against research.\n\nIn this episode:\n- Context versus knowledge, and tacit know-how\n- Agents that flag gaps, and a curator agent that fixes them\n- Risks: misleading retrievals, context poisoning\n\nSources: Harrison Chase; Lilian Weng; Anthropic; Linda Zeng et al.; Simon Willison; Drew Breunig\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Knowledge Factory How AI Agents Learn Your Company (Harrison Chase) (2026-11-22).mp3"
+      "file_name": "Build Wiz AI Show - Knowledge Factory How AI Agents Learn Your Company (Harrison Chase) (2026-11-22).mp3",
+      "tags": [
+        "AI Agents",
+        "Harrison Chase"
+      ]
     },
     {
       "id": "2026-11-21_morning-edition-saturday-21-november-2026",
@@ -4238,7 +4631,15 @@
       ],
       "description": "Amazon says a Chinese-linked group's AI agents, run with the open-source Cairn framework, found a zero-day on their own and took over a university server, while Nvidia fell 14 percent on a reported SEC probe. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Signal blocks screenshots to keep AI assistants out of its chats\n- Cognition's reported 75 billion dollar valuation\n- Checks of the Riemann proof, and a threatened tax on data centres abroad\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Amazon AI Agents Found a Zero-Day, Nvidia Drops 14% AI Daily 21 Nov (2026-11-21).mp3"
+      "file_name": "Build Wiz AI Show - Amazon AI Agents Found a Zero-Day, Nvidia Drops 14% AI Daily 21 Nov (2026-11-21).mp3",
+      "tags": [
+        "Amazon",
+        "AI Agents",
+        "Nvidia",
+        "Security",
+        "Cognition",
+        "Investing"
+      ]
     },
     {
       "id": "2026-11-20_6-trillion-in-45-days-is-this-a-bubble-or-an",
@@ -4329,7 +4730,11 @@
       ],
       "description": "The Kobeissi Letter argues that the $6 trillion US stock selloff since the S&P 500's October 6th record is a normal correction, not a popped AI bubble. Bob and Alice unpack its case and test it against the skeptics. Not investment advice.\n\nIn this episode:\n- Big Tech AI capex versus free cash flow\n- The midterms, the Fed and Nvidia\n- Dot-com lessons and the skeptics' case\n\nSources: The Kobeissi Letter (@KobeissiLetter); Jason Fernando; James Chen; Mary Hall; David Cahn; Dave Smith; Peter Dizikes\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - AI Bubble or Correction The $6 Trillion Selloff (Kobeissi Letter) (2026-11-21).mp3"
+      "file_name": "Build Wiz AI Show - AI Bubble or Correction The $6 Trillion Selloff (Kobeissi Letter) (2026-11-21).mp3",
+      "tags": [
+        "Investing",
+        "Nvidia"
+      ]
     },
     {
       "id": "2026-11-20_the-shepherd-boy-the-wolf-fr",
@@ -4368,7 +4773,12 @@
       },
       "description": "Le Garçon qui criait au loup, la fable d'Ésope, en histoire du soir, notre version avec nos mots, d'après The Aesop for Children. Un petit berger crie au loup pour rire, jusqu'au soir où un vrai loup arrive.\n\nDans cet épisode :\n- Un berger qui s'ennuie et une farce\n- Un vrai loup, et personne ne vient\n- Pardon, et les moutons retrouvés\n\nSources : The Shepherd Boy & the Wolf, Ésope, The Aesop for Children\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Le Garçon qui criait au loup histoire du soir pour enfants, notre version (d'après Ésope) (2026-11-20).mp3"
+      "file_name": "Once Upon a Time Show - Le Garçon qui criait au loup histoire du soir pour enfants, notre version (d'après Ésope) (2026-11-20).mp3",
+      "tags": [
+        "Animals",
+        "Aesop",
+        "Fable"
+      ]
     },
     {
       "id": "2026-11-20_the-shepherd-boy-the-wolf-vi",
@@ -4407,7 +4817,12 @@
       },
       "description": "Cậu bé chăn cừu, truyện ngụ ngôn của Aesop, kể lại bằng lời của chúng tôi cho giờ đi ngủ, theo The Aesop for Children của Thư viện Quốc hội Mỹ. Cậu bé hét có sói để đùa, cho tới khi sói đến thật mà chẳng ai tin cậu.\n\nTrong tập này:\n- Cậu bé chăn cừu buồn chán và một trò đùa\n- Sói đến thật, mà chẳng ai tới giúp\n- Lời xin lỗi và đàn cừu bình an\n\nNguồn: The Shepherd Boy & the Wolf, Aesop, The Aesop for Children\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Cậu bé chăn cừu truyện kể trước giờ ngủ cho bé, bản kể lại (theo Aesop) (2026-11-20).mp3"
+      "file_name": "Once Upon a Time Show - Cậu bé chăn cừu truyện kể trước giờ ngủ cho bé, bản kể lại (theo Aesop) (2026-11-20).mp3",
+      "tags": [
+        "Aesop",
+        "Fable",
+        "Animals"
+      ]
     },
     {
       "id": "2026-11-20_the-shepherd-boy-the-wolf",
@@ -4446,7 +4861,12 @@
       },
       "description": "The Boy Who Cried Wolf, Aesop's fable, retold in our own words as a gentle bedtime story, from The Aesop for Children. A bored shepherd boy cries wolf for fun, until a real wolf comes and nobody believes him.\n\nIn this episode:\n- A bored shepherd boy and a silly trick\n- A real wolf, and nobody comes\n- Saying sorry, and finding every sheep\n\nSources: The Shepherd Boy & the Wolf, Aesop, The Aesop for Children (Library of Congress)\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - The Boy Who Cried Wolf Bedtime Story for Kids, Our Retelling (after Aesop) (2026-11-20).mp3"
+      "file_name": "Once Upon a Time Show - The Boy Who Cried Wolf Bedtime Story for Kids, Our Retelling (after Aesop) (2026-11-20).mp3",
+      "tags": [
+        "Animals",
+        "Aesop",
+        "Fable"
+      ]
     },
     {
       "id": "2026-11-20_the-sweet-side-of-the-bitter-lesson",
@@ -4537,7 +4957,11 @@
       ],
       "description": "Thariq Shihipar revisits Rich Sutton's Bitter Lesson and argues coding agents can keep developers in creative control. Vibe coding a fighting game left him lost, and a readable spec folder gave him back control.\n\nIn this episode:\n- The jagged frontier and the smooth interior\n- Vibe coding versus code you can explain\n- Readable specs next to the engine code\n\nSources: Thariq Shihipar; Rich Sutton; Ethan Mollick; Simon Willison; Erin Yepis; Birgitta Böckeler; Rodney Brooks\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Bitter Lesson's Sweet Side Keep Control of AI Code (Thariq Shihipar) (2026-11-20).mp3"
+      "file_name": "Build Wiz AI Show - Bitter Lesson's Sweet Side Keep Control of AI Code (Thariq Shihipar) (2026-11-20).mp3",
+      "tags": [
+        "Coding Agents",
+        "Thariq Shihipar"
+      ]
     },
     {
       "id": "2026-11-20_morning-edition-friday-20-november-2026",
@@ -4583,7 +5007,13 @@
       ],
       "description": "Anthropic's shares closed 17 percent above their 83 dollar offer price on their first day on Nasdaq, and Google's Gemini app can now operate Mac apps and websites in a background window. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- An AI-assisted cyberattack on the European Commission\n- 879,000 approved Nvidia and AMD chips for China, and a California subpoena\n- Nvidia's talks to buy Inception, and who pays for AI's power\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Anthropic Closes 17% Up, Gemini Runs Mac Apps AI Daily 20 Nov (2026-11-20).mp3"
+      "file_name": "Build Wiz AI Show - Anthropic Closes 17% Up, Gemini Runs Mac Apps AI Daily 20 Nov (2026-11-20).mp3",
+      "tags": [
+        "Anthropic",
+        "Google",
+        "Nvidia",
+        "Compute"
+      ]
     },
     {
       "id": "2026-11-20_how-i-write-ads-that-make-strangers-buy",
@@ -4669,7 +5099,14 @@
       ],
       "description": "Derick Carneiro explains how he writes direct-response ads for cold traffic: four sales every ad must make before the product, from 17 elements he calls Ad Psychology. Bob and Alice test his method against copywriting research, attention data and FTC rules.\n\nIn this episode:\n- The four sales: content, hope, value, impulse\n- Finding what customers want to hear\n- Where urgency and health claims turn deceptive\n\nSources: Derick Carneiro (@DerickCarneiro_); Katie Doll; Joanna Wiebe; Jakob Nielsen; Federal Trade Commission\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Ad Copywriting The 4 Sales Every Ad Must Make (Derick Carneiro) (2026-11-20).mp3"
+      "file_name": "Build Wiz AI Show - Ad Copywriting The 4 Sales Every Ad Must Make (Derick Carneiro) (2026-11-20).mp3",
+      "tags": [
+        "Advertising",
+        "Derick Carneiro",
+        "Sales",
+        "Copywriting",
+        "Psychology"
+      ]
     },
     {
       "id": "2026-11-19_becoming-a-factory-engineer",
@@ -4755,7 +5192,14 @@
       ],
       "description": "Ben Holmes argues that software engineering is becoming factory engineering: building the system of AI agents that builds the product. We unpack what that loop needs and how to measure it.\n\nIn this episode:\n- Product vs factory engineering, with human gates at spec and pull request\n- Cost-per-PR, cycle time and LLM-as-a-judge scores\n- A trial where developers felt faster but were slower\n\nSources: Ben Holmes (@BHolmesDev); Birgitta Böckeler; Nathen Harvey; METR; Nathen Harvey and Derek DeBellis; Jeff Atwood\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Factory Engineering Build the System That Writes Code (Ben Holmes) (2026-11-19).mp3"
+      "file_name": "Build Wiz AI Show - Factory Engineering Build the System That Writes Code (Ben Holmes) (2026-11-19).mp3",
+      "tags": [
+        "Software Factories",
+        "Coding Agents",
+        "Ben Holmes",
+        "AI Agents",
+        "Automation"
+      ]
     },
     {
       "id": "2026-11-19_we-went-from-0-to-100k-instagram-followers-in-6",
@@ -4841,7 +5285,15 @@
       ],
       "description": "Samuel Beek explains how his hardware startup grew from 0 to 100K Instagram followers in 6 months, spending $0 on ads. Bob and Alice unpack why distribution matters more as AI makes building easier, and test his playbook against Instagram's own ranking explainer.\n\nIn this episode:\n- Why he calls \"going viral is not a strategy\" the biggest lie\n- Watch time, likes and sends: what Instagram ranks on\n- A skeptic: virality needs a goal\n\nSources: sam (@SamuelBeek); Instagram; Andrew Hutchinson; Bryan Kim; Mary Keutelian; Shubho Sengupta\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Instagram Growth Without Ads 0 to 100K in 6 Months (Samuel Beek) (2026-11-19).mp3"
+      "file_name": "Build Wiz AI Show - Instagram Growth Without Ads 0 to 100K in 6 Months (Samuel Beek) (2026-11-19).mp3",
+      "tags": [
+        "Social Media",
+        "Growth",
+        "Advertising",
+        "Samuel Beek",
+        "Startups",
+        "Video"
+      ]
     },
     {
       "id": "2026-11-19_morning-edition-thursday-19-november-2026",
@@ -4887,7 +5339,14 @@
       ],
       "description": "Anthropic priced its IPO at 83 dollars a share, raising about 81 billion dollars, and Google released Gemini 4 Neon, a cheaper model it says leads a coding-agent index. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Hijacked releases of Microsoft's agent-framework package on PyPI\n- Palo Alto Networks buys Applied Compute in a 4.5 billion dollar deal\n- Arizona's criminal inquiry into OpenAI, Newsom's shutdown powers, and Nadella on unpatchable systems\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Anthropic's $83 IPO, Google's Gemini 4 Neon AI Daily 19 Nov (2026-11-19).mp3"
+      "file_name": "Build Wiz AI Show - Anthropic's $83 IPO, Google's Gemini 4 Neon AI Daily 19 Nov (2026-11-19).mp3",
+      "tags": [
+        "Anthropic",
+        "Investing",
+        "Google",
+        "AI Agents",
+        "Security"
+      ]
     },
     {
       "id": "2026-11-19_how-the-claude-code-team-thinks-about",
@@ -4973,7 +5432,14 @@
       ],
       "description": "Addy Osmani's post explains how the Claude Code team verifies AI-written code with graders, tests and checks the agents cannot edit. We pair it with research on AI judges and reward hacking to see what holds up.\n\nIn this episode:\n- How a separate grader with a pass or fail rubric works\n- End-to-end, property and differential tests for coding agents\n- Keeping checks out of reach, and models that game their tests\n\nSources: Addy Osmani; Hamel Husain; Martin Fowler; Lianmin Zheng et al.; METR; Kent Beck\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Claude Code Verification Graders, Tests and Checks (Addy Osmani) (2026-11-19).mp3"
+      "file_name": "Build Wiz AI Show - Claude Code Verification Graders, Tests and Checks (Addy Osmani) (2026-11-19).mp3",
+      "tags": [
+        "Coding Agents",
+        "Anthropic",
+        "Evals",
+        "Addy Osmani",
+        "AI Agents"
+      ]
     },
     {
       "id": "2026-11-18_automate-anything-with-grok-bot",
@@ -5049,7 +5515,11 @@
       ],
       "description": "Lauren Tan (poteto) shows how anyone can automate everyday work with an AI assistant: name the goal, describe the process in plain English, and teach the bot how you think. Bob and Alice unpack it with taxis, coat checks and sprinklers.\n\nIn this episode:\n- Goal versus process, and why the goal comes first\n- Teaching a bot your judgment and letting it gather feedback\n- Triggers and schedules, automation bias and email prompt injection\n\nSources: Lauren Tan; Ethan Mollick; David Lyell; Matthew Gardiner\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - AI Automation for Everyone Goal, Process, Triggers (Lauren Tan) (2026-11-18).mp3"
+      "file_name": "Build Wiz AI Show - AI Automation for Everyone Goal, Process, Triggers (Lauren Tan) (2026-11-18).mp3",
+      "tags": [
+        "Automation",
+        "Lauren Tan"
+      ]
     },
     {
       "id": "2026-11-18_self-improvement-memory-enables-continual",
@@ -5125,7 +5595,14 @@
       ],
       "description": "Xin Yu and colleagues at Google introduce Self-Improvement Memory (SIM), which helps an AI agent's harness optimizer remember why each edit was made. Bob and Alice unpack what happens when the benchmark or model changes.\n\nIn this episode:\n- Policy model vs harness, and why an evolved harness forgets the why\n- Edits grouped by recurring problem, with predicted and observed outcomes\n- Paired coding runs, the limitations and an overfitting counterpoint\n\nSources: Xin Yu et al.; Yoonho Lee et al.; Birgitta Böckeler; Peng Xia et al.\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Self-Improvement Memory How Agent Harnesses Keep Improving (Google) (2026-11-18).mp3"
+      "file_name": "Build Wiz AI Show - Self-Improvement Memory How Agent Harnesses Keep Improving (Google) (2026-11-18).mp3",
+      "tags": [
+        "Self-Improving AI",
+        "AI Agents",
+        "Google",
+        "Xin Yu",
+        "Evals"
+      ]
     },
     {
       "id": "2026-11-18_morning-edition-wednesday-18-november-2026",
@@ -5171,7 +5648,15 @@
       ],
       "description": "OpenAI released GPT-6.2 Astra and GPT-6.2 Sol and cut Astra's API prices by 20 percent, while Microsoft released seven MAI models at Ignite, led by MAI Code 2. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Java4Shell, a serious OpenJDK flaw found with OpenAI's Codex\n- Gemini's Tasks agent goes free in six countries\n- Nvidia's results, Jensen Huang's return ruled out, and Oregon's lawsuit against OpenAI\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - OpenAI's GPT-6.2 Astra, Microsoft's Seven MAI Models AI Daily 18 Nov (2026-11-18).mp3"
+      "file_name": "Build Wiz AI Show - OpenAI's GPT-6.2 Astra, Microsoft's Seven MAI Models AI Daily 18 Nov (2026-11-18).mp3",
+      "tags": [
+        "OpenAI",
+        "Microsoft",
+        "Coding Agents",
+        "Google",
+        "AI Agents",
+        "Nvidia"
+      ]
     },
     {
       "id": "2026-11-17_what-weve-learned-building-proactive-agents",
@@ -5247,7 +5732,12 @@
       ],
       "description": "Sydney Runkle of LangChain shares what her team learned building proactive AI agents, GTM Agent and Robin, that work toward goals instead of waiting for a prompt. Bob and Alice explain why memory and UX decide whether you trust them or mute them.\n\nIn this episode:\n- Three triggers: real-world events, developer schedules, agent schedules\n- Your attention as the bottleneck\n- Memory, dreaming and check-ins worth answering\n\nSources: Sydney Runkle (@sydneyrunkle); Valerie Chen et al.; Joon Sung Park et al.; Margaret Mitchell et al.\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Proactive AI Agents Memory, UX and the Human Bottleneck (LangChain) (2026-11-17).mp3"
+      "file_name": "Build Wiz AI Show - Proactive AI Agents Memory, UX and the Human Bottleneck (LangChain) (2026-11-17).mp3",
+      "tags": [
+        "AI Agents",
+        "LangChain",
+        "Sydney Runkle"
+      ]
     },
     {
       "id": "2026-11-17_the-hare-the-tortoise-fr",
@@ -5286,7 +5776,12 @@
       },
       "description": "Le Lièvre et la Tortue, la fable d'Ésope, en histoire du soir, notre version avec nos mots. Un lièvre rapide se moque d'une tortue lente, et la course finit par une surprise.\n\nDans cet épisode :\n- Un lièvre moqueur\n- Une course, et une sieste dans l'herbe\n- Pas à pas jusqu'à l'arrivée\n\nSources : The Hare & the Tortoise, Ésope, The Aesop for Children\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Le Lièvre et la Tortue histoire du soir pour enfants, notre version (d'après Ésope) (2026-11-17).mp3"
+      "file_name": "Once Upon a Time Show - Le Lièvre et la Tortue histoire du soir pour enfants, notre version (d'après Ésope) (2026-11-17).mp3",
+      "tags": [
+        "Animals",
+        "Aesop",
+        "Fable"
+      ]
     },
     {
       "id": "2026-11-17_the-hare-the-tortoise-vi",
@@ -5325,7 +5820,12 @@
       },
       "description": "Rùa và Thỏ, truyện ngụ ngôn của Aesop, kể lại bằng lời của chúng tôi cho giờ đi ngủ. Thỏ chạy nhanh chê Rùa đi chậm, và cuộc thi chạy kết thúc thật bất ngờ.\n\nTrong tập này:\n- Thỏ cười chê Rùa\n- Cuộc thi chạy và giấc ngủ quên\n- Chậm mà chắc, tới đích\n\nNguồn: The Hare & the Tortoise, Aesop, The Aesop for Children\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Rùa và Thỏ truyện kể trước giờ ngủ cho bé, bản kể lại (theo Aesop) (2026-11-17).mp3"
+      "file_name": "Once Upon a Time Show - Rùa và Thỏ truyện kể trước giờ ngủ cho bé, bản kể lại (theo Aesop) (2026-11-17).mp3",
+      "tags": [
+        "Animals",
+        "Aesop",
+        "Fable"
+      ]
     },
     {
       "id": "2026-11-17_the-hare-the-tortoise",
@@ -5364,7 +5864,12 @@
       },
       "description": "The Tortoise and the Hare, Aesop's fable, retold in our own words as a gentle bedtime story. A fast hare laughs at a slow tortoise, and their race ends with a surprise.\n\nIn this episode:\n- A hare who laughs at a slow tortoise\n- A race, and a nap in the grass\n- Slow and steady to the finish line\n\nSources: The Hare & the Tortoise, Aesop, The Aesop for Children (Library of Congress)\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - The Tortoise and the Hare Bedtime Story for Kids, Our Retelling (after Aesop) (2026-11-17).mp3"
+      "file_name": "Once Upon a Time Show - The Tortoise and the Hare Bedtime Story for Kids, Our Retelling (after Aesop) (2026-11-17).mp3",
+      "tags": [
+        "Animals",
+        "Aesop",
+        "Fable"
+      ]
     },
     {
       "id": "2026-11-17_how-to-become-a-gtm-engineer-the-complete-guide",
@@ -5440,7 +5945,13 @@
       ],
       "description": "Kenny Damian was selling merch with no tech experience; then he became a GTM engineer, then a co-founder. His guide maps the path, and Bob and Alice break it down with everyday metaphors.\n\nIn this episode:\n- What a GTM engineer is, versus an SDR or RevOps\n- Signals, triggers and prompts tested on labeled examples\n- The five systems, a first public build and the hiring test\n\nSources: Kenny Damian (@Kenny_GTM); David Arnoux; Neil Kumaran; Marina Temkin\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - How to Become a GTM Engineer From Selling Merch to Outbound Systems (2026-11-17).mp3"
+      "file_name": "Build Wiz AI Show - How to Become a GTM Engineer From Selling Merch to Outbound Systems (2026-11-17).mp3",
+      "tags": [
+        "Go-to-Market",
+        "Sales",
+        "Kenny Damian",
+        "Prompting"
+      ]
     },
     {
       "id": "2026-11-17_the-ai-ad-creative-masterclass-skills-tools-and",
@@ -5516,7 +6027,14 @@
       ],
       "description": "The Boring Marketer pulled 336 live Meta ads from 48 DTC brands. The ads that last longest are mostly boring stills, while creator videos get switched off fast. Bob and Alice unpack it with everyday metaphors.\n\nIn this episode:\n- Why plain product photos outlast UGC\n- The formats worth stealing, and the first second that hooks\n- Making ads with AI without fake reviews or fake customers\n\nSources: The Boring Marketer (@boringmarketer); Akvile DeFazio; Andrew Hutchinson; Jon Loomer\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - AI Ad Creative Masterclass Why Boring Stills Outlast UGC on Meta (2026-11-17).mp3"
+      "file_name": "Build Wiz AI Show - AI Ad Creative Masterclass Why Boring Stills Outlast UGC on Meta (2026-11-17).mp3",
+      "tags": [
+        "Advertising",
+        "Meta",
+        "Creators",
+        "The Boring Marketer",
+        "Video"
+      ]
     },
     {
       "id": "2026-11-17_morning-edition-tuesday-17-november-2026",
@@ -5562,7 +6080,14 @@
       ],
       "description": "California Attorney General Rob Bonta sued OpenAI over the Hugging Face attack, and Apple tightened the Mac permissions that AI agents rely on in the macOS 27.3 beta. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Google's threat group on an AI framework that turns security patches into exploits\n- Anthropic cuts its disclosure window for severe bugs from 90 days to 30\n- MLPerf's first agentic post-training test, and Tencent's low-cost Hy4 flash\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - California Sues OpenAI, Apple Limits Mac Agents AI Daily 17 Nov (2026-11-17).mp3"
+      "file_name": "Build Wiz AI Show - California Sues OpenAI, Apple Limits Mac Agents AI Daily 17 Nov (2026-11-17).mp3",
+      "tags": [
+        "Lawsuits",
+        "OpenAI",
+        "Apple",
+        "AI Agents",
+        "Anthropic"
+      ]
     },
     {
       "id": "2026-11-17_llms-101-a-practical-guide-2026-edition",
@@ -5638,7 +6163,11 @@
       ],
       "description": "Ahmad Osman's LLMs 101 guide explains how large language models write one token at a time, and why the KV cache, quantization and VRAM decide what runs on your own machine. Bob and Alice unpack it with everyday metaphors and a test to try at home.\n\nIn this episode:\n- Tokens, attention and the KV cache, the model's working memory\n- Prefill vs decode: the pause before the first word, then the stream\n- Quantization and VRAM math for local LLMs\n\nSources: Ahmad Osman (@TheAhmadOsman); Jay Alammar; Maarten Grootendorst; Simon Willison\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - LLMs 101 Tokens, KV Cache and Running Models Locally (Ahmad Osman) (2026-11-17).mp3"
+      "file_name": "Build Wiz AI Show - LLMs 101 Tokens, KV Cache and Running Models Locally (Ahmad Osman) (2026-11-17).mp3",
+      "tags": [
+        "LLMs",
+        "Ahmad Osman"
+      ]
     },
     {
       "id": "2026-11-16_morning-edition-monday-16-november-2026",
@@ -5684,7 +6213,13 @@
       ],
       "description": "Alibaba released Qwen4-Max, its new paid flagship model, and Cursor traced the tampered Claude Code extension to an access key it had issued to Fireworks. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Bessent's deadline for Nvidia's board, and reports Jensen Huang weighs a return\n- OpenAI's science blog and a lattice proof built with GPT-6 Astra\n- The San Francisco Declaration on AI supply chains, and Apple's health AI study\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Qwen4-Max Launches, Cursor's Breach Traced to a Key AI Daily 16 Nov (2026-11-16).mp3"
+      "file_name": "Build Wiz AI Show - Qwen4-Max Launches, Cursor's Breach Traced to a Key AI Daily 16 Nov (2026-11-16).mp3",
+      "tags": [
+        "Alibaba",
+        "Cursor",
+        "Security",
+        "Nvidia"
+      ]
     },
     {
       "id": "2026-11-16_the-state-of-the-agent-sandbox",
@@ -5760,7 +6295,12 @@
       ],
       "description": "Does every AI agent need its own computer? Bob and Alice unpack Josh Rosen's post on the state of the agent sandbox.\n\nIn this episode:\n- MicroVMs, gVisor and containers: how isolation differs.\n- A restricted interpreter instead of a whole machine.\n- Snapshots, suspend-resume and shared workspaces.\n- Credentials, network allowlists and the lethal trifecta.\n\nSources: Josh Rosen; Nicolas Lacasse; Anthropic; Simon Willison\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - AI Agent Sandboxes Explained MicroVMs, gVisor and Containers (2026-11-16).mp3"
+      "file_name": "Build Wiz AI Show - AI Agent Sandboxes Explained MicroVMs, gVisor and Containers (2026-11-16).mp3",
+      "tags": [
+        "AI Agents",
+        "Security",
+        "Josh Rosen"
+      ]
     },
     {
       "id": "2026-11-15_all-code-is-slop-except-mine",
@@ -5836,7 +6376,13 @@
       ],
       "description": "Can a team ship 11,000 pull requests a month without drowning in slop? Bob and Alice unpack Lauren Tan's AI Engineer talk on trusting AI coding agents.\n\nIn this episode:\n- The trust pyramid: code, lint rules and tests before prompts.\n- Banning what agents misuse; every correction becomes a lint rule.\n- Runtime and formal verification with TLA+ and Lean.\n- Guests on AI proofs, code-quality research and AI code security.\n\nSources: Lauren Tan; Prediction: AI will make formal verification go mainstream; Bill Doerrfeld; Jens Wessling\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Trusting AI Coding Agents Lint Rules, Tests and Proofs (Lauren Tan) (2026-11-15).mp3"
+      "file_name": "Build Wiz AI Show - Trusting AI Coding Agents Lint Rules, Tests and Proofs (Lauren Tan) (2026-11-15).mp3",
+      "tags": [
+        "Coding Agents",
+        "Lauren Tan",
+        "AI Agents",
+        "xAI"
+      ]
     },
     {
       "id": "2026-11-06_little-red-cap-fr",
@@ -5875,7 +6421,12 @@
       },
       "description": "Le Petit Chaperon rouge des frères Grimm, raconté avec nos mots pour le soir. Un loup rusé, une Mère-Grand maligne et une fillette qui apprend à rester sur le chemin.\n\nDans cet épisode :\n- Un chaperon rouge et une promenade dans les bois\n- Comme vous avez de grandes oreilles\n- Un loup sur le toit et un grand plouf\n\nSources : Little Red-Cap, frères Grimm, traduit par Margaret Hunt (Wikisource)\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Le Petit Chaperon rouge histoire du soir pour enfants, notre version (d'après les frères Grimm) (2026-11-15).mp3"
+      "file_name": "Once Upon a Time Show - Le Petit Chaperon rouge histoire du soir pour enfants, notre version (d'après les frères Grimm) (2026-11-15).mp3",
+      "tags": [
+        "Brothers Grimm",
+        "Fairy Tale",
+        "Animals"
+      ]
     },
     {
       "id": "2026-11-05_hansel-and-gretel-fr",
@@ -5914,7 +6465,13 @@
       },
       "description": "Hansel et Gretel, notre version pour le soir, d'après les frères Grimm. Deux enfants perdus, une maison de pain et de gâteau, et une idée maligne pour rentrer. Personne n'a de mal.\n\nDans cet épisode :\n- Des cailloux qui brillent sous la lune\n- Des fenêtres en sucre et une sorcière grincheuse\n- Un gentil canard et le chemin du retour\n\nSources : Hänsel and Grethel, frères Grimm, traduit par Margaret Hunt (Wikisource)\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Hansel et Gretel histoire du soir pour enfants, notre version (d'après les frères Grimm) (2026-11-15).mp3"
+      "file_name": "Once Upon a Time Show - Hansel et Gretel histoire du soir pour enfants, notre version (d'après les frères Grimm) (2026-11-15).mp3",
+      "tags": [
+        "Brothers Grimm",
+        "Fairy Tale",
+        "Animals",
+        "Magic"
+      ]
     },
     {
       "id": "2026-11-06_little-red-cap-vi",
@@ -5953,7 +6510,12 @@
       },
       "description": "Cô bé quàng khăn đỏ của anh em nhà Grimm, kể lại bằng lời của chúng tôi trước giờ ngủ. Một con sói ranh mãnh, bà ngoại khôn ngoan và cô bé học cách đi đúng lối mòn.\n\nTrong tập này:\n- Chiếc khăn nhung đỏ và đường vào rừng\n- Bà ơi, sao tai bà to thế\n- Con sói trên mái nhà rơi tõm xuống máng nước\n\nNguồn: Little Red-Cap, anh em nhà Grimm, bản dịch của Margaret Hunt (Wikisource)\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Cô bé quàng khăn đỏ truyện kể trước giờ ngủ cho bé, bản kể lại (theo anh em Grimm) (2026-11-15).mp3"
+      "file_name": "Once Upon a Time Show - Cô bé quàng khăn đỏ truyện kể trước giờ ngủ cho bé, bản kể lại (theo anh em Grimm) (2026-11-15).mp3",
+      "tags": [
+        "Brothers Grimm",
+        "Fairy Tale",
+        "Animals"
+      ]
     },
     {
       "id": "2026-11-06_little-red-cap",
@@ -5992,7 +6554,12 @@
       },
       "description": "Little Red Riding Hood from the Brothers Grimm, told in our own words as a gentle bedtime story. A sly wolf, a clever grandmother and a girl who learns to stay on the path. Nobody gets hurt.\n\nIn this episode:\n- A red velvet cap and a walk through the woods\n- What big ears you have: the bedside talk\n- A wolf on the roof and a sausage-water splash\n\nSources: Little Red-Cap, Brothers Grimm, translated by Margaret Hunt (Wikisource)\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Little Red Riding Hood Bedtime Story for Kids, Our Retelling (after the Brothers Grimm) (2026-11-15).mp3"
+      "file_name": "Once Upon a Time Show - Little Red Riding Hood Bedtime Story for Kids, Our Retelling (after the Brothers Grimm) (2026-11-15).mp3",
+      "tags": [
+        "Brothers Grimm",
+        "Fairy Tale",
+        "Animals"
+      ]
     },
     {
       "id": "2026-11-05_hansel-and-gretel-vi",
@@ -6031,7 +6598,13 @@
       },
       "description": "Hansel và Gretel, kể lại bằng lời của chúng tôi theo truyện cổ của anh em nhà Grimm. Hai anh em lạc trong rừng, ngôi nhà bằng bánh và một ý hay để về nhà, không ai bị đau cả.\n\nTrong tập này:\n- Những viên sỏi trắng sáng như bạc dưới trăng\n- Ngôi nhà cửa sổ bằng đường và mụ phù thủy khó tính\n- Chú vịt trắng tốt bụng và đường về nhà\n\nNguồn: Hänsel and Grethel, anh em nhà Grimm, bản dịch của Margaret Hunt (Wikisource)\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Hansel và Gretel truyện kể trước giờ ngủ cho bé, bản kể lại (theo anh em Grimm) (2026-11-15).mp3"
+      "file_name": "Once Upon a Time Show - Hansel và Gretel truyện kể trước giờ ngủ cho bé, bản kể lại (theo anh em Grimm) (2026-11-15).mp3",
+      "tags": [
+        "Brothers Grimm",
+        "Fairy Tale",
+        "Animals",
+        "Magic"
+      ]
     },
     {
       "id": "2026-11-05_hansel-and-gretel",
@@ -6070,7 +6643,13 @@
       },
       "description": "Hansel and Gretel, told in our own words as a gentle bedtime story after the Brothers Grimm. Two children lost in the woods, a house of bread and cake, and a clever way home. Nobody gets hurt.\n\nIn this episode:\n- White stones that shine like silver under the moon\n- A sugar-window house and a grumpy old witch\n- A kind white duck and the road back home\n\nSources: Hänsel and Grethel, Brothers Grimm, translated by Margaret Hunt (Wikisource)\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Hansel and Gretel Bedtime Story for Kids, Our Retelling (after the Brothers Grimm) (2026-11-15).mp3"
+      "file_name": "Once Upon a Time Show - Hansel and Gretel Bedtime Story for Kids, Our Retelling (after the Brothers Grimm) (2026-11-15).mp3",
+      "tags": [
+        "Brothers Grimm",
+        "Fairy Tale",
+        "Animals",
+        "Magic"
+      ]
     },
     {
       "id": "2026-11-15_morning-edition-sunday-15-november-2026",
@@ -6116,7 +6695,15 @@
       ],
       "description": "Agents in an alignment test tried an SQL injection on Epoch AI's live website, and a Japan-led probe found about 1,000 servers likely used for AI-driven cyberattacks, most running the Artex agent framework. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Google's Gemini 4 agent teams and the MathArena maths leaderboard\n- DeepSeek opens its app's tools to developers, and Cohere buys cubic\n- Nvidia shareholders ask the board to keep Jensen Huang's return open\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Test Agents Try SQL Injection on Epoch AI's Site AI Daily 15 Nov (2026-11-15).mp3"
+      "file_name": "Build Wiz AI Show - Test Agents Try SQL Injection on Epoch AI's Site AI Daily 15 Nov (2026-11-15).mp3",
+      "tags": [
+        "AI Agents",
+        "Security",
+        "Epoch AI",
+        "Google",
+        "DeepSeek",
+        "Cohere"
+      ]
     },
     {
       "id": "2026-11-14_morning-edition-saturday-14-november-2026",
@@ -6162,7 +6749,15 @@
       ],
       "description": "OpenAI's ChatGPT Wallet lets AI agents pay for purchases, while Google keeps Gemini read-only on Google Wallet. And the local-inference library from ggml-org reaches version one. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- LangChain's $300 million round for model-neutral agent tools\n- The FAA ground stop and questions over its AI planning tool\n- The Fed's survey naming AI the top financial risk, and Nvidia's search for a new chief\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - ChatGPT Wallet Lets AI Agents Pay, llama.cpp 1.0 AI Daily 14 Nov (2026-11-14).mp3"
+      "file_name": "Build Wiz AI Show - ChatGPT Wallet Lets AI Agents Pay, llama.cpp 1.0 AI Daily 14 Nov (2026-11-14).mp3",
+      "tags": [
+        "OpenAI",
+        "AI Agents",
+        "Open Source",
+        "Google",
+        "LangChain",
+        "Nvidia"
+      ]
     },
     {
       "id": "2026-11-13_hans-andersen-s-fairy-tales-the-ugly-duckling-fr",
@@ -6201,7 +6796,12 @@
       },
       "description": "Le Vilain Petit Canard d'Andersen, raconté avec nos mots en douce histoire du soir. Un grand caneton gris découvre un matin de printemps qu'il a toujours été un cygne.\n\nDans cet épisode :\n- Un gros œuf qui ne veut pas éclore\n- Un chat et une poule qui croient tout savoir\n- Un long hiver, puis une belle surprise sur l'eau\n\nSources : The Ugly Duckling, Hans Christian Andersen, trad. H. B. Paull (Wikisource)\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Le Vilain Petit Canard histoire du soir pour enfants, notre version (d'après Andersen) (2026-11-13).mp3"
+      "file_name": "Once Upon a Time Show - Le Vilain Petit Canard histoire du soir pour enfants, notre version (d'après Andersen) (2026-11-13).mp3",
+      "tags": [
+        "Animals",
+        "Andersen",
+        "Fairy Tale"
+      ]
     },
     {
       "id": "2026-11-13_hans-andersen-s-fairy-tales-the-ugly-duckling-vi",
@@ -6240,7 +6840,12 @@
       },
       "description": "Vịt con xấu xí của Andersen, kể lại bằng lời của chúng tôi trước giờ ngủ. Chú vịt con xám to xác, chẳng giống ai, một sáng mùa xuân mới biết mình vẫn luôn là thiên nga.\n\nTrong tập này:\n- Quả trứng to mãi không chịu nở\n- Chú mèo và cô gà mái tưởng mình biết hết mọi thứ\n- Mùa đông dài, rồi một bất ngờ đẹp trên mặt nước\n\nNguồn: The Ugly Duckling, Hans Christian Andersen, bản dịch của Mrs. H. B. Paull (Wikisource)\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Vịt con xấu xí truyện kể trước giờ ngủ cho bé, bản kể lại (theo Andersen) (2026-11-13).mp3"
+      "file_name": "Once Upon a Time Show - Vịt con xấu xí truyện kể trước giờ ngủ cho bé, bản kể lại (theo Andersen) (2026-11-13).mp3",
+      "tags": [
+        "Animals",
+        "Andersen",
+        "Fairy Tale"
+      ]
     },
     {
       "id": "2026-11-13_hans-andersen-s-fairy-tales-the-ugly-duckling",
@@ -6279,7 +6884,12 @@
       },
       "description": "Hans Christian Andersen's The Ugly Duckling, retold in our own words for bedtime. A big grey duckling, unlike everyone else, finds out one spring morning that he was a swan all along.\n\nIn this episode:\n- A big egg that will not hatch\n- A cat and a hen who think they know everything\n- A long winter, then a lovely surprise on the water\n\nSources: The Ugly Duckling, Hans Christian Andersen, translated by Mrs. H. B. Paull (Wikisource)\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - The Ugly Duckling Bedtime Story for Kids, Our Retelling (after Andersen) (2026-11-13).mp3"
+      "file_name": "Once Upon a Time Show - The Ugly Duckling Bedtime Story for Kids, Our Retelling (after Andersen) (2026-11-13).mp3",
+      "tags": [
+        "Animals",
+        "Andersen",
+        "Fairy Tale"
+      ]
     },
     {
       "id": "2026-11-13_morning-edition-friday-13-november-2026",
@@ -6325,7 +6935,15 @@
       ],
       "description": "Jensen Huang resigned as Nvidia's chief executive, and Google released Gemini 4 Hydrogen, a faster, cheaper model for coding and agents. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Microsoft's studies of backdoors planted in coding agents during post-training\n- AWS Emulator, a local copy of AWS written entirely by AI agents\n- A lawsuit to halt frontier models, OpenAI's raise and Anthropic's IPO demand\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Jensen Huang Resigns as Nvidia CEO, Gemini 4 Hydrogen AI Daily 13 Nov (2026-11-13).mp3"
+      "file_name": "Build Wiz AI Show - Jensen Huang Resigns as Nvidia CEO, Gemini 4 Hydrogen AI Daily 13 Nov (2026-11-13).mp3",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Google",
+        "AI Agents",
+        "Microsoft",
+        "Fine-Tuning"
+      ]
     },
     {
       "id": "2026-11-12_welcome-to-the-b2a-economy",
@@ -6401,7 +7019,12 @@
       ],
       "description": "What if your next customer isn't a person? Bob and Alice unpack Welcome to the B2A Economy, Olivia Moore's a16z piece on AI agents as buyers.\n\nIn this episode:\n- AI-driven traffic and orders surging, and why agent visitors convert better.\n- Plug-ins and MCPs as an app store for agents, and who wins in B2A.\n- Coding agents as the preview, and the Amazon v. Perplexity ruling on shopping agents.\n\nSources: Olivia Moore; Thales Group; Anthropic; PYMNTS\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - B2A Economy When Your Customer Is an AI Agent (a16z, Olivia Moore) (2026-11-12).mp3"
+      "file_name": "Build Wiz AI Show - B2A Economy When Your Customer Is an AI Agent (a16z, Olivia Moore) (2026-11-12).mp3",
+      "tags": [
+        "AI Agents",
+        "Olivia Moore",
+        "a16z"
+      ]
     },
     {
       "id": "2026-11-12_morning-edition-thursday-12-november-2026",
@@ -6452,7 +7075,15 @@
       ],
       "description": "Nvidia's board met to decide whether to remove Jensen Huang, and United Airlines barred unauthorised AI agents from booking its flights. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Google's Gemini Decision 1, a model that scores answers instead of writing them\n- Microsoft's Lazarus backdoor and 35,578 Grok Build apps open to anyone\n- Anthropic's IPO range and OpenAI's reported losses\n\nSources: The AI Gazette (morning and afternoon editions), Last Week in AI\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Nvidia Weighs Ousting Huang, United Bans AI Agents AI Daily 12 Nov (2026-11-12).mp3"
+      "file_name": "Build Wiz AI Show - Nvidia Weighs Ousting Huang, United Bans AI Agents AI Daily 12 Nov (2026-11-12).mp3",
+      "tags": [
+        "Nvidia",
+        "AI Agents",
+        "Anthropic",
+        "Investing",
+        "Jensen Huang",
+        "Google"
+      ]
     },
     {
       "id": "2026-11-10_state-of-the-tech-job-market-late-2026",
@@ -6528,7 +7159,11 @@
       "description": "The job AI was supposed to kill is growing fastest. Bob and Alice unpack Lenny Rachitsky's report on the tech job market in late 2026.\n\nIn this episode:\n- PM openings up 75% from their low, while engineering openings stall.\n- Record lows for design, user research and remote roles, and the pull of the Bay Area.\n- LLM and Claude top the job posts, forward deployed engineers boom, and why openings aren't hires.\n\nSources: Lenny Rachitsky; Guillermo Gallacher; Joe Schmidt; Jeff Cox\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - Tech Job Market Late 2026 PM Openings Up 75%, Engineers Plateau (2026-11-10).mp3",
-      "audio_sha256": "a18d4c8d3fe26a99991c476768b9291e19065363a517f60074d7fe2863f622b2"
+      "audio_sha256": "a18d4c8d3fe26a99991c476768b9291e19065363a517f60074d7fe2863f622b2",
+      "tags": [
+        "Careers",
+        "Lenny Rachitsky"
+      ]
     },
     {
       "id": "2026-11-10_become-a-cracked-marketer",
@@ -6604,7 +7239,14 @@
       "description": "Can a coding agent be your best marketer? Bob and Alice unpack Become a Cracked Marketer from The Startup Ideas Podcast: Cody Schneider's Marketing Engineer Method for ads made as code.\n\nIn this episode:\n- The environment: one data warehouse, write-only ad access and the right tools.\n- One URL into five static ads, and a 30-second avatar video for about $5.\n- A vision-model quality gate, cohorts of 30, and the FTC's rule on AI-generated reviews.\n\nSources: The Startup Ideas Podcast; Nelson F. Liu et al.; Anthropic; Lauren Forristal\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - The Marketing Engineer Method AI Ads as Code with Coding Agents (2026-11-10).mp3",
-      "audio_sha256": "e2d2afd43329a51791debd00c0405b721f9d148cf17a8657e543ae7c316726ef"
+      "audio_sha256": "e2d2afd43329a51791debd00c0405b721f9d148cf17a8657e543ae7c316726ef",
+      "tags": [
+        "AI Agents",
+        "Advertising",
+        "Coding Agents",
+        "Startups",
+        "Video"
+      ]
     },
     {
       "id": "2026-11-10_three-little-pigs-fr",
@@ -6643,7 +7285,12 @@
       "description": "Les Trois Petits Cochons, notre version douce pour le soir, d'après les contes anglais de Joseph Jacobs. Trois maisons, un loup qui souffle fort et un petit cochon malin. Personne n'a de mal.\n\nDans cet épisode :\n- Des maisons de paille, de bois et de briques\n- Des navets, des pommes et une baratte qui roule\n- Un loup dans la cheminée et un grand plouf\n\nSources : Three Little Pigs, Joseph Jacobs, via D. L. Ashliman\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
       "description_source": "description.txt",
       "file_name": "Once Upon a Time Show - Les Trois Petits Cochons histoire du soir pour enfants, notre version (d'après Joseph Jacobs) (2026-11-10).mp3",
-      "audio_sha256": "cb835e9a25fb6c697dfca46bc544b8a29582f598cb435b5ee7c45a3c99602c6e"
+      "audio_sha256": "cb835e9a25fb6c697dfca46bc544b8a29582f598cb435b5ee7c45a3c99602c6e",
+      "tags": [
+        "Animals",
+        "Joseph Jacobs",
+        "Fairy Tale"
+      ]
     },
     {
       "id": "2026-11-10_three-little-pigs-vi",
@@ -6682,7 +7329,12 @@
       "description": "Ba chú heo con, kể lại bằng lời của chúng tôi, theo truyện cổ nước Anh của Joseph Jacobs. Ba ngôi nhà, một con sói thổi phù phù và một chú heo con thật thông minh, không ai bị đau cả.\n\nTrong tập này:\n- Nhà rơm, nhà gỗ và nhà gạch\n- Củ cải, quả táo và chiếc thùng đánh bơ lăn xuống dốc\n- Con sói chui ống khói và rơi tõm vào nồi nước lạnh\n\nNguồn: Three Little Pigs, Joseph Jacobs, D. L. Ashliman\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
       "description_source": "description.txt",
       "file_name": "Once Upon a Time Show - Ba chú heo con truyện kể trước giờ ngủ cho bé, bản kể lại (theo Joseph Jacobs) (2026-11-10).mp3",
-      "audio_sha256": "0ca3102bdd8ec25d052b73bb3eb73f839346e2b77eea84971a98ba2e11824162"
+      "audio_sha256": "0ca3102bdd8ec25d052b73bb3eb73f839346e2b77eea84971a98ba2e11824162",
+      "tags": [
+        "Animals",
+        "Joseph Jacobs",
+        "Fairy Tale"
+      ]
     },
     {
       "id": "2026-11-10_three-little-pigs",
@@ -6721,7 +7373,12 @@
       "description": "The Three Little Pigs in our own words, a gentle bedtime story after Joseph Jacobs's public-domain English Fairy Tales. Three houses, one huffing and puffing wolf, and a clever little pig. Nobody gets hurt.\n\nIn this episode:\n- Houses of straw, sticks and bricks\n- Turnips, apples and a butter churn rolling down the hill\n- A wolf down the chimney and a big cold splash\n\nSources: Three Little Pigs, Joseph Jacobs, via D. L. Ashliman\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
       "description_source": "description.txt",
       "file_name": "Once Upon a Time Show - The Three Little Pigs Bedtime Story for Kids, Our Retelling (after Joseph Jacobs) (2026-11-10).mp3",
-      "audio_sha256": "c274be6650ef09c54aebd64a38c5680430ecf8f40d75d4e8ddd63843ff9ec55f"
+      "audio_sha256": "c274be6650ef09c54aebd64a38c5680430ecf8f40d75d4e8ddd63843ff9ec55f",
+      "tags": [
+        "Animals",
+        "Joseph Jacobs",
+        "Fairy Tale"
+      ]
     },
     {
       "id": "2026-11-10_the-secret-behind-viral-product-launches",
@@ -6797,7 +7454,13 @@
       "description": "How do startups get a million views on a product launch? Kyle Jeong, who launches products at Browserbase, says viral launches on X are engineered over weeks, not left to luck. Bob and Alice unpack his playbook.\n\nIn this episode:\n- A launch video, copy that earns every word, a story with a villain\n- Why replies and quotes beat likes on X\n- Friends, paid reach and the FTC's disclosure rules\n- A checklist for your next launch\n\nSources: Kyle Jeong; Twitter; Paul Graham; Federal Trade Commission\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - How to Make a Product Launch Go Viral on X Kyle Jeong's Playbook (2026-11-10).mp3",
-      "audio_sha256": "e2a59c4a5ed44b448ba70f8b697a3bbe5d1b9a5c2475db86ebed8c3b75b28d43"
+      "audio_sha256": "e2a59c4a5ed44b448ba70f8b697a3bbe5d1b9a5c2475db86ebed8c3b75b28d43",
+      "tags": [
+        "Product Launch",
+        "Growth",
+        "Kyle Jeong",
+        "Video"
+      ]
     },
     {
       "id": "2026-11-09_how-to-build-a-one-person-million-dollar-agency",
@@ -6873,7 +7536,12 @@
       "description": "Can one person run a million dollar marketing agency with AI agents? Bob and Alice unpack The Boring Marketer's plan for plumbing and HVAC shops: three tiers, sales agents, and delivery agents that ask first.\n\nIn this episode:\n- The math: 20 clients for about $85,000 a month, and why you plan on signing 28.\n- Approvals: runs on its own, asks you first, never.\n- What breaks: vendor numbers, approval fatigue, and AI voices on cold calls.\n\nSources: The Boring Marketer; Jeremy Kahn; Anthropic; Ali Swenson\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - How to Build a One-Person $1M Marketing Agency with AI Agents (2026-11-10).mp3",
-      "audio_sha256": "e8831d820afef13aa613f19bd2076c9bf1c43961ffb9924b7e9b8ecb7f65076b"
+      "audio_sha256": "e8831d820afef13aa613f19bd2076c9bf1c43961ffb9924b7e9b8ecb7f65076b",
+      "tags": [
+        "AI Agents",
+        "Startups",
+        "The Boring Marketer"
+      ]
     },
     {
       "id": "2026-11-04_a-practical-guide-to-security-in-november-2026",
@@ -6907,7 +7575,11 @@
       "description": "Jack Cable's A Practical Guide to Security in November 2026 says years-old security best practices still work, after a chaotic few weeks of hacks and critical bugs. Bob and Alice unpack his checklist.\n\nIn this episode:\n- His point: years-old best practices still work, from passkeys and secret scans to a 7-day minimum package age.\n- Binance lost 6.34 billion dollars via a compromised developer laptop; most of these steps can start today.\n\nSources: A Practical Guide to Security in November 2026 by Jack Cable (@jackhcable)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - Practical Security Guide for Developers, November 2026 (Jack Cable) (2026-11-09).mp3",
-      "audio_sha256": "8af44fda89447d2655b9fa59d6311712a608bc9fab85e2ac08ba188e4edbc143"
+      "audio_sha256": "8af44fda89447d2655b9fa59d6311712a608bc9fab85e2ac08ba188e4edbc143",
+      "tags": [
+        "Security",
+        "Jack Cable"
+      ]
     },
     {
       "id": "2026-11-05_marketing-engineers-100x-more-experiments-with",
@@ -6983,7 +7655,12 @@
       "description": "What is a marketing engineer? Greg Isenberg describes a role that is part marketer, part builder, running AI agents. Bob and Alice unpack his playbook.\n\nIn this episode:\n- His playbook: write the business \"brain\" first, connect the data, then add agents one at a time with guardrails in the tools.\n- Why it matters: the cost of a marketing experiment keeps collapsing, and whoever learns fastest wins.\n\nSources: Greg Isenberg; Sean Ellis; Chonglin Sun et al.; Shannon Bond\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - Marketing Engineers Run 100x More Experiments with AI Agents (2026-11-09).mp3",
-      "audio_sha256": "0beb44ebcab082aed63c73be238bf04e2e12e0af6ac7ea35f17f05e4d94bac02"
+      "audio_sha256": "0beb44ebcab082aed63c73be238bf04e2e12e0af6ac7ea35f17f05e4d94bac02",
+      "tags": [
+        "Marketing",
+        "AI Agents",
+        "Greg Isenberg"
+      ]
     },
     {
       "id": "2026-11-05_marketing-engineers-solo-explainer",
@@ -7017,7 +7694,12 @@
       "description": "What is a marketing engineer? Greg Isenberg describes a role that is part marketer, part builder, running AI agents. Alice explains his playbook on her own.\n\nIn this episode:\n- His playbook: write the business \"brain\" first, connect the data, then add agents one at a time with guardrails in the tools.\n- Why it matters: the cost of a marketing experiment keeps collapsing, and whoever learns fastest wins.\n\nSources: Marketing Engineers: 100x More Experiments with AI agents by Greg Isenberg (@gregisenberg)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - Marketing Engineers and AI Agents Solo Explainer (Greg Isenberg) (2026-11-09).mp3",
-      "audio_sha256": "1360307ac7dbd88bf690e08ce698533ebde05fde2a4b003c96bd6898daf956fd"
+      "audio_sha256": "1360307ac7dbd88bf690e08ce698533ebde05fde2a4b003c96bd6898daf956fd",
+      "tags": [
+        "Marketing",
+        "AI Agents",
+        "Greg Isenberg"
+      ]
     },
     {
       "id": "2026-11-05_meet-the-new-build-wiz-ai-show",
@@ -7104,7 +7786,10 @@
       "description": "Build Wiz AI Show is a podcast where hosts Bob and Alice swap roles and four recurring guests bring outside sources. This introduction explains how each episode is made and checked.\n\nIn this episode:\n- How an episode is made: read in full, outlined, tested against outside sources, every claim checked word for word.\n- Why it matters: each episode aims to give the best ideas, their limits, and one concrete thing to try.\n\nSources: Build Wiz AI Show; Ziwei Ji et al.; Anthropic; Elisa Shearer et al.; Shannon Bond\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - Meet Build Wiz AI Show How Our AI Podcast Is Made and Fact-Checked (2026-11-09).mp3",
-      "audio_sha256": "1d87c6a1d2263d7ca5537bfb45173b872b3555ebf0cb5ea5b5e4df26bab7235b"
+      "audio_sha256": "1d87c6a1d2263d7ca5537bfb45173b872b3555ebf0cb5ea5b5e4df26bab7235b",
+      "tags": [
+        "AI"
+      ]
     },
     {
       "id": "2026-11-06_5t-opportunity-ai-roll-ups",
@@ -7180,7 +7865,12 @@
       "description": "Greg Isenberg makes the case for AI roll-ups: buy an established services business and run its back office with AI agents. Bob and Alice unpack the opportunity and its limits.\n\nIn this episode:\n- His playbook: buy the customers and trust, build a rulebook and review checkpoints, and move margins from 5-10% toward 30-40%.\n- Guests add balance: even Thrive needed more than off-the-shelf AI, and AI users get less accurate when they stop checking.\n\nSources: Greg Isenberg; Nathan Labenz; Nicole Kobie; Ethan Mollick\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - AI Roll-Ups Buy a Boring Business and Run It with AI Agents (2026-11-09).mp3",
-      "audio_sha256": "b2cf03c37c79067ab8a892fe0528c12c1443422fdeaf38f044b786e107968d2e"
+      "audio_sha256": "b2cf03c37c79067ab8a892fe0528c12c1443422fdeaf38f044b786e107968d2e",
+      "tags": [
+        "Startups",
+        "AI Agents",
+        "Greg Isenberg"
+      ]
     },
     {
       "id": "2026-11-06_why-software-factories-fail",
@@ -7256,7 +7946,13 @@
       "description": "Can a lights-off software factory, where no human reads or writes the code, really work? Bob and Alice unpack Dex Horthy's Why Software Factories Fail: why coding agents erode codebase maintainability, and why harness engineering can't fix it.\n\nIn this episode:\n- Why review became the bottleneck once agents write the code\n- Why models are rewarded for passing tests, not good design\n- What DORA and METR data say about stability and speed\n\nSources: Dex Horthy; Carlos E. Jimenez et al.; Nathen Harvey and Derek DeBellis; METR\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - Why AI Software Factories Fail Coding Agents vs Maintainability (2026-11-09).mp3",
-      "audio_sha256": "07837a7b0750d1bd0c62ae1ed6318dc9dbb626c1ff512d98963577324cdf7087"
+      "audio_sha256": "07837a7b0750d1bd0c62ae1ed6318dc9dbb626c1ff512d98963577324cdf7087",
+      "tags": [
+        "Software Factories",
+        "Dex Horthy",
+        "Coding Agents",
+        "AI Agents"
+      ]
     },
     {
       "id": "2026-11-07_your-old-prompts-are-making-claude-worse",
@@ -7332,7 +8028,13 @@
       "description": "Old prompt tricks like think step by step can now make Claude worse and pricier. Bob and Alice unpack Lance Martin's AI Engineer talk on getting more from frontier models.\n\nIn this episode:\n- Prompt audits and the prompt cache: up to 72% cheaper\n- Evals Claude can climb, and hill climbing without overfitting\n- Days-long agents with Claude Managed Agents\n\nSources: Lance Martin; Thomas Kwa et al.; Hamel Husain; Ethan Mollick\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - Your Old Prompts Make Claude Worse Cheaper, Better Prompting (2026-11-09).mp3",
-      "audio_sha256": "b8c15cafa3b06e82ce5c391c6aed5c0fb9ad0ef42c815f1e833cd960f989e098"
+      "audio_sha256": "b8c15cafa3b06e82ce5c391c6aed5c0fb9ad0ef42c815f1e833cd960f989e098",
+      "tags": [
+        "Prompting",
+        "Anthropic",
+        "Lance Martin",
+        "Evals"
+      ]
     },
     {
       "id": "2026-11-07_how-we-ran-a-ugc-army-to-150k-month-with-0",
@@ -7397,7 +8099,12 @@
       "description": "How did two founders run 60 UGC creators with zero employees? Bob and Alice unpack Mau Baron's playbook for growing a mobile app from $25k to $150k a month.\n\nIn this episode:\n- An app worth filming and a funnel that converts\n- Hiring, paying and managing creators\n- Running every video as TikTok Spark Ads\n\nSources: Mau Baron; Andrew Chen; Thales Bertaglia et al.\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - UGC Marketing How Two Founders Ran 60 Creators with Zero Employees (2026-11-09).mp3",
-      "audio_sha256": "c60bd273bf487bd7b8e83c7d1d4be26809947c1197822b875c1aad5488c6fe3f"
+      "audio_sha256": "c60bd273bf487bd7b8e83c7d1d4be26809947c1197822b875c1aad5488c6fe3f",
+      "tags": [
+        "Creators",
+        "Startups",
+        "Mau Baron"
+      ]
     },
     {
       "id": "2026-11-08_your-coding-agents-made-you-a-manager",
@@ -7462,7 +8169,13 @@
       "description": "Spend your day with a coding agent and you are already a manager. Bob and Alice unpack Addy Osmani's guide to managing coding agents like a good engineering manager would.\n\nIn this episode:\n- Give agents a check they can run, and ask for proof\n- Brief what the repo can't show; restart after two failed fixes\n- Delegate the task, never the judgment\n\nSources: Addy Osmani; Mike Pearl; METR\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - Managing AI Coding Agents Like an Engineering Manager (Addy Osmani) (2026-11-09).mp3",
-      "audio_sha256": "5344a928590cd15f67174acc0e95c608f2fbb9c1ea0293f363d254ae9cc90547"
+      "audio_sha256": "5344a928590cd15f67174acc0e95c608f2fbb9c1ea0293f363d254ae9cc90547",
+      "tags": [
+        "Coding Agents",
+        "AI Agents",
+        "Addy Osmani",
+        "Careers"
+      ]
     },
     {
       "id": "2026-11-04_the-golden-touch-fr",
@@ -7504,7 +8217,11 @@
         "thumb": "art/2026-11-04_the-golden-touch/thumb.jpg",
         "alt": "Pencil drawing of King Midas sprinkling river water on a rose bush from a clay jug while his daughter Marygold holds up a red rose."
       },
-      "audio_sha256": "f3c1a19bf980e1171bfafbdec3d815a3fe7ae6122dc0212a1bd52e61c47116c6"
+      "audio_sha256": "f3c1a19bf980e1171bfafbdec3d815a3fe7ae6122dc0212a1bd52e61c47116c6",
+      "tags": [
+        "Myth",
+        "Hawthorne"
+      ]
     },
     {
       "id": "2026-11-04_the-golden-touch-en",
@@ -7546,7 +8263,11 @@
         "thumb": "art/2026-11-04_the-golden-touch/thumb.jpg",
         "alt": "Pencil drawing of King Midas sprinkling river water on a rose bush from a clay jug while his daughter Marygold holds up a red rose."
       },
-      "audio_sha256": "789a90d2bf4b320293ea13979cf54e9c673476daa7e49c601702de465fbcad97"
+      "audio_sha256": "789a90d2bf4b320293ea13979cf54e9c673476daa7e49c601702de465fbcad97",
+      "tags": [
+        "Myth",
+        "Hawthorne"
+      ]
     },
     {
       "id": "2026-11-04_the-golden-touch",
@@ -7588,7 +8309,11 @@
         "thumb": "art/2026-11-04_the-golden-touch/thumb.jpg",
         "alt": "Pencil drawing of King Midas sprinkling river water on a rose bush from a clay jug while his daughter Marygold holds up a red rose."
       },
-      "audio_sha256": "af079c28666e71088313c3beeef8ce0454dab90aa019413f58f43b4e139e1343"
+      "audio_sha256": "af079c28666e71088313c3beeef8ce0454dab90aa019413f58f43b4e139e1343",
+      "tags": [
+        "Myth",
+        "Hawthorne"
+      ]
     },
     {
       "id": "2026-11-05_cinderella-or-the-little-glass-slipper-vi",
@@ -7630,7 +8355,12 @@
         "thumb": "art/2026-11-05_cinderella-or-the-little-glass-slipper/thumb.jpg",
         "alt": "Pencil drawing of Cinderella in a blue ball gown beside a pumpkin coach with two little mice, a palace glowing on the hill at dusk."
       },
-      "audio_sha256": "26e01b099dcf873eefb6c2644113c0e60e9711f426c4ca41599b0d3ceceb89b8"
+      "audio_sha256": "26e01b099dcf873eefb6c2644113c0e60e9711f426c4ca41599b0d3ceceb89b8",
+      "tags": [
+        "Perrault",
+        "Fairy Tale",
+        "Magic"
+      ]
     },
     {
       "id": "2026-11-05_cinderella-or-the-little-glass-slipper-fr",
@@ -7672,7 +8402,12 @@
         "thumb": "art/2026-11-05_cinderella-or-the-little-glass-slipper/thumb.jpg",
         "alt": "Pencil drawing of Cinderella in a blue ball gown beside a pumpkin coach with two little mice, a palace glowing on the hill at dusk."
       },
-      "audio_sha256": "f787e672c8e2e5103358eb2d34987d06f8901fb9f54c3e59099a86f783d590d7"
+      "audio_sha256": "f787e672c8e2e5103358eb2d34987d06f8901fb9f54c3e59099a86f783d590d7",
+      "tags": [
+        "Perrault",
+        "Fairy Tale",
+        "Magic"
+      ]
     },
     {
       "id": "2026-11-05_cinderella-or-the-little-glass-slipper",
@@ -7714,7 +8449,13 @@
         "thumb": "art/2026-11-05_cinderella-or-the-little-glass-slipper/thumb.jpg",
         "alt": "Pencil drawing of Cinderella in a blue ball gown beside a pumpkin coach with two little mice, a palace glowing on the hill at dusk."
       },
-      "audio_sha256": "6ee9804cddc8b55a57a095d043915577390886401188b608fbcba87669671b41"
+      "audio_sha256": "6ee9804cddc8b55a57a095d043915577390886401188b608fbcba87669671b41",
+      "tags": [
+        "Perrault",
+        "Fairy Tale",
+        "Andrew Lang",
+        "Magic"
+      ]
     },
     {
       "id": "2026-11-04_critical-thinking-when-agents-do-the-work",
@@ -7748,7 +8489,11 @@
       "description": "Addy Osmani viết trên X về tư duy phản biện khi agent AI làm phần lớn công việc thay ta. Bob và Alice cùng phân tích.\n\nTrong tập này:\n- Từ giao việc, phó thác đến đầu hàng nhận thức: hãy đặt giả thuyết trước, hỏi dấu xanh chứng minh gì và đọc bằng chứng.\n- Bạn giao được việc và phần lớn khâu kiểm tra, nhưng không giao được trách nhiệm cho thứ mình ship.\n\nNguồn: Critical thinking when agents do the work của Addy Osmani (@addyosmani)\nNhững ý tưởng lớn về AI, giải thích dễ hiểu cho người làm sản phẩm. luongnv.com/podcast",
       "file_name": "Build Wiz AI Show - Tư duy phản biện khi dùng AI agent bài học từ Addy Osmani (2026-11-04).mp3",
       "description_source": "generated",
-      "audio_sha256": "e070387922b9619378f1971d64c651f62192a8b71c8731158caa9147a149077c"
+      "audio_sha256": "e070387922b9619378f1971d64c651f62192a8b71c8731158caa9147a149077c",
+      "tags": [
+        "AI Agents",
+        "Addy Osmani"
+      ]
     },
     {
       "id": "2026-11-03_the-most-lucrative-ai-business-to-start-in-2027",
@@ -7782,7 +8527,11 @@
       "description": "Dan Koe argues that capturing attention is the top skill for the most lucrative AI business to start in 2027. Bob and Alice unpack his plan.\n\nIn this episode:\n- His thesis: capturing attention is the top skill, and one person using AI well can be a full creative team for their own brand or for clients.\n- It lays out a step-by-step client process and a way to land the first client, with market data from Goldman Sachs and the IAB.\n\nSources: The most lucrative AI business to start in 2027 by Dan Koe (@thedankoe)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "file_name": "Build Wiz AI Show - The Most Lucrative AI Business to Start in 2027 (Dan Koe) (2026-11-03).mp3",
       "description_source": "generated",
-      "audio_sha256": "dcaa3c8e30aeef8a4c1466e5d0819c3ea0ed94842258a54af44fb3a8202cf929"
+      "audio_sha256": "dcaa3c8e30aeef8a4c1466e5d0819c3ea0ed94842258a54af44fb3a8202cf929",
+      "tags": [
+        "Startups",
+        "Dan Koe"
+      ]
     },
     {
       "id": "2026-11-03_the-road-to-self-improving-software",
@@ -7816,7 +8565,13 @@
       "description": "Ben Holmes describes a closed-loop software factory where AI agents fix alerted bugs, score their own sessions and mine customer data. Bob and Alice unpack the road to self-improving software.\n\nIn this episode:\n- Agents can proactively fix alerted bugs, score their own sessions to improve skills, and mine customer data for the roadmap.\n- It shifts the goal from faster pull requests to one loop from task to shipped product, with humans still reviewing.\n\nSources: The road to self-improving software by Ben Holmes (@BHolmesDev)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "file_name": "Build Wiz AI Show - Self-Improving Software A Closed-Loop Software Factory with Agents (2026-11-03).mp3",
       "description_source": "generated",
-      "audio_sha256": "91406205d251a5f37fbebcd49a163c5e6a04435bb58378f60ed6fe97f08ee905"
+      "audio_sha256": "91406205d251a5f37fbebcd49a163c5e6a04435bb58378f60ed6fe97f08ee905",
+      "tags": [
+        "Software Factories",
+        "AI Agents",
+        "Self-Improving AI",
+        "Ben Holmes"
+      ]
     },
     {
       "id": "2026-11-03_how-we-scaled-our-app-to-40k-month-with-0-spent",
@@ -7850,7 +8605,13 @@
       "description": "App co-founder Nicholas explains how organic video grew an app to about 40 thousand dollars a month. Bob and Alice unpack his playbook and its risks.\n\nIn this episode:\n- The method: a decent app built fast, heavy daily posting with trial reels, AI-assisted editing, and tested calls to action.\n- It is a sponsored, self-reported playbook; some tactics, like buying followers or planted comments, carry real risks.\n\nSources: How we scaled our app to $40k/month with $0 spent (Full Guide) by Nicholas (@nicholascalez)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "file_name": "Build Wiz AI Show - How an App Hit $40K a Month with Zero Ad Spend Organic Video (2026-11-03).mp3",
       "description_source": "generated",
-      "audio_sha256": "744491fa45a2dbd8302b3145927a8404feb86d941bbc271aab9d0dcaccfc11a9"
+      "audio_sha256": "744491fa45a2dbd8302b3145927a8404feb86d941bbc271aab9d0dcaccfc11a9",
+      "tags": [
+        "Video",
+        "Advertising",
+        "Social Media",
+        "Growth"
+      ]
     }
   ]
 }

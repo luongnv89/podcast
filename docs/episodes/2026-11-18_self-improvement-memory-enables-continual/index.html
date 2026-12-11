@@ -73,6 +73,10 @@
   .btn.is-done { border-color: var(--accent); color: var(--accent); }
   .btn[hidden] { display: none; }
   .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 16px; }
+  .tags a { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.86); text-decoration: none; }
+  .tags a:hover { border-color: var(--accent); color: var(--accent); }
+  .tags a:focus-visible { border-radius: 999px; }
   footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
   .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
   .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
@@ -84,6 +88,7 @@
   <a class="show" href="../../ai/">Build Wiz AI Show</a>
   <h1 id="title">Self-Improvement Memory: How Agent Harnesses Keep Improving (Google)</h1>
   <p class="meta"><span class="dur">15 min</span> · <time datetime="2026-11-18T20:19:08Z">2026-11-18</time> · English</p>
+  <ul class="tags" aria-label="Tags"><li><a href="../../ai/?tag=self-improving-ai">Self-Improving AI</a></li><li><a href="../../ai/?tag=ai-agents">AI Agents</a></li><li><a href="../../ai/?tag=google">Google</a></li><li><a href="../../ai/?tag=xin-yu">Xin Yu</a></li><li><a href="../../ai/?tag=evals">Evals</a></li></ul>
   <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media/2026-11-18_self-improvement-memory-enables-continual.mp3" aria-labelledby="title"></audio>
   <p class="desc" id="description">Xin Yu and colleagues at Google introduce Self-Improvement Memory (SIM), which helps an AI agent&#x27;s harness optimizer remember why each edit was made. Bob and Alice unpack what happens when the benchmark or model changes.
 
