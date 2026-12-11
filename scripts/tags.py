@@ -27,7 +27,8 @@ first one listed) scores ``AUTHOR_BONUS`` more unless already in the title, so t
 guest quotes in passing is not a tag but the episode's author is. AI Gazette Show (``daily``) is exempt: the people in the
 news are the story. A lead author who is a person but not in the vocabulary is tagged too, by
 name (``author_tag()``: ``"Nicolò Tognoni (@Nicolo_Tognoni)"`` gives ``Nicolò Tognoni``), unless
-the name is one word (``Ahmad``) or reads as an organisation (``LangChain``, ``Uber
+the name is one word (``Ryan``; but ``"Ahmad (@TheAhmadOsman)"`` on an episode titled "... (Ahmad
+Osman)" is ``Ahmad Osman``, its handle and title spelling it out) or reads as an organisation (``LangChain``, ``Uber
 Engineering``, ``The AI Gazette``). A hyphenated word is one
 word (``Meta`` does not match ``Meta-Harness``). A tag can imply others (``Aesop`` implies
 ``Fable``), ranked just after it, or leave its own label out of its phrases
@@ -108,6 +109,13 @@ def _sources_line() -> re.Pattern[str]:
 
 
 _SOURCES_LINE = _sources_line()
+# A podcast summary's clause that introduces the guests and what they bring ("Guests bring
+# METR's trial ...", "...; guests weigh ...", "with guests on ..."): it is about the supporting
+# sources, not the episode, so it is read up to the end of its sentence and left out.
+_GUEST = re.compile(r"(?<![\w-])(?:guests?|invité(?:e)?s?|khách mời)(?![\w-])", re.I)
+# A sentence ends at . ! ? before a space and a capital, unless the dot ends an abbreviation or
+# an initial ("He et al. on", "Amazon v. Perplexity", "Paul J. Zak").
+_SENTENCE_END = re.compile(r"(?<!\bal)(?<!\bv)(?<!\bvs)(?<!\betc)(?<!\bDr)(?<!\bMr)(?<!\bMs)(?<!\bSt)(?<!\b[A-Z])[.!?](?=\s+[\"'(]?[A-ZÀ-ÝĐ])")
 # Words that make an author name an organisation, or a name at all (``Victor In Public``).
 _ORG_WORDS = {
     "ai", "show", "podcast", "gazette", "letter", "newsletter", "news", "engineering", "team", "blog",
@@ -219,9 +227,25 @@ def _url_words(url: Any) -> str:
     return re.sub(r"[_/.\-~%]+", " ", f"{parts.hostname or ''} {unquote(parts.path)}")
 
 
+def without_guests(text: str) -> str:
+    """A summary line without its guest clauses: from "Guests"/"guests" (``invités``,
+    ``khách mời``) to the end of that sentence. ``"Bob unpacks X. Guests bring METR's trial."``
+    -> ``"Bob unpacks X."``; ``"A, B and C; guests bring D. E."`` -> ``"A, B and C; E."``."""
+    out, at = [], 0
+    for m in _GUEST.finditer(text):
+        if m.start() < at:
+            continue
+        out.append(text[at:m.start()])
+        end = _SENTENCE_END.search(text, m.end())
+        at = end.end() if end else len(text)
+    out.append(text[at:])
+    return _norm("".join(out))
+
+
 def fields(entry: dict[str, Any]) -> dict[str, str]:
     """The entry's text per field, as matched. A podcast episode's description without its
-    ``Sources:`` line (a story keeps it), neither with the tagline nor the music credit."""
+    ``Sources:`` line (a story keeps it), neither with the tagline nor the music credit, and its
+    summary without the guests' clauses (``without_guests()``)."""
     story = is_story(entry)
     description = "\n".join(
         line for line in str(entry.get("description") or "").splitlines()
@@ -235,7 +259,7 @@ def fields(entry: dict[str, Any]) -> dict[str, str]:
             sources.append(_url_words(src.get("url")))
     return {
         "title": _norm(entry.get("title")),
-        "summary": _norm(" \n ".join(_strings(entry.get("summary")))),
+        "summary": _norm(" \n ".join(s if story else without_guests(s) for s in _strings(entry.get("summary")))),
         "description": _norm(description),
         "sources": _norm(" \n ".join(sources)),
     }
@@ -256,18 +280,44 @@ def lead_author(entry: dict[str, Any]) -> str:
     return first.strip()
 
 
+def _name_from_handle(first: str, lead: str, title: str) -> str | None:
+    """A one-word lead author's full name, spelled out by their handle and named in the title:
+    ``"Ahmad (@TheAhmadOsman)"`` with ``"... (Ahmad Osman)"`` gives ``Ahmad Osman``, ``"sam
+    (@SamuelBeek)"`` with ``"... (Samuel Beek)"`` gives ``Samuel Beek``. The handle's capitalised
+    words (2 or 3 in a row) must start with the name and be in the title as written; a handle
+    in one case (``@ryangrowthh``) spells no name."""
+    handle = re.search(r"@(\w+)", lead)
+    if not handle or len(first) < 2:
+        return None
+    parts = re.findall(r"[A-Z][a-z]+", handle.group(1))
+    for size in (3, 2):
+        for i in range(len(parts) - size + 1):
+            words = parts[i:i + size]
+            if not words[0].lower().startswith(first.lower()):
+                continue
+            name = " ".join(words)
+            if re.search(rf"(?<![\w-]){re.escape(name)}(?![\w-])", title):
+                return name
+    return None
+
+
 def author_tag(entry: dict[str, Any], vocab: Vocabulary | None = None) -> str | None:
     """The lead author's name as a tag, for a podcast episode whose lead author is a person
     who is not in the vocabulary: 2 to 4 capitalised words, no handle (``"Nicolò Tognoni
     (@Nicolo_Tognoni)"`` -> ``"Nicolò Tognoni"``). None for a one-word name (``Ahmad``), an
     organisation (``LangChain``, ``Uber Engineering``, ``The AI Gazette``, an organisation tag's
-    name) or a vocabulary tag (a person tag then matches the lead author itself)."""
+    name) or a vocabulary tag (a person tag then matches the lead author itself). A one-word
+    name whose handle and the title spell it out in full is that full name
+    (``_name_from_handle()``: ``"Ahmad (@TheAhmadOsman)"`` -> ``Ahmad Osman``)."""
     vocab = vocab or vocabulary()
     if is_story(entry):
         return None
     lead = lead_author(entry)
     name = _norm(re.sub(r"\([^)]*\)|@\w+", " ", lead)).strip(" .,-")
     words = name.split(" ")
+    if len(words) == 1:
+        name = _name_from_handle(name, lead, _norm(entry.get("title"))) or name
+        words = name.split(" ")
     if not 2 <= len(words) <= 4 or len(name) > MAX_LABEL:
         return None
     if name.isupper() or name.islower():

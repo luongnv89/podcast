@@ -33,6 +33,7 @@
         "Quantum Computing": ["quantum", "quantum computer", "quantum computers", "quantum computing"],
         "Math": {"match_label": false, "aliases": ["mathematics", "mathematician", "mathematicians", "math proof", "math proofs", "math claim", "math problem", "math problems", "theorem", "conjecture", "abc proof", "riemann", "poincaré", "p vs np", "p=np", "mathlib"]},
         "Research": {"match_label": false, "min_score": 4, "aliases": ["research paper", "research papers", "paper", "papers", "arxiv"], "unless": ["white paper", "white papers"]},
+        "Personal Finance": ["personal finance", "financial freedom", "wealth", "game of money", "emergency fund", "financial advice", "months of freedom"],
         "Investing": ["investing", "stocks", "stock market", "selloff", "sell-off", "bubble", "=IPO", "valuation", "market cap"],
         "Startups": ["startup", "startups", "founder", "founders", "y combinator", "venture capital", "one-person", "solo founder", "roll-up", "roll-ups", "roll ups", "ai business", "online business", "one-person business"],
         "Careers": ["career", "careers", "job market", "hiring market", "layoffs", "engineering manager"],
@@ -145,7 +146,8 @@
         "Joseph Jacobs": {"aliases": ["joseph jacobs", "english fairy tales"], "implies": ["Fairy Tale"]},
         "Andrew Lang": {"aliases": ["andrew lang", "blue fairy book"], "implies": ["Fairy Tale"]},
         "Hawthorne": {"aliases": ["hawthorne", "nathaniel hawthorne"], "implies": ["Myth"]},
-        "Barker & Sinclair": {"aliases": ["barker and sinclair", "barker et sinclair", "barker và sinclair", "w. h. barker", "cecilia sinclair"], "implies": ["Folk Tale"]}
+        "Barker & Sinclair": {"aliases": ["barker and sinclair", "barker et sinclair", "barker và sinclair", "w. h. barker", "cecilia sinclair"], "implies": ["Folk Tale"]},
+        "Beatrix Potter": ["beatrix potter"]
       }
     },
     {
@@ -154,7 +156,7 @@
       "tags": {
         "Arabian Nights": ["arabian nights", "one thousand and one nights", "mille et une nuits", "nghìn lẻ một đêm", "aladdin", "aladin"],
         "West African": ["west african", "west africa", "afrique de l'ouest", "tây phi", "anansi"],
-        "Animals": ["animal", "animals", "lion", "mouse", "ant", "ants", "grasshopper", "hare", "tortoise", "wolf", "pig", "pigs", "duck", "duckling", "spider", "fox", "souris", "fourmi", "fourmis", "cigale", "lièvre", "tortue", "loup", "cochon", "cochons", "canard", "caneton", "araignée", "renard", "sư tử", "chuột", "kiến", "ve sầu", "thỏ", "rùa", "sói", "heo", "lợn", "vịt", "nhện", "cáo"],
+        "Animals": ["animal", "animals", "lion", "mouse", "ant", "ants", "grasshopper", "hare", "tortoise", "wolf", "pig", "pigs", "duck", "duckling", "spider", "fox", "rabbit", "rabbits", "sparrow", "sparrows", "souris", "fourmi", "fourmis", "cigale", "lièvre", "tortue", "loup", "cochon", "cochons", "canard", "caneton", "araignée", "renard", "lapin", "lapins", "moineau", "moineaux", "sư tử", "chuột", "kiến", "ve sầu", "thỏ", "rùa", "sói", "heo", "lợn", "vịt", "nhện", "cáo", "chim sẻ"],
         "Magic": ["magic", "magical", "wizard", "witch", "genie", "fairy godmother", "magique", "sorcière", "génie", "fée", "phép thuật", "phù thủy", "bà tiên", "đèn thần", "đậu thần"]
       }
     }

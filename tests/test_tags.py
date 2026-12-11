@@ -174,7 +174,7 @@ class ExtractionTest(unittest.TestCase):
         for label in ("AI Agents", "Evals", "AI Safety", "Coding Agents", "Open Source", "Marketing", "Video",
                       "Storytelling", "Sales", "Investing", "Startups", "Security", "Research", "OpenAI", "Anthropic",
                       "Google", "Microsoft", "Meta", "LangChain", "xAI", "Nvidia", "Fairy Tale", "Fable", "Folk Tale",
-                      "Andersen", "Brothers Grimm", "Aesop"):
+                      "Andersen", "Brothers Grimm", "Aesop", "Beatrix Potter", "Personal Finance"):
             self.assertIn(label, labels)
         for scope in live.tags.values():
             for label, _, implies in scope:
@@ -287,6 +287,54 @@ class PeopleTest(unittest.TestCase):
         self.assertEqual(tags.extract(e, VP), ["Dex Horthy", "AI Agents"])   # 1 + bonus 4, then summary 4
 
 
+class GuestClauseTest(unittest.TestCase):
+    """The summary's "Guests bring ..." clause names the supporting sources, not the episode."""
+
+    def test_the_clause_runs_to_the_end_of_its_sentence(self) -> None:
+        cases = {
+            "Guests bring METR's trial and Anthropic's paper.": "",
+            "Bob unpacks evals. Guests bring METR's trial. Then a tip.": "Bob unpacks evals. Then a tip.",
+            "Agents file bugs as papercuts; guests weigh benchmark evidence.": "Agents file bugs as papercuts;",
+            "Metaphors for attention, with guests on Jay Alammar's Illustrated Transformer.":
+                "Metaphors for attention, with",
+            # Abbreviations and initials do not end the sentence.
+            "Guests bring He et al. on code quality, and Becker et al.'s trial. Then Evals.": "Then Evals.",
+            "Guests add the Amazon v. Perplexity ruling. Then Evals.": "Then Evals.",
+            "Guests bring Paul J. Zak on tension. Then Evals.": "Then Evals.",
+            "Guests Maya, Theo and Sam bring a survey.": "",
+            "Les invités apportent une étude. Puis Evals.": "Les Puis Evals.",
+            "Khách mời mang đến một nghiên cứu. Rồi Evals.": "Rồi Evals.",
+            "A guestbook is not a guest.": "A guestbook is not a",
+            "No one else.": "No one else.",
+        }
+        for text, want in cases.items():
+            with self.subTest(text=text):
+                self.assertEqual(tags.without_guests(text), want)
+
+    def test_topics_and_companies_from_the_clause_are_not_tags(self) -> None:
+        e = ep("Persistent agents", ["Why always-on agents drift.",
+                                     "Guests bring Anthropic's paper and LangChain's evals."], **src("Someone"))
+        self.assertEqual(tags.extract(e, VP), ["AI Agents"])
+        self.assertNotIn("Anthropic", tags.fields(e)["summary"])
+        # The same names in the episode's own sentences still count.
+        e = ep("Persistent agents", ["Anthropic and LangChain on evals.",
+                                     "Guests bring Simon Willison."], **src("Someone"))
+        self.assertEqual(tags.extract(e, VP), ["AI Agents", "Anthropic", "LangChain", "Evals"])
+
+    def test_a_story_summary_is_read_whole(self) -> None:
+        story = ep("A tale", ["Guests at the feast meet Aesop's lion."],
+                   category="bedtime", format="bedtime-story", show="Once Upon a Time Show")
+        self.assertIn("Aesop", tags.fields(story)["summary"])
+        self.assertEqual(tags.extract(story, VP), ["Aesop"])
+
+    def test_live_data_keeps_no_guest_clause(self) -> None:
+        data = json.loads((DOCS / "episodes.json").read_text(encoding="utf-8"))
+        for e in data["episodes"]:
+            if not tags.is_story(e):
+                with self.subTest(id=e["id"]):
+                    self.assertIsNone(re.search(r"(?i)\bguests?\b", tags.fields(e)["summary"]))
+
+
 class AuthorTagTest(unittest.TestCase):
     CASES = {
         "Nicolò Tognoni (@Nicolo_Tognoni)": "Nicolò Tognoni",   # handle in brackets
@@ -322,6 +370,24 @@ class AuthorTagTest(unittest.TestCase):
         self.assertIsNone(tags.author_tag(ep("T"), VP))   # no source at all
         self.assertEqual(tags.lead_author(ep("T", **src("A B (@ab), C D"))), "A B (@ab)")
 
+    def test_a_one_word_name_spelled_out_by_handle_and_title(self) -> None:
+        cases = [
+            ("Ahmad (@TheAhmadOsman)", "LLMs 101: Tokens and KV Cache (Ahmad Osman)", "Ahmad Osman"),
+            ("sam (@SamuelBeek)", "Instagram Growth Without Ads (Samuel Beek)", "Samuel Beek"),
+            ("sam (@SamuelBeek)", "Instagram Growth Without Ads", None),           # not in the title
+            ("sam (@SamuelBeek)", "Instagram Growth (samuel beek)", None),         # not as written
+            ("Bob (@SamuelBeek)", "Instagram Growth (Samuel Beek)", None),         # not their name
+            ("Ryan (@ryangrowthh)", "Commanding Attention (Ryan Growthh)", None),  # one case: no words
+            ("Noah (@antibearthesis)", "Count Your Months (@antibearthesis)", None),
+            ("Ahmad", "LLMs 101 (Ahmad Osman)", None),                             # no handle
+            ("Ahmad (@TheAhmadOsman)", "LLMs 101 (The Ahmad Osman)", "Ahmad Osman"),
+        ]
+        for author, title, want in cases:
+            with self.subTest(author=author, title=title):
+                self.assertEqual(tags.author_tag(ep(title, **src(author)), VP), want)
+        e = ep("LLMs 101 (Ahmad Osman)", ["Ahmad Osman's guide to agents."], **src("Ahmad (@TheAhmadOsman)"))
+        self.assertEqual(tags.extract(e, VP), ["Ahmad Osman", "AI Agents"])
+
     def test_the_author_is_tagged_and_the_same_every_time(self) -> None:
         e = ep("Why evals fail", ["Evals that judge nothing."], **src("Nicolò Tognoni (@Nicolo_Tognoni)"))
         self.assertEqual(tags.extract(e, VP), ["Evals", "Nicolò Tognoni"])
@@ -348,6 +414,20 @@ class AuthorTagTest(unittest.TestCase):
                 self.assertNotIn(tag, tags.extract(ep("Plain", [summary]), live))
         self.assertIn("Memory", tags.extract(ep("Plain", ["Agent memory that lasts."]), live))
         self.assertIn("Research", tags.extract(ep("Plain", ["The paper proves it."]), live))
+
+    def test_live_story_vocabulary_beatrix_potter_and_small_animals(self) -> None:
+        live = tags.vocabulary()
+        story = {"category": "bedtime", "format": "bedtime-story", "show": "Once Upon a Time Show"}
+        for lang, title, summary in (
+                ("en", "The Tale of Peter Rabbit (after Beatrix Potter)", ["Friendly sparrows help him home."]),
+                ("fr", "Pierre Lapin (d'après Beatrix Potter)", ["Les moineaux l'aident."]),
+                ("vi", "Thỏ Peter (theo Beatrix Potter)", ["Được chim sẻ cổ vũ."])):
+            with self.subTest(lang=lang):
+                e = ep(title, summary, language=lang, **story)
+                self.assertEqual(sorted(tags.extract(e, live)), ["Animals", "Beatrix Potter"])
+        for word in ("rabbit", "rabbits", "lapin", "sparrow", "moineau", "chim sẻ", "thỏ"):
+            with self.subTest(word=word):
+                self.assertEqual(tags.extract(ep(f"A {word}", **story), live), ["Animals"])
 
 
 class OverrideTest(unittest.TestCase):
