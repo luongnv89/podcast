@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Thu, 10 Dec 2026 06:04:14 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 19:13:18 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,34 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-11_how-to-master-the-game-of-money</guid>
+    <title>Financial Freedom: Count Your Months, Not Your Money (@antibearthesis)</title>
+    <link>https://luongnv.com/podcast/#2026-12-11_how-to-master-the-game-of-money</link>
+    <description>Noah's X article "How to master the game of money" measures wealth in months of freedom, not dollars, through seven principles and a yearly Wealth Day.
+
+Bessembinder's 4% finding, Morningstar's investor return gap and a buying-time study back him; a critic of the best-days chart and Japan's long slump push back.
+
+Builder's Corner: count your months of freedom this week. Education, not financial advice.
+
+Sources:
+- How to master the game of money, Noah (@antibearthesis) (https://x.com/antibearthesis/status/2130369758831034744)
+- Do Stocks Outperform Treasury Bills?, Hendrik Bessembinder (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2900447)
+- The Returns Gap Shows Investors Can't Stop Chasing Performance, James Comtois (https://www.institutionalinvestor.com/article/investors-know-they-shouldnt-chase-performance-return-gap-shows-they-do)
+- How to Build and Use an Effective Emergency Fund, Rajeev Dhir (https://www.investopedia.com/terms/e/emergency_fund.asp)
+- Buying time promotes happiness, Whillans et al. (https://www.pnas.org/doi/10.1073/pnas.1706541114)
+- Missing the best days is (still) a myth–and why it matters, Adam Koos (https://proactiveadvisormagazine.com/missing-the-best-days-is-still-a-myth-and-why-it-matters)
+- Japan’s stock market drought: should investors be spooked?, Proinsias O'Mahony (https://www.irishtimes.com/business/personal-finance/japan-s-stock-market-drought-should-investors-be-spooked-1.3304077)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Noah's X article "How to master the game of money" measures wealth in months of freedom, not dollars, through seven principles and a yearly Wealth Day.</p><p>Bessembinder's 4% finding, Morningstar's investor return gap and a buying-time study back him; a critic of the best-days chart and Japan's long slump push back.</p><p>Builder's Corner: count your months of freedom this week. Education, not financial advice.</p><p>Sources:</p><ul><li>How to master the game of money, Noah (@antibearthesis): <a href="https://x.com/antibearthesis/status/2130369758831034744">https://x.com/antibearthesis/status/2130369758831034744</a></li><li>Do Stocks Outperform Treasury Bills?, Hendrik Bessembinder: <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2900447">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2900447</a></li><li>The Returns Gap Shows Investors Can't Stop Chasing Performance, James Comtois: <a href="https://www.institutionalinvestor.com/article/investors-know-they-shouldnt-chase-performance-return-gap-shows-they-do">https://www.institutionalinvestor.com/article/investors-know-they-shouldnt-chase-performance-return-gap-shows-they-do</a></li><li>How to Build and Use an Effective Emergency Fund, Rajeev Dhir: <a href="https://www.investopedia.com/terms/e/emergency_fund.asp">https://www.investopedia.com/terms/e/emergency_fund.asp</a></li><li>Buying time promotes happiness, Whillans et al.: <a href="https://www.pnas.org/doi/10.1073/pnas.1706541114">https://www.pnas.org/doi/10.1073/pnas.1706541114</a></li><li>Missing the best days is (still) a myth–and why it matters, Adam Koos: <a href="https://proactiveadvisormagazine.com/missing-the-best-days-is-still-a-myth-and-why-it-matters">https://proactiveadvisormagazine.com/missing-the-best-days-is-still-a-myth-and-why-it-matters</a></li><li>Japan’s stock market drought: should investors be spooked?, Proinsias O'Mahony: <a href="https://www.irishtimes.com/business/personal-finance/japan-s-stock-market-drought-should-investors-be-spooked-1.3304077">https://www.irishtimes.com/business/personal-finance/japan-s-stock-market-drought-should-investors-be-spooked-1.3304077</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Fri, 11 Dec 2026 10:06:25 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-11_how-to-master-the-game-of-money.mp3?v=bb22d754" length="17426591" type="audio/mpeg"/>
+    <itunes:duration>1089</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-11_how-to-master-the-game-of-money/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-09_ai-safety-can-t-wait</guid>
     <title>AI Safety Law: Why Big Tech Wants AI Tested Before Release (Microsoft)</title>

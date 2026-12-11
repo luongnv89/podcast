@@ -24,7 +24,7 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-11T19:09:18Z",
+  "updated": "2026-12-11T19:13:18Z",
   "episodes": [
     {
       "id": "2026-12-11_the-tale-of-peter-rabbit",
@@ -64,6 +64,97 @@
       "description": "The Tale of Peter Rabbit by Beatrix Potter, retold in our own words for bedtime: a naughty little rabbit slips into Mr. McGregor's garden and has to find his way home. A gentle story about the comfort of home.\n\nIn this episode:\n- Peter squeezes under the garden gate\n- Lost shoes, a gooseberry net and a watering can\n- Home under the fir tree, with camomile tea\n\nSources: Beatrix Potter, The Tale of Peter Rabbit (1902), Project Gutenberg\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
       "description_source": "description.txt",
       "file_name": "Once Upon a Time Show - The Tale of Peter Rabbit Bedtime Story for Kids, Our Retelling (after Beatrix Potter) (2026-12-11).mp3"
+    },
+    {
+      "id": "2026-12-11_how-to-master-the-game-of-money",
+      "title": "Financial Freedom: Count Your Months, Not Your Money (@antibearthesis)",
+      "summary": [
+        "Noah's X article \"How to master the game of money\" measures wealth in months of freedom, not dollars, through seven principles and a yearly Wealth Day.",
+        "Bessembinder's 4% finding, Morningstar's investor return gap and a buying-time study back him; a critic of the best-days chart and Japan's long slump push back.",
+        "Builder's Corner: count your months of freedom this week. Education, not financial advice."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-11T10:06:25Z",
+      "duration_s": 1089.072,
+      "size_bytes": 17426591,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-11_how-to-master-the-game-of-money.mp3",
+      "audio_sha256": "bb22d754b233b8bc838ef9fdec2028a6e5d145d8d361ff1d737f451802e44ecc",
+      "transcript": "episodes/2026-12-11_how-to-master-the-game-of-money/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "How to master the game of money",
+        "author": "Noah (@antibearthesis)",
+        "url": "https://x.com/antibearthesis/status/2130369758831034744",
+        "published": "2026-12-08T18:31:45Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "How to master the game of money",
+          "author": "Noah (@antibearthesis)",
+          "url": "https://x.com/antibearthesis/status/2130369758831034744"
+        },
+        {
+          "title": "Do Stocks Outperform Treasury Bills?",
+          "author": "Hendrik Bessembinder",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2900447"
+        },
+        {
+          "title": "The Returns Gap Shows Investors Can't Stop Chasing Performance",
+          "author": "James Comtois",
+          "url": "https://www.institutionalinvestor.com/article/investors-know-they-shouldnt-chase-performance-return-gap-shows-they-do"
+        },
+        {
+          "title": "How to Build and Use an Effective Emergency Fund",
+          "author": "Rajeev Dhir",
+          "url": "https://www.investopedia.com/terms/e/emergency_fund.asp"
+        },
+        {
+          "title": "Buying time promotes happiness",
+          "author": "Whillans et al.",
+          "url": "https://www.pnas.org/doi/10.1073/pnas.1706541114"
+        },
+        {
+          "title": "Missing the best days is (still) a myth–and why it matters",
+          "author": "Adam Koos",
+          "url": "https://proactiveadvisormagazine.com/missing-the-best-days-is-still-a-myth-and-why-it-matters"
+        },
+        {
+          "title": "Japan’s stock market drought: should investors be spooked?",
+          "author": "Proinsias O'Mahony",
+          "url": "https://www.irishtimes.com/business/personal-finance/japan-s-stock-market-drought-should-investors-be-spooked-1.3304077"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Buying time promotes happiness"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "Missing the best days is (still) a myth–and why it matters"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "Japan’s stock market drought: should investors be spooked?"
+          ]
+        }
+      ],
+      "description": "Noah (@antibearthesis) argues in \"How to master the game of money\" that wealth is the number of months you can say no. Bob and Alice unpack his seven principles and Wealth Day, with research and critics. Education, not financial advice.\n\nIn this episode:\n- Why 4% of companies made the market's net gain\n- Months of freedom and the Crash Letter\n- The best-days debate and Japan's slump\n\nSources: Noah (@antibearthesis); Hendrik Bessembinder; James Comtois; Rajeev Dhir; Buying time promotes happiness; Adam Koos; Proinsias O'Mahony\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Financial Freedom Count Your Months, Not Your Money (@antibearthesis) (2026-12-11).mp3"
     },
     {
       "id": "2026-12-11_morning-edition-friday-11-december-2026",
