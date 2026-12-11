@@ -808,8 +808,15 @@ them offline, with no model and no network, so the same entry always gets the sa
   result with `python3 scripts/tags.py show <id>`.
 - **Ranking.** A tag scores 8 when it is in the title, 4 in the summary, 2 in the
   description (without the show tagline and music credit) and 1 in the sources (summed); a
-  tag found only in the sources is not enough. The best 6 win, ties going to the one found
-  first. An entry with none gets its category's fallback (`AI`, `AI News`, `Marketing`,
+  tag found only in the sources is not enough, and on a podcast episode it needs 4 (a title
+  or summary hit). A podcast episode is read without its description's `Sources:` line and
+  without its summary's guest clause ("Guests bring …", `invités`, `khách mời`, to the end of
+  that sentence): both are about the supporting sources, not the episode. A person is tagged
+  only from the title or the main source's authors (not on AI Gazette Show, whose news is
+  about people), the lead author scoring 4 more; a lead author missing from the vocabulary is
+  tagged by name, and a one-word name whose handle and the title spell it out in full
+  (`Ahmad (@TheAhmadOsman)`, "… (Ahmad Osman)") by that full name. The best 6 win, ties going
+  to the one found first. An entry with none gets its category's fallback (`AI`, `AI News`, `Marketing`,
   `Bedtime Story`); `Marketing` is left off Marketing in AI Era Show's episodes, which are
   all about it.
 - **Hand fixes.** A job folder can hold `tags.txt`, one tag per line: `+Tag` (or `Tag`) adds

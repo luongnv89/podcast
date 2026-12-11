@@ -63,7 +63,11 @@
       },
       "description": "Thỏ Peter của Beatrix Potter, kể lại bằng lời của chúng tôi cho giờ đi ngủ. Chú thỏ nghịch ngợm lẻn vào vườn của ông McGregor rồi phải tìm đường về nhà.\n\nTrong tập này:\n- Peter lách qua khe dưới cổng vườn\n- Đôi giày bị rơi, tấm lưới và cái bình tưới\n- Về nhà dưới gốc thông, với tách trà hoa cúc\n\nNguồn: Beatrix Potter, The Tale of Peter Rabbit (1902), Project Gutenberg\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Thỏ Peter truyện kể trước giờ ngủ cho bé, bản kể lại (theo Beatrix Potter) (2026-12-11).mp3"
+      "file_name": "Once Upon a Time Show - Thỏ Peter truyện kể trước giờ ngủ cho bé, bản kể lại (theo Beatrix Potter) (2026-12-11).mp3",
+      "tags": [
+        "Animals",
+        "Beatrix Potter"
+      ]
     },
     {
       "id": "2026-12-11_the-tale-of-peter-rabbit-fr",
@@ -102,7 +106,11 @@
       },
       "description": "Pierre Lapin, le conte de Beatrix Potter, notre version pour le coucher. Un petit lapin désobéissant se faufile chez monsieur McGregor et doit retrouver sa maison.\n\nDans cet épisode :\n- Pierre se glisse sous la barrière\n- Chaussures perdues, filet et arrosoir\n- Le retour sous le grand sapin\n\nSources : Beatrix Potter, The Tale of Peter Rabbit (1902), Project Gutenberg\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
       "description_source": "description.txt",
-      "file_name": "Once Upon a Time Show - Pierre Lapin histoire du soir pour enfants, notre version (d'après Beatrix Potter) (2026-12-11).mp3"
+      "file_name": "Once Upon a Time Show - Pierre Lapin histoire du soir pour enfants, notre version (d'après Beatrix Potter) (2026-12-11).mp3",
+      "tags": [
+        "Animals",
+        "Beatrix Potter"
+      ]
     },
     {
       "id": "2026-12-11_the-tale-of-peter-rabbit",
@@ -143,7 +151,8 @@
       "description_source": "description.txt",
       "file_name": "Once Upon a Time Show - The Tale of Peter Rabbit Bedtime Story for Kids, Our Retelling (after Beatrix Potter) (2026-12-11).mp3",
       "tags": [
-        "Bedtime Story"
+        "Animals",
+        "Beatrix Potter"
       ]
     },
     {
@@ -235,7 +244,10 @@
       ],
       "description": "Noah (@antibearthesis) argues in \"How to master the game of money\" that wealth is the number of months you can say no. Bob and Alice unpack his seven principles and Wealth Day, with research and critics. Education, not financial advice.\n\nIn this episode:\n- Why 4% of companies made the market's net gain\n- Months of freedom and the Crash Letter\n- The best-days debate and Japan's slump\n\nSources: Noah (@antibearthesis); Hendrik Bessembinder; James Comtois; Rajeev Dhir; Buying time promotes happiness; Adam Koos; Proinsias O'Mahony\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Financial Freedom Count Your Months, Not Your Money (@antibearthesis) (2026-12-11).mp3"
+      "file_name": "Build Wiz AI Show - Financial Freedom Count Your Months, Not Your Money (@antibearthesis) (2026-12-11).mp3",
+      "tags": [
+        "Personal Finance"
+      ]
     },
     {
       "id": "2026-12-11_morning-edition-friday-11-december-2026",
@@ -375,7 +387,12 @@
       ],
       "description": "Tuan Le shows why a launch video kept its product off screen for 54 seconds, and the five story beats (before, break, climb, turn and land) behind videos people can't stop watching. Bob and Alice test his arc against the story spine and the peak-end rule.\n\nIn this episode:\n- Start at the opposite of your ending\n- Bring the product in at the turn\n- End on the peak and cut the outro\n- When a story structure turns into a formula\n\nSources: Tuan Le (@tuanle); Kenn Adams; B L Fredrickson and D Kahneman; Paul J Zak; Ed Yong; Peter Suderman\nBig AI ideas, made clear for builders. luongnv.com/podcast",
       "description_source": "description.txt",
-      "file_name": "Build Wiz AI Show - Launch Video Storytelling Why the Product Waits 54 Seconds (Tuan Le) (2026-12-11).mp3"
+      "file_name": "Build Wiz AI Show - Launch Video Storytelling Why the Product Waits 54 Seconds (Tuan Le) (2026-12-11).mp3",
+      "tags": [
+        "Video",
+        "Tuan Le",
+        "Storytelling"
+      ]
     },
     {
       "id": "2026-12-09_ai-safety-can-t-wait",
@@ -591,8 +608,7 @@
       "tags": [
         "AI Agents",
         "LangChain",
-        "Sydney Runkle",
-        "Memory"
+        "Sydney Runkle"
       ]
     },
     {
@@ -817,8 +833,7 @@
       "file_name": "Build Wiz AI Show - AI Evals Why a 90% Accurate Judge Can Catch Nothing (Nicolò Tognoni) (2026-12-08).mp3",
       "tags": [
         "Evals",
-        "Nicolò Tognoni",
-        "Research"
+        "Nicolò Tognoni"
       ]
     },
     {
@@ -1565,8 +1580,7 @@
       "tags": [
         "AI Agents",
         "Greg Isenberg",
-        "Evals",
-        "Anthropic"
+        "Evals"
       ]
     },
     {
@@ -3144,7 +3158,6 @@
         "AI Agents",
         "Addy Osmani",
         "Automation",
-        "Microsoft",
         "Coding Agents"
       ]
     },
@@ -3656,8 +3669,7 @@
       "tags": [
         "Social Media",
         "Video",
-        "Meta",
-        "Advertising"
+        "Meta"
       ]
     },
     {
@@ -3893,8 +3905,7 @@
       "tags": [
         "Software Factories",
         "Dex Horthy",
-        "AI Agents",
-        "Research"
+        "AI Agents"
       ]
     },
     {
@@ -4315,9 +4326,7 @@
       "file_name": "Build Wiz AI Show - Agent Platform 2027 The Agentic OS Blueprint (John Suh) (2026-11-22).mp3",
       "tags": [
         "AI Agents",
-        "John Suh",
-        "Prompting",
-        "Security"
+        "John Suh"
       ]
     },
     {
@@ -5189,7 +5198,6 @@
         "Coding Agents",
         "Ben Holmes",
         "AI Agents",
-        "METR",
         "Automation"
       ]
     },
@@ -5282,6 +5290,7 @@
         "Social Media",
         "Growth",
         "Advertising",
+        "Samuel Beek",
         "Startups",
         "Video"
       ]
@@ -5429,7 +5438,6 @@
         "Anthropic",
         "Evals",
         "Addy Osmani",
-        "Security",
         "AI Agents"
       ]
     },
@@ -5510,9 +5518,7 @@
       "file_name": "Build Wiz AI Show - AI Automation for Everyone Goal, Process, Triggers (Lauren Tan) (2026-11-18).mp3",
       "tags": [
         "Automation",
-        "Lauren Tan",
-        "Prompting",
-        "Security"
+        "Lauren Tan"
       ]
     },
     {
@@ -6159,7 +6165,8 @@
       "description_source": "description.txt",
       "file_name": "Build Wiz AI Show - LLMs 101 Tokens, KV Cache and Running Models Locally (Ahmad Osman) (2026-11-17).mp3",
       "tags": [
-        "LLMs"
+        "LLMs",
+        "Ahmad Osman"
       ]
     },
     {
@@ -6292,10 +6299,7 @@
       "tags": [
         "AI Agents",
         "Security",
-        "Josh Rosen",
-        "Anthropic",
-        "Coding Agents",
-        "Prompting"
+        "Josh Rosen"
       ]
     },
     {
@@ -6377,7 +6381,6 @@
         "Coding Agents",
         "Lauren Tan",
         "AI Agents",
-        "Security",
         "xAI"
       ]
     },
@@ -7020,10 +7023,7 @@
       "tags": [
         "AI Agents",
         "Olivia Moore",
-        "a16z",
-        "Perplexity",
-        "Amazon",
-        "Anthropic"
+        "a16z"
       ]
     },
     {
@@ -7951,8 +7951,7 @@
         "Software Factories",
         "Dex Horthy",
         "Coding Agents",
-        "AI Agents",
-        "METR"
+        "AI Agents"
       ]
     },
     {
@@ -8034,9 +8033,7 @@
         "Prompting",
         "Anthropic",
         "Lance Martin",
-        "Evals",
-        "METR",
-        "Research"
+        "Evals"
       ]
     },
     {
@@ -8106,8 +8103,7 @@
       "tags": [
         "Creators",
         "Startups",
-        "Mau Baron",
-        "Social Media"
+        "Mau Baron"
       ]
     },
     {
@@ -8178,8 +8174,7 @@
         "Coding Agents",
         "AI Agents",
         "Addy Osmani",
-        "Careers",
-        "METR"
+        "Careers"
       ]
     },
     {
