@@ -302,7 +302,7 @@ class StaticPagesTest(unittest.TestCase):
                 self.assertIn('<p class="show-link" id="show-links" hidden></p>', html)
                 self.assertNotIn("open.spotify.com", html)   # the links come from one config only
                 self.assertEqual(html.count("googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"), 1)
-                self.assertIn('<script src="../share.js?v=202611130200"></script>\n<script src="../site.js?v=202612081200"></script>', html)
+                self.assertIn('<script src="../share.js?v=202611130200"></script>\n<script src="../site.js?v=202612111800"></script>', html)
 
     def test_every_new_page_has_the_five_item_switcher(self) -> None:
         targets = [BASE, BASE + "ai/", BASE + "marketing/", BASE + "gazette/", BASE + "stories/"]
@@ -338,7 +338,7 @@ class StaticPagesTest(unittest.TestCase):
             self.assertTrue((DOCS / s["webFeed"].removeprefix(BASE)).is_file(), s["webFeed"])
             self.assertTrue((DOCS / s["image"].removeprefix(BASE)).is_file(), s["image"])
         self.assertEqual(html.count("googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"), 1)
-        self.assertIn('<script src="site.js?v=202612081200"></script>', html)
+        self.assertIn('<script src="site.js?v=202612111800"></script>', html)
         self.assertIn('<section class="player" id="player"', html)   # the latest episodes play in place
         self.assertNotIn('id="toolbar"', html)
         self.assertNotIn("open.spotify.com", html)

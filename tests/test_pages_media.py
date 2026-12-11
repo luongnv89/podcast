@@ -42,9 +42,9 @@ feed = _load("feed")
 pages = _load("pages")
 
 EP = "2026-11-05_quiet-hours"
-BUILDWIZ = "luongnv89/buildwiz-ai-show-media"
+BUILDWIZ = "luongnv89/buildwiz-ai-show-media-2"  # new uploads since 2026-12-11 (podcast #70)
 STORIES_FR = "luongnv89/once-upon-a-time-fr-media"
-PAGES_URL = f"https://luongnv.com/buildwiz-ai-show-media/{EP}.mp3"
+PAGES_URL = f"https://luongnv.com/buildwiz-ai-show-media-2/{EP}.mp3"
 RELEASE_URL = f"https://github.com/{BUILDWIZ}/releases/download/{EP}/{EP}.mp3"
 MP3 = b"ID3\x04fake audio bytes" * 10
 SHA = hashlib.sha256(MP3).hexdigest()
@@ -204,8 +204,8 @@ class UrlTest(Tmp):
     def test_checkouts_folder_and_remote(self) -> None:
         with mock.patch.dict(os.environ, {"PODCAST_MEDIA_CHECKOUTS": str(self.tmp / "media")}):
             media = publish.PagesMedia(BUILDWIZ)
-        self.assertEqual(media.path, self.tmp / "media" / "buildwiz-ai-show-media")
-        self.assertEqual(media.remote, "git@github.com:luongnv89/buildwiz-ai-show-media.git")
+        self.assertEqual(media.path, self.tmp / "media" / "buildwiz-ai-show-media-2")
+        self.assertEqual(media.remote, "git@github.com:luongnv89/buildwiz-ai-show-media-2.git")
         self.assertEqual(media.url(EP), PAGES_URL)
         with mock.patch.dict(os.environ, {"PODCAST_MEDIA_CHECKOUTS": ""}):
             self.assertEqual(publish.media_checkouts(), Path("~/workspace/media").expanduser())
@@ -273,7 +273,7 @@ class PagesMediaTest(Tmp):
         result = self.media().publish(EP, self.mp3, SHA)
         self.assertEqual(result["url"], PAGES_URL)
         self.assertTrue(result["uploaded"])
-        checkout = self.checkouts / "buildwiz-ai-show-media"
+        checkout = self.checkouts / "buildwiz-ai-show-media-2"
         self.assertEqual(_git_in(checkout, "remote", "get-url", "origin").strip(), self.remote(BUILDWIZ))
         self.assertEqual(self.origin_log(), [f"feat: add {EP}", "docs: add README"])
         self.assertEqual(self.origin_file(f"{EP}.mp3"), MP3)
@@ -380,7 +380,7 @@ class PagesMediaTest(Tmp):
 
     def fresh(self) -> None:
         """A new BUILDWIZ origin and no checkout (for subtests)."""
-        for path in (self.remote(BUILDWIZ), self.checkouts / "buildwiz-ai-show-media", self.tmp / "other",
+        for path in (self.remote(BUILDWIZ), self.checkouts / "buildwiz-ai-show-media-2", self.tmp / "other",
                      self.tmp / "seed" / BUILDWIZ):
             shutil.rmtree(path, ignore_errors=True)
         self.make_origin(BUILDWIZ)
@@ -575,7 +575,7 @@ class PagesMediaTest(Tmp):
 
     def test_default_remote_is_ssh_and_never_reached_in_tests(self) -> None:
         media = publish.PagesMedia(BUILDWIZ, root=self.tmp / "fresh")
-        self.assertEqual(media.remote, "git@github.com:luongnv89/buildwiz-ai-show-media.git")
+        self.assertEqual(media.remote, "git@github.com:luongnv89/buildwiz-ai-show-media-2.git")
         # conftest refuses git naming github.com; under unittest GIT_SSH_COMMAND=false fails it.
         with self.assertRaises((OSError, publish.UploadError)):
             media.checkout()
@@ -710,7 +710,7 @@ class RepointTest(Tmp):
         self.assertEqual(first, {
             "id": "2026-11-01_a", "repo": BUILDWIZ, "size_bytes": len(mp3_of("2026-11-01_a")),
             "from": f"https://github.com/{BUILDWIZ}/releases/download/2026-11-01_a/2026-11-01_a.mp3",
-            "to": "https://luongnv.com/buildwiz-ai-show-media/2026-11-01_a.mp3", "live": True,
+            "to": f"https://luongnv.com/{BUILDWIZ.split('/')[1]}/2026-11-01_a.mp3", "live": True,
         })
         self.assertFalse(report["episodes"][2]["live"])
         self.assertIn("type application/octet-stream", report["episodes"][2]["check"])
@@ -745,7 +745,7 @@ class RepointTest(Tmp):
         text = _site_text(self.site)
         self.assertNotIn("/releases/download/", text)
         page = (self.site / "episodes" / "2026-11-01_a" / "index.html").read_text()
-        self.assertIn('<audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media/2026-11-01_a.mp3"',
+        self.assertIn('<audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media-2/2026-11-01_a.mp3"',
                       page)
         # Second run: nothing to move, nothing checked, written or rebuilt.
         after = {p: p.read_bytes() for p in self.site.rglob("*") if p.is_file()}

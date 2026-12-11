@@ -44,7 +44,8 @@ feed = _load("feed")
 pages = _load("pages")
 
 EP = "2026-11-05_quiet-hours"
-BUILDWIZ = "luongnv89/buildwiz-ai-show-media"
+BUILDWIZ = "luongnv89/buildwiz-ai-show-media-2"  # new uploads since 2026-12-11 (podcast #70)
+BUILDWIZ_FULL = "luongnv89/buildwiz-ai-show-media"  # full: its episodes keep their URLs
 URL = f"https://github.com/{BUILDWIZ}/releases/download/{EP}/{EP}.mp3"
 MP3 = b"ID3\x04fake audio bytes" * 10
 SHA = hashlib.sha256(MP3).hexdigest()
@@ -156,16 +157,16 @@ class GhCommandTest(Tmp):
         mp3 = self.tmp / "x.mp3"
         mp3.write_bytes(MP3)
         with mock.patch.object(publish, "_gh", fake_gh):
-            media = publish.GhMedia("luongnv89/buildwiz-ai-show-media")
+            media = publish.GhMedia(BUILDWIZ)
             result = publish.upload_audio(media, EP, "Quiet hours", mp3, SHA)
         self.assertEqual(result, {"url": URL, "asset": f"{EP}.mp3", "uploaded": True})
-        self.assertEqual(calls[0], ["api", f"repos/luongnv89/buildwiz-ai-show-media/releases/tags/{EP}"])
-        self.assertEqual(calls[1], ["release", "create", EP, "-R", "luongnv89/buildwiz-ai-show-media", "--title", "Quiet hours",
+        self.assertEqual(calls[0], ["api", f"repos/{BUILDWIZ}/releases/tags/{EP}"])
+        self.assertEqual(calls[1], ["release", "create", EP, "-R", BUILDWIZ, "--title", "Quiet hours",
                                     "--notes", f"Audio for https://luongnv.com/podcast/episodes/{EP}/"])
         self.assertEqual(calls[2][:2], ["release", "upload"])
         self.assertEqual(calls[2][2], EP)
         self.assertTrue(calls[2][3].endswith(f"/{EP}.mp3"))
-        self.assertEqual(calls[2][4:], ["-R", "luongnv89/buildwiz-ai-show-media"])  # a new asset: no --clobber
+        self.assertEqual(calls[2][4:], ["-R", BUILDWIZ])  # a new asset: no --clobber
 
     def test_gh_errors_are_upload_errors(self) -> None:
         def broken(*args, timeout=900):
@@ -351,7 +352,7 @@ class MigrateAudioTest(Tmp):
         self.assertEqual([e["id"] for e in report["episodes"]],
                          ["2026-11-01_a", "2026-11-02_b", "2026-11-03_story-vi", "2026-11-03_story-de"])
         self.assertEqual(report["episodes"][0]["audio"],
-                         "https://github.com/luongnv89/buildwiz-ai-show-media/releases/download/2026-11-01_a/2026-11-01_a.mp3")
+                         f"https://github.com/{BUILDWIZ}/releases/download/2026-11-01_a/2026-11-01_a.mp3")
         self.assertEqual([e["repo"] for e in report["episodes"][2:]],
                          ["luongnv89/once-upon-a-time-vi-media", "luongnv89/once-upon-a-time-en-media"])
         self.assertEqual(report["repos"], {
@@ -407,7 +408,7 @@ class MigrateAudioTest(Tmp):
         self.assertEqual(vi["audio"], "https://github.com/luongnv89/once-upon-a-time-vi-media/releases/download/"
                                       "2026-11-03_story-vi/2026-11-03_story-vi.mp3")
         self.assertTrue(de["audio"].startswith("https://github.com/luongnv89/once-upon-a-time-en-media/"))
-        self.assertEqual(a["audio"], "https://github.com/luongnv89/buildwiz-ai-show-media/releases/download/2026-11-01_a/2026-11-01_a.mp3")
+        self.assertEqual(a["audio"], f"https://github.com/{BUILDWIZ}/releases/download/2026-11-01_a/2026-11-01_a.mp3")
         self.assertEqual((a["size_bytes"], a["audio_sha256"]), (len(MP3), SHA))
         self.assertEqual(b["size_bytes"], len(MP3) * 2)
         self.assertEqual(b["audio_sha256"], hashlib.sha256(MP3 * 2).hexdigest())
@@ -973,7 +974,7 @@ class MigrateCommandTest(Tmp):
         index = json.loads(_git_in(self.origin, "show", "main:docs/episodes.json"))
         self.assertTrue(all(e["audio"].startswith("https://github.com/") for e in index["episodes"]))
         feed_xml = _git_in(self.origin, "show", "main:docs/feed.xml")
-        self.assertIn("https://github.com/luongnv89/buildwiz-ai-show-media/releases/download/2026-11-01_a/", feed_xml)
+        self.assertIn(f"https://github.com/{BUILDWIZ}/releases/download/2026-11-01_a/", feed_xml)
         self.assertNotIn("episodes/2026-11-01_a/episode.mp3", feed_xml)
         self.assertEqual(_git_in(self.work, "status", "--porcelain"), "")
         # A third run: nothing to do, nothing pushed.
@@ -1819,8 +1820,8 @@ class SiteAudioTest(unittest.TestCase):
         self.js = (ROOT / "docs" / "site.js").read_text(encoding="utf-8")
 
     def test_wiring(self) -> None:
-        self.assertIn("const MEDIA_PATH = /^\\/luongnv89\\/(?:buildwiz-ai-show|once-upon-a-time-(?:en|fr|vi))"
-                      "-media\\/releases\\/download\\/", self.js)
+        self.assertIn("const MEDIA_PATH = /^\\/luongnv89\\/(?:buildwiz-ai-show-media(?:-2)?|once-upon-a-time-(?:en|fr|vi)"
+                      "-media)\\/releases\\/download\\/", self.js)
         self.assertIn("if (url.username || url.password) return null;", self.js)
         self.assertIn('if (url.origin === "https://luongnv.com") return PAGES_PATH.test(url.pathname)', self.js)
         self.assertIn('if (url.origin !== "https://github.com") return null;', self.js)
@@ -1838,12 +1839,12 @@ class SiteAudioTest(unittest.TestCase):
         self.assertIn('"episode_download", ep));', self.js)
         self.assertIn('track("episode_play", epParams(current));', self.js)
         # site.js plays exactly the repos publish.py uploads to.
-        prefix = re.compile(r"https://github\.com/luongnv89/(?:buildwiz-ai-show|once-upon-a-time-(?:en|fr|vi))-media/")
-        pages = re.compile(r"https://luongnv\.com/(?:buildwiz-ai-show|once-upon-a-time-(?:en|fr|vi))-media/[^/]+\.mp3$")
-        for repo in publish.MEDIA_REPOS.values():
+        prefix = re.compile(r"https://github\.com/luongnv89/(?:buildwiz-ai-show-media(?:-2)?|once-upon-a-time-(?:en|fr|vi)-media)/")
+        pages = re.compile(r"https://luongnv\.com/(?:buildwiz-ai-show-media(?:-2)?|once-upon-a-time-(?:en|fr|vi)-media)/[^/]+\.mp3$")
+        for repo in [*publish.MEDIA_REPOS.values(), *publish.MEDIA_REPOS_FULL]:
             self.assertTrue(prefix.match(f"https://github.com/{repo}/"), repo)
             self.assertTrue(pages.match(publish.pages_url(repo, EP)), repo)
-        self.assertIn('const MEDIA_REPO = "(?:buildwiz-ai-show|once-upon-a-time-(?:en|fr|vi))-media";', self.js)
+        self.assertIn('const MEDIA_REPO = "(?:buildwiz-ai-show-media(?:-2)?|once-upon-a-time-(?:en|fr|vi)-media)";', self.js)
 
     @unittest.skipUnless(shutil.which("node"), "node is not installed")
     def test_resolve_audio_in_node(self) -> None:
@@ -1882,6 +1883,10 @@ console.log(JSON.stringify([
   "https://github.com\\\\luongnv89\\\\buildwiz-ai-show-media\\\\releases\\\\download\\\\a\\\\a.mp3",
   "https://github.com/luongnv89/buildwiz-ai-show-media/releases/download/a/a.mp3?x=1#t",
   "https://github.com/luongnv89/buildwiz-ai-show-media/releases/download/2026-11-05_quiet-hours/2026-11-05_quiet-hours.mp3",
+  "https://github.com/luongnv89/buildwiz-ai-show-media-2/releases/download/a/a.mp3",
+  "https://github.com/luongnv89/buildwiz-ai-show-media-3/releases/download/a/a.mp3",
+  "https://github.com/luongnv89/buildwiz-ai-show-media-2x/releases/download/a/a.mp3",
+  "https://github.com/luongnv89/buildwiz-ai-show-media2/releases/download/a/a.mp3",
 ].map(resolveAudio)));
 console.log(JSON.stringify([
   "https://luongnv.com/buildwiz-ai-show-media/2026-11-05_quiet-hours.mp3",
@@ -1905,6 +1910,12 @@ console.log(JSON.stringify([
   "https://luongnv.com.evil.example/buildwiz-ai-show-media/a.mp3",
   "https://luongnv89.github.io/buildwiz-ai-show-media/a.mp3",
   "https://luongnv.com\\\\buildwiz-ai-show-media\\\\a.mp3",
+  "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-12_ai-daily.mp3",
+  "https://luongnv.com/buildwiz-ai-show-media-3/a.mp3",
+  "https://luongnv.com/buildwiz-ai-show-media-2x/a.mp3",
+  "https://luongnv.com/buildwiz-ai-show-media2/a.mp3",
+  "https://luongnv.com/buildwiz-ai-show-media-/a.mp3",
+  "https://luongnv.com/buildwiz-ai-show-media-2/x/a.mp3",
 ].map(resolveAudio)));
 """
         )
@@ -1917,6 +1928,8 @@ console.log(JSON.stringify([
             "https://luongnv.com/once-upon-a-time-vi-media/a.mp3",
             "https://luongnv.com/once-upon-a-time-vi-media/a.mp3",  # query and hash dropped
             *[None] * 16,
+            "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-12_ai-daily.mp3",  # the overflow repo (#70)
+            None, None, None, None, None,  # lookalikes of it
         ])
         self.assertEqual(releases, [
             "https://luongnv.com/podcast/episodes/a/episode.mp3",
@@ -1927,8 +1940,113 @@ console.log(JSON.stringify([
             None, None, None, None, None, None, None, None, None, None,
             None, None, None, None, None, None, None, None, None, None, None,
             "https://github.com/luongnv89/buildwiz-ai-show-media/releases/download/a/a.mp3",
-            f"https://github.com/{BUILDWIZ}/releases/download/{EP}/{EP}.mp3",
+            f"https://github.com/{BUILDWIZ_FULL}/releases/download/{EP}/{EP}.mp3",
+            "https://github.com/luongnv89/buildwiz-ai-show-media-2/releases/download/a/a.mp3",
+            None, None, None,
         ])
+
+
+class OverflowMediaRepoTest(Tmp):
+    """podcast #70: buildwiz-ai-show-media is full (over GitHub Pages' 1 GB), so new Build Wiz
+    episodes go to buildwiz-ai-show-media-2 and the old ones keep their URLs."""
+
+    OLD_PAGES = f"https://luongnv.com/{BUILDWIZ_FULL.split('/')[1]}/{EP}.mp3"
+    OLD_RELEASE = f"https://github.com/{BUILDWIZ_FULL}/releases/download/{EP}/{EP}.mp3"
+
+    def setUp(self) -> None:
+        super().setUp()
+        patcher = mock.patch.dict(os.environ, {})
+        patcher.start()
+        self.addCleanup(patcher.stop)
+        os.environ.pop("PODCAST_MEDIA_REPO_OVERRIDE", None)
+        make_job(self.job)
+
+    def index(self, **entry) -> None:
+        _write(self.site / "episodes.json", {"version": 1, "episodes": [{"id": EP, **entry}]})
+
+    def test_the_full_repo_is_listed_and_not_current(self) -> None:
+        self.assertEqual(publish.MEDIA_REPOS[("Build Wiz AI Show", None)], "luongnv89/buildwiz-ai-show-media-2")
+        self.assertEqual(publish.MEDIA_REPOS_FULL, {BUILDWIZ_FULL: BUILDWIZ})
+        self.assertNotIn(BUILDWIZ_FULL, publish.MEDIA_REPOS.values())
+        self.assertEqual(publish.full_media_repos(BUILDWIZ), {BUILDWIZ_FULL})
+        self.assertEqual(publish.full_media_repos("luongnv89/once-upon-a-time-en-media"), set())
+        self.assertEqual(publish.pages_url(BUILDWIZ, EP), f"https://luongnv.com/buildwiz-ai-show-media-2/{EP}.mp3")
+
+    def test_a_chain_of_full_repos(self) -> None:
+        later = {BUILDWIZ_FULL: BUILDWIZ, BUILDWIZ: "luongnv89/buildwiz-ai-show-media-3"}
+        with mock.patch.object(publish, "MEDIA_REPOS_FULL", later):
+            self.assertEqual(publish.full_media_repos("luongnv89/buildwiz-ai-show-media-3"), {BUILDWIZ_FULL, BUILDWIZ})
+
+    def test_a_new_episode_goes_to_the_overflow_repo(self) -> None:
+        for lang in ("en", "fr", "vi"):
+            with self.subTest(lang=lang):
+                _write(self.job / "script.json", {"title": "Quiet hours", "format": "podcast-2host", "language": lang})
+                media = FakeMedia()
+                entry, _ = publish.episode_entry(self.job, self.site, media=media)
+                self.assertEqual(media.repos, [BUILDWIZ])
+                self.assertEqual(entry["audio"], URL)
+
+    def test_an_old_entry_keeps_its_url_and_nothing_is_uploaded(self) -> None:
+        for audio in (self.OLD_PAGES, self.OLD_RELEASE):
+            with self.subTest(audio=audio):
+                self.index(audio=audio, audio_sha256=SHA)
+                media = FakeMedia()
+                entry, _ = publish.episode_entry(self.job, self.site, media=media)
+                self.assertEqual(media.repos, [])  # the full repo is never opened
+                self.assertEqual(media.calls, [])
+                self.assertEqual((entry["audio"], entry["audio_sha256"]), (audio, SHA))
+                self.assertNotIn("_media_note", entry)
+
+    def test_an_old_entry_with_new_bytes_moves_to_the_overflow_repo(self) -> None:
+        for recorded in ("0" * 64, None):
+            with self.subTest(recorded=recorded):
+                self.index(audio=self.OLD_PAGES, audio_sha256=recorded)
+                media = FakeMedia()
+                entry, _ = publish.episode_entry(self.job, self.site, media=media)
+                self.assertEqual(media.repos, [BUILDWIZ])
+                self.assertEqual(entry["audio"], URL)
+
+    def test_an_entry_on_the_current_repo_is_published_as_before(self) -> None:
+        self.index(audio=URL, audio_sha256=SHA)
+        media = FakeMedia(releases={EP: {f"{EP}.mp3": len(MP3)}})
+        entry, _ = publish.episode_entry(self.job, self.site, media=media)
+        self.assertEqual(media.repos, [BUILDWIZ])
+        self.assertEqual(media.names(), ["assets"])
+        self.assertEqual(entry["audio"], URL)
+
+    def test_only_the_shows_own_full_repo_is_kept(self) -> None:
+        # A story is never kept on the Build Wiz full repo, and the override wins over it.
+        _write(self.job / "script.json", {"title": "Hansel", "format": "bedtime-story", "language": "fr"})
+        self.index(audio=self.OLD_PAGES, audio_sha256=SHA)
+        media = FakeMedia()
+        publish.episode_entry(self.job, self.site, media=media)
+        self.assertEqual(media.repos, ["luongnv89/once-upon-a-time-fr-media"])
+        make_job(self.job)
+        media = FakeMedia()
+        with mock.patch.dict(os.environ, {"PODCAST_MEDIA_REPO_OVERRIDE": "someone/test-media"}):
+            publish.episode_entry(self.job, self.site, media=media)
+        self.assertEqual(media.repos, ["someone/test-media"])
+
+    def test_entry_media_repo_keeps_the_full_repo_of_its_entries(self) -> None:
+        old = {"id": EP, "show": "Build Wiz AI Show", "language": "en"}
+        self.assertEqual(publish.entry_media_repo({**old, "audio": self.OLD_PAGES}), (BUILDWIZ_FULL, None))
+        self.assertEqual(publish.entry_media_repo({**old, "audio": self.OLD_RELEASE}), (BUILDWIZ_FULL, None))
+        self.assertEqual(publish.entry_media_repo({**old, "audio": f"episodes/{EP}/episode.mp3"})[0], BUILDWIZ)
+        self.assertEqual(publish.entry_media_repo({**old, "audio": None})[0], BUILDWIZ)
+        self.assertEqual(publish.entry_media_repo({**old, "audio": publish.pages_url(BUILDWIZ, EP)})[0], BUILDWIZ)
+        lookalike = f"https://luongnv.com/buildwiz-ai-show-media-3/{EP}.mp3"
+        self.assertEqual(publish.entry_media_repo({**old, "audio": lookalike})[0], BUILDWIZ)
+        story = {"id": EP, "format": "bedtime-story", "language": "vi", "audio": self.OLD_PAGES}
+        self.assertEqual(publish.entry_media_repo(story)[0], "luongnv89/once-upon-a-time-vi-media")
+        with mock.patch.dict(os.environ, {"PODCAST_MEDIA_REPO_OVERRIDE": "someone/test-media"}):
+            self.assertEqual(publish.entry_media_repo({**old, "audio": self.OLD_PAGES})[0], "someone/test-media")
+
+    def test_every_published_build_wiz_entry_keeps_its_repo(self) -> None:
+        data = json.loads((ROOT / "docs" / "episodes.json").read_text(encoding="utf-8"))
+        for entry in data["episodes"]:
+            repo = publish.audio_repo(entry.get("audio"))
+            with self.subTest(id=entry.get("id")):
+                self.assertEqual(publish.entry_media_repo(entry)[0], repo)
 
 
 if __name__ == "__main__":
