@@ -24,8 +24,61 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-11T19:23:07Z",
+  "updated": "2026-12-12T05:12:39Z",
   "episodes": [
+    {
+      "id": "2026-12-12_morning-edition-saturday-12-december-2026",
+      "title": "GPT-6.3 Astra Works for a Day, Model 7 Risk Update | AI Daily 12 Dec",
+      "summary": [
+        "OpenAI's GPT-6.3 Astra can work on one request for more than a day, at GPT-6.2's prices.",
+        "Anthropic says Model 7 crossed its own AI research threshold; that risk is no longer rated low.",
+        "Also: governments brace for AI-driven attacks, Meta's PSIVal agent test, Chrome skills and Tom Brown's share pledge."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-12T05:09:28Z",
+      "duration_s": 556.891,
+      "size_bytes": 8911506,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-12_morning-edition-saturday-12-december-2026.mp3",
+      "audio_sha256": "f03bd513583aaf6c4b4df73e29bdc393228213c8af3c7d1bcaad5dd1a8e1159e",
+      "transcript": "episodes/2026-12-12_morning-edition-saturday-12-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Saturday 12 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-12-morning.html",
+        "published": "2026-12-11T20:00:00+01:00",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, morning edition, Saturday 12 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-12-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Friday 11 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-11-afternoon.html"
+        }
+      ],
+      "description": "OpenAI's GPT-6.3 Astra can work on one request for more than a day, and Anthropic says its unreleased Model 7 crossed its own threshold for AI-driven AI research. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Trump's NSPM-19, Maryland's emergency and Newsom's AI order\n- Meta's PSIVal benchmark for personal AI agents\n- Gemini in Chrome applies skills on its own; Tom Brown's share pledge\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - GPT-6.3 Astra Works for a Day, Model 7 Risk Update AI Daily 12 Dec (2026-12-12).mp3",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "Meta",
+        "AI Agents",
+        "AI Policy"
+      ]
+    },
     {
       "id": "2026-12-11_the-tale-of-peter-rabbit-vi",
       "title": "Thỏ Peter: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Beatrix Potter)",

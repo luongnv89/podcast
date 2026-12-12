@@ -7,7 +7,7 @@
   <description>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Fri, 11 Dec 2026 05:43:10 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 05:12:39 +0000</lastBuildDate>
   <itunes:author>AI Gazette Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,29 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-12_morning-edition-saturday-12-december-2026</guid>
+    <title>GPT-6.3 Astra Works for a Day, Model 7 Risk Update | AI Daily 12 Dec</title>
+    <link>https://luongnv.com/podcast/?tab=daily#2026-12-12_morning-edition-saturday-12-december-2026</link>
+    <description>OpenAI's GPT-6.3 Astra can work on one request for more than a day, at GPT-6.2's prices.
+
+Anthropic says Model 7 crossed its own AI research threshold; that risk is no longer rated low.
+
+Also: governments brace for AI-driven attacks, Meta's PSIVal agent test, Chrome skills and Tom Brown's share pledge.
+
+Sources:
+- The AI Gazette, morning edition, Saturday 12 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-12-morning.html)
+- The AI Gazette, afternoon edition, Friday 11 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-11-afternoon.html)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>OpenAI's GPT-6.3 Astra can work on one request for more than a day, at GPT-6.2's prices.</p><p>Anthropic says Model 7 crossed its own AI research threshold; that risk is no longer rated low.</p><p>Also: governments brace for AI-driven attacks, Meta's PSIVal agent test, Chrome skills and Tom Brown's share pledge.</p><p>Sources:</p><ul><li>The AI Gazette, morning edition, Saturday 12 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-12-morning.html">https://luongnv.com/news/reports/2026-12-12-morning.html</a></li><li>The AI Gazette, afternoon edition, Friday 11 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-11-afternoon.html">https://luongnv.com/news/reports/2026-12-11-afternoon.html</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Sat, 12 Dec 2026 05:09:28 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-12_morning-edition-saturday-12-december-2026.mp3?v=f03bd513" length="8911506" type="audio/mpeg"/>
+    <itunes:duration>557</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-12_morning-edition-saturday-12-december-2026/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-11_morning-edition-friday-11-december-2026</guid>
     <title>GitLab's Hidden Agent Prompt, Gemini Transcribe 1 | AI Daily 11 Dec</title>

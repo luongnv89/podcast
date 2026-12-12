@@ -1,0 +1,245 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.796
+<v Bob>OpenAI's new model can chew on one problem for more than a day. Coworker, or a very long bill?
+
+2
+00:00:07.096 --> 00:00:11.876
+<v Alice>Plus Anthropic says it can't call one big risk low anymore. Let's go!
+
+3
+00:00:16.176 --> 00:00:26.402
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and this is our daily edition: the AI news of the last day, in about eight minutes.
+
+4
+00:00:26.702 --> 00:00:38.553
+<v Alice>And I'm Alice. Everything today comes from The AI Gazette, this morning's edition and yesterday afternoon's. Six stories, from a new OpenAI flagship to a giant gift of shares.
+
+5
+00:00:38.853 --> 00:00:41.543
+<v Bob>Saturday edition. Weekend coffee?
+
+6
+00:00:41.843 --> 00:00:46.113
+<v Alice>Big mug. Six stories, Bob, we'll need every sip.
+
+7
+00:00:46.413 --> 00:00:49.661
+<v Bob>Lead story. OpenAI released a new flagship?
+
+8
+00:00:49.961 --> 00:01:02.694
+<v Alice>GPT-6.3 Astra. It's rolling out in ChatGPT and Codex, and in the API at unchanged prices: 8 dollars per million input tokens, 40 dollars per million output tokens.
+
+9
+00:01:02.994 --> 00:01:05.684
+<v Bob>Same price. So what's actually new?
+
+10
+00:01:05.984 --> 00:01:25.301
+<v Alice>Two big things. First, sound and video go in directly as tokens, not transcripts and still frames, so it can pick up tone of voice and movement. Second, a persistent mode in Codex and the Responses API: one request, for hours, sometimes more than a day.
+
+11
+00:01:25.601 --> 00:01:29.232
+<v Bob>Wait. More than a day on ONE request?
+
+12
+00:01:29.532 --> 00:01:41.929
+<v Alice>Think of it as handing a builder the house keys for the weekend, instead of paying by the visit. You come back Monday, the work is done, or not. That's persistent mode: the model keeps going without you checking in.
+
+13
+00:01:42.229 --> 00:01:44.147
+<v Bob>Does the long shift pay off?
+
+14
+00:01:44.447 --> 00:02:08.725
+<v Alice>OpenAI says that with up to 24 hours per problem it scored 78.5 percent on hard math research problems, against 67.3 at maximum standard effort. The independent firm Artificial Analysis puts it second on its Intelligence Index, one point behind Claude Fable 5.2, at 6.13 dollars per task against 26.54 for Fable.
+
+15
+00:02:09.025 --> 00:02:11.716
+<v Bob>A quarter of the cost. Any catch?
+
+16
+00:02:12.016 --> 00:02:30.594
+<v Alice>Two. Artificial Analysis measured its hallucination rate up 5 points to 64 percent on one test. And OpenAI's system card says it turned recently disclosed Chrome vulnerabilities into code execution in 90 percent of attempts, up from 60 percent for the previous model.
+
+17
+00:02:30.894 --> 00:02:36.313
+<v Bob>Story two, from yesterday afternoon. Anthropic says an unreleased model crossed a line?
+
+18
+00:02:36.613 --> 00:02:52.625
+<v Alice>An internal model it calls Model 7. Anthropic says it crosses its own Responsible Scaling Policy threshold for automated research in key domains. So it now rates the catastrophic risk from automating AI research as uncertain, instead of low.
+
+19
+00:02:52.925 --> 00:02:56.092
+<v Bob>Uncertain. What does that mean, exactly?
+
+20
+00:02:56.392 --> 00:03:14.877
+<v Alice>It can no longer confidently say the risk is low, but calling it medium or high would overstate it. Its central estimate: the slope of capability progress rose 2.17 times. Imagine someone pressing the pedal on a long, straight road: same road, just faster.
+
+21
+00:03:15.177 --> 00:03:20.422
+<v Bob>Yesterday on AI Daily we talked about Anthropic's pretraining study. What about misalignment here?
+
+22
+00:03:20.722 --> 00:03:39.729
+<v Alice>Still rated low, but Anthropic says that risk has increased since August, and the change isn't based on any internal incident. Its answer is pacing: at least six weeks of delay to its next major pretraining run, and an experimental 14-day wait before new frontier models are used for capabilities research.
+
+23
+00:03:40.029 --> 00:03:41.584
+<v Bob>Can anyone check this?
+
+24
+00:03:41.884 --> 00:03:51.025
+<v Alice>Not really. Anthropic says Model 7 doesn't fully automate AI research, but these are its own assessments, and much of the evidence is redacted.
+
+25
+00:03:51.325 --> 00:03:57.336
+<v Bob>Story three, security, and it's a serious one. Governments are bracing for AI-driven attacks?
+
+26
+00:03:57.636 --> 00:04:13.190
+<v Alice>President Trump signed a memorandum, NSPM-19. Every federal civilian agency must inventory its internet-facing systems within 30 days, assess the risk of each within 90 days, and remove exposure it doesn't need.
+
+27
+00:04:13.490 --> 00:04:15.680
+<v Bob>And Maryland declared an emergency?
+
+28
+00:04:15.980 --> 00:04:27.320
+<v Alice>Yes. Governor Wes Moore declared a state of emergency over what his office calls a wave of AI-driven cyber incidents. One took the state's unemployment insurance system offline.
+
+29
+00:04:27.620 --> 00:04:30.372
+<v Bob>How are the attackers moving so fast?
+
+30
+00:04:30.672 --> 00:04:47.381
+<v Alice>His office says they use AI tools to find and exploit weaknesses faster than defenders can respond. It's like a burglar who tries every window on the street before you've locked one. And the AP reports attacks on payroll and unemployment-benefit systems in more than a dozen states this week.
+
+31
+00:04:47.681 --> 00:04:49.419
+<v Bob>And California moved too?
+
+32
+00:04:49.719 --> 00:05:07.120
+<v Alice>Governor Gavin Newsom ordered state agencies to get ready for AI safety bills, including guidelines for an emergency shut-off procedure for rogue AI. But it's an order to prepare, not a law: no company faces a new obligation yet. And nobody has named the attackers.
+
+33
+00:05:07.420 --> 00:05:12.792
+<v Bob>Story four, for agent builders. Meta built a test its own models mostly fail?
+
+34
+00:05:13.092 --> 00:05:27.451
+<v Alice>It's called PSIVal, from Meta Superintelligence Labs. It tests personal AI agents over weeks or months of simulated time, around life events like caring for an ageing parent or managing a teenager's sports team.
+
+35
+00:05:27.751 --> 00:05:29.804
+<v Bob>Months! Why so long?
+
+36
+00:05:30.104 --> 00:05:42.674
+<v Alice>Imagine judging a new babysitter, not on one evening, but on a whole school year: the allergies, the pickups, the birthday nobody wrote down. Short tests miss that. Long ones catch it.
+
+37
+00:05:42.974 --> 00:05:44.086
+<v Bob>And the score?
+
+38
+00:05:44.386 --> 00:05:55.726
+<v Alice>Meta's strongest model, Muse Wonder Full, passed 27.6 percent of runs on average, and succeeded on all five attempts in only 5.4 percent of scenarios.
+
+39
+00:05:56.026 --> 00:05:59.164
+<v Bob>Just over a quarter. That's my gym attendance.
+
+40
+00:05:59.464 --> 00:06:06.799
+<v Alice>Ha. Caveat, though: Meta's own results, on Meta's own benchmark, tested only on Meta's models.
+
+41
+00:06:07.099 --> 00:06:12.982
+<v Bob>Story five, from yesterday afternoon. Gemini in Chrome now uses your skills by itself?
+
+42
+00:06:13.282 --> 00:06:31.350
+<v Alice>Right. Skills are saved instructions for repeat tasks on the web, and Gemini can now apply them automatically when they fit the page and the task. Think of it as a recipe card on the fridge: the cook grabs it whenever that dish comes up. You can also attach reference files, like a style guide or a checklist.
+
+43
+00:06:31.650 --> 00:06:33.480
+<v Bob>Auto-run sounds a bit risky.
+
+44
+00:06:33.780 --> 00:06:45.886
+<v Alice>Google says you can switch it on or off for each skill, and Gemini asks before sensitive actions like sending an email. VirusTotal also scans skills for things like prompt injection before they're saved.
+
+45
+00:06:46.186 --> 00:06:47.587
+<v Bob>Anything for developers?
+
+46
+00:06:47.887 --> 00:06:58.240
+<v Alice>Yes. Skills import and download in the open skill file format, up to 100 active skills, and only instructions and reference files. No scripts.
+
+47
+00:06:58.540 --> 00:07:03.622
+<v Bob>Last one, the big money story. An Anthropic co-founder is giving away shares?
+
+48
+00:07:03.922 --> 00:07:22.071
+<v Alice>Tom Brown and his wife, Michelle, say every American child born from 2022 to 2026 gets one of his personal Anthropic shares. It goes through a Trump Account, the children's investment accounts created by the 2025 tax law. That's nearly 20 million children.
+
+49
+00:07:22.371 --> 00:07:23.699
+<v Bob>How much is that worth?
+
+50
+00:07:23.999 --> 00:07:43.680
+<v Alice>The San Francisco Standard, citing Stock Analysis, puts it at about 2.4 billion dollars at Friday's share price. Imagine one brick in the foundation of every kid's house: small on its own, huge together. But that's a one-day estimate, and Brown hasn't said when the shares will reach the accounts.
+
+51
+00:07:43.980 --> 00:07:47.692
+<v Bob>Reality check. What shouldn't we over-read today?
+
+52
+00:07:47.992 --> 00:08:04.875
+<v Alice>A lot of today's numbers are companies grading themselves. OpenAI's benchmark table, Meta's test of Meta's models, Anthropic's own risk ratings. Artificial Analysis is independent, but it tested only some settings, and not the full day of persistent mode.
+
+53
+00:08:05.175 --> 00:08:07.866
+<v Bob>Homework marked by the student. Noted.
+
+54
+00:08:08.166 --> 00:08:11.204
+<v Bob>Builder's Corner. One thing to try this week?
+
+55
+00:08:11.504 --> 00:08:27.210
+<v Alice>If you hand agents long jobs, write down where they must stop and ask, and test that they do. OpenAI's own system card says the new model was more likely to proceed without asking when permission was required. Your agent, your checkpoints.
+
+56
+00:08:27.510 --> 00:08:29.134
+<v Bob>Today in three lines?
+
+57
+00:08:29.434 --> 00:08:44.989
+<v Alice>One: frontier models now compete on cost per task, not just scores. Two: governments are answering AI-assisted attacks with deadlines and emergency powers. Three: labs keep publishing tests their own models mostly fail.
+
+58
+00:08:45.289 --> 00:08:51.137
+<v Bob>What I'm watching: does persistent mode hold up on real work, beyond test time limits?
+
+59
+00:08:51.437 --> 00:08:56.218
+<v Alice>And whether California's order becomes law, and who is behind those attacks.
+
+60
+00:08:56.518 --> 00:09:03.295
+<v Bob>Today's stories come from The AI Gazette, this morning's edition and yesterday afternoon's. Thanks to them for the reporting.
+
+61
+00:09:03.595 --> 00:09:10.291
+<v Alice>See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.
