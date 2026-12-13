@@ -7,7 +7,7 @@
   <description>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Sat, 12 Dec 2026 05:12:39 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 04:55:18 +0000</lastBuildDate>
   <itunes:author>AI Gazette Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,39 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-13_afternoon-edition-saturday-12-december-2026</guid>
+    <title>AI Models Found Encryption Flaws, Huang Takes $1 | AI Weekly 13 Dec</title>
+    <link>https://luongnv.com/podcast/?tab=daily#2026-12-13_afternoon-edition-saturday-12-december-2026</link>
+    <description>OpenAI and Anthropic say their own unreleased models found weaknesses in the cryptography that protects the internet.
+
+Nvidia filed its overdue report and Jensen Huang, now on a 1 dollar salary, faced the House Intelligence Committee.
+
+Also: GPT-6.3 Astra, Anthropic's Model 7, agents with email, AI-assisted attacks, AI off switches, copyright and Broadcom.
+
+Sources:
+- The AI Gazette, afternoon edition, Saturday 12 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-12-afternoon.html)
+- The AI Gazette, morning edition, Monday 7 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-07-morning.html)
+- The AI Gazette, afternoon edition, Monday 7 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-07-afternoon.html)
+- The AI Gazette, morning edition, Tuesday 8 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-08-morning.html)
+- The AI Gazette, afternoon edition, Tuesday 8 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-08-afternoon.html)
+- The AI Gazette, morning edition, Wednesday 9 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-09-morning.html)
+- The AI Gazette, afternoon edition, Wednesday 9 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-09-afternoon.html)
+- The AI Gazette, morning edition, Thursday 10 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-10-morning.html)
+- The AI Gazette, afternoon edition, Thursday 10 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-10-afternoon.html)
+- The AI Gazette, morning edition, Friday 11 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-11-morning.html)
+- The AI Gazette, afternoon edition, Friday 11 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-11-afternoon.html)
+- The AI Gazette, morning edition, Saturday 12 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-12-morning.html)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>OpenAI and Anthropic say their own unreleased models found weaknesses in the cryptography that protects the internet.</p><p>Nvidia filed its overdue report and Jensen Huang, now on a 1 dollar salary, faced the House Intelligence Committee.</p><p>Also: GPT-6.3 Astra, Anthropic's Model 7, agents with email, AI-assisted attacks, AI off switches, copyright and Broadcom.</p><p>Sources:</p><ul><li>The AI Gazette, afternoon edition, Saturday 12 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-12-afternoon.html">https://luongnv.com/news/reports/2026-12-12-afternoon.html</a></li><li>The AI Gazette, morning edition, Monday 7 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-07-morning.html">https://luongnv.com/news/reports/2026-12-07-morning.html</a></li><li>The AI Gazette, afternoon edition, Monday 7 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-07-afternoon.html">https://luongnv.com/news/reports/2026-12-07-afternoon.html</a></li><li>The AI Gazette, morning edition, Tuesday 8 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-08-morning.html">https://luongnv.com/news/reports/2026-12-08-morning.html</a></li><li>The AI Gazette, afternoon edition, Tuesday 8 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-08-afternoon.html">https://luongnv.com/news/reports/2026-12-08-afternoon.html</a></li><li>The AI Gazette, morning edition, Wednesday 9 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-09-morning.html">https://luongnv.com/news/reports/2026-12-09-morning.html</a></li><li>The AI Gazette, afternoon edition, Wednesday 9 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-09-afternoon.html">https://luongnv.com/news/reports/2026-12-09-afternoon.html</a></li><li>The AI Gazette, morning edition, Thursday 10 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-10-morning.html">https://luongnv.com/news/reports/2026-12-10-morning.html</a></li><li>The AI Gazette, afternoon edition, Thursday 10 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-10-afternoon.html">https://luongnv.com/news/reports/2026-12-10-afternoon.html</a></li><li>The AI Gazette, morning edition, Friday 11 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-11-morning.html">https://luongnv.com/news/reports/2026-12-11-morning.html</a></li><li>The AI Gazette, afternoon edition, Friday 11 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-11-afternoon.html">https://luongnv.com/news/reports/2026-12-11-afternoon.html</a></li><li>The AI Gazette, morning edition, Saturday 12 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-12-morning.html">https://luongnv.com/news/reports/2026-12-12-morning.html</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Sun, 13 Dec 2026 04:52:03 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-13_afternoon-edition-saturday-12-december-2026.mp3?v=43e3f88c" length="24252279" type="audio/mpeg"/>
+    <itunes:duration>1516</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-13_afternoon-edition-saturday-12-december-2026/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-12_morning-edition-saturday-12-december-2026</guid>
     <title>GPT-6.3 Astra Works for a Day, Model 7 Risk Update | AI Daily 12 Dec</title>

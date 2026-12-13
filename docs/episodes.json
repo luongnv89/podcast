@@ -24,8 +24,112 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-12T05:12:39Z",
+  "updated": "2026-12-13T04:55:18Z",
   "episodes": [
+    {
+      "id": "2026-12-13_afternoon-edition-saturday-12-december-2026",
+      "title": "AI Models Found Encryption Flaws, Huang Takes $1 | AI Weekly 13 Dec",
+      "summary": [
+        "OpenAI and Anthropic say their own unreleased models found weaknesses in the cryptography that protects the internet.",
+        "Nvidia filed its overdue report and Jensen Huang, now on a 1 dollar salary, faced the House Intelligence Committee.",
+        "Also: GPT-6.3 Astra, Anthropic's Model 7, agents with email, AI-assisted attacks, AI off switches, copyright and Broadcom."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-13T04:52:03Z",
+      "duration_s": 1515.688,
+      "size_bytes": 24252279,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-13_afternoon-edition-saturday-12-december-2026.mp3",
+      "audio_sha256": "43e3f88c99edef1efa93dc59c900e7f538ce1600be9d2eba018cb733ea28a2de",
+      "transcript": "episodes/2026-12-13_afternoon-edition-saturday-12-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, afternoon edition, Saturday 12 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-12-afternoon.html",
+        "published": "2026-12-11",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, afternoon edition, Saturday 12 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-12-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Monday 7 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-07-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Monday 7 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-07-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Tuesday 8 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-08-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Tuesday 8 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-08-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Wednesday 9 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-09-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Wednesday 9 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-09-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Thursday 10 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-10-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Thursday 10 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-10-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Friday 11 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-11-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Friday 11 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-11-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Saturday 12 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-12-morning.html"
+        }
+      ],
+      "description": "OpenAI and Anthropic say their own unreleased models found weaknesses in the cryptography that protects the internet, as Nvidia's Jensen Huang cut his salary to $1 and faced Congress again. Bob and Alice cover the biggest AI news of the week.\n\nIn this episode:\n- The NSA's possible limits, Anthropic's Claude policy and MiniMax holding back M4\n- GPT-6.3 Astra, Anthropic's Model 7 and agents from Google, OpenAI and Anthropic\n- AI-assisted attacks, AI off switches, copyright and Broadcom\n\nSources: The AI Gazette (this week's editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI Models Found Encryption Flaws, Huang Takes $1 AI Weekly 13 Dec (2026-12-13).mp3",
+      "tags": [
+        "Cryptography",
+        "OpenAI",
+        "Anthropic",
+        "Nvidia",
+        "Jensen Huang",
+        "AI Agents"
+      ]
+    },
     {
       "id": "2026-12-12_morning-edition-saturday-12-december-2026",
       "title": "GPT-6.3 Astra Works for a Day, Model 7 Risk Update | AI Daily 12 Dec",
