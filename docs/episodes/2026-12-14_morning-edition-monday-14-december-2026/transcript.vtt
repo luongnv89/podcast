@@ -1,0 +1,197 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:09.132
+<v Alice>OpenAI says an unreleased model proved the Riemann hypothesis. The most famous open problem in math. So, is it real?
+
+2
+00:00:09.432 --> 00:00:15.792
+<v Bob>Plus Dario Amodei on prime-time TV, and OpenAI missing its own sales targets. Big Monday.
+
+3
+00:00:20.092 --> 00:00:31.385
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and this is our daily edition: the AI news of the last day, in about eight minutes.
+
+4
+00:00:31.685 --> 00:00:38.590
+<v Bob>And I'm Bob. Everything today comes from The AI Gazette's morning edition. Four stories, no padding. Let's go.
+
+5
+00:00:38.890 --> 00:00:41.662
+<v Alice>Four stories. I can handle four.
+
+6
+00:00:41.962 --> 00:00:46.359
+<v Alice>Okay, the big one. What did OpenAI actually post?
+
+7
+00:00:46.659 --> 00:00:59.628
+<v Bob>On Saturday evening, OpenAI added twelve new manuscripts to its public math repository. It claims an unreleased internal model proved the extended Riemann hypothesis, the abc conjecture, and Schanuel's conjecture.
+
+8
+00:00:59.928 --> 00:01:04.360
+<v Alice>Wait. The Riemann hypothesis. As in, the famous one?
+
+9
+00:01:04.660 --> 00:01:20.347
+<v Bob>The famous one. One paper says that for every number field, certain zeros sit on a critical line. For the ordinary rational numbers, that's the Riemann hypothesis itself. Think of it as a master key. Open the general lock, and the most famous door opens with it.
+
+10
+00:01:20.647 --> 00:01:31.558
+<v Alice>And this isn't the first claim. Back on 8 December, on AI Daily, in Claude abc Proof Claimed, we asked: when do the abc proofs actually come out?
+
+11
+00:01:31.858 --> 00:01:46.210
+<v Bob>Right. Anthropic mathematician Levent Alpöge said he and a colleague used Claude to prove abc, but he released only Lean statements, with the proofs left blank. OpenAI's notes cite that announcement, and say it wanted to share its own approach.
+
+12
+00:01:46.510 --> 00:01:51.453
+<v Alice>So two labs, one week. Who checked OpenAI's work?
+
+13
+00:01:51.753 --> 00:02:04.660
+<v Bob>Outside checkers, within hours. OpenAI added 27 Lean challenge files. Lean checks proofs. Imagine a spell-checker for logic: it rejects any step that doesn't follow. That's what Lean does to a proof.
+
+14
+00:02:04.960 --> 00:02:08.719
+<v Alice>A spell-checker for logic. I want one for my emails.
+
+15
+00:02:09.019 --> 00:02:25.956
+<v Bob>Michael Rubinstein's replay says all 1,083 modules, about 200,000 lines, compile and pass. A page on MIT's math server, in Andrew Sutherland's web space, reports all pass, and also replays 927 modules of the abc proof.
+
+16
+00:02:26.256 --> 00:02:27.426
+<v Alice>So it's proven?
+
+17
+00:02:27.726 --> 00:02:47.198
+<v Bob>Not so fast. The checks show the code proves the statements OpenAI wrote. Whether those statements say what the papers claim is, in the MIT page's words, a separate question, not settled by these checks. OpenAI says about 42 percent of top-line results are formalized. And none of the twelve papers has been peer reviewed.
+
+18
+00:02:47.498 --> 00:02:52.964
+<v Alice>From proofs to prime time. Dario Amodei sat down with 60 Minutes?
+
+19
+00:02:53.264 --> 00:03:06.252
+<v Bob>He did. Anthropic's chief executive spoke with correspondent Ross Douthat, and it aired on CBS on Sunday evening, US time. Asked about a one-in-ten chance of AI destroying humanity, he said he thinks the odds are lower than that.
+
+20
+00:03:06.552 --> 00:03:09.069
+<v Alice>Lower. Still not nothing, though.
+
+21
+00:03:09.369 --> 00:03:19.002
+<v Bob>He doesn't see it in probabilities. In his words, the job is to make sure each step has very close to a zero percent chance of causing any catastrophe like that.
+
+22
+00:03:19.302 --> 00:03:22.028
+<v Alice>So does he want to hit pause on AI?
+
+23
+00:03:22.328 --> 00:03:43.286
+<v Bob>Slow down, not stop. He backed common-sense guardrails and an industry slowdown, but not a ban on AI improving itself, which he said could stop companies using AI to write code. His line: we don't need to stop the car. Imagine a driver on an icy road. You ease off the gas, you don't abandon the car on the highway. That's his slowdown.
+
+24
+00:03:43.586 --> 00:03:45.121
+<v Alice>And China came up?
+
+25
+00:03:45.421 --> 00:04:00.168
+<v Bob>It did. He said he absolutely believes we have to stay ahead of China, while hoping for a safety deal with Beijing, like the Cold War nuclear accords. And he asks Claude for advice on company decisions, but doesn't think it should be trained to take away people's agency.
+
+26
+00:04:00.468 --> 00:04:04.482
+<v Alice>Story three is an update. OpenAI and money?
+
+27
+00:04:04.782 --> 00:04:18.817
+<v Bob>The Wall Street Journal reports, as summarised by TechCrunch, that OpenAI missed most of its revenue targets in November. Sales of its enterprise product missed the company's own target by 42 percent. Consumer subscriptions fell short too.
+
+28
+00:04:19.117 --> 00:04:21.770
+<v Alice>Forty-two percent. Ouch.
+
+29
+00:04:22.070 --> 00:04:41.961
+<v Bob>And growth is thin. Sales to corporate customers grew 1 percent month over month, the consumer business 6 percent. Spending by key customers, including GitHub, Jane Street and OpenRouter, fell sharply. Think of it as a busy cafe where the regulars suddenly order just one coffee. Same customers, smaller bills.
+
+30
+00:04:42.261 --> 00:04:43.599
+<v Alice>Why the slowdown?
+
+31
+00:04:43.899 --> 00:05:01.665
+<v Bob>TechCrunch points to price cuts earlier this year, and the poorly received GPT-6.2 launch. It quotes Sam Altman: clearly, there was stuff people didn't like about 6.2. OpenAI is counting on GPT-6.3 Astra, released last week, to turn things around.
+
+32
+00:05:01.965 --> 00:05:05.468
+<v Alice>The next version will fix it. Classic move.
+
+33
+00:05:05.768 --> 00:05:11.489
+<v Alice>Last story, and a serious one. Australia's prime minister met the AI lab chiefs?
+
+34
+00:05:11.789 --> 00:05:25.609
+<v Bob>Yes. ABC News reports that Prime Minister Anthony Albanese met the chief executives of Anthropic, OpenAI and Google at the G20 summit in Miami. He raised Australia's access to frontier AI models for cyber defence.
+
+35
+00:05:25.909 --> 00:05:27.722
+<v Alice>Why the urgency?
+
+36
+00:05:28.022 --> 00:05:45.935
+<v Bob>Woolworths, NAB, Australia Post and Bunnings have been hit by what ABC calls major AI-powered cyberattacks over the past two weeks, along with government departments. Think of it like a town asking for the best fire engines after a run of fires. The strongest models are becoming part of the defence.
+
+37
+00:05:46.235 --> 00:05:48.428
+<v Alice>Did the labs commit to anything?
+
+38
+00:05:48.728 --> 00:06:06.970
+<v Bob>No joint statement or agreement was published. Albanese said the frontier models have been of great assistance to the Australian Signals Directorate. Before the meeting, Sam Altman said OpenAI had found no evidence linking its models to the incidents it examined. Which tools the attackers used hasn't been established publicly.
+
+39
+00:06:07.270 --> 00:06:10.599
+<v Alice>Reality check. What's still unconfirmed?
+
+40
+00:06:10.899 --> 00:06:29.054
+<v Bob>Plenty. The math results are OpenAI's claims, not refereed results. The revenue figures come from documents the Journal saw, and OpenAI hasn't published them. The Journal article is paywalled, so the Gazette relied on TechCrunch. And the Amodei quotes come from CBS News's written account, not the full transcript.
+
+41
+00:06:29.354 --> 00:06:32.649
+<v Alice>So: headlines first, referees later.
+
+42
+00:06:32.949 --> 00:06:36.754
+<v Alice>Builder's Corner. Bob, one thing to try this week?
+
+43
+00:06:37.054 --> 00:06:56.003
+<v Bob>Borrow the challenge-file idea. OpenAI wrote Lean challenge files: fixed statements a checker must prove. Do the same for code your agent writes. You write the tests first, the agent has to pass them. But keep the MIT caveat in mind: a check only proves what the statement says. So read your tests by hand.
+
+44
+00:06:56.303 --> 00:06:57.998
+<v Alice>Today in three lines?
+
+45
+00:06:58.298 --> 00:07:12.099
+<v Bob>One: AI math is now checked by machines within hours, but peer review hasn't caught up. Two: lab chiefs are arguing about pace and safety in public. Three: investors and governments are looking harder at revenue and access.
+
+46
+00:07:12.399 --> 00:07:17.006
+<v Alice>What I'll watch: will human mathematicians confirm the Riemann paper?
+
+47
+00:07:17.306 --> 00:07:21.993
+<v Bob>And whether GPT-6.3 Astra turns OpenAI's numbers around.
+
+48
+00:07:22.293 --> 00:07:28.014
+<v Alice>Today's stories come from The AI Gazette, this morning's edition. Thanks to them for the reporting.
+
+49
+00:07:28.314 --> 00:07:34.453
+<v Bob>See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

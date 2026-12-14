@@ -24,8 +24,48 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-13T04:55:18Z",
+  "updated": "2026-12-14T05:11:07Z",
   "episodes": [
+    {
+      "id": "2026-12-14_morning-edition-monday-14-december-2026",
+      "title": "OpenAI Claims Riemann Proof, Amodei on 60 Minutes | AI Daily 14 Dec",
+      "summary": [
+        "OpenAI says an unreleased model proved the extended Riemann hypothesis, and two outside Lean checks passed within hours.",
+        "Dario Amodei tells 60 Minutes he wants an industry slowdown, not a stop; OpenAI missed most of its November revenue targets.",
+        "Australia's prime minister presses AI lab chiefs for frontier models after a wave of AI-powered cyberattacks."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-14T05:07:56Z",
+      "duration_s": 461.053,
+      "size_bytes": 7378013,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-14_morning-edition-monday-14-december-2026.mp3",
+      "audio_sha256": "73d3b0214fd6bbab187cdf7a969fca69a99a4ffa83ecf99855e3e0fea88592d5",
+      "transcript": "episodes/2026-12-14_morning-edition-monday-14-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Monday 14 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-14-morning.html",
+        "published": "2026-12-12T18:28:30+01:00",
+        "kind": "article"
+      },
+      "description": "OpenAI says an unreleased model proved the extended Riemann hypothesis and the abc conjecture, and two outside Lean checks of the Riemann proof passed within hours. The papers are not peer reviewed yet. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- What the Lean checks prove, and what they don't\n- Dario Amodei on 60 Minutes: a slowdown, not a stop\n- OpenAI's enterprise sales miss their target by 42%\n- Australia asks Anthropic, OpenAI and Google for frontier models\n\nSources: The AI Gazette (morning edition)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - OpenAI Claims Riemann Proof, Amodei on 60 Minutes AI Daily 14 Dec (2026-12-14).mp3",
+      "tags": [
+        "OpenAI",
+        "Math",
+        "Anthropic",
+        "Dario Amodei"
+      ]
+    },
     {
       "id": "2026-12-13_afternoon-edition-saturday-12-december-2026",
       "title": "AI Models Found Encryption Flaws, Huang Takes $1 | AI Weekly 13 Dec",
