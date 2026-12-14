@@ -24,7 +24,7 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-14T05:11:07Z",
+  "updated": "2026-12-14T07:41:54Z",
   "episodes": [
     {
       "id": "2026-12-14_morning-edition-monday-14-december-2026",
@@ -64,6 +64,96 @@
         "Math",
         "Anthropic",
         "Dario Amodei"
+      ]
+    },
+    {
+      "id": "2026-12-13_how-to-think-like-the-top-1-of-investors-10",
+      "title": "Investing: Wrong 40% of the Time and Still Winning (Kobeissi Letter)",
+      "summary": [
+        "The Kobeissi Letter's X article on how the top 1% of investors think: why an investor wrong 60% of the time can beat one right 80% of the time.",
+        "Expectations and \"priced in\", volatility, the bond market, risk-reward and probabilities, tested against SPIVA data, a day-trader study and the index-fund case.",
+        "Builder's Corner: write your thesis and what would change your mind before any investment. Education, not financial advice."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-13T21:06:53Z",
+      "duration_s": 1074.091,
+      "size_bytes": 17186680,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-13_how-to-think-like-the-top-1-of-investors-10.mp3",
+      "audio_sha256": "cbb365e946c2b5541e04de17f7a0a867a1c3992ab842a709d7d3c665fa35f122",
+      "transcript": "episodes/2026-12-13_how-to-think-like-the-top-1-of-investors-10/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "How to Think Like the Top 1% of Investors - 10+ Years in 15 Minutes.",
+        "author": "The Kobeissi Letter (@KobeissiLetter)",
+        "url": "https://x.com/KobeissiLetter/status/2132142721993204221",
+        "published": "2026-12-13T15:56:52Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "How to Think Like the Top 1% of Investors - 10+ Years in 15 Minutes.",
+          "author": "The Kobeissi Letter (@KobeissiLetter)",
+          "url": "https://x.com/KobeissiLetter/status/2132142721993204221"
+        },
+        {
+          "title": "Understanding Expected Return: A Guide to Investment Profitability",
+          "author": "James Chen",
+          "url": "https://www.investopedia.com/terms/e/expectedreturn.asp"
+        },
+        {
+          "title": "Understanding the Risk/Reward Ratio: A Guide for Stock Investors",
+          "author": "Adam Hayes",
+          "url": "https://www.investopedia.com/terms/r/riskrewardratio.asp"
+        },
+        {
+          "title": "SPIVA persistence scorecard: why Robin Wigglesworth says the critics got it wrong",
+          "author": "Robin Powell",
+          "url": "https://www.evidenceinvestor.com/post/spiva-persistence-scorecard"
+        },
+        {
+          "title": "The Profitability of Day Traders",
+          "author": "Douglas J. Jordan and J. David Diltz",
+          "url": "https://www.econbiz.de/Record/the-profitability-of-day-traders-jordan-douglas/10015991105"
+        },
+        {
+          "title": "If 90 Percent of Professional Managers Can't Beat the S&P 500, Why Do You Think You Can",
+          "author": "Don Lair",
+          "url": "https://247wallst.com/investing/2026/05/27/if-90-percent-of-professional-managers-cant-beat-the-sp-500-why-do-you-think-you-can"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "SPIVA persistence scorecard: why Robin Wigglesworth says the critics got it wrong"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "The Profitability of Day Traders"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "If 90 Percent of Professional Managers Can't Beat the S&P 500, Why Do You Think You Can"
+          ]
+        }
+      ],
+      "description": "The Kobeissi Letter explains how the top 1% of investors think: expectations, risk-reward, position sizing and probabilities. Bob and Alice test its ideas against SPIVA research, a day-trader study and the index-fund case. Education, not financial advice.\n\nIn this episode:\n- Why stocks soared as 20.5 million jobs vanished\n- How being wrong 60% of the time can still win\n- The case for buying the index\n\nSources: The Kobeissi Letter (@KobeissiLetter); James Chen; Adam Hayes; Robin Powell; Douglas J. Jordan and J. David Diltz; Don Lair\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Investing Wrong 40% of the Time and Still Winning (Kobeissi Letter) (2026-12-13).mp3",
+      "tags": [
+        "Investing",
+        "Personal Finance"
       ]
     },
     {

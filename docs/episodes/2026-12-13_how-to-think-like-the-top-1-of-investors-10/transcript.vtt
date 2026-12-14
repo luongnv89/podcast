@@ -1,0 +1,437 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.441
+<v Bob>How can an investor who is wrong most of the time end up richer than one who is right 80 percent of the time?
+
+2
+00:00:06.741 --> 00:00:13.053
+<v Alice>And why did the stock market soar when the US was about to lose over 20 million jobs in one month?
+
+3
+00:00:17.353 --> 00:00:27.115
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm the one asking. Alice, what are we unpacking?
+
+4
+00:00:27.415 --> 00:00:44.852
+<v Alice>I'm Alice, and it's an X article by The Kobeissi Letter on how the top one percent of investors think. They say they've met hundreds of fund managers, thousands of institutional investors and millions of retail investors, and only a small fraction consistently outperform the market.
+
+5
+00:00:45.152 --> 00:00:55.296
+<v Bob>Quick note from me before we start: this episode is education, not financial advice. We're not picking any stock, fund or trade, and nothing here says buy now.
+
+6
+00:00:55.596 --> 00:01:07.447
+<v Alice>Agreed. We'll follow the article's order, from expectations and volatility to risk, probabilities and a closing playbook, with three guests and two Investopedia explainers testing it.
+
+7
+00:01:07.747 --> 00:01:11.076
+<v Bob>Start with the scoreboard. How hard is beating the market?
+
+8
+00:01:11.376 --> 00:01:22.971
+<v Alice>Very hard. The letter cites that nearly 90 percent of actively managed US large-cap funds failed to beat the S and P 500 over the 15 years ending in 2025.
+
+9
+00:01:23.271 --> 00:01:25.476
+<v Bob>Sam, does that number hold up?
+
+10
+00:01:25.776 --> 00:01:46.170
+<v Sam>Hi, I'm Sam, and this comes from Don Lair at 24/7 Wall St. He writes that according to SPIVA data, roughly 90 percent of active US large-cap managers have underperformed the S and P 500 over rolling 15-year periods. Nine out of ten of them still lost to a fund that simply owns everything.
+
+11
+00:01:46.470 --> 00:01:50.566
+<v Bob>Nine out of ten professionals losing to the index? That's brutal.
+
+12
+00:01:50.866 --> 00:02:04.632
+<v Alice>And it gets stranger. Take the US domestic equity funds ranked in the top 25 percent at the end of 2020. The letter says not a single one stayed in the top 25 percent in each of the next four years.
+
+13
+00:02:04.932 --> 00:02:08.361
+<v Bob>Not a single one? Maya, is that real?
+
+14
+00:02:08.661 --> 00:02:26.616
+<v Maya>Hi, I'm Maya, and this comes from Robin Powell in Evidence Investor, on the SPIVA persistence scorecard. He writes that the latest US scorecard found not a single one of the top-quartile large-cap funds as of 2020 remained in the top quartile by the end of 2024.
+
+15
+00:02:26.916 --> 00:02:29.305
+<v Bob>So why don't winners stay winners?
+
+16
+00:02:29.605 --> 00:02:52.112
+<v Maya>Powell calls it structural: before costs, active funds as a group match the market, and after costs, they lag. He quotes Robin Wigglesworth of the Financial Times, who says it's a bit like selecting the highest-scoring strikers in the world and noticing that they don't score in every game. In other words, winners are few, fleeting, and hard to separate from chance.
+
+17
+00:02:52.412 --> 00:02:59.398
+<v Bob>And the letter cites a study where nearly 70 percent of US day traders lost money. Theo, what does the research say?
+
+18
+00:02:59.698 --> 00:03:15.084
+<v Theo>Hi, I'm Theo, and this comes from Jordan and Diltz in the Financial Analysts Journal, in "The Profitability of Day Traders". Their abstract says about twice as many day traders lose money as make money, and approximately 20 percent were more than marginally profitable.
+
+19
+00:03:15.384 --> 00:03:18.457
+<v Bob>Twice as many losers as winners. Ouch.
+
+20
+00:03:18.757 --> 00:03:32.134
+<v Theo>And they found day-trader profitability is related to movements in the Nasdaq Composite Index. Picture surfers on a rising tide: plenty of them look skilled for a while. Mapped back, a trader's results rise and fall partly with the market itself.
+
+21
+00:03:32.434 --> 00:03:36.274
+<v Bob>First big idea: the market doesn't care about now. Meaning?
+
+22
+00:03:36.574 --> 00:03:48.808
+<v Alice>Go back to May 8th, 2020. The US had just reported a loss of 20.5 million jobs in a single month, and the unemployment rate had surged to 14.7 percent.
+
+23
+00:03:49.108 --> 00:03:53.889
+<v Bob>A terrible month for millions of families. Stocks crashed, surely?
+
+24
+00:03:54.189 --> 00:04:09.388
+<v Alice>The opposite. By the close of that day, the S and P 500 had already risen 31 percent from its March 23rd low. And on August 18th, it hit a new record closing high, up nearly 52 percent from that low.
+
+25
+00:04:09.688 --> 00:04:12.734
+<v Bob>Record highs in the middle of all that? How?
+
+26
+00:04:13.034 --> 00:04:28.678
+<v Alice>Here's the key point. Asset prices aren't solely a reflection of what is happening in the world: they are largely a reflection of what investors expect to happen. It's like driving a car: the market looks through the windshield at the road ahead, not in the rear-view mirror.
+
+27
+00:04:28.978 --> 00:04:33.712
+<v Bob>Next: being right isn't enough. Isn't being right the whole game?
+
+28
+00:04:34.012 --> 00:04:51.650
+<v Alice>Not quite. The most common mistake they see is confusing a correct fundamental thesis with a profitable investment thesis. What is expected is already priced in, and the gap between expectations and reality is where, they say, the top investors get their edge.
+
+29
+00:04:51.950 --> 00:04:55.198
+<v Bob>Example, please. That sounds backwards.
+
+30
+00:04:55.498 --> 00:05:14.714
+<v Alice>Say a company is expected to report 50 percent earnings growth, reports 35 percent, and its stock falls sharply, because even stronger growth was priced in. It's like a student everyone expects to bring home a perfect report card who comes home with a solid B: a good grade, and still a disappointed family.
+
+31
+00:05:15.014 --> 00:05:19.493
+<v Bob>So the grade was good, just not good enough. Sam, does your source agree?
+
+32
+00:05:19.793 --> 00:05:35.863
+<v Sam>From another angle. Lair writes that the house, here, is the collective intelligence of every institutional buyer and seller already priced into the stock you're eyeing. In his words, you're competing against the big institutions, and they're losing to the index too.
+
+33
+00:05:36.163 --> 00:05:43.707
+<v Bob>This rings a bell from our Financial Freedom episode, Count Your Months, Not Your Money: "The prediction was right, but the investment wasn't."
+
+34
+00:05:44.007 --> 00:05:52.235
+<v Alice>Same lesson, different market. Their test: before reacting to a headline, ask how much of it is already reflected in the price.
+
+35
+00:05:52.535 --> 00:05:57.188
+<v Bob>Third: capitalize on volatility and emotion. Sounds scary.
+
+36
+00:05:57.488 --> 00:06:14.859
+<v Alice>They say the best investors emerge and are proven in times of volatility, and that everyone is a genius when the market moves in a straight line higher. When volatility spikes, markets get more chaotic and arguably less efficient: that's when they believe the best opportunities appear.
+
+37
+00:06:15.159 --> 00:06:19.475
+<v Bob>Everyone's a genius in a rising market. I feel personally seen.
+
+38
+00:06:19.775 --> 00:06:26.343
+<v Sam>Lair would add a warning: calm markets are when overconfidence builds, just before it gets punished.
+
+39
+00:06:26.643 --> 00:06:30.193
+<v Bob>So what do you actually do when everything is shaking?
+
+40
+00:06:30.493 --> 00:06:48.351
+<v Alice>Stay objective, they say: in rallies investors overestimate bullish news, in selloffs bearish news. Then ask one question: what has actually changed? Picture a jacket you love, suddenly on sale because the shop is panicking: does it now have a hole, or just a lower price tag?
+
+41
+00:06:48.651 --> 00:06:52.793
+<v Bob>So the hole is real damage, and the price tag is just fear?
+
+42
+00:06:53.093 --> 00:07:04.468
+<v Alice>Right: is it simply trading lower because the market is fearful? And they add: this doesn't mean every dip should be bought; it means instability warrants more analysis, not less.
+
+43
+00:07:04.768 --> 00:07:12.021
+<v Bob>Isn't that the question the same letter asked in our AI Bubble or Correction episode: "What has changed and what is priced in?"
+
+44
+00:07:12.321 --> 00:07:28.619
+<v Alice>It is. Next, the bond market: if they could watch only one market outside the one they invest in, it would be bonds. In the trade war, the S and P 500 fell nearly 19 percent between February 19th and April 8th, 2025.
+
+45
+00:07:28.919 --> 00:07:30.437
+<v Bob>And then what happened next?
+
+46
+00:07:30.737 --> 00:07:44.503
+<v Alice>On April 9th, the index rallied 9.5 percent, its largest daily gain since 2008. By the end of June, it had hit a new record high, up nearly 25 percent from its April 8th low.
+
+47
+00:07:44.803 --> 00:07:46.430
+<v Bob>Where do bonds come into it?
+
+48
+00:07:46.730 --> 00:08:03.014
+<v Alice>Their reading is that the bond market became a key driver of President Trump's decisions in the trade war. As the ten-year note yield rose above 4.50 percent, tariff pauses were floated, and as it fell into 4.00 percent, tariff pressure was applied.
+
+49
+00:08:03.314 --> 00:08:05.958
+<v Bob>What makes bonds a leading indicator?
+
+50
+00:08:06.258 --> 00:08:23.605
+<v Alice>Think of it as the dark clouds before a storm: you watch the sky to see what's coming, not the puddles. Heading into the April 9th pause, yields were rising sharply as the basis trade unwound. And on April 10th, they say, Trump admitted he was watching the bond market.
+
+51
+00:08:23.905 --> 00:08:29.754
+<v Bob>Now our opening question. How does someone often wrong beat someone right 80 percent of the time?
+
+52
+00:08:30.054 --> 00:08:45.602
+<v Alice>With the letter's hypothetical. Investor A makes 100 dollars on every win and loses 500 dollars on every loss. Over 100 setups, with an 80 percent success rate, Investor A loses a total of 2,000 dollars.
+
+53
+00:08:45.902 --> 00:08:48.511
+<v Bob>Right most of the time, and still losing?
+
+54
+00:08:48.811 --> 00:09:06.228
+<v Alice>Yes. Investor B makes 300 dollars on every win and loses 100 on every loss. With a 40 percent success rate, Investor B makes 6,000 dollars, and at 60 percent, that profit would rise to 14,000, before fees and other costs.
+
+55
+00:09:06.528 --> 00:09:09.265
+<v Bob>Okay, my brain needs a picture for this one.
+
+56
+00:09:09.565 --> 00:09:30.620
+<v Alice>Picture two fruit sellers. One earns a little on most crates but loses a fortune on every rotten one, while the other loses a little often and earns a lot on the good ones. That's risk-reward: how much you make when you're right, how much you lose when you're wrong, or, as Hayes's explainer puts it, the potential return for each dollar risked.
+
+57
+00:09:30.920 --> 00:09:33.784
+<v Bob>Is there a standard way to put a number on that?
+
+58
+00:09:34.084 --> 00:09:50.445
+<v Alice>Adam Hayes's Investopedia explainer calls it the risk-reward ratio, and it compares the dollar amount at stake with the anticipated profit. In his example, a trader risks 5 dollars per share to make an expected 10, so they stand to make double what they risk.
+
+59
+00:09:50.745 --> 00:09:52.468
+<v Bob>And the really big losses?
+
+60
+00:09:52.768 --> 00:10:05.694
+<v Alice>The letter's maths is harsh. A 20 percent loss needs a 25 percent return to recover, a 50 percent loss needs 100 percent, and a 90 percent loss needs a staggering 900 percent.
+
+61
+00:10:05.994 --> 00:10:10.155
+<v Bob>900 percent? That's not a hill, that's a mountain.
+
+62
+00:10:10.455 --> 00:10:26.780
+<v Alice>It's like falling into a hole: the deeper you fall, the longer the ladder you need. So position sizing, they say, is just as important as the thesis, because the thesis might be wrong. Hayes adds that estimating the potential loss isn't an exact science.
+
+63
+00:10:27.080 --> 00:10:30.793
+<v Bob>Next, old school versus new school. What's the fight?
+
+64
+00:10:31.093 --> 00:10:49.097
+<v Alice>Fundamental versus technical analysis. Fundamental investors focus on earnings, valuations and balance sheets, while technical analysts focus on price action, market structure and momentum. The letter says its highest-conviction setups came from combining the two.
+
+65
+00:10:49.397 --> 00:10:52.598
+<v Bob>Why should a fundamentals person care about charts?
+
+66
+00:10:52.898 --> 00:11:13.432
+<v Alice>Their summary: fundamentals are your thesis, technicals are your roadmap. It's like a road trip: the reason you're driving to the coast is the thesis, and the map tells you which exit to take. Hayes's explainer lists both, technical analysis of price data and fundamental analysis of financial statements, as ways to estimate a potential loss.
+
+67
+00:11:13.732 --> 00:11:17.316
+<v Bob>Now conviction. Isn't sticking to your guns good?
+
+68
+00:11:17.616 --> 00:11:30.059
+<v Alice>They see investors get so emotionally attached to an asset that every new fact is read as support for their view. A bull finds reasons to stay bullish, a bear to stay bearish, from the exact same information.
+
+69
+00:11:30.359 --> 00:11:32.768
+<v Bob>That sounds like every sports fan I know.
+
+70
+00:11:33.068 --> 00:11:47.768
+<v Alice>It's like a fan who sees every referee call against their team as robbery. Their fix: if you're bullish, understand the bearish thesis as well as your own, and when the facts change, your view should change with them, with no emotional cost.
+
+71
+00:11:48.068 --> 00:11:50.640
+<v Bob>Sam, I bet your source likes that one.
+
+72
+00:11:50.940 --> 00:11:58.483
+<v Sam>It does. Lair quotes Preston: "At the very onset, you ought to acknowledge your own limits and biases."
+
+73
+00:11:58.783 --> 00:12:03.262
+<v Bob>Then: think in probabilities, not predictions. What's the difference?
+
+74
+00:12:03.562 --> 00:12:23.382
+<v Alice>Take their hypothetical asset at 100 dollars. In the bull case it rises to 150, with a 30 percent probability; in the base case it rises to 120, with 50 percent. In the bear case it falls to 80, with 20 percent, and weighted together, the expected return is 21 percent.
+
+75
+00:12:23.682 --> 00:12:26.930
+<v Bob>Hold on, where does that 21 percent come from?
+
+76
+00:12:27.230 --> 00:12:42.460
+<v Alice>James Chen's Investopedia explainer gives the method: expected return is calculated as a weighted average of potential outcomes. He also warns it's not guaranteed, and should be considered alongside other risk measures, like standard deviation.
+
+77
+00:12:42.760 --> 00:12:45.577
+<v Bob>And if the price jumps but nothing else changes?
+
+78
+00:12:45.877 --> 00:13:04.791
+<v Alice>If it rises to 140 dollars with the same assumptions, they say the expected return is now about minus 14 percent. It's like a concert ticket: the same great show can be a bad deal at a scalper's price. Hayes makes the same point: when a stock's price goes up, the potential reward may become less.
+
+79
+00:13:05.091 --> 00:13:08.421
+<v Bob>So the company's the same, but the deal got worse?
+
+80
+00:13:08.721 --> 00:13:19.666
+<v Alice>Exactly, which is why their view can shift from bullish to neutral with the fundamentals unchanged. And being neutral isn't wrong: the best investors know when to simply do nothing.
+
+81
+00:13:19.966 --> 00:13:24.154
+<v Bob>Doing nothing as a strategy? Finally, something I'm great at.
+
+82
+00:13:24.454 --> 00:13:38.348
+<v Alice>Then you'll like their playbook, nine steps in short. Start with a fundamental thesis and work out how much of it is already priced in. Check the bond market, and lay out a bull, a bear and a base case with their probabilities.
+
+83
+00:13:38.648 --> 00:13:40.155
+<v Bob>And what comes after that?
+
+84
+00:13:40.455 --> 00:14:00.584
+<v Alice>Size the position to the capital at risk; Hayes notes many investors set a risk-reward ratio in advance. Ask what has actually changed when things get volatile, and reassess if the facts have changed. Think of it as a pilot's pre-flight checklist: the same questions every time, so neither fear nor excitement flies the plane.
+
+85
+00:14:00.884 --> 00:14:04.980
+<v Bob>Time for pushback. Sam, should most of us even try this?
+
+86
+00:14:05.280 --> 00:14:18.233
+<v Sam>Lair's conclusion points the other way. He relays Bo Hanson and Brian Preston of the Money Guy Show. Their takeaway: buy the index, keep your costs low, and spend your energy on savings rate and time in the market.
+
+87
+00:14:18.533 --> 00:14:21.755
+<v Bob>Why do regular people overrate their own skill?
+
+88
+00:14:22.055 --> 00:14:37.185
+<v Sam>Hanson compares it to sports betting: millions of people bet every weekend convinced they have an edge, even though the system is counting on them to lose. And Preston adds: "that doesn't mean that you're an oracle. It doesn't mean that you can accurately predict the future."
+
+89
+00:14:37.485 --> 00:14:39.859
+<v Bob>Alice, is that fair to the letter?
+
+90
+00:14:40.159 --> 00:14:51.452
+<v Alice>Partly. The letter itself says only a small fraction consistently outperform the market, so both agree on the scoreboard. They differ on whether a listener should try to join that fraction.
+
+91
+00:14:51.752 --> 00:14:54.826
+<v Bob>Maya, what about success stories in general?
+
+92
+00:14:55.126 --> 00:15:09.483
+<v Maya>Powell's warning fits any track record: luck disguises itself as skill. He points to Bill Miller, who famously beat the S and P 500 for 15 consecutive years, then underperformed catastrophically during the financial crisis.
+
+93
+00:15:09.783 --> 00:15:12.903
+<v Bob>Sam, does the scorecard itself have critics?
+
+94
+00:15:13.203 --> 00:15:31.561
+<v Sam>It does, Lair notes. A study sponsored by the Investment Adviser Association argued SPIVA overstates underperformance, and S and P Dow Jones Indices defended its methodology. Both sides agree that the long-run default for US large-cap active management is underperformance.
+
+95
+00:15:31.861 --> 00:15:35.701
+<v Bob>So it's a way of thinking, not a promise to beat anybody?
+
+96
+00:15:36.001 --> 00:15:47.167
+<v Alice>In my view, yes. Their rebounds of 2020 and 2025 are examples chosen with hindsight, and the bond-market reading is their own interpretation of one episode.
+
+97
+00:15:47.467 --> 00:15:54.372
+<v Bob>Time for Builder's Corner. Alice, what's one thing a listener can try this week, without investing a cent?
+
+98
+00:15:54.672 --> 00:16:09.546
+<v Alice>Before any investment, even a pretend one, write the thesis down in one line, plus the line that says what would change your mind. That's straight from their playbook: establish a thesis, and if the underlying facts change, reassess your position.
+
+99
+00:16:09.846 --> 00:16:13.013
+<v Bob>And how do I keep a wrong call from hurting too much?
+
+100
+00:16:13.313 --> 00:16:25.419
+<v Alice>Write next to it how much you would lose if you're wrong, and keep that loss survivable. Their step: determine how much capital is at risk relative to the potential upside, and size the position accordingly.
+
+101
+00:16:25.719 --> 00:16:28.584
+<v Bob>Let's land it. Alice, what are the takeaways?
+
+102
+00:16:28.884 --> 00:16:42.859
+<v Alice>Prices reflect expectations, so ask what's already priced in. In a selloff, ask what has actually changed. And manage risk: they say you can be wrong 40 percent of the time and run one of the best hedge funds.
+
+103
+00:16:43.159 --> 00:16:47.684
+<v Bob>Or be right 80 percent of the time and lose everything, if you don't manage risk.
+
+104
+00:16:47.984 --> 00:17:00.427
+<v Alice>Exactly. And from our guests: most professionals still trail the index, and outperformance rarely lasts. Either way, the letter's closing advice holds: always be a student of the market.
+
+105
+00:17:00.727 --> 00:17:03.290
+<v Bob>So what's still open after all this?
+
+106
+00:17:03.590 --> 00:17:14.842
+<v Alice>I think it's whether this mindset can be learned well enough to beat the index after costs; today's sources don't settle that. And whether a signal like the bond market keeps working once everyone watches it.
+
+107
+00:17:15.142 --> 00:17:20.990
+<v Bob>And the letter itself says the market is constantly changing, so no playbook is ever final.
+
+108
+00:17:21.290 --> 00:17:36.920
+<v Alice>That's our tour of how top investors think. Thanks to The Kobeissi Letter for the article, and to James Chen and Adam Hayes at Investopedia. Thanks also to Robin Powell, to Jordan and Diltz for "The Profitability of Day Traders", and to Don Lair.
+
+109
+00:17:37.220 --> 00:17:47.491
+<v Bob>And thanks to Maya, Theo and Sam. Remember, this was education, not financial advice. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

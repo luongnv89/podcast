@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Fri, 11 Dec 2026 19:13:18 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 07:41:54 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-13_how-to-think-like-the-top-1-of-investors-10</guid>
+    <title>Investing: Wrong 40% of the Time and Still Winning (Kobeissi Letter)</title>
+    <link>https://luongnv.com/podcast/#2026-12-13_how-to-think-like-the-top-1-of-investors-10</link>
+    <description>The Kobeissi Letter's X article on how the top 1% of investors think: why an investor wrong 60% of the time can beat one right 80% of the time.
+
+Expectations and "priced in", volatility, the bond market, risk-reward and probabilities, tested against SPIVA data, a day-trader study and the index-fund case.
+
+Builder's Corner: write your thesis and what would change your mind before any investment. Education, not financial advice.
+
+Sources:
+- How to Think Like the Top 1% of Investors - 10+ Years in 15 Minutes., The Kobeissi Letter (@KobeissiLetter) (https://x.com/KobeissiLetter/status/2132142721993204221)
+- Understanding Expected Return: A Guide to Investment Profitability, James Chen (https://www.investopedia.com/terms/e/expectedreturn.asp)
+- Understanding the Risk/Reward Ratio: A Guide for Stock Investors, Adam Hayes (https://www.investopedia.com/terms/r/riskrewardratio.asp)
+- SPIVA persistence scorecard: why Robin Wigglesworth says the critics got it wrong, Robin Powell (https://www.evidenceinvestor.com/post/spiva-persistence-scorecard)
+- The Profitability of Day Traders, Douglas J. Jordan and J. David Diltz (https://www.econbiz.de/Record/the-profitability-of-day-traders-jordan-douglas/10015991105)
+- If 90 Percent of Professional Managers Can't Beat the S&amp;P 500, Why Do You Think You Can, Don Lair (https://247wallst.com/investing/2026/05/27/if-90-percent-of-professional-managers-cant-beat-the-sp-500-why-do-you-think-you-can)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>The Kobeissi Letter's X article on how the top 1% of investors think: why an investor wrong 60% of the time can beat one right 80% of the time.</p><p>Expectations and "priced in", volatility, the bond market, risk-reward and probabilities, tested against SPIVA data, a day-trader study and the index-fund case.</p><p>Builder's Corner: write your thesis and what would change your mind before any investment. Education, not financial advice.</p><p>Sources:</p><ul><li>How to Think Like the Top 1% of Investors - 10+ Years in 15 Minutes., The Kobeissi Letter (@KobeissiLetter): <a href="https://x.com/KobeissiLetter/status/2132142721993204221">https://x.com/KobeissiLetter/status/2132142721993204221</a></li><li>Understanding Expected Return: A Guide to Investment Profitability, James Chen: <a href="https://www.investopedia.com/terms/e/expectedreturn.asp">https://www.investopedia.com/terms/e/expectedreturn.asp</a></li><li>Understanding the Risk/Reward Ratio: A Guide for Stock Investors, Adam Hayes: <a href="https://www.investopedia.com/terms/r/riskrewardratio.asp">https://www.investopedia.com/terms/r/riskrewardratio.asp</a></li><li>SPIVA persistence scorecard: why Robin Wigglesworth says the critics got it wrong, Robin Powell: <a href="https://www.evidenceinvestor.com/post/spiva-persistence-scorecard">https://www.evidenceinvestor.com/post/spiva-persistence-scorecard</a></li><li>The Profitability of Day Traders, Douglas J. Jordan and J. David Diltz: <a href="https://www.econbiz.de/Record/the-profitability-of-day-traders-jordan-douglas/10015991105">https://www.econbiz.de/Record/the-profitability-of-day-traders-jordan-douglas/10015991105</a></li><li>If 90 Percent of Professional Managers Can't Beat the S&amp;P 500, Why Do You Think You Can, Don Lair: <a href="https://247wallst.com/investing/2026/05/27/if-90-percent-of-professional-managers-cant-beat-the-sp-500-why-do-you-think-you-can">https://247wallst.com/investing/2026/05/27/if-90-percent-of-professional-managers-cant-beat-the-sp-500-why-do-you-think-you-can</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Sun, 13 Dec 2026 21:06:53 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-13_how-to-think-like-the-top-1-of-investors-10.mp3?v=cbb365e9" length="17186680" type="audio/mpeg"/>
+    <itunes:duration>1074</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-13_how-to-think-like-the-top-1-of-investors-10/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-11_how-to-master-the-game-of-money</guid>
     <title>Financial Freedom: Count Your Months, Not Your Money (@antibearthesis)</title>
