@@ -1,0 +1,217 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.867
+<v Bob>OpenAI's new Skydive drives your Mac by voice. OpenAI says desktop tasks take about 2 minutes instead of 11. Real, or just a demo?
+
+2
+00:00:09.167 --> 00:00:16.885
+<v Alice>Plus Google's free Gemini agent, and an AI attack framework blamed for break-ins at US government websites.
+
+3
+00:00:21.185 --> 00:00:32.042
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and this is our daily edition: the AI news of the last day, in about eight minutes.
+
+4
+00:00:32.342 --> 00:00:41.646
+<v Alice>And I'm Alice. Today's stories come from The AI Gazette, this morning's edition and yesterday afternoon's. Six stories, no padding.
+
+5
+00:00:41.946 --> 00:00:44.381
+<v Bob>No padding. I like it. Let's go.
+
+6
+00:00:44.681 --> 00:00:48.568
+<v Bob>Big evening for agents. Alice, what is Skydive?
+
+7
+00:00:48.868 --> 00:01:06.265
+<v Alice>It's a new mode of the ChatGPT desktop app for macOS. It sees the screen, and it clicks, types and moves between apps while you talk. It's rolling out to Pro users outside the European Economic Area, the UK and Switzerland, and to Business Premium users worldwide.
+
+8
+00:01:06.565 --> 00:01:09.987
+<v Bob>But computer use isn't new. What changed?
+
+9
+00:01:10.287 --> 00:01:29.805
+<v Alice>The old way went screenshot by screenshot. Skydive sends the model a live video feed of the whole desktop, and your voice goes in as a stream of audio tokens. Think of it as the difference between texting a friend photos of the road, and having them in the passenger seat, watching it live. So the model reacts as things happen.
+
+10
+00:01:30.105 --> 00:01:31.475
+<v Bob>And how fast is it?
+
+11
+00:01:31.775 --> 00:01:47.915
+<v Alice>OpenAI says that on the OSWorld 2.1 desktop benchmark, accuracy was similar, but each task took about 2 minutes instead of 11. Response time is 17 times faster on the Default tier, and 26 times faster on Fastest.
+
+12
+00:01:48.215 --> 00:01:52.275
+<v Bob>Eleven minutes down to two. My coffee breaks are in danger.
+
+13
+00:01:52.575 --> 00:02:03.521
+<v Alice>Here's the catch: it's hungry. Use draws on ChatGPT and Codex limits. A Pro 200 subscriber who spends the whole allowance on Skydive gets 10 hours a week.
+
+14
+00:02:03.821 --> 00:02:06.592
+<v Bob>And an hour earlier, Google moved too?
+
+15
+00:02:06.892 --> 00:02:24.611
+<v Alice>It did. Google opened a new Agent tab in the Gemini app: one continuous conversation that can organise your Calendar, draft Gmail replies, compare prices on the web, and call businesses for you. It's free, in the US, Canada, Australia and South Korea.
+
+16
+00:02:24.911 --> 00:02:28.004
+<v Bob>It calls businesses for me? So who's in charge?
+
+17
+00:02:28.304 --> 00:02:44.920
+<v Alice>You are. You watch progress in an Activity view, you can take over the screen, and you confirm messages or purchases with your voice or one tap. Imagine a personal assistant who books the table, but texts you before paying the deposit. That's the approval step.
+
+18
+00:02:45.220 --> 00:02:47.755
+<v Bob>And Gemini Live, the voice mode?
+
+19
+00:02:48.055 --> 00:03:01.311
+<v Alice>It gets agentic features in 70-plus languages, on a new Gemini 4 Live model. It can keep working after you hang up, and send a notification when it's done. Europe and the UK are excluded from those features for now.
+
+20
+00:03:01.611 --> 00:03:05.160
+<v Bob>You hang up, and it keeps going. Spooky, but handy.
+
+21
+00:03:05.460 --> 00:03:08.969
+<v Bob>Now, open weights. What did DeepSeek ship?
+
+22
+00:03:09.269 --> 00:03:21.793
+<v Alice>DeepSeek updated V4.1 Flash, the smallest model of its V4.1 family, to a new checkpoint. The weights are under the MIT licence, and the API price is unchanged.
+
+23
+00:03:22.093 --> 00:03:23.378
+<v Bob>And the big feature?
+
+24
+00:03:23.678 --> 00:03:42.674
+<v Alice>Computer use. With an agent harness and the permissions you grant, DeepSeek says the model can operate a computer in the background. It names Codex, Claude Code and OpenCode among the supported frameworks. Think of it as a universal remote: one model that plugs into the harness you already use.
+
+25
+00:03:42.974 --> 00:03:43.925
+<v Bob>How good is it?
+
+26
+00:03:44.225 --> 00:04:02.582
+<v Alice>By DeepSeek's own scores, 61.1 on Terminal Bench 4.1, up from 39.2 for the October checkpoint. Its card lists 61.5 for OpenAI's GPT 6.2 Sol. And DeepSeek itself says it still trails leading proprietary models.
+
+27
+00:04:02.882 --> 00:04:04.014
+<v Bob>And the chips?
+
+28
+00:04:04.314 --> 00:04:13.498
+<v Alice>Its change log says it was jointly trained on Nvidia and Huawei's Ascend 950DT chips. DeepSeek doesn't say how the training was split.
+
+29
+00:04:13.798 --> 00:04:18.149
+<v Bob>Nvidia and Huawei in one model. Now that's a group project.
+
+30
+00:04:18.449 --> 00:04:23.995
+<v Bob>Next, a serious one. An AI attack framework, and US government websites.
+
+31
+00:04:24.295 --> 00:04:44.232
+<v Alice>The Register reports that several security firms say a Chinese-speaking attacker used ARTEX, an agentic AI attack framework, to exploit NemesIIS, a critical Microsoft flaw, against US government servers. Webshells went in hours after working attack code appeared, and a day after Microsoft's patch.
+
+32
+00:04:44.532 --> 00:04:45.808
+<v Bob>How many sites?
+
+33
+00:04:46.108 --> 00:05:06.602
+<v Alice>Infrawatch told The Register at least 80 US government websites in under 13 hours, including seven federal agencies and three federal courts. Imagine a burglar trying every door on a street the morning after the lock maker announces a fix. Speed of patching decides who gets hit. And CISA says it's pushing rapid patching.
+
+34
+00:05:06.902 --> 00:05:08.267
+<v Bob>Any confirmed damage?
+
+35
+00:05:08.567 --> 00:05:27.546
+<v Alice>The US Patent and Trademark Office confirmed a deliberate intrusion, but said there was no evidence that sensitive data was compromised. The counts come from security firms' readings of exposed attacker files, and they differ between firms. How much was run by AI rather than ordinary automation is unknown.
+
+36
+00:05:27.846 --> 00:05:31.048
+<v Bob>An update from Britain. Meta and WhatsApp?
+
+37
+00:05:31.348 --> 00:05:45.277
+<v Alice>The Competition and Markets Authority ordered Meta to let other AI agents operate on WhatsApp on the same terms as before its investigation opened. Earlier, it had only said it was minded to act. Now the order is in force.
+
+38
+00:05:45.577 --> 00:05:47.229
+<v Bob>Why should builders care?
+
+39
+00:05:47.529 --> 00:06:05.515
+<v Alice>Imagine a shopping mall that wants to lock out every shop but its own, while the inspector is on the way. The regulator says: the doors stay open until we decide. Ignoring it can cost up to 5 percent of worldwide turnover. But it's an interim order, not a finding that Meta broke the law.
+
+40
+00:06:05.815 --> 00:06:08.935
+<v Bob>Last story: money. Oracle's numbers?
+
+41
+00:06:09.235 --> 00:06:22.143
+<v Alice>Cloud revenue up 80 percent to 14.3 billion dollars. And 42 billion dollars of new cloud infrastructure contracts signed in the quarter, with Google, Meta and several other customers.
+
+42
+00:06:22.443 --> 00:06:25.818
+<v Bob>Forty-two billion. That's a lot of servers.
+
+43
+00:06:26.118 --> 00:06:43.612
+<v Alice>And a lot of spending. Free cash flow for the quarter was negative 24.4 billion dollars, because early delivery pulled capital spending forward. Think of it as paying the builders up front for a house that's finished early. And the contract values are bookings, not revenue.
+
+44
+00:06:43.912 --> 00:06:47.589
+<v Bob>Reality check. What should we take with a pinch of salt?
+
+45
+00:06:47.889 --> 00:06:59.694
+<v Alice>The Skydive speed figures are OpenAI's own, not reproduced outside the company. DeepSeek's benchmarks are its own too. Google's usage claims are Google's. And the attack counts differ between firms.
+
+46
+00:06:59.994 --> 00:07:02.475
+<v Bob>Vendor numbers. Always check twice.
+
+47
+00:07:02.775 --> 00:07:06.197
+<v Bob>Builder's Corner. Alice, one thing to try this week?
+
+48
+00:07:06.497 --> 00:07:23.369
+<v Alice>Copy Skydive's safety pattern. It pauses for review before actions such as sending a message or permanently deleting files, and you take over by moving the mouse. So list your own agent's actions that can't be undone, and put a human confirm step in front of each one.
+
+49
+00:07:23.669 --> 00:07:25.439
+<v Bob>Today in three lines?
+
+50
+00:07:25.739 --> 00:07:37.288
+<v Alice>One: the agent race moved onto your own screen. Two: the same agent technology is cutting both ways. Three: the money keeps flowing to compute and agents.
+
+51
+00:07:37.588 --> 00:07:42.577
+<v Bob>What I'll watch: will anyone outside OpenAI reproduce those Skydive speeds?
+
+52
+00:07:42.877 --> 00:07:46.972
+<v Alice>And how much of that government attack was really run by AI.
+
+53
+00:07:47.272 --> 00:07:54.305
+<v Bob>Today's stories come from The AI Gazette, this morning's edition and yesterday afternoon's edition. Thanks to them for the reporting.
+
+54
+00:07:54.605 --> 00:08:01.173
+<v Alice>See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

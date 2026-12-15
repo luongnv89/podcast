@@ -24,8 +24,62 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-14T07:41:54Z",
+  "updated": "2026-12-15T05:11:35Z",
   "episodes": [
+    {
+      "id": "2026-12-15_morning-edition-tuesday-15-december-2026",
+      "title": "OpenAI Skydive Runs Your Mac, Gemini Agent Goes Free | AI Daily 15 Dec",
+      "summary": [
+        "OpenAI's Skydive drives a Mac by voice, and OpenAI says desktop tasks take about 2 minutes instead of 11.",
+        "Google opens a free Gemini agent tab, DeepSeek ships an open MIT-licensed Flash model with computer use.",
+        "Plus an AI attack framework hitting US government sites, Britain's WhatsApp order on Meta and Oracle's cloud deals."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-15T05:08:24Z",
+      "duration_s": 487.773,
+      "size_bytes": 7805588,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-15_morning-edition-tuesday-15-december-2026.mp3",
+      "audio_sha256": "5119d9cd491a8bcfe3ca004da54268f4229873a31a7059fb828b384a5528456f",
+      "transcript": "episodes/2026-12-15_morning-edition-tuesday-15-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Tuesday 15 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-15-morning.html",
+        "published": "2026-12-14T19:00:00+01:00",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, morning edition, Tuesday 15 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-15-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Monday 14 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-14-afternoon.html"
+        }
+      ],
+      "description": "OpenAI launched Skydive, a ChatGPT mode that drives a Mac by voice from a live video feed of the desktop, and Google opened a free Gemini agent tab in four countries. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Skydive's speed claims and weekly hour limits\n- Google's Gemini agent and DeepSeek's open Flash model with computer use\n- The ARTEX attacks on US government websites\n- Britain's WhatsApp order on Meta, and Oracle's $42 billion in cloud contracts\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - OpenAI Skydive Runs Your Mac, Gemini Agent Goes Free AI Daily 15 Dec (2026-12-15).mp3",
+      "tags": [
+        "OpenAI",
+        "Google",
+        "AI Agents",
+        "DeepSeek",
+        "AI Policy",
+        "Meta"
+      ]
+    },
     {
       "id": "2026-12-14_morning-edition-monday-14-december-2026",
       "title": "OpenAI Claims Riemann Proof, Amodei on 60 Minutes | AI Daily 14 Dec",
