@@ -24,8 +24,50 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-15T14:53:08Z",
+  "updated": "2026-12-15T17:01:40Z",
   "episodes": [
+    {
+      "id": "2026-12-15_alice-s-adventures-in-wonderland",
+      "title": "Alice's Adventures in Wonderland: Bedtime Story for Kids, Our Retelling (after Lewis Carroll)",
+      "summary": [
+        "A gentle bedtime retelling of Alice's Adventures in Wonderland by Lewis Carroll (1865), in our own words, from Project Gutenberg.",
+        "Alice follows the White Rabbit down a rabbit hole, shrinks and grows, and meets the Caterpillar and the Cheshire Cat.",
+        "After a silly tea party and a croquet game with flamingos, she wakes up softly on the grassy bank. Sweet dreams."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "en",
+      "format": "bedtime-story",
+      "published": "2026-12-15T16:46:02Z",
+      "duration_s": 523.24,
+      "size_bytes": 8373945,
+      "audio": "https://luongnv.com/once-upon-a-time-en-media/2026-12-15_alice-s-adventures-in-wonderland.mp3",
+      "audio_sha256": "ec2e0b92af26c7fb332341aacf42926211db5bc31824a96e81d419c9d6925f43",
+      "transcript": "episodes/2026-12-15_alice-s-adventures-in-wonderland/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Alice's Adventures in Wonderland",
+        "author": "Lewis Carroll",
+        "url": "https://www.gutenberg.org/cache/epub/11/pg11-images.html",
+        "published": "2008-06-27",
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Call to Adventure\", \"Dreamy Flashback\", \"Golly Gee\", \"Carefree\", \"Marty Gots a Plan\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-15_alice-s-adventures-in-wonderland",
+      "image": {
+        "square": "art/2026-12-15_alice-s-adventures-in-wonderland/square.jpg",
+        "wide": "art/2026-12-15_alice-s-adventures-in-wonderland/wide.jpg",
+        "thumb": "art/2026-12-15_alice-s-adventures-in-wonderland/thumb.jpg",
+        "alt": "Pencil drawing of Alice in a blue dress and white apron meeting the White Rabbit, who holds out his golden pocket watch, on a sunny meadow beside a rabbit hole."
+      },
+      "description": "Alice's Adventures in Wonderland by Lewis Carroll, retold in our own words for bedtime: Alice follows the White Rabbit down a rabbit hole into a strange and funny land. A gentle dream that ends softly.\n\nIn this episode:\n- Drink me, eat me, and a pool of tears\n- The Caterpillar, the Cheshire Cat and a silly tea party\n- Croquet with flamingos and flying cards\n\nSources: Lewis Carroll, Alice's Adventures in Wonderland (1865), Project Gutenberg\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Alice's Adventures in Wonderland Bedtime Story for Kids, Our Retelling (after Lewis Carroll) (2026-12-15).mp3",
+      "tags": [
+        "Animals"
+      ]
+    },
     {
       "id": "2026-12-15_our-prs-doubled-every-45-days-here-s-how-code",
       "title": "AI Code Review: How a Third of Code Changes Skip Humans (Anthropic)",
