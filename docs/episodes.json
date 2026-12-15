@@ -24,8 +24,50 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-15T17:05:17Z",
+  "updated": "2026-12-15T17:08:45Z",
   "episodes": [
+    {
+      "id": "2026-12-15_alice-s-adventures-in-wonderland-fr",
+      "title": "Alice au pays des merveilles : histoire du soir pour enfants, notre version (d'après Lewis Carroll)",
+      "summary": [
+        "Une version douce pour le coucher d'Alice au pays des merveilles de Lewis Carroll (1865), avec nos mots, d'après Project Gutenberg.",
+        "Alice suit le Lapin Blanc dans un terrier, rapetisse, grandit, et rencontre la Chenille et le Chat du Cheshire.",
+        "Après un goûter farfelu et un croquet avec des flamants, elle se réveille doucement dans l'herbe. Fais de beaux rêves."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "fr",
+      "format": "bedtime-story",
+      "published": "2026-12-15T17:07:08Z",
+      "duration_s": 656.68,
+      "size_bytes": 10508887,
+      "audio": "https://luongnv.com/once-upon-a-time-fr-media/2026-12-15_alice-s-adventures-in-wonderland-fr.mp3",
+      "audio_sha256": "29dd78ad939eceadccca10d13e321c02ed84f3639fe9ea4249e8651fea863a79",
+      "transcript": "episodes/2026-12-15_alice-s-adventures-in-wonderland-fr/transcript.vtt",
+      "voices": "OpenRouter · microsoft/mai-voice-2.1-flash",
+      "source": {
+        "title": "Alice's Adventures in Wonderland",
+        "author": "Lewis Carroll",
+        "url": "https://www.gutenberg.org/cache/epub/11/pg11-images.html",
+        "published": "2008-06-27",
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Call to Adventure\", \"Dreamy Flashback\", \"Golly Gee\", \"Carefree\", \"Marty Gots a Plan\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-15_alice-s-adventures-in-wonderland",
+      "image": {
+        "square": "art/2026-12-15_alice-s-adventures-in-wonderland/square.jpg",
+        "wide": "art/2026-12-15_alice-s-adventures-in-wonderland/wide.jpg",
+        "thumb": "art/2026-12-15_alice-s-adventures-in-wonderland/thumb.jpg",
+        "alt": "Pencil drawing of Alice in a blue dress and white apron meeting the White Rabbit, who holds out his golden pocket watch, on a sunny meadow beside a rabbit hole."
+      },
+      "description": "Alice au pays des merveilles de Lewis Carroll, notre version pour le soir : Alice suit le Lapin Blanc dans un terrier jusqu'à un pays étrange et drôle. Un rêve tout doux.\n\nDans cet épisode :\n- Bois-moi, mange-moi, une mare de larmes\n- La Chenille, le Chat du Cheshire et un goûter farfelu\n- Croquet, flamants roses et cartes volantes\n\nSources : Lewis Carroll, Alice's Adventures in Wonderland (1865), Project Gutenberg\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Alice au pays des merveilles histoire du soir pour enfants, notre version (d'après Lewis Carroll) (2026-12-15).mp3",
+      "tags": [
+        "Animals"
+      ]
+    },
     {
       "id": "2026-12-15_alice-s-adventures-in-wonderland-vi",
       "title": "Alice ở xứ sở thần tiên: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Lewis Carroll)",

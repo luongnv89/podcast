@@ -7,7 +7,7 @@
   <description>Des histoires du soir tout en douceur pour les enfants, racontées lentement par une voix chaleureuse. Chaque épisode reprend un conte classique du domaine public (Cendrillon, Hansel et Gretel, le roi Midas et d'autres) avec des mots simples, une petite musique entre les scènes et une bonne nuit tout en calme. Les contes sont adaptés pour le coucher : rien de trop effrayant. Textes et voix sont créés avec l'IA, et chaque épisode cite sa source et sa musique. Aussi en anglais et en vietnamien.</description>
   <itunes:summary>Des histoires du soir tout en douceur pour les enfants, racontées lentement par une voix chaleureuse. Chaque épisode reprend un conte classique du domaine public (Cendrillon, Hansel et Gretel, le roi Midas et d'autres) avec des mots simples, une petite musique entre les scènes et une bonne nuit tout en calme. Les contes sont adaptés pour le coucher : rien de trop effrayant. Textes et voix sont créés avec l'IA, et chaque épisode cite sa source et sa musique. Aussi en anglais et en vietnamien.</itunes:summary>
   <language>fr</language>
-  <lastBuildDate>Fri, 11 Dec 2026 19:23:10 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 17:08:45 +0000</lastBuildDate>
   <itunes:author>Once Upon a Time Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,30 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-15_alice-s-adventures-in-wonderland-fr</guid>
+    <title>Alice au pays des merveilles : histoire du soir pour enfants, notre version (d'après Lewis Carroll)</title>
+    <link>https://luongnv.com/podcast/stories/#2026-12-15_alice-s-adventures-in-wonderland-fr</link>
+    <description>Une version douce pour le coucher d'Alice au pays des merveilles de Lewis Carroll (1865), avec nos mots, d'après Project Gutenberg.
+
+Alice suit le Lapin Blanc dans un terrier, rapetisse, grandit, et rencontre la Chenille et le Chat du Cheshire.
+
+Après un goûter farfelu et un croquet avec des flamants, elle se réveille doucement dans l'herbe. Fais de beaux rêves.
+
+Source: Alice's Adventures in Wonderland, Lewis Carroll (https://www.gutenberg.org/cache/epub/11/pg11-images.html)
+
+Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Call to Adventure", "Dreamy Flashback", "Golly Gee", "Carefree", "Marty Gots a Plan", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)
+
+Écrit et lu avec l'IA (OpenRouter · microsoft/mai-voice-2.1-flash).</description>
+    <content:encoded><![CDATA[<p>Une version douce pour le coucher d'Alice au pays des merveilles de Lewis Carroll (1865), avec nos mots, d'après Project Gutenberg.</p><p>Alice suit le Lapin Blanc dans un terrier, rapetisse, grandit, et rencontre la Chenille et le Chat du Cheshire.</p><p>Après un goûter farfelu et un croquet avec des flamants, elle se réveille doucement dans l'herbe. Fais de beaux rêves.</p><p>Source: Alice's Adventures in Wonderland, Lewis Carroll: <a href="https://www.gutenberg.org/cache/epub/11/pg11-images.html">https://www.gutenberg.org/cache/epub/11/pg11-images.html</a></p><p>Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Call to Adventure", "Dreamy Flashback", "Golly Gee", "Carefree", "Marty Gots a Plan", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)</p><p>Écrit et lu avec l'IA (OpenRouter · microsoft/mai-voice-2.1-flash).</p>]]></content:encoded>
+    <pubDate>Tue, 15 Dec 2026 17:07:08 +0000</pubDate>
+    <enclosure url="https://luongnv.com/once-upon-a-time-fr-media/2026-12-15_alice-s-adventures-in-wonderland-fr.mp3?v=29dd78ad" length="10508887" type="audio/mpeg"/>
+    <itunes:duration>657</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://luongnv.com/podcast/art/2026-12-15_alice-s-adventures-in-wonderland/square.jpg"/>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-15_alice-s-adventures-in-wonderland-fr/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-11_the-tale-of-peter-rabbit-fr</guid>
     <title>Pierre Lapin : histoire du soir pour enfants, notre version (d'après Beatrix Potter)</title>
