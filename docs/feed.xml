@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Mon, 14 Dec 2026 07:41:54 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 14:53:08 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-15_our-prs-doubled-every-45-days-here-s-how-code</guid>
+    <title>AI Code Review: How a Third of Code Changes Skip Humans (Anthropic)</title>
+    <link>https://luongnv.com/podcast/#2026-12-15_our-prs-doubled-every-45-days-here-s-how-code</link>
+    <description>"Our PRs doubled every 45 days": Mohamed Hegazy explains how Anthropic now lets about a third of code changes skip human review.
+
+Bob and Alice unpack tunable approval, judging safety by incidents and reverts, AI review that catches real incidents, and an outer loop.
+
+Guests weigh Ars Technica on a Harvard study of review delays, GitClear data on code quality, and Addy Osmani on human accountability.
+
+Sources:
+- Our PRs doubled every 45 days. Here's how code review kept up. / claude.dev Blog, Mohamed Hegazy (https://claude.dev/blog/our-prs-doubled-every-45-days/)
+- Ship / Show / Ask, Rouan Wilsenach (https://martinfowler.com/articles/ship-show-ask.html)
+- DORA | Capabilities: Streamlining change approval, DORA (https://dora.dev/capabilities/streamlining-change-approval)
+- AI coding agents generate more code, but not more software, Kyle Orland (https://arstechnica.com/ai/2026/10/ai-coding-agents-generate-more-code-but-not-more-software/)
+- Code maintainability plummets in the AI coding era, Bill Doerrfeld (https://leaddev.com/ai/code-maintainability-plummets-in-the-ai-coding-era)
+- AI writes code faster. Your job is still to prove it works., Addy Osmani (https://addyosmani.com/blog/code-review-ai/)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>"Our PRs doubled every 45 days": Mohamed Hegazy explains how Anthropic now lets about a third of code changes skip human review.</p><p>Bob and Alice unpack tunable approval, judging safety by incidents and reverts, AI review that catches real incidents, and an outer loop.</p><p>Guests weigh Ars Technica on a Harvard study of review delays, GitClear data on code quality, and Addy Osmani on human accountability.</p><p>Sources:</p><ul><li>Our PRs doubled every 45 days. Here's how code review kept up. / claude.dev Blog, Mohamed Hegazy: <a href="https://claude.dev/blog/our-prs-doubled-every-45-days/">https://claude.dev/blog/our-prs-doubled-every-45-days/</a></li><li>Ship / Show / Ask, Rouan Wilsenach: <a href="https://martinfowler.com/articles/ship-show-ask.html">https://martinfowler.com/articles/ship-show-ask.html</a></li><li>DORA | Capabilities: Streamlining change approval, DORA: <a href="https://dora.dev/capabilities/streamlining-change-approval">https://dora.dev/capabilities/streamlining-change-approval</a></li><li>AI coding agents generate more code, but not more software, Kyle Orland: <a href="https://arstechnica.com/ai/2026/10/ai-coding-agents-generate-more-code-but-not-more-software/">https://arstechnica.com/ai/2026/10/ai-coding-agents-generate-more-code-but-not-more-software/</a></li><li>Code maintainability plummets in the AI coding era, Bill Doerrfeld: <a href="https://leaddev.com/ai/code-maintainability-plummets-in-the-ai-coding-era">https://leaddev.com/ai/code-maintainability-plummets-in-the-ai-coding-era</a></li><li>AI writes code faster. Your job is still to prove it works., Addy Osmani: <a href="https://addyosmani.com/blog/code-review-ai/">https://addyosmani.com/blog/code-review-ai/</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Tue, 15 Dec 2026 13:53:56 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-15_our-prs-doubled-every-45-days-here-s-how-code.mp3?v=e0f634f1" length="17072994" type="audio/mpeg"/>
+    <itunes:duration>1067</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-15_our-prs-doubled-every-45-days-here-s-how-code/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-13_how-to-think-like-the-top-1-of-investors-10</guid>
     <title>Investing: Wrong 40% of the Time and Still Winning (Kobeissi Letter)</title>

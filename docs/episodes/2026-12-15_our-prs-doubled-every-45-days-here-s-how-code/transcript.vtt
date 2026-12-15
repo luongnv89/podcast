@@ -1,0 +1,461 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.693
+<v Bob>Anthropic says about a third of its code changes now go in with no human review at all. So how did its rate of undone changes still fall?
+
+2
+00:00:08.993 --> 00:00:14.075
+<v Alice>And who, or what, decides which changes are safe enough to skip the human?
+
+3
+00:00:18.375 --> 00:00:28.912
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and today I'm the one asking. Bob, what are we unpacking?
+
+4
+00:00:29.212 --> 00:00:41.946
+<v Bob>I'm Bob. Today it's a post by Mohamed Hegazy on the claude dot dev blog: Anthropic's own account of how its code review kept up. Their pull requests for Claude Code and the Claude apps were doubling roughly every 45 days.
+
+5
+00:00:42.246 --> 00:00:47.966
+<v Alice>Doubling every 45 days? That's not growth, that's a snowball rolling downhill!
+
+6
+00:00:48.266 --> 00:01:00.842
+<v Bob>Pretty much. One honest note up front: every number today is Anthropic measuring its own process, with its own tools, on its own code. In my view, treat them as their account, not independent proof.
+
+7
+00:01:01.142 --> 00:01:09.069
+<v Alice>Basics first for the non-engineers, me included on some days. What exactly is a pull request, and what's code review?
+
+8
+00:01:09.369 --> 00:01:21.575
+<v Bob>Imagine a shared family cookbook. A pull request is you handing in a new recipe and asking, please add this, and code review is someone reading it before it goes in. Merging is when it's finally glued into the book.
+
+9
+00:01:21.875 --> 00:01:25.761
+<v Alice>So where do real users come in? Is the book the live app?
+
+10
+00:01:26.061 --> 00:01:36.252
+<v Bob>Close. The live app real users touch is called production. Before a change lands, automatic tests run on it, and when they all pass, the light goes green.
+
+11
+00:01:36.552 --> 00:01:43.712
+<v Alice>Got it: pull request, review, merge, production, green. So what went wrong at Anthropic?
+
+12
+00:01:44.012 --> 00:01:55.770
+<v Bob>They were opening pull requests faster than they could clear them. Merged changes a week grew more than twelve times in 23 weeks, across their web, desktop, mobile and command-line repos.
+
+13
+00:01:56.070 --> 00:02:00.259
+<v Alice>Twelve times! So how did the teams cope with that?
+
+14
+00:02:00.559 --> 00:02:12.189
+<v Bob>Two ways. Some teams started stamping each other's changes, with stamp channels on Slack where people posted pull requests to unblock each other. Others held the line on review and ended up with weeks of backlog.
+
+15
+00:02:12.489 --> 00:02:17.350
+<v Alice>Stamping sounds like approving without really reading. Is that fair?
+
+16
+00:02:17.650 --> 00:02:29.506
+<v Bob>That's the risk, and it isn't new. Rouan Wilsenach, writing on Martin Fowler's site, describes reviewers who get tired of the number of pull requests and stop talking about the code. They just click approve.
+
+17
+00:02:29.806 --> 00:02:32.416
+<v Alice>So is this just an Anthropic problem?
+
+18
+00:02:32.716 --> 00:02:51.527
+<v Bob>Hegazy says no: their customers hit it too, even with AI code review in place. The post cites a Harvard study of 655 firms, where coding agents raised the number of pull requests while the time from submission to approval went up. And 79 percent of those firms already had AI code review tools.
+
+19
+00:02:51.827 --> 00:02:56.096
+<v Alice>Maya, you read a write-up of that study. What does it add?
+
+20
+00:02:56.396 --> 00:03:12.646
+<v Maya>Hi, I'm Maya, and this comes from Kyle Orland at Ars Technica. He reports on Harvard researchers Fiona Chen and James Stratton. They found the time between a pull request being submitted and merged balloons 49 percent on average after AI agents are introduced.
+
+21
+00:03:12.946 --> 00:03:27.965
+<v Maya>He also notes that while 80 percent of the firms used some form of AI code review by March 2026, AI agents wrote only 23.3 percent of all review comments. Humans were still doing the vast majority of the work.
+
+22
+00:03:28.265 --> 00:03:31.466
+<v Alice>So adding a robot reviewer isn't enough on its own?
+
+23
+00:03:31.766 --> 00:03:46.211
+<v Bob>That's Hegazy's view: if a person still has to approve every change, people are still the limit. Imagine a supermarket with one open checkout, where a faster scanner helps but every cart still waits for the same cashier. Here the cashier is the human approver.
+
+24
+00:03:46.511 --> 00:03:49.678
+<v Alice>So what's the fix, then? More cashiers?
+
+25
+00:03:49.978 --> 00:04:01.097
+<v Bob>Not quite. DORA's guide on streamlining change approval names the real trap: treating all changes equally. Then reviewers can't give their attention to the changes that truly need concentration.
+
+26
+00:04:01.397 --> 00:04:03.751
+<v Alice>So what did Anthropic build first?
+
+27
+00:04:04.051 --> 00:04:17.260
+<v Bob>A way to tune the approval policy automatically. Humans looking at every change wasn't sustainable, but they weren't ready for no humans at all. They worried about reliability, product quality, user satisfaction and performance.
+
+28
+00:04:17.560 --> 00:04:20.982
+<v Alice>So somewhere between everything and nothing.
+
+29
+00:04:21.282 --> 00:04:39.396
+<v Bob>Think of it as a dimmer instead of a light switch: you set how much light each room needs. Their approval system runs a set of checks on every change and decides who must approve it: a human, the AI code review, or another signal. DORA's guide asks for the same: flag high-risk changes early for extra scrutiny.
+
+30
+00:04:39.696 --> 00:04:42.775
+<v Alice>And what annoyed engineers most at the start?
+
+31
+00:04:43.075 --> 00:04:53.347
+<v Bob>Approving the same pull request again and again as it went through rounds of review. Now the system checks whether the intent or the shape of the change moved enough to need a fresh approval.
+
+32
+00:04:53.647 --> 00:04:56.384
+<v Alice>So one approval can actually stick?
+
+33
+00:04:56.684 --> 00:05:07.548
+<v Bob>Yes, as long as the follow-up changes stay within your comments and add no risk or scope. It's like a teacher who okays your essay plan with two notes: fix those, and you don't need a new signature.
+
+34
+00:05:07.848 --> 00:05:11.815
+<v Alice>Next question: how do you even know which changes are safe?
+
+35
+00:05:12.115 --> 00:05:23.409
+<v Bob>They first tried learning from review comments, and that failed. Comments are subjective, not consistent and not exhaustive, so you can't build an eval, a fixed test set for grading, on top of them.
+
+36
+00:05:23.709 --> 00:05:25.620
+<v Alice>So what did they use instead?
+
+37
+00:05:25.920 --> 00:05:38.572
+<v Bob>Outcomes: problems that actually hurt users. Picture a football coach who judges a new play by the scoreboard, not by the commentators. Here the scoreboard is incidents and reverts, which usually have a single source of truth.
+
+38
+00:05:38.872 --> 00:05:41.870
+<v Alice>And what goes on that scoreboard, exactly?
+
+39
+00:05:42.170 --> 00:05:57.845
+<v Bob>They went over twelve months of activity and collected every incident that hit users, traced to the change that caused it. Plus trending user issues on GitHub, every revert, meaning a change that was undone, and every fix-forward that repaired a regression they'd introduced.
+
+40
+00:05:58.145 --> 00:06:01.950
+<v Alice>Okay, so now they have a pile of real failures.
+
+41
+00:06:02.250 --> 00:06:11.171
+<v Bob>And that pile became their eval: a test of whether the pipeline catches the right things. DORA's guide points at a close cousin, the change fail rate.
+
+42
+00:06:11.471 --> 00:06:17.575
+<v Alice>Which brings us to the AI reviewer itself. What does it mean for green to mean something?
+
+43
+00:06:17.875 --> 00:06:28.840
+<v Bob>Think of a smoke alarm that beeps every time you make toast: soon nobody listens. They wanted the opposite, so that if review is green on a pull request, there's a high probability it's bug free.
+
+44
+00:06:29.140 --> 00:06:30.544
+<v Alice>And did they get there?
+
+45
+00:06:30.844 --> 00:06:40.396
+<v Bob>By the end of September, their AI code review was catching close to 80 percent of the real incidents in their eval. Again, that's their own test, on their own data.
+
+46
+00:06:40.696 --> 00:06:45.256
+<v Alice>Eighty percent! Not perfect, but no toast alarm either.
+
+47
+00:06:45.556 --> 00:06:55.700
+<v Bob>They also cut the back and forth. They made their coding standards clearer so Claude gets it right the first time, and tuned the reviewer to give fewer, more useful comments.
+
+48
+00:06:56.000 --> 00:07:01.433
+<v Alice>Theo, your source warns that green can hide things. What does it show?
+
+49
+00:07:01.733 --> 00:07:21.064
+<v Theo>Sure. Bill Doerrfeld wrote in LeadDev about GitClear and GitKraken research into 623 million real-world code changes from 2023 to 2026. Compared to pre-AI times, code duplication is up 81 percent, and legacy refactoring has fallen 74 percent since 2023.
+
+50
+00:07:21.364 --> 00:07:36.129
+<v Theo>GitClear's CEO Bill Harding says AI strongly prefers to write code that won't be labeled as a defect. They found 47 percent more error masking in 2026 than the base year: code that silently catches errors without evaluating their cause.
+
+51
+00:07:36.429 --> 00:07:41.117
+<v Alice>Now the big one: which changes can land without extra humans looking?
+
+52
+00:07:41.417 --> 00:07:54.405
+<v Bob>Their first attempt was a complicated decision tree weighing risky files, general risk, the change itself and its size. It caught the risky ones fine, but flagged too many safe changes. It was too strict.
+
+53
+00:07:54.705 --> 00:07:56.268
+<v Alice>So what worked better?
+
+54
+00:07:56.568 --> 00:08:08.756
+<v Bob>Something much simpler. They describe their system to the model: what the product is, where the risks are, where fixing is costly. Then a classifier asks the model whether this change needs more human input.
+
+55
+00:08:09.056 --> 00:08:12.129
+<v Alice>Isn't that just trusting the model's gut feeling?
+
+56
+00:08:12.429 --> 00:08:20.228
+<v Bob>They tested it first. They tuned it on historic data with a set held out, and they could run it over last year's pull requests to see what it would have done.
+
+57
+00:08:20.528 --> 00:08:22.627
+<v Alice>And what did the split look like?
+
+58
+00:08:22.927 --> 00:08:40.019
+<v Bob>Picture a hospital triage desk: a scraped knee gets one nurse, chest pain gets the whole team. Lower-risk changes with every signal green go in with one human, usually the person who asked Claude to build it. Everything else needs two, which fits DORA's point that changes differ in risk profile.
+
+59
+00:08:40.319 --> 00:08:47.143
+<v Alice>That reminds me of our Factory Engineering episode, where Ben Holmes kept human gates at the spec and the pull request.
+
+60
+00:08:47.443 --> 00:08:58.690
+<v Bob>Same instinct. And it echoes Rouan Wilsenach's Ship, Show, Ask: for every change you choose to ship it straight in, show it while merging, or ask and wait for feedback.
+
+61
+00:08:58.990 --> 00:09:02.626
+<v Alice>So could the pull request gate go to zero for most code?
+
+62
+00:09:02.926 --> 00:09:19.716
+<v Bob>That was Anthropic's next question. Some risk is built in, because of the scope of impact: anything touching billing, user data, security, logging in or credentials. And some paths always need a person for compliance, which Wilsenach also notes for highly regulated industries.
+
+63
+00:09:20.016 --> 00:09:21.959
+<v Alice>And what about everything else?
+
+64
+00:09:22.259 --> 00:09:33.076
+<v Bob>The vast majority of changes don't touch those parts. So they set out to cut human review time without raising the incident rate, with a monitor that goes off whenever target metrics go off the rails.
+
+65
+00:09:33.376 --> 00:09:36.772
+<v Alice>What if a change looked risky for no good reason?
+
+66
+00:09:37.072 --> 00:09:57.345
+<v Bob>They took it as a sign the design needed revisiting: in the command-line tool, most components loaded at startup, so any exception could crash it before auto-update kicks in. Imagine every office opening onto one fire escape, where one dropped box blocks everyone. The startup path was that fire escape, so they cut it to the smallest set of pieces needed.
+
+67
+00:09:57.645 --> 00:09:59.918
+<v Alice>And people just trusted it straight away?
+
+68
+00:10:00.218 --> 00:10:16.643
+<v Bob>No, and Wilsenach makes a related point: an approval step is only a band-aid that won't fix underlying trust issues. Even with zero-approval changes allowed, people kept requesting reviews and blocking their own changes. The tools were only part of the puzzle, and building trust took time.
+
+69
+00:10:16.943 --> 00:10:18.615
+<v Alice>So where did they end up?
+
+70
+00:10:18.915 --> 00:10:29.698
+<v Bob>By early November, 96 percent of changes across those repos went in with one human or fewer. And about a third went in with no human review at all, where policy allows.
+
+71
+00:10:29.998 --> 00:10:40.398
+<v Alice>That's close to the risk-graded review from our episode When Can They Merge Without You. Low-risk changes merge without human review, and sensitive areas of code keep it.
+
+72
+00:10:40.698 --> 00:10:49.263
+<v Bob>Close, except this is a company describing its own practice. Which raises the real question: how do they know quality isn't quietly slipping?
+
+73
+00:10:49.563 --> 00:10:51.426
+<v Alice>Right, so how do they know?
+
+74
+00:10:51.726 --> 00:11:05.876
+<v Bob>With an outer loop, a loop on top of their loop. Every day they look at reliability, incidents, bugs and reverts, and use that data to retune the classifiers that decide what can land without extra human oversight.
+
+75
+00:11:06.176 --> 00:11:09.470
+<v Alice>Make that concrete for someone who's never shipped code.
+
+76
+00:11:09.770 --> 00:11:22.566
+<v Bob>It's like a restaurant owner who reads the complaint cards every morning, then adjusts which dishes the new cook may send out without the chef tasting them. The complaint cards are incidents and reverts, and the chef's tasting is human review.
+
+77
+00:11:22.866 --> 00:11:25.144
+<v Alice>And when the complaint cards pile up?
+
+78
+00:11:25.444 --> 00:11:37.202
+<v Bob>Their eval baselines flag the problem, and they go look and update the classifiers. DORA's guide makes the same point: keep improving the approval process against metrics like lead time and change fail rate.
+
+79
+00:11:37.502 --> 00:11:40.239
+<v Alice>Okay, give me the scoreboard, then.
+
+80
+00:11:40.539 --> 00:11:52.599
+<v Bob>Reverts per 1,000 changes fell from 4.9 in June to 1.6 in October, while they landed more than seven times as many changes. That's their own count, and fix-forwards aren't counted as reverts.
+
+81
+00:11:52.899 --> 00:11:58.016
+<v Alice>More changes and fewer undos. That's the opposite of what I'd expect!
+
+82
+00:11:58.316 --> 00:12:12.475
+<v Bob>And over the last three months, they report Claude chat API availability rising from 99.76 to 99.988 percent. Hegazy credits a lot of teams for that, and says landing more changes didn't get in the way.
+
+83
+00:12:12.775 --> 00:12:16.023
+<v Alice>Does one policy really fit every team?
+
+84
+00:12:16.323 --> 00:12:29.277
+<v Bob>No. One risk classification across a command-line tool, a desktop app, an API and a backend service was either too strict or too loose. So now there's a default policy, and projects and teams override parts of it.
+
+85
+00:12:29.577 --> 00:12:32.409
+<v Alice>Doesn't that turn into chaos pretty quickly?
+
+86
+00:12:32.709 --> 00:12:49.278
+<v Bob>Think of it as a country's traffic code with local speed limits: the national rules always apply, and each town tunes its own streets. Here the central policy makes every policy change follow the same process, and rules can be set per folder, per product or for the whole org.
+
+87
+00:12:49.578 --> 00:12:53.082
+<v Alice>What kinds of custom rules did teams actually write?
+
+88
+00:12:53.382 --> 00:13:13.411
+<v Bob>Classifiers for risk, meaning how bad it could be if the change is wrong, and for architecture, the rules a system must keep. Others flag decisions that need a human, and break glass relaxes some rules during an incident response. DORA's guide wants the same thing: a normal process fast and reliable enough to use for emergency changes too.
+
+89
+00:13:13.711 --> 00:13:17.423
+<v Alice>Approved isn't merged, though. What happens in between?
+
+90
+00:13:17.723 --> 00:13:33.666
+<v Bob>They built a tool for that gap. If there's a merge conflict or a failed test, it works on it for you, but it's designed never to approve or merge anything itself. It's like a stage manager who fixes a jammed prop so the show goes on, but never decides what goes on stage.
+
+91
+00:13:33.966 --> 00:13:37.469
+<v Alice>And what if the shared code everyone builds on is broken?
+
+92
+00:13:37.769 --> 00:13:50.942
+<v Bob>That shared version is called main, and Wilsenach stresses keeping that mainline releasable. If a change breaks main, the tool waits until it's fixed and then updates the other branches, instead of every branch trying to fix it alone.
+
+93
+00:13:51.242 --> 00:13:54.490
+<v Alice>So what did all this do for the people actually waiting?
+
+94
+00:13:54.790 --> 00:14:09.955
+<v Bob>For claude dot ai on the web, comparing about three months ago with early November, the median wait for approval went from 5 hours to 2. Landing to production went from 11 hours to 4, and first push to production from 21 hours to 8.
+
+95
+00:14:10.255 --> 00:14:14.222
+<v Alice>That's a big drop! Was it all down to the approval system?
+
+96
+00:14:14.522 --> 00:14:27.813
+<v Bob>No, and Hegazy says so: approvals are one part, with continuous deployment and faster, more reliable review in there too. They treat developer experience as an empirical problem, measured in outcomes and in numbers.
+
+97
+00:14:28.113 --> 00:14:32.800
+<v Alice>Time for some pushback. Sam, what does the skeptic's case look like?
+
+98
+00:14:33.100 --> 00:14:47.157
+<v Sam>Hi, I'm Sam, and this is from Addy Osmani's post "AI writes code faster. Your job is still to prove it works." He warns that a pull request without evidence that it works isn't faster shipping. It's just moving work downstream.
+
+99
+00:14:47.457 --> 00:15:01.862
+<v Sam>His rule: if code touches auth, payments, secrets or untrusted input, require a human threat model review plus a security tool pass before merge. And no matter how much AI contributed, a human must take responsibility.
+
+100
+00:15:02.162 --> 00:15:06.850
+<v Alice>To be fair, Anthropic keeps humans on billing, logging in and credentials.
+
+101
+00:15:07.150 --> 00:15:18.745
+<v Sam>True. But Osmani adds a cost that's easy to miss: code review is also how teams share system context. If AI writes the code and nobody can explain it, on-call becomes expensive.
+
+102
+00:15:19.045 --> 00:15:30.466
+<v Bob>I think that's a cost no outage dashboard will show. Anthropic's answer is that people stay involved for the real review questions: is this the right problem, the right approach, and what are the trade-offs?
+
+103
+00:15:30.766 --> 00:15:35.082
+<v Alice>And what do Theo's numbers on hidden errors mean for Anthropic's scoreboard?
+
+104
+00:15:35.382 --> 00:15:48.115
+<v Bob>My take: their eval is built on incidents and reverts, failures that show up loudly. Slow rot like the duplicated code and hidden errors Theo described may never become an incident, so it's the honest gap to watch.
+
+105
+00:15:48.415 --> 00:15:53.788
+<v Alice>Let's make it practical. Time for Builder's Corner: what can a builder try this week?
+
+106
+00:15:54.088 --> 00:16:06.322
+<v Bob>Pull up a year of your own reverts, incidents and fix-forwards, and trace each one back to the change that caused it. That's where Anthropic started, and it shows which kinds of change hurt users and which never did.
+
+107
+00:16:06.622 --> 00:16:09.916
+<v Alice>And how do I know if my AI reviewer is any good?
+
+108
+00:16:10.216 --> 00:16:22.787
+<v Bob>Run it over those same past changes and count how many of the real incidents it would have caught. DORA also suggests measuring what share of your low, medium and high risk changes still need a manual approval.
+
+109
+00:16:23.087 --> 00:16:26.764
+<v Alice>Let's wrap it up. Bob, what are your three takeaways?
+
+110
+00:16:27.064 --> 00:16:44.923
+<v Bob>One: an AI reviewer alone isn't enough while a human approves every change. Two: judge safety by outcomes like incidents and reverts, not by review comments. Three: let low risk move fast, keep humans on billing, user data and security, and check the scoreboard every day.
+
+111
+00:16:45.223 --> 00:16:53.916
+<v Alice>Mine is that trust took time. Even when policy allowed it, people kept asking for reviews until the outer loop earned their trust.
+
+112
+00:16:54.216 --> 00:17:04.910
+<v Bob>My guess is the big open question is whether this works outside Anthropic, since the numbers come from their own repos and their own eval. And whether outcome-based evals ever catch slow quality rot.
+
+113
+00:17:05.210 --> 00:17:14.635
+<v Alice>And mine: when the person who asked Claude for a change is also the one who approves it, who's the second pair of eyes? I'd bet that question gets louder.
+
+114
+00:17:14.935 --> 00:17:31.678
+<v Bob>That's our look at how Anthropic's code review kept up. Thanks to Mohamed Hegazy for the post on the claude dot dev blog, to Rouan Wilsenach for Ship, Show, Ask, and to DORA. Thanks also to Kyle Orland at Ars Technica, Bill Doerrfeld at LeadDev, and Addy Osmani.
+
+115
+00:17:31.978 --> 00:17:40.381
+<v Alice>And thanks to Maya, Theo and Sam. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

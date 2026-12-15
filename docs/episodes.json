@@ -24,8 +24,99 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-15T05:11:35Z",
+  "updated": "2026-12-15T14:53:08Z",
   "episodes": [
+    {
+      "id": "2026-12-15_our-prs-doubled-every-45-days-here-s-how-code",
+      "title": "AI Code Review: How a Third of Code Changes Skip Humans (Anthropic)",
+      "summary": [
+        "\"Our PRs doubled every 45 days\": Mohamed Hegazy explains how Anthropic now lets about a third of code changes skip human review.",
+        "Bob and Alice unpack tunable approval, judging safety by incidents and reverts, AI review that catches real incidents, and an outer loop.",
+        "Guests weigh Ars Technica on a Harvard study of review delays, GitClear data on code quality, and Addy Osmani on human accountability."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-15T13:53:56Z",
+      "duration_s": 1066.981,
+      "size_bytes": 17072994,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-15_our-prs-doubled-every-45-days-here-s-how-code.mp3",
+      "audio_sha256": "e0f634f1a5843947ddc0a1bc153abd1bee8094c1e950e48c34c0153ffacdaa73",
+      "transcript": "episodes/2026-12-15_our-prs-doubled-every-45-days-here-s-how-code/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Our PRs doubled every 45 days. Here's how code review kept up. / claude.dev Blog",
+        "author": "Mohamed Hegazy",
+        "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+        "published": "2026-12-08",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "Our PRs doubled every 45 days. Here's how code review kept up. / claude.dev Blog",
+          "author": "Mohamed Hegazy",
+          "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
+        },
+        {
+          "title": "Ship / Show / Ask",
+          "author": "Rouan Wilsenach",
+          "url": "https://martinfowler.com/articles/ship-show-ask.html"
+        },
+        {
+          "title": "DORA | Capabilities: Streamlining change approval",
+          "author": "DORA",
+          "url": "https://dora.dev/capabilities/streamlining-change-approval"
+        },
+        {
+          "title": "AI coding agents generate more code, but not more software",
+          "author": "Kyle Orland",
+          "url": "https://arstechnica.com/ai/2026/10/ai-coding-agents-generate-more-code-but-not-more-software/"
+        },
+        {
+          "title": "Code maintainability plummets in the AI coding era",
+          "author": "Bill Doerrfeld",
+          "url": "https://leaddev.com/ai/code-maintainability-plummets-in-the-ai-coding-era"
+        },
+        {
+          "title": "AI writes code faster. Your job is still to prove it works.",
+          "author": "Addy Osmani",
+          "url": "https://addyosmani.com/blog/code-review-ai/"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "AI coding agents generate more code, but not more software"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "AI writes code faster. Your job is still to prove it works."
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "Code maintainability plummets in the AI coding era"
+          ]
+        }
+      ],
+      "description": "Mohamed Hegazy explains how Anthropic's code review kept up when pull requests for Claude Code and the Claude apps doubled roughly every 45 days. By early November, about a third of changes skipped human review, yet reverts fell.\n\nIn this episode:\n- Tunable approval and judging safety by incidents and reverts\n- Which changes need a human, and the outer loop that checks quality\n- Review delays at other firms, code quality and human accountability\n\nSources: Mohamed Hegazy; Rouan Wilsenach; DORA; Kyle Orland; Bill Doerrfeld; Addy Osmani\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI Code Review How a Third of Code Changes Skip Humans (Anthropic) (2026-12-15).mp3",
+      "tags": [
+        "Anthropic",
+        "Coding Agents",
+        "Mohamed Hegazy"
+      ]
+    },
     {
       "id": "2026-12-15_morning-edition-tuesday-15-december-2026",
       "title": "OpenAI Skydive Runs Your Mac, Gemini Agent Goes Free | AI Daily 15 Dec",

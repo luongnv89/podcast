@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Code Review: How a Third of Code Changes Skip Humans (Anthropic) | Build Wiz AI Show</title>
+<meta name="description" content="Mohamed Hegazy explains how Anthropic&#x27;s code review kept up when pull requests for Claude Code and the Claude apps doubled roughly every 45 days. By early November, about a third of changes skipped human review, yet reverts fell.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-15_our-prs-doubled-every-45-days-here-s-how-code/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-15_our-prs-doubled-every-45-days-here-s-how-code/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="AI Code Review: How a Third of Code Changes Skip Humans (Anthropic)">
+<meta property="og:description" content="Mohamed Hegazy explains how Anthropic&#x27;s code review kept up when pull requests for Claude Code and the Claude apps doubled roughly every 45 days. By early November, about a third of changes skipped human review, yet reverts fell.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-15_our-prs-doubled-every-45-days-here-s-how-code/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-15_our-prs-doubled-every-45-days-here-s-how-code.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Code Review: How a Third of Code Changes Skip Humans (Anthropic)">
+<meta name="twitter:description" content="Mohamed Hegazy explains how Anthropic&#x27;s code review kept up when pull requests for Claude Code and the Claude apps doubled roughly every 45 days. By early November, about a third of changes skipped human review, yet reverts fell.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "AI Code Review: How a Third of Code Changes Skip Humans (Anthropic)",
+ "description": "Mohamed Hegazy explains how Anthropic's code review kept up when pull requests for Claude Code and the Claude apps doubled roughly every 45 days. By early November, about a third of changes skipped human review, yet reverts fell.\n\nIn this episode:\n- Tunable approval and judging safety by incidents and reverts\n- Which changes need a human, and the outer loop that checks quality\n- Review delays at other firms, code quality and human accountability\n\nSources: Mohamed Hegazy; Rouan Wilsenach; DORA; Kyle Orland; Bill Doerrfeld; Addy Osmani\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-15_our-prs-doubled-every-45-days-here-s-how-code/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-15_our-prs-doubled-every-45-days-here-s-how-code.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT17M47S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/ai/"
+ },
+ "datePublished": "2026-12-15T13:53:56Z",
+ "timeRequired": "PT17M47S",
+ "isBasedOn": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 16px; }
+  .tags a { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.86); text-decoration: none; }
+  .tags a:hover { border-color: var(--accent); color: var(--accent); }
+  .tags a:focus-visible { border-radius: 999px; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../ai/">Build Wiz AI Show</a>
+  <h1 id="title">AI Code Review: How a Third of Code Changes Skip Humans (Anthropic)</h1>
+  <p class="meta"><span class="dur">18 min</span> · <time datetime="2026-12-15T13:53:56Z">2026-12-15</time> · English</p>
+  <ul class="tags" aria-label="Tags"><li><a href="../../ai/?tag=anthropic">Anthropic</a></li><li><a href="../../ai/?tag=coding-agents">Coding Agents</a></li><li><a href="../../ai/?tag=mohamed-hegazy">Mohamed Hegazy</a></li></ul>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-15_our-prs-doubled-every-45-days-here-s-how-code.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Mohamed Hegazy explains how Anthropic&#x27;s code review kept up when pull requests for Claude Code and the Claude apps doubled roughly every 45 days. By early November, about a third of changes skipped human review, yet reverts fell.
+
+In this episode:
+- Tunable approval and judging safety by incidents and reverts
+- Which changes need a human, and the outer loop that checks quality
+- Review delays at other firms, code quality and human accountability
+
+Sources: Mohamed Hegazy; Rouan Wilsenach; DORA; Kyle Orland; Bill Doerrfeld; Addy Osmani
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../ai/#2026-12-15_our-prs-doubled-every-45-days-here-s-how-code">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-15_our-prs-doubled-every-45-days-here-s-how-code.mp3" download="Build Wiz AI Show - AI Code Review How a Third of Code Changes Skip Humans (Anthropic) (2026-12-15).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="AI Code Review: How a Third of Code Changes Skip Humans (Anthropic)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Mohamed Hegazy explains how Anthropic&#x27;s code review kept up when pull requests for Claude Code and the Claude apps doubled roughly every 45 days. By early November, about a third of changes skipped human review, yet reverts fell.
+
+In this episode:
+- Tunable approval and judging safety by incidents and reverts
+- Which changes need a human, and the outer loop that checks quality
+- Review delays at other firms, code quality and human accountability
+
+Sources: Mohamed Hegazy; Rouan Wilsenach; DORA; Kyle Orland; Bill Doerrfeld; Addy Osmani
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://claude.dev/blog/our-prs-doubled-every-45-days/" rel="noopener">Our PRs doubled every 45 days. Here&#x27;s how code review kept up. / claude.dev Blog</a> by Mohamed Hegazy</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Bob:</strong> Anthropic says about a third of its code changes now go in with no human review at all. So how did its rate of undone changes still fall?</p>
+    <p><strong>Alice:</strong> And who, or what, decides which changes are safe enough to skip the human? Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and today I'm the one asking. Bob, what are we unpacking?</p>
+    <p><strong>Bob:</strong> I'm Bob. Today it's a post by Mohamed Hegazy on the claude dot dev blog: Anthropic's own account of how its code review kept up. Their pull requests for Claude Code and the Claude apps were doubling roughly every 45 days.</p>
+    <p><strong>Alice:</strong> Doubling every 45 days? That's not growth, that's a snowball rolling downhill!</p>
+    <p><strong>Bob:</strong> Pretty much. One honest note up front: every number today is Anthropic measuring its own process, with its own tools, on its own code. In my view, treat them as their account, not independent proof.</p>
+    <p><strong>Alice:</strong> Basics first for the non-engineers, me included on some days. What exactly is a pull request, and what's code review?</p>
+    <p><strong>Bob:</strong> Imagine a shared family cookbook. A pull request is you handing in a new recipe and asking, please add this, and code review is someone reading it before it goes in. Merging is when it's finally glued into the book.</p>
+    <p><strong>Alice:</strong> So where do real users come in? Is the book the live app?</p>
+    <p><strong>Bob:</strong> Close. The live app real users touch is called production. Before a change lands, automatic tests run on it, and when they all pass, the light goes green.</p>
+    <p><strong>Alice:</strong> Got it: pull request, review, merge, production, green. So what went wrong at Anthropic?</p>
+    <p><strong>Bob:</strong> They were opening pull requests faster than they could clear them. Merged changes a week grew more than twelve times in 23 weeks, across their web, desktop, mobile and command-line repos.</p>
+    <p><strong>Alice:</strong> Twelve times! So how did the teams cope with that?</p>
+    <p><strong>Bob:</strong> Two ways. Some teams started stamping each other's changes, with stamp channels on Slack where people posted pull requests to unblock each other. Others held the line on review and ended up with weeks of backlog.</p>
+    <p><strong>Alice:</strong> Stamping sounds like approving without really reading. Is that fair?</p>
+    <p><strong>Bob:</strong> That's the risk, and it isn't new. Rouan Wilsenach, writing on Martin Fowler's site, describes reviewers who get tired of the number of pull requests and stop talking about the code. They just click approve.</p>
+    <p><strong>Alice:</strong> So is this just an Anthropic problem?</p>
+    <p><strong>Bob:</strong> Hegazy says no: their customers hit it too, even with AI code review in place. The post cites a Harvard study of 655 firms, where coding agents raised the number of pull requests while the time from submission to approval went up. And 79 percent of those firms already had AI code review tools.</p>
+    <p><strong>Alice:</strong> Maya, you read a write-up of that study. What does it add?</p>
+    <p><strong>Maya:</strong> Hi, I'm Maya, and this comes from Kyle Orland at Ars Technica. He reports on Harvard researchers Fiona Chen and James Stratton. They found the time between a pull request being submitted and merged balloons 49 percent on average after AI agents are introduced. He also notes that while 80 percent of the firms used some form of AI code review by March 2026, AI agents wrote only 23.3 percent of all review comments. Humans were still doing the vast majority of the work.</p>
+    <p><strong>Alice:</strong> So adding a robot reviewer isn't enough on its own?</p>
+    <p><strong>Bob:</strong> That's Hegazy's view: if a person still has to approve every change, people are still the limit. Imagine a supermarket with one open checkout, where a faster scanner helps but every cart still waits for the same cashier. Here the cashier is the human approver.</p>
+    <p><strong>Alice:</strong> So what's the fix, then? More cashiers?</p>
+    <p><strong>Bob:</strong> Not quite. DORA's guide on streamlining change approval names the real trap: treating all changes equally. Then reviewers can't give their attention to the changes that truly need concentration.</p>
+    <p><strong>Alice:</strong> So what did Anthropic build first?</p>
+    <p><strong>Bob:</strong> A way to tune the approval policy automatically. Humans looking at every change wasn't sustainable, but they weren't ready for no humans at all. They worried about reliability, product quality, user satisfaction and performance.</p>
+    <p><strong>Alice:</strong> So somewhere between everything and nothing.</p>
+    <p><strong>Bob:</strong> Think of it as a dimmer instead of a light switch: you set how much light each room needs. Their approval system runs a set of checks on every change and decides who must approve it: a human, the AI code review, or another signal. DORA's guide asks for the same: flag high-risk changes early for extra scrutiny.</p>
+    <p><strong>Alice:</strong> And what annoyed engineers most at the start?</p>
+    <p><strong>Bob:</strong> Approving the same pull request again and again as it went through rounds of review. Now the system checks whether the intent or the shape of the change moved enough to need a fresh approval.</p>
+    <p><strong>Alice:</strong> So one approval can actually stick?</p>
+    <p><strong>Bob:</strong> Yes, as long as the follow-up changes stay within your comments and add no risk or scope. It's like a teacher who okays your essay plan with two notes: fix those, and you don't need a new signature.</p>
+    <p><strong>Alice:</strong> Next question: how do you even know which changes are safe?</p>
+    <p><strong>Bob:</strong> They first tried learning from review comments, and that failed. Comments are subjective, not consistent and not exhaustive, so you can't build an eval, a fixed test set for grading, on top of them.</p>
+    <p><strong>Alice:</strong> So what did they use instead?</p>
+    <p><strong>Bob:</strong> Outcomes: problems that actually hurt users. Picture a football coach who judges a new play by the scoreboard, not by the commentators. Here the scoreboard is incidents and reverts, which usually have a single source of truth.</p>
+    <p><strong>Alice:</strong> And what goes on that scoreboard, exactly?</p>
+    <p><strong>Bob:</strong> They went over twelve months of activity and collected every incident that hit users, traced to the change that caused it. Plus trending user issues on GitHub, every revert, meaning a change that was undone, and every fix-forward that repaired a regression they'd introduced.</p>
+    <p><strong>Alice:</strong> Okay, so now they have a pile of real failures.</p>
+    <p><strong>Bob:</strong> And that pile became their eval: a test of whether the pipeline catches the right things. DORA's guide points at a close cousin, the change fail rate.</p>
+    <p><strong>Alice:</strong> Which brings us to the AI reviewer itself. What does it mean for green to mean something?</p>
+    <p><strong>Bob:</strong> Think of a smoke alarm that beeps every time you make toast: soon nobody listens. They wanted the opposite, so that if review is green on a pull request, there's a high probability it's bug free.</p>
+    <p><strong>Alice:</strong> And did they get there?</p>
+    <p><strong>Bob:</strong> By the end of September, their AI code review was catching close to 80 percent of the real incidents in their eval. Again, that's their own test, on their own data.</p>
+    <p><strong>Alice:</strong> Eighty percent! Not perfect, but no toast alarm either.</p>
+    <p><strong>Bob:</strong> They also cut the back and forth. They made their coding standards clearer so Claude gets it right the first time, and tuned the reviewer to give fewer, more useful comments.</p>
+    <p><strong>Alice:</strong> Theo, your source warns that green can hide things. What does it show?</p>
+    <p><strong>Theo:</strong> Sure. Bill Doerrfeld wrote in LeadDev about GitClear and GitKraken research into 623 million real-world code changes from 2023 to 2026. Compared to pre-AI times, code duplication is up 81 percent, and legacy refactoring has fallen 74 percent since 2023. GitClear's CEO Bill Harding says AI strongly prefers to write code that won't be labeled as a defect. They found 47 percent more error masking in 2026 than the base year: code that silently catches errors without evaluating their cause.</p>
+    <p><strong>Alice:</strong> Now the big one: which changes can land without extra humans looking?</p>
+    <p><strong>Bob:</strong> Their first attempt was a complicated decision tree weighing risky files, general risk, the change itself and its size. It caught the risky ones fine, but flagged too many safe changes. It was too strict.</p>
+    <p><strong>Alice:</strong> So what worked better?</p>
+    <p><strong>Bob:</strong> Something much simpler. They describe their system to the model: what the product is, where the risks are, where fixing is costly. Then a classifier asks the model whether this change needs more human input.</p>
+    <p><strong>Alice:</strong> Isn't that just trusting the model's gut feeling?</p>
+    <p><strong>Bob:</strong> They tested it first. They tuned it on historic data with a set held out, and they could run it over last year's pull requests to see what it would have done.</p>
+    <p><strong>Alice:</strong> And what did the split look like?</p>
+    <p><strong>Bob:</strong> Picture a hospital triage desk: a scraped knee gets one nurse, chest pain gets the whole team. Lower-risk changes with every signal green go in with one human, usually the person who asked Claude to build it. Everything else needs two, which fits DORA's point that changes differ in risk profile.</p>
+    <p><strong>Alice:</strong> That reminds me of our Factory Engineering episode, where Ben Holmes kept human gates at the spec and the pull request.</p>
+    <p><strong>Bob:</strong> Same instinct. And it echoes Rouan Wilsenach's Ship, Show, Ask: for every change you choose to ship it straight in, show it while merging, or ask and wait for feedback.</p>
+    <p><strong>Alice:</strong> So could the pull request gate go to zero for most code?</p>
+    <p><strong>Bob:</strong> That was Anthropic's next question. Some risk is built in, because of the scope of impact: anything touching billing, user data, security, logging in or credentials. And some paths always need a person for compliance, which Wilsenach also notes for highly regulated industries.</p>
+    <p><strong>Alice:</strong> And what about everything else?</p>
+    <p><strong>Bob:</strong> The vast majority of changes don't touch those parts. So they set out to cut human review time without raising the incident rate, with a monitor that goes off whenever target metrics go off the rails.</p>
+    <p><strong>Alice:</strong> What if a change looked risky for no good reason?</p>
+    <p><strong>Bob:</strong> They took it as a sign the design needed revisiting: in the command-line tool, most components loaded at startup, so any exception could crash it before auto-update kicks in. Imagine every office opening onto one fire escape, where one dropped box blocks everyone. The startup path was that fire escape, so they cut it to the smallest set of pieces needed.</p>
+    <p><strong>Alice:</strong> And people just trusted it straight away?</p>
+    <p><strong>Bob:</strong> No, and Wilsenach makes a related point: an approval step is only a band-aid that won't fix underlying trust issues. Even with zero-approval changes allowed, people kept requesting reviews and blocking their own changes. The tools were only part of the puzzle, and building trust took time.</p>
+    <p><strong>Alice:</strong> So where did they end up?</p>
+    <p><strong>Bob:</strong> By early November, 96 percent of changes across those repos went in with one human or fewer. And about a third went in with no human review at all, where policy allows.</p>
+    <p><strong>Alice:</strong> That's close to the risk-graded review from our episode When Can They Merge Without You. Low-risk changes merge without human review, and sensitive areas of code keep it.</p>
+    <p><strong>Bob:</strong> Close, except this is a company describing its own practice. Which raises the real question: how do they know quality isn't quietly slipping?</p>
+    <p><strong>Alice:</strong> Right, so how do they know?</p>
+    <p><strong>Bob:</strong> With an outer loop, a loop on top of their loop. Every day they look at reliability, incidents, bugs and reverts, and use that data to retune the classifiers that decide what can land without extra human oversight.</p>
+    <p><strong>Alice:</strong> Make that concrete for someone who's never shipped code.</p>
+    <p><strong>Bob:</strong> It's like a restaurant owner who reads the complaint cards every morning, then adjusts which dishes the new cook may send out without the chef tasting them. The complaint cards are incidents and reverts, and the chef's tasting is human review.</p>
+    <p><strong>Alice:</strong> And when the complaint cards pile up?</p>
+    <p><strong>Bob:</strong> Their eval baselines flag the problem, and they go look and update the classifiers. DORA's guide makes the same point: keep improving the approval process against metrics like lead time and change fail rate.</p>
+    <p><strong>Alice:</strong> Okay, give me the scoreboard, then.</p>
+    <p><strong>Bob:</strong> Reverts per 1,000 changes fell from 4.9 in June to 1.6 in October, while they landed more than seven times as many changes. That's their own count, and fix-forwards aren't counted as reverts.</p>
+    <p><strong>Alice:</strong> More changes and fewer undos. That's the opposite of what I'd expect!</p>
+    <p><strong>Bob:</strong> And over the last three months, they report Claude chat API availability rising from 99.76 to 99.988 percent. Hegazy credits a lot of teams for that, and says landing more changes didn't get in the way.</p>
+    <p><strong>Alice:</strong> Does one policy really fit every team?</p>
+    <p><strong>Bob:</strong> No. One risk classification across a command-line tool, a desktop app, an API and a backend service was either too strict or too loose. So now there's a default policy, and projects and teams override parts of it.</p>
+    <p><strong>Alice:</strong> Doesn't that turn into chaos pretty quickly?</p>
+    <p><strong>Bob:</strong> Think of it as a country's traffic code with local speed limits: the national rules always apply, and each town tunes its own streets. Here the central policy makes every policy change follow the same process, and rules can be set per folder, per product or for the whole org.</p>
+    <p><strong>Alice:</strong> What kinds of custom rules did teams actually write?</p>
+    <p><strong>Bob:</strong> Classifiers for risk, meaning how bad it could be if the change is wrong, and for architecture, the rules a system must keep. Others flag decisions that need a human, and break glass relaxes some rules during an incident response. DORA's guide wants the same thing: a normal process fast and reliable enough to use for emergency changes too.</p>
+    <p><strong>Alice:</strong> Approved isn't merged, though. What happens in between?</p>
+    <p><strong>Bob:</strong> They built a tool for that gap. If there's a merge conflict or a failed test, it works on it for you, but it's designed never to approve or merge anything itself. It's like a stage manager who fixes a jammed prop so the show goes on, but never decides what goes on stage.</p>
+    <p><strong>Alice:</strong> And what if the shared code everyone builds on is broken?</p>
+    <p><strong>Bob:</strong> That shared version is called main, and Wilsenach stresses keeping that mainline releasable. If a change breaks main, the tool waits until it's fixed and then updates the other branches, instead of every branch trying to fix it alone.</p>
+    <p><strong>Alice:</strong> So what did all this do for the people actually waiting?</p>
+    <p><strong>Bob:</strong> For claude dot ai on the web, comparing about three months ago with early November, the median wait for approval went from 5 hours to 2. Landing to production went from 11 hours to 4, and first push to production from 21 hours to 8.</p>
+    <p><strong>Alice:</strong> That's a big drop! Was it all down to the approval system?</p>
+    <p><strong>Bob:</strong> No, and Hegazy says so: approvals are one part, with continuous deployment and faster, more reliable review in there too. They treat developer experience as an empirical problem, measured in outcomes and in numbers.</p>
+    <p><strong>Alice:</strong> Time for some pushback. Sam, what does the skeptic's case look like?</p>
+    <p><strong>Sam:</strong> Hi, I'm Sam, and this is from Addy Osmani's post "AI writes code faster. Your job is still to prove it works." He warns that a pull request without evidence that it works isn't faster shipping. It's just moving work downstream. His rule: if code touches auth, payments, secrets or untrusted input, require a human threat model review plus a security tool pass before merge. And no matter how much AI contributed, a human must take responsibility.</p>
+    <p><strong>Alice:</strong> To be fair, Anthropic keeps humans on billing, logging in and credentials.</p>
+    <p><strong>Sam:</strong> True. But Osmani adds a cost that's easy to miss: code review is also how teams share system context. If AI writes the code and nobody can explain it, on-call becomes expensive.</p>
+    <p><strong>Bob:</strong> I think that's a cost no outage dashboard will show. Anthropic's answer is that people stay involved for the real review questions: is this the right problem, the right approach, and what are the trade-offs?</p>
+    <p><strong>Alice:</strong> And what do Theo's numbers on hidden errors mean for Anthropic's scoreboard?</p>
+    <p><strong>Bob:</strong> My take: their eval is built on incidents and reverts, failures that show up loudly. Slow rot like the duplicated code and hidden errors Theo described may never become an incident, so it's the honest gap to watch.</p>
+    <p><strong>Alice:</strong> Let's make it practical. Time for Builder's Corner: what can a builder try this week?</p>
+    <p><strong>Bob:</strong> Pull up a year of your own reverts, incidents and fix-forwards, and trace each one back to the change that caused it. That's where Anthropic started, and it shows which kinds of change hurt users and which never did.</p>
+    <p><strong>Alice:</strong> And how do I know if my AI reviewer is any good?</p>
+    <p><strong>Bob:</strong> Run it over those same past changes and count how many of the real incidents it would have caught. DORA also suggests measuring what share of your low, medium and high risk changes still need a manual approval.</p>
+    <p><strong>Alice:</strong> Let's wrap it up. Bob, what are your three takeaways?</p>
+    <p><strong>Bob:</strong> One: an AI reviewer alone isn't enough while a human approves every change. Two: judge safety by outcomes like incidents and reverts, not by review comments. Three: let low risk move fast, keep humans on billing, user data and security, and check the scoreboard every day.</p>
+    <p><strong>Alice:</strong> Mine is that trust took time. Even when policy allowed it, people kept asking for reviews until the outer loop earned their trust.</p>
+    <p><strong>Bob:</strong> My guess is the big open question is whether this works outside Anthropic, since the numbers come from their own repos and their own eval. And whether outcome-based evals ever catch slow quality rot.</p>
+    <p><strong>Alice:</strong> And mine: when the person who asked Claude for a change is also the one who approves it, who's the second pair of eyes? I'd bet that question gets louder.</p>
+    <p><strong>Bob:</strong> That's our look at how Anthropic's code review kept up. Thanks to Mohamed Hegazy for the post on the claude dot dev blog, to Rouan Wilsenach for Ship, Show, Ask, and to DORA. Thanks also to Kyle Orland at Ars Technica, Bill Doerrfeld at LeadDev, and Addy Osmani.</p>
+    <p><strong>Alice:</strong> And thanks to Maya, Theo and Sam. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-15_our-prs-doubled-every-45-days-here-s-how-code/", "title": "AI Code Review: How a Third of Code Changes Skip Humans (Anthropic)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-15_our-prs-doubled-every-45-days-here-s-how-code", "episode_title": "AI Code Review: How a Third of Code Changes Skip Humans (Anthropic)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-12-15_our-prs-doubled-every-45-days-here-s-how-code", "title": "AI Code Review: How a Third of Code Changes Skip Humans (Anthropic)", "summary": ["\"Our PRs doubled every 45 days\": Mohamed Hegazy explains how Anthropic now lets about a third of code changes skip human review.", "Bob and Alice unpack tunable approval, judging safety by incidents and reverts, AI review that catches real incidents, and an outer loop.", "Guests weigh Ars Technica on a Harvard study of review delays, GitClear data on code quality, and Addy Osmani on human accountability."], "description": "Mohamed Hegazy explains how Anthropic's code review kept up when pull requests for Claude Code and the Claude apps doubled roughly every 45 days. By early November, about a third of changes skipped human review, yet reverts fell.\n\nIn this episode:\n- Tunable approval and judging safety by incidents and reverts\n- Which changes need a human, and the outer loop that checks quality\n- Review delays at other firms, code quality and human accountability\n\nSources: Mohamed Hegazy; Rouan Wilsenach; DORA; Kyle Orland; Bill Doerrfeld; Addy Osmani\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "Our PRs doubled every 45 days. Here's how code review kept up. / claude.dev Blog", "author": "Mohamed Hegazy", "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/", "kind": "article"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>
