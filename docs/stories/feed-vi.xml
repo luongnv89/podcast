@@ -7,7 +7,7 @@
   <description>Những câu chuyện nhẹ nhàng trước giờ ngủ cho bé, được kể chậm rãi bằng một giọng kể ấm áp. Mỗi tập kể lại một truyện cổ kinh điển thuộc phạm vi công cộng (Cô bé Lọ Lem, Hansel và Gretel, Vua Midas và nhiều truyện khác) bằng lời lẽ đơn giản, có nhạc nhẹ giữa các cảnh và lời chúc ngủ ngon êm dịu ở cuối. Truyện được kể lại cho hợp với giờ đi ngủ, không có gì quá đáng sợ. Lời kể và giọng đọc được tạo bằng AI, và mỗi tập đều ghi rõ nguồn truyện và nhạc. Có cả bản tiếng Anh và tiếng Pháp.</description>
   <itunes:summary>Những câu chuyện nhẹ nhàng trước giờ ngủ cho bé, được kể chậm rãi bằng một giọng kể ấm áp. Mỗi tập kể lại một truyện cổ kinh điển thuộc phạm vi công cộng (Cô bé Lọ Lem, Hansel và Gretel, Vua Midas và nhiều truyện khác) bằng lời lẽ đơn giản, có nhạc nhẹ giữa các cảnh và lời chúc ngủ ngon êm dịu ở cuối. Truyện được kể lại cho hợp với giờ đi ngủ, không có gì quá đáng sợ. Lời kể và giọng đọc được tạo bằng AI, và mỗi tập đều ghi rõ nguồn truyện và nhạc. Có cả bản tiếng Anh và tiếng Pháp.</itunes:summary>
   <language>vi</language>
-  <lastBuildDate>Fri, 11 Dec 2026 19:18:56 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 17:05:17 +0000</lastBuildDate>
   <itunes:author>Once Upon a Time Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,30 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-15_alice-s-adventures-in-wonderland-vi</guid>
+    <title>Alice ở xứ sở thần tiên: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Lewis Carroll)</title>
+    <link>https://luongnv.com/podcast/stories/#2026-12-15_alice-s-adventures-in-wonderland-vi</link>
+    <description>Alice ở xứ sở thần tiên của Lewis Carroll (1865), kể lại nhẹ nhàng cho giờ đi ngủ bằng lời của chúng tôi, theo bản Project Gutenberg.
+
+Alice theo chú Thỏ Trắng xuống hang, lúc nhỏ lúc to, rồi gặp bác Sâu Bướm và Mèo Cheshire.
+
+Sau bữa tiệc trà ngớ ngẩn và trận bóng gỗ với hồng hạc, Alice thức dậy êm đềm trên bãi cỏ. Chúc bé ngủ ngon.
+
+Nguồn: Alice's Adventures in Wonderland, Lewis Carroll (https://www.gutenberg.org/cache/epub/11/pg11-images.html)
+
+Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Call to Adventure", "Dreamy Flashback", "Golly Gee", "Carefree", "Marty Gots a Plan", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)
+
+Viết và đọc bằng AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Alice ở xứ sở thần tiên của Lewis Carroll (1865), kể lại nhẹ nhàng cho giờ đi ngủ bằng lời của chúng tôi, theo bản Project Gutenberg.</p><p>Alice theo chú Thỏ Trắng xuống hang, lúc nhỏ lúc to, rồi gặp bác Sâu Bướm và Mèo Cheshire.</p><p>Sau bữa tiệc trà ngớ ngẩn và trận bóng gỗ với hồng hạc, Alice thức dậy êm đềm trên bãi cỏ. Chúc bé ngủ ngon.</p><p>Nguồn: Alice's Adventures in Wonderland, Lewis Carroll: <a href="https://www.gutenberg.org/cache/epub/11/pg11-images.html">https://www.gutenberg.org/cache/epub/11/pg11-images.html</a></p><p>Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Call to Adventure", "Dreamy Flashback", "Golly Gee", "Carefree", "Marty Gots a Plan", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)</p><p>Viết và đọc bằng AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Tue, 15 Dec 2026 16:58:44 +0000</pubDate>
+    <enclosure url="https://luongnv.com/once-upon-a-time-vi-media/2026-12-15_alice-s-adventures-in-wonderland-vi.mp3?v=3ba36b7c" length="8204693" type="audio/mpeg"/>
+    <itunes:duration>513</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://luongnv.com/podcast/art/2026-12-15_alice-s-adventures-in-wonderland/square.jpg"/>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-15_alice-s-adventures-in-wonderland-vi/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-11_the-tale-of-peter-rabbit-vi</guid>
     <title>Thỏ Peter: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Beatrix Potter)</title>

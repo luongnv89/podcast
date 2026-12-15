@@ -24,8 +24,50 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-15T17:01:40Z",
+  "updated": "2026-12-15T17:05:17Z",
   "episodes": [
+    {
+      "id": "2026-12-15_alice-s-adventures-in-wonderland-vi",
+      "title": "Alice ở xứ sở thần tiên: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Lewis Carroll)",
+      "summary": [
+        "Alice ở xứ sở thần tiên của Lewis Carroll (1865), kể lại nhẹ nhàng cho giờ đi ngủ bằng lời của chúng tôi, theo bản Project Gutenberg.",
+        "Alice theo chú Thỏ Trắng xuống hang, lúc nhỏ lúc to, rồi gặp bác Sâu Bướm và Mèo Cheshire.",
+        "Sau bữa tiệc trà ngớ ngẩn và trận bóng gỗ với hồng hạc, Alice thức dậy êm đềm trên bãi cỏ. Chúc bé ngủ ngon."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "vi",
+      "format": "bedtime-story",
+      "published": "2026-12-15T16:58:44Z",
+      "duration_s": 512.671,
+      "size_bytes": 8204693,
+      "audio": "https://luongnv.com/once-upon-a-time-vi-media/2026-12-15_alice-s-adventures-in-wonderland-vi.mp3",
+      "audio_sha256": "3ba36b7c8dacb7143cdbf5e8c4f441fddb60b8dfbd736a643654c95a12a2d213",
+      "transcript": "episodes/2026-12-15_alice-s-adventures-in-wonderland-vi/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Alice's Adventures in Wonderland",
+        "author": "Lewis Carroll",
+        "url": "https://www.gutenberg.org/cache/epub/11/pg11-images.html",
+        "published": "2008-06-27",
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Call to Adventure\", \"Dreamy Flashback\", \"Golly Gee\", \"Carefree\", \"Marty Gots a Plan\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-15_alice-s-adventures-in-wonderland",
+      "image": {
+        "square": "art/2026-12-15_alice-s-adventures-in-wonderland/square.jpg",
+        "wide": "art/2026-12-15_alice-s-adventures-in-wonderland/wide.jpg",
+        "thumb": "art/2026-12-15_alice-s-adventures-in-wonderland/thumb.jpg",
+        "alt": "Pencil drawing of Alice in a blue dress and white apron meeting the White Rabbit, who holds out his golden pocket watch, on a sunny meadow beside a rabbit hole."
+      },
+      "description": "Alice ở xứ sở thần tiên của Lewis Carroll, kể lại bằng lời của chúng tôi cho giờ đi ngủ: Alice theo chú Thỏ Trắng xuống hang thỏ và lạc vào một xứ sở kỳ lạ, vui nhộn. Một giấc mơ thật êm.\n\nTrong tập này:\n- Uống tôi đi, ăn tôi đi, và cái ao nước mắt\n- Bác Sâu Bướm, Mèo Cheshire và bữa tiệc trà ngớ ngẩn\n- Bóng gỗ với hồng hạc, cỗ bài bay\n\nNguồn: Lewis Carroll, Alice's Adventures in Wonderland (1865), Project Gutenberg\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Alice ở xứ sở thần tiên truyện kể trước giờ ngủ cho bé, bản kể lại (theo Lewis Carroll) (2026-12-15).mp3",
+      "tags": [
+        "Animals"
+      ]
+    },
     {
       "id": "2026-12-15_alice-s-adventures-in-wonderland",
       "title": "Alice's Adventures in Wonderland: Bedtime Story for Kids, Our Retelling (after Lewis Carroll)",
