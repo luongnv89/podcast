@@ -24,8 +24,97 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-15T17:08:45Z",
+  "updated": "2026-12-16T19:17:46Z",
   "episodes": [
+    {
+      "id": "2026-12-16_anthropic-economic-index-report-undercurrents",
+      "title": "AI and Jobs: Productivity Is Up, Unemployment Hasn't Moved (Anthropic)",
+      "summary": [
+        "Anthropic's Economic Index report \"Undercurrents\" finds productivity speeding up in AI-exposed industries, yet no visible AI effect on unemployment or pay so far.",
+        "Bob and Alice unpack AI exposure, percentage points, why jobs and pay haven't moved, what Claude users report, and the drop in computing majors.",
+        "Guests weigh Stanford's young-worker gap, Stripe Economics on working from home, and a VoxEU column saying firms are working harder, not smarter."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-16T17:40:58Z",
+      "duration_s": 1115.593,
+      "size_bytes": 17850819,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-16_anthropic-economic-index-report-undercurrents.mp3",
+      "audio_sha256": "6c4544e0a74a5aec054fc05f54022825fac40553589548977cd9ef0f4de08beb",
+      "transcript": "episodes/2026-12-16_anthropic-economic-index-report-undercurrents/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Anthropic Economic Index report: Undercurrents",
+        "author": "Anthropic",
+        "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+        "published": "2026-12-15T00:00:00Z",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "Anthropic Economic Index report: Undercurrents",
+          "author": "Anthropic",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        },
+        {
+          "title": "How Does Productivity Affect Inflation, Jobs and Pay?",
+          "author": "Heather Hennerich",
+          "url": "https://www.stlouisfed.org/open-vault/2026/aug/role-productivity-inflation-jobs-pay"
+        },
+        {
+          "title": "AI and Productivity: What Firms Are Saying on Earnings Calls",
+          "author": "Serdar Ozkan, Aakash Kalyani and Nicholas Sullivan",
+          "url": "https://www.stlouisfed.org/on-the-economy/2026/jul/ai-productivity-what-firms-say-earnings-calls"
+        },
+        {
+          "title": "No Widespread Displacement, but the AI Employment Gap for Young Workers Has Widened to 19% - Stanford Digital Economy Lab",
+          "author": "Erik Brynjolfsson, Bharat Chandar and Ruyu Chen",
+          "url": "https://digitaleconomy.stanford.edu/news/canariesaug26"
+        },
+        {
+          "title": "Higher utilisation explains the recent surge in productivity growth",
+          "author": "Shane Boyle",
+          "url": "https://cepr.org/voxeu/columns/higher-utilisation-explains-recent-surge-productivity-growth"
+        },
+        {
+          "title": "AI, work from home, and the young-graduate job market",
+          "author": "Ernie Tedeschi",
+          "url": "https://www.stripeeconomics.com/p/ai-work-from-home-and-the-young-graduate"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "No Widespread Displacement, but the AI Employment Gap for Young Workers Has Widened to 19% - Stanford Digital Economy Lab"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "AI, work from home, and the young-graduate job market"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "Higher utilisation explains the recent surge in productivity growth"
+          ]
+        }
+      ],
+      "description": "Anthropic's Economic Index report Undercurrents finds productivity growth sped up most in AI-exposed industries, with no visible AI effect on unemployment or pay yet. Bob and Alice test it against Fed and Stanford research.\n\nIn this episode:\n- Why productivity can rise before jobs move\n- What Claude users told Anthropic\n- Young graduates and fewer computing majors\n\nSources: Anthropic; Heather Hennerich; Serdar Ozkan, Aakash Kalyani and Nicholas Sullivan; Erik Brynjolfsson, Bharat Chandar and Ruyu Chen; Shane Boyle; Ernie Tedeschi\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI and Jobs Productivity Is Up, Unemployment Hasn't Moved (Anthropic) (2026-12-16).mp3",
+      "tags": [
+        "Anthropic"
+      ]
+    },
     {
       "id": "2026-12-15_alice-s-adventures-in-wonderland-fr",
       "title": "Alice au pays des merveilles : histoire du soir pour enfants, notre version (d'après Lewis Carroll)",

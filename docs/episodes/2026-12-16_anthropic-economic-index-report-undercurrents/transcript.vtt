@@ -1,0 +1,397 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:10.191
+<v Bob>In the industries most exposed to AI, productivity growth sped up 6 percentage points more than everywhere else. So why hasn't AI visibly moved unemployment or pay?
+
+2
+00:00:10.491 --> 00:00:14.888
+<v Alice>And if the big job numbers look calm, where are the undercurrents showing up?
+
+3
+00:00:19.188 --> 00:00:28.519
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm the one asking. Alice, what are we unpacking?
+
+4
+00:00:28.819 --> 00:00:46.376
+<v Alice>I'm Alice. Today it's the Anthropic Economic Index report called Undercurrents, by Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff and Peter McCrory. They take stock of how AI is affecting productivity, unemployment and pay in the US.
+
+5
+00:00:46.676 --> 00:00:52.404
+<v Bob>Wait, so this is Anthropic's own team measuring what Anthropic's own product does to jobs?
+
+6
+00:00:52.704 --> 00:01:02.772
+<v Alice>Exactly, so we'll keep their own caveats all the way through. They write that AI is likely not the only cause of what they find, and they call several results only suggestive.
+
+7
+00:01:03.072 --> 00:01:07.596
+<v Bob>Let's start at the very beginning. What exactly is labor productivity?
+
+8
+00:01:07.896 --> 00:01:28.951
+<v Alice>A primer by Heather Hennerich for the Saint Louis Fed puts it simply: labor productivity is how much output a worker produces in a certain amount of time. Picture a bakery counting loaves per hour of work: same team, same shift, more loaves means higher productivity. The report measures it as real value added divided by hours worked.
+
+9
+00:01:29.251 --> 00:01:33.567
+<v Bob>Got it, loaves per hour. And the US has been baking faster lately?
+
+10
+00:01:33.867 --> 00:01:51.779
+<v Alice>It has. Hennerich's primer notes it has long grown with technology, from robots on factory floors to desktop computers. And the report says it has grown 2.8 percent per year since 2023, more than twice the 1.3 percent rate between 2012 and 2019.
+
+11
+00:01:52.079 --> 00:01:55.536
+<v Bob>Okay, but how do you tell whether AI did any of that?
+
+12
+00:01:55.836 --> 00:02:17.351
+<v Alice>They compare industries by AI exposure: how often Claude is used for the tasks that workers in an industry typically do. Think of it as a gym counting who actually uses the new rowing machine, not just who holds a membership. Data processing, insurance and publishing come out highly exposed; trucking, movies and fabricated metals don't.
+
+13
+00:02:17.651 --> 00:02:21.839
+<v Bob>So, who actually uses the rowing machine. And what did they find?
+
+14
+00:02:22.139 --> 00:02:32.922
+<v Alice>Workers in AI-exposed industries now produce over 20 percent more per hour than they did before ChatGPT came out. In less exposed industries, it's just 3 percent more.
+
+15
+00:02:33.222 --> 00:02:37.538
+<v Bob>20 percent versus 3. That sounds like a slam dunk for AI.
+
+16
+00:02:37.838 --> 00:02:49.011
+<v Alice>Not so fast, and the authors say it first. Tech and finance were already growing faster than the rest of the economy long before ChatGPT, so AI can't explain all of that gap.
+
+17
+00:02:49.311 --> 00:02:52.385
+<v Bob>Then what makes them think something new is going on?
+
+18
+00:02:52.685 --> 00:03:14.844
+<v Alice>The break since 2025. On the 2020 to 2024 trend, exposed industries should have pulled 5 percentage points ahead since then; in fact, they pulled 13 points ahead. And in the most exposed quarter, like computer systems, data processing, banks and software, annual growth sped up 6 percentage points more than elsewhere.
+
+19
+00:03:15.144 --> 00:03:20.226
+<v Bob>Hang on. Percentage points, not percent. Why does that wording matter so much?
+
+20
+00:03:20.526 --> 00:03:37.571
+<v Alice>Think of it like a car's speedometer. Percent compares a change to where the needle started, while percentage points simply count how many marks the needle itself moved. So here, the growth rate itself climbed that many marks higher in the most exposed industries than in the rest.
+
+21
+00:03:37.871 --> 00:03:41.166
+<v Bob>So the needle really moved. Does that settle it?
+
+22
+00:03:41.466 --> 00:03:57.443
+<v Alice>Not on its own. AI's rise overlapped with remote work and with shocks to interest rates and trade, but the extra growth held up after adjusting for rates and trade. And remote work has been flat or slowly falling since 2021, which doesn't fit a sudden speed-up.
+
+23
+00:03:57.743 --> 00:04:00.485
+<v Bob>So, case closed: it's AI?
+
+24
+00:04:00.785 --> 00:04:15.532
+<v Alice>Imagine a restaurant that got a new oven the same month it hired a new chef and hit its busy season. Sales jump, but which one gets the credit? That's the puzzle here, and the report itself says these speedups are too large to be driven solely by AI.
+
+25
+00:04:15.832 --> 00:04:19.254
+<v Bob>So how big a share do they actually give AI?
+
+26
+00:04:19.554 --> 00:04:42.346
+<v Alice>Extrapolating the industry pattern would credit AI with 4.4 percentage points a year, which they call hard to square with other data. Workers' own time savings imply only around 0.4 points. Weighing it all, their cautious estimate is 0.3 to 1 percentage point a year of extra US productivity growth from AI since 2025.
+
+27
+00:04:42.646 --> 00:04:47.729
+<v Bob>From 4.4 points down to at most one. That's quite a haircut!
+
+28
+00:04:48.029 --> 00:05:05.794
+<v Alice>It is, and it lines up with other work. In Heather Hennerich's piece, the Saint Louis Fed's Alex Bick says US industries with higher AI adoption saw faster productivity growth than their earlier trend. But he cautions there might be other reasons, such as investment in other automation.
+
+29
+00:05:06.094 --> 00:05:08.703
+<v Bob>And what are the companies themselves saying?
+
+30
+00:05:09.003 --> 00:05:27.545
+<v Alice>Serdar Ozkan, Aakash Kalyani and Nicholas Sullivan at the Saint Louis Fed went through about 490,000 earnings call transcripts. About 95 percent of the productivity sentences that mention AI refer to future gains. So executives sound very optimistic, but mostly about tomorrow.
+
+31
+00:05:27.845 --> 00:05:30.965
+<v Bob>Lots of promises, fewer receipts so far.
+
+32
+00:05:31.265 --> 00:05:47.080
+<v Alice>Now to the people doing the work. Since April 2026, Anthropic's Economic Index Survey has invited a new random sample of Claude users on personal plans every month. So these are people already using it, not a picture of all workers.
+
+33
+00:05:47.380 --> 00:05:50.326
+<v Bob>And what did they say about their own productivity?
+
+34
+00:05:50.626 --> 00:06:11.155
+<v Alice>In every month so far, more than two-thirds said AI raises their productivity at work a lot or enormously. Among people interviewed in both April and October, in more AI-exposed jobs, that share rose from 73 percent to 84 percent. In less exposed jobs it went from 61 percent to 67 percent.
+
+35
+00:06:11.455 --> 00:06:15.611
+<v Bob>84 percent saying a lot or enormously? That's a fan club!
+
+36
+00:06:15.911 --> 00:06:32.481
+<v Alice>Careful, though. Imagine asking gym members whether they feel fitter: useful, but it's not the same as stepping on the scale. These are self-reports, and the authors say their sample of about 650 people is too small to rule out an equal increase in both groups.
+
+37
+00:06:32.781 --> 00:06:36.110
+<v Bob>And the number everyone quotes, the 44 percent?
+
+38
+00:06:36.410 --> 00:06:54.861
+<v Alice>Same people, a different question: how much of their work could AI do entirely on its own? In April they said about 36 percent of their tasks, and they expected 51 percent a year later. By October, halfway there, they said about 44 percent, right on the track they had predicted.
+
+39
+00:06:55.161 --> 00:06:58.153
+<v Bob>So what are people actually handing over?
+
+40
+00:06:58.453 --> 00:07:18.786
+<v Alice>Here's the surprise: in most jobs outside computing, people use Claude more for computing tasks than for their own job. For sales workers, 34 percent of work conversations are about computing, and just 6 percent are actual sales tasks. It's like buying a food processor for baking and then using it every day to chop vegetables.
+
+41
+00:07:19.086 --> 00:07:24.075
+<v Bob>Ha, the food processor. So the gains aren't just people doing their core job faster?
+
+42
+00:07:24.375 --> 00:07:40.481
+<v Alice>Right, Claude often gets recruited for work that software can speed up, even far outside the occupation's usual domain. One caveat: the data only covers personal plans, not employer accounts, so a lawyer's client work, for example, may be missing.
+
+43
+00:07:40.781 --> 00:07:47.012
+<v Bob>Now the part listeners worry about most. If people are this much more productive, where are the job losses?
+
+44
+00:07:47.312 --> 00:08:05.603
+<v Alice>So far, the report doesn't see them, though Alex Bick tells Hennerich the effect on jobs is incredibly hard to forecast. Unemployment is 4.0 percent, low by historical standards. And the gap between more and less AI-exposed workers has held steady since the end of the pandemic.
+
+45
+00:08:05.903 --> 00:08:07.573
+<v Bob>And what about paychecks?
+
+46
+00:08:07.873 --> 00:08:19.933
+<v Alice>Same story. Real hourly pay has grown nearly in lockstep for AI-exposed workers and everyone else since 2012, and since 2025, pay growth for both groups has stagnated.
+
+47
+00:08:20.233 --> 00:08:24.092
+<v Bob>But how can productivity jump while nothing happens to jobs?
+
+48
+00:08:24.392 --> 00:08:43.969
+<v Alice>Think of a kitchen where the oven suddenly cooks much faster, but one person still plates every dish. The plating is the bottleneck, so you don't need fewer cooks yet. That's the report's point: AI use is concentrated in computing tasks, and workers remain essential for the bottleneck tasks AI doesn't do yet.
+
+49
+00:08:44.269 --> 00:08:48.329
+<v Bob>So the oven is faster, but the plating still needs human hands.
+
+50
+00:08:48.629 --> 00:09:06.824
+<v Alice>Exactly, and firms use it narrowly: 28 percent reported AI use in the second half of 2025, but 57 percent of those used it in three or fewer business functions. AI can also create new work, so the pushes up and down on hiring may roughly balance for now.
+
+51
+00:09:07.124 --> 00:09:09.815
+<v Bob>Is there any sign at all in the job data?
+
+52
+00:09:10.115 --> 00:09:33.816
+<v Alice>Just one: headcount in AI-exposed industries has declined since 2023 while it grew elsewhere, though that slide hasn't steepened since 2025. The authors say it could signal labor demand shifting away from those industries. Bick's reminder in Hennerich's piece fits here: in past technological revolutions, there were always adjustment costs for people whose jobs the technology replaced.
+
+53
+00:09:34.116 --> 00:09:37.716
+<v Bob>And who gets the extra output, if not workers' paychecks?
+
+54
+00:09:38.016 --> 00:09:59.740
+<v Alice>The report flags that when productivity grows faster than pay, workers earn a smaller share of the output, and that share began declining again in 2025. In Anthropic's survey, only 49 percent of employees expect AI to be good for their pay. That compares with 69 percent of the self-employed and 78 percent of business owners.
+
+55
+00:10:00.040 --> 00:10:04.068
+<v Bob>You keep saying not yet. Where would trouble show up first?
+
+56
+00:10:04.368 --> 00:10:22.873
+<v Alice>The report points to entry-level jobs for college graduates. Graduates aged 22 to 24 are only about 2 percent of the labor force, so even a sharp drop in their outcomes wouldn't register in overall unemployment. It's like a fever in one finger: a thermometer under the tongue won't show it.
+
+57
+00:10:23.173 --> 00:10:26.758
+<v Bob>Maya, you've been looking at exactly that finger, right?
+
+58
+00:10:27.058 --> 00:10:50.140
+<v Maya>Hi, I'm Maya, and this comes from Erik Brynjolfsson and colleagues at the Stanford Digital Economy Lab. Using payroll data from ADP, they see no widespread, economy-wide job displacement. But employment among workers aged 22 to 25 in highly AI-exposed jobs now stands about 19 percent below where it would be if it had kept pace with less-exposed peers.
+
+59
+00:10:50.440 --> 00:10:53.816
+<v Bob>19 percent. And is that gap still growing?
+
+60
+00:10:54.116 --> 00:11:12.571
+<v Maya>They say it has widened steadily, from 15 percent in the July 2025 data to 19 percent as of June 2026, mostly through less hiring of young workers. But they call these descriptive patterns, not causal estimates of the effect of AI, and the gaps shrink when they account for education.
+
+61
+00:11:12.871 --> 00:11:26.417
+<v Alice>And that fits Anthropic's report: its finding of no change in unemployment can coexist with a weaker market for young, AI-exposed graduates. It just says mixed signals make it unclear how much of that weakness is AI.
+
+62
+00:11:26.717 --> 00:11:29.454
+<v Bob>Theo, you've got a different suspect, right?
+
+63
+00:11:29.754 --> 00:11:43.479
+<v Theo>I do. Ernie Tedeschi at Stripe Economics looks at the same young-graduate slump and points at working from home. In his model using public data, telework adoption explains the decline in young graduates' employment better than AI exposure.
+
+64
+00:11:43.779 --> 00:11:46.946
+<v Bob>Working from home? How would that hurt young people?
+
+65
+00:11:47.246 --> 00:12:04.071
+<v Theo>His argument is that without in-person learning, employers are likelier to hire older workers for jobs where working from home is now expected. But he stresses his model is suggestive rather than truly causal, and that AI exposure and teleworkability are highly correlated, so it's hard to separate the two.
+
+66
+00:12:04.371 --> 00:12:22.666
+<v Alice>Then there are career plans. Enrollment in computing majors at four-year US colleges is down just under 20 percent from its 2024 peak, after rising 54 percent from 2017 to 2024. And majors with more AI exposure have seen weaker enrollment growth on average.
+
+67
+00:12:22.966 --> 00:12:26.295
+<v Bob>Why does a college major tell us anything about jobs?
+
+68
+00:12:26.595 --> 00:12:46.230
+<v Alice>Picture a weather vane that turns before the storm arrives. The report reads major choices the same way: concerns about AI seem to be shaping what students invest in. It also names other factors, like aging populations driving demand for health majors and the end of the pandemic-era surge in demand for digital skills.
+
+69
+00:12:46.530 --> 00:12:49.569
+<v Bob>And how worried are workers themselves?
+
+70
+00:12:49.869 --> 00:13:11.593
+<v Alice>In the New York Fed's consumer survey, people put their chances of finding a new job within three months at 47 percent, down about 10 points since 2023. Hennerich's piece notes that people who lose jobs may have a harder time finding a new one. Yet in Anthropic's own survey, the share expecting to lose a job they want to keep stayed around 10 percent.
+
+71
+00:13:11.893 --> 00:13:16.244
+<v Bob>You mentioned tasks shifting inside firms. What does that look like?
+
+72
+00:13:16.544 --> 00:13:41.461
+<v Alice>In interviews with Anthropic's customers, firms described broader roles for workers who adopt AI, and reduced hiring in some roles. It's like a waiter who now also takes bookings and updates the menu: same title, a wider job. It echoes the Saint Louis Fed earnings-call study: firms may be investing, experimenting and reorganizing around AI today, while the measurable gains remain mostly ahead.
+
+73
+00:13:41.761 --> 00:13:44.324
+<v Bob>Which kinds of work look most at risk?
+
+74
+00:13:44.624 --> 00:14:06.017
+<v Alice>The report's theme is that modular, easily outsourced work, like one-off animations for an ad, is more likely to be replaced than high-context roles. Customer service is another case. Around when Anthropic flagged those tasks in its traffic, Revelio Labs data showed global call center employment falling for the first time in over 10 years.
+
+75
+00:14:06.317 --> 00:14:11.278
+<v Bob>Time for the pushback. Sam, you think the productivity story itself might be off?
+
+76
+00:14:11.578 --> 00:14:31.687
+<v Sam>Hi, I'm Sam, and this comes from Shane Boyle and colleagues in a column for CEPR's VoxEU. They argue higher utilisation can account for essentially all of the exceptional rise in US productivity growth over the past two years. In their words, the gains so far look like "working harder" rather than "working smarter".
+
+77
+00:14:31.987 --> 00:14:35.491
+<v Bob>Working harder instead of smarter? Spell that out for me.
+
+78
+00:14:35.791 --> 00:14:53.820
+<v Sam>Imagine a shop with a rush of orders that won't hire yet, because nobody knows how AI will change the work. So everyone works longer and harder, output jumps, and the statistics record it as productivity. They say that kind of gain is temporary, because intensity of input use can rise only so far.
+
+79
+00:14:54.120 --> 00:14:57.368
+<v Bob>Alice, does Anthropic's report have an answer to that?
+
+80
+00:14:57.668 --> 00:15:14.806
+<v Alice>Partly, and it's candid. It notes that utilization-adjusted total factor productivity has barely grown in the past two years, though that seems largely due to industries with little relation to AI. And the authors still suspect their own numbers overstate AI's contribution so far.
+
+81
+00:15:15.106 --> 00:15:20.990
+<v Bob>My take: the people in that survey already chose to use the product. Aren't they the enthusiasts?
+
+82
+00:15:21.290 --> 00:15:39.566
+<v Alice>The authors say as much: the workers in sales, food service and construction in their data are likely at the frontier of AI adoption. And one more honest caveat: they picked 2025 as the starting point partly by looking at the data, and earlier start dates show smaller breaks from trend.
+
+83
+00:15:39.866 --> 00:15:43.167
+<v Bob>So this is a correlation, not a controlled experiment.
+
+84
+00:15:43.467 --> 00:15:58.586
+<v Alice>Right. Industries with more AI exposure grew faster, an association the report itself calls suggestive evidence. And the Saint Louis Fed earnings-call study agrees AI's effects aren't yet clearly visible in aggregate productivity data.
+
+85
+00:15:58.886 --> 00:16:03.747
+<v Bob>Let's make it practical. Time for Builder's Corner: what can a builder try this week?
+
+86
+00:16:04.047 --> 00:16:18.957
+<v Alice>Borrow the report's own question. List the tasks you do in a normal week and mark which ones AI could do entirely on its own. Then write down the share you expect a year from now, and check again halfway through, the way the survey respondents did.
+
+87
+00:16:19.257 --> 00:16:22.296
+<v Bob>And what should I look for when I compare the two lists?
+
+88
+00:16:22.596 --> 00:16:39.513
+<v Alice>First, are the tasks AI handles end to end your core job or side work? The report found many people use it mostly for computing tasks outside their role. Second, find your team's bottleneck tasks, because those are the ones workers remain essential for.
+
+89
+00:16:39.813 --> 00:16:43.526
+<v Bob>So, my own personal exposure score, tracked over time.
+
+90
+00:16:43.826 --> 00:16:58.985
+<v Alice>Exactly. Now, our takeaways. One: productivity has sped up most in AI-exposed industries, but AI is likely not the only cause, and Anthropic's cautious estimate is 0.3 to 1 percentage point a year.
+
+91
+00:16:59.285 --> 00:17:03.683
+<v Bob>Two: no visible effect on unemployment or pay, at least not yet.
+
+92
+00:17:03.983 --> 00:17:20.088
+<v Alice>And three: the undercurrents are in young graduates' prospects, falling enrollment in computing majors, and tasks shifting inside firms. Surveyed workers say AI could do 44 percent of their tasks on its own, but that's self-reported.
+
+93
+00:17:20.388 --> 00:17:23.004
+<v Bob>So what do the sources leave unsettled?
+
+94
+00:17:23.304 --> 00:17:34.900
+<v Alice>Whether this really is AI. The authors say that if productivity keeps growing quickly in AI-exposed industries but not in others, they'll become more confident AI is having a sizable effect.
+
+95
+00:17:35.200 --> 00:17:38.064
+<v Bob>And the young workers? Will that gap spread?
+
+96
+00:17:38.364 --> 00:17:50.633
+<v Alice>In my view, that's the one to watch. The report ends by saying that how soon new capabilities will affect economic outcomes remains an open question, and that in 2027, we'll learn a lot more.
+
+97
+00:17:50.933 --> 00:17:55.621
+<v Bob>That's our look at Anthropic's Economic Index report. Alice, who do we thank today?
+
+98
+00:17:55.921 --> 00:18:21.103
+<v Alice>First, the report's authors: Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff and Peter McCrory at Anthropic. Thanks to Heather Hennerich, and to Serdar Ozkan, Aakash Kalyani and Nicholas Sullivan, all published by the Saint Louis Fed. And thanks to Erik Brynjolfsson and colleagues at Stanford, Shane Boyle and colleagues at VoxEU, and Ernie Tedeschi at Stripe Economics.
+
+99
+00:18:21.403 --> 00:18:28.993
+<v Bob>And thanks to Maya, Theo and Sam. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.
