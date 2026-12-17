@@ -1,0 +1,433 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.257
+<v Bob>One AI agent against a team of eight agents, on the same buggy code: which one do you think finished first?
+
+2
+00:00:06.557 --> 00:00:12.103
+<v Alice>And if a machine can check every step of a proof, what happens to the humans who write software?
+
+3
+00:00:16.403 --> 00:00:25.572
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm the one asking the questions. Alice, what's on the table?
+
+4
+00:00:25.872 --> 00:00:41.002
+<v Alice>I'm Alice. Today it's a16z Frontier's post "A few of the things we're excited about at the frontier", their big ideas for 2027. It's 25 short points of view from partners on the a16z Frontier team.
+
+5
+00:00:41.302 --> 00:00:47.534
+<v Bob>And a16z is Andreessen Horowitz, the investors. So these are bets, not facts?
+
+6
+00:00:47.834 --> 00:01:03.644
+<v Alice>Exactly. Its funds invest in tech, with teams for apps, bio, infra and the frontier, so hear every idea as an investor's view. We'll say "they predict" and "their bet is", and test a few against outside research.
+
+7
+00:01:03.944 --> 00:01:08.646
+<v Bob>Twenty-five ideas in one post! Are we really doing all of them today?
+
+8
+00:01:08.946 --> 00:01:20.797
+<v Alice>No way, we picked eight. The post groups them into four themes: where agents meet, firms and markets, how AI will prove and discover, and making things and living better.
+
+9
+00:01:21.097 --> 00:01:23.787
+<v Bob>Quickly then, which ones are we skipping today?
+
+10
+00:01:24.087 --> 00:01:38.574
+<v Alice>Among others: an agentic watercooler, making agentic hacking more costly, proactive commerce where a fridge reorders groceries, early bio-computing, and AI explaining the mind. Today we stay with the ideas a builder can use.
+
+11
+00:01:38.874 --> 00:01:47.539
+<v Bob>First theme, where agents meet. Guy Wuollet and Noah Levine say agents need a labor market. A job market for software, really?
+
+12
+00:01:47.839 --> 00:02:01.559
+<v Alice>Really. Their starting point is that the bottleneck is collaboration. Many so-called swarms are just parallel processing, agents on similar models with the same data, and real collaboration requires difference.
+
+13
+00:02:01.859 --> 00:02:05.571
+<v Bob>Difference how? To me they all look like the same chatbot.
+
+14
+00:02:05.871 --> 00:02:22.023
+<v Alice>Agents run on different models and harnesses and build up different context, so they get good at different things. Picture a hospital: your family doctor doesn't operate, she refers you to a surgeon. Their bet is that a general agent will hire a specialized one the same way.
+
+15
+00:02:22.323 --> 00:02:25.652
+<v Bob>So who runs the referral desk for all these agents?
+
+16
+00:02:25.952 --> 00:02:38.987
+<v Alice>That's the market they predict for 2027: the first real marketplaces that match tasks with the agents best suited to complete them. And those markets need plumbing that human labor markets took decades to build.
+
+17
+00:02:39.287 --> 00:02:41.776
+<v Bob>What kind of plumbing are we talking about here?
+
+18
+00:02:42.076 --> 00:03:05.379
+<v Alice>Standard ways to post and price tasks, identity and reputation for the agents, instant payments between machines, and ways to verify quality and settle disputes. Think of it as a staffing agency with star ratings and a payroll office, built for software. The prize announcement we'll meet in a moment says that kind of rule design helped economists identify efficient trading mechanisms.
+
+19
+00:03:05.679 --> 00:03:08.880
+<v Bob>So my agent will need a résumé now. Wonderful.
+
+20
+00:03:09.180 --> 00:03:16.770
+<v Alice>With a reputation attached, yes. And that raises the next question: who sets the rules when agents deal with each other?
+
+21
+00:03:17.070 --> 00:03:24.835
+<v Bob>That's Pranav Garimidi's idea: mechanism design for agents becomes real. Alice, mechanism design, from zero please.
+
+22
+00:03:25.135 --> 00:03:43.318
+<v Alice>The Royal Swedish Academy of Sciences explains it in its prize announcement: mechanism design theory was initiated by Leonid Hurwicz and developed by Eric Maskin and Roger Myerson. It asks which rules reach a goal when people hold private information and may use it to further their own interests.
+
+23
+00:03:43.618 --> 00:03:46.436
+<v Bob>Okay, give me something I can actually picture.
+
+24
+00:03:46.736 --> 00:04:00.120
+<v Alice>Think of a board game designer. She can't control the players, but she writes rules so that even players who only care about winning end up playing fair. Map it back: the platform writes the rules, and the agents are the players.
+
+25
+00:04:00.420 --> 00:04:02.901
+<v Bob>And the payoff of getting the rules right?
+
+26
+00:04:03.201 --> 00:04:17.565
+<v Alice>The prize announcement says the theory lets us distinguish situations in which markets work well from those in which they do not. Garimidi's version: platforms that give agents a richer interface for dealing with other agents will run better markets.
+
+27
+00:04:17.865 --> 00:04:20.474
+<v Bob>What's his concrete picture of that future?
+
+28
+00:04:20.774 --> 00:04:35.266
+<v Alice>Facebook Marketplace. He predicts that buyers' and sellers' agents could soon negotiate the terms of trade with each other in place of people. In his view, the marketplaces that figure out agentic mechanism design first will be the winners.
+
+29
+00:04:35.566 --> 00:04:40.016
+<v Bob>Robots haggling over my old couch. Theo, you brought a warning?
+
+30
+00:04:40.316 --> 00:04:57.873
+<v Theo>Hi, I'm Theo, and this comes from Sergio Pastorello and colleagues in a VoxEU column for CEPR called "Artificial intelligence, algorithmic pricing, and collusion". In controlled experiments, they found even relatively simple pricing algorithms systematically learn to play sophisticated collusive strategies.
+
+31
+00:04:58.173 --> 00:05:02.078
+<v Bob>Collusion, meaning they quietly keep prices high together?
+
+32
+00:05:02.378 --> 00:05:18.456
+<v Theo>Right, they avoid price wars. What's most worrying, they write, is that the algorithms learn it by trial and error, without communicating with one another and without being instructed to collude. They also note that no real-world evidence of autonomous algorithmic collusion has been produced so far.
+
+33
+00:05:18.756 --> 00:05:31.245
+<v Alice>Which sharpens Garimidi's own caveat: it's an open question what the right mechanisms for agents will be. I think good rules for agent markets will have to stop agents ganging up, not just help them trade.
+
+34
+00:05:31.545 --> 00:05:35.605
+<v Bob>Okay, back to the teaser. One agent, or a team of eight?
+
+35
+00:05:35.905 --> 00:05:45.975
+<v Alice>That's Andrew Tretyakov's idea: a swarm will be useful only at the frontier. A swarm means a team of agents coordinating on a single task.
+
+36
+00:05:46.275 --> 00:05:49.477
+<v Bob>So what did his benchmark actually show?
+
+37
+00:05:49.777 --> 00:06:04.054
+<v Alice>He built it himself: fix 96 planted bugs in a 92,000-line SQL library, then ship three releases in order. A single agent on a newer model finished in about half the time of eight agents on an older one.
+
+38
+00:06:04.354 --> 00:06:08.113
+<v Bob>Half the time, with one agent? The lone wolf wins.
+
+39
+00:06:08.413 --> 00:06:23.236
+<v Alice>For most tasks today, he says, a single agent is the better choice. It's like too many cooks in a small kitchen: they bump elbows and redo each other's work. Map it back: for an ordinary job, one capable agent beats a crowded team.
+
+40
+00:06:23.536 --> 00:06:26.145
+<v Bob>Maya, does the research back that up?
+
+41
+00:06:26.445 --> 00:06:47.964
+<v Maya>Hi, I'm Maya, and this comes from Mert Cemri and colleagues on arXiv, in "Why Do Multi-Agent LLM Systems Fail?". Despite the enthusiasm, they write, the performance gains of multi-agent systems on popular benchmarks are often minimal. So they studied more than 1600 annotated traces across seven popular frameworks.
+
+42
+00:06:48.264 --> 00:06:51.001
+<v Bob>And what goes wrong in all those traces?
+
+43
+00:06:51.301 --> 00:07:05.990
+<v Maya>They found 14 failure modes in three categories: system design issues, misalignment between the agents, and task verification. Picture a group project where the plan is bad, nobody listens to each other, and nobody checks the final work.
+
+44
+00:07:06.290 --> 00:07:10.095
+<v Bob>Sam, you're wary of benchmark wins in general, right?
+
+45
+00:07:10.395 --> 00:07:27.111
+<v Sam>Hi, I'm Sam, and this comes from Sayash Kapoor and colleagues on arXiv, in "AI Agents That Matter". They argue agent development is driven by benchmarks with a narrow focus on accuracy, so state-of-the-art agents end up needlessly complex and costly.
+
+46
+00:07:27.411 --> 00:07:30.613
+<v Bob>So a single benchmark win doesn't prove all that much?
+
+47
+00:07:30.913 --> 00:07:44.679
+<v Sam>Not on its own. They found many agent benchmarks have inadequate holdout sets, which leads to fragile agents that take shortcuts and overfit. And they point to a pervasive lack of reproducibility in how agents are evaluated.
+
+48
+00:07:44.979 --> 00:07:47.925
+<v Bob>So where do the swarms end up, in his view?
+
+49
+00:07:48.225 --> 00:08:03.773
+<v Alice>His prediction: the right number of agents for a task falls with each model generation, and swarms move to the hardest problems, like formal proofs and open research questions. In his words, "A swarm will always be most useful at the frontier."
+
+50
+00:08:04.073 --> 00:08:12.065
+<v Bob>Second theme, firms and markets. Guy Wuollet says every company becomes a pod shop. What on earth is a pod shop?
+
+51
+00:08:12.365 --> 00:08:26.770
+<v Alice>First, the trigger: some companies now spend more on AI tokens than on payroll, in one case 30 times more. Headcount is hard to flex, because hiring is slow and expensive and firing can break team culture.
+
+52
+00:08:27.070 --> 00:08:29.842
+<v Bob>Okay, and where does the pod shop come in?
+
+53
+00:08:30.142 --> 00:08:49.605
+<v Alice>He calls the multi-manager pod shop the closest existing model: a firm that allocates its balance sheet across different strategies and tracks performance over time. Imagine a coach handing out playing time: whoever scores gets more minutes next game. Map it back: the company hands out tokens and tracks what each engineer delivers.
+
+54
+00:08:49.905 --> 00:08:52.979
+<v Bob>So what's the hard part for a normal company?
+
+55
+00:08:53.279 --> 00:09:05.931
+<v Alice>Mapping token spend onto profit and loss where the link between strategy and output is slow to show. His bet: a firm that can evaluate token spend better than its competitors will have a compounding advantage.
+
+56
+00:09:06.231 --> 00:09:15.562
+<v Bob>Third theme, how AI will prove and discover. Scott Duke Kominers and Joachim Neu say rigor becomes a commodity. Rigor in what sense?
+
+57
+00:09:15.862 --> 00:09:30.899
+<v Alice>Formal proof: translating a mathematical argument into code, in a language like Lean, that a computer can check automatically, step by step. Hartnett's piece in Quanta Magazine calls Lean a proof assistant that can help mathematicians write proofs.
+
+58
+00:09:31.199 --> 00:09:33.971
+<v Bob>And how does that checking feel in practice?
+
+59
+00:09:34.271 --> 00:09:43.138
+<v Alice>Kevin Hartnett quotes Kevin Buzzard of Imperial College London: "It's like a sudoku app. If you make a move that's not valid, it will go buzz."
+
+60
+00:09:43.438 --> 00:09:46.705
+<v Bob>So the computer is the world's fussiest teacher.
+
+61
+00:09:47.005 --> 00:10:03.876
+<v Alice>A fussy teacher who never gets tired. In Hartnett's piece, an expert took 20 minutes to check Euclid's ancient proof that there are infinitely many primes. Now the a16z authors write that Claude formalized Fermat's Last Theorem in 11 days.
+
+62
+00:10:04.176 --> 00:10:08.109
+<v Bob>Eleven days! Okay, so what's the actual prediction?
+
+63
+00:10:08.409 --> 00:10:24.468
+<v Alice>For 2027, they say we should assume any argument written carefully enough for a human expert to check can be "leanified", made formally verifiable by a machine. Then we can verify logical arguments at scale and refactor them at the speed of software.
+
+64
+00:10:24.768 --> 00:10:27.412
+<v Bob>Beyond math, where else could that go?
+
+65
+00:10:27.712 --> 00:10:45.396
+<v Alice>Smart contracts and market mechanisms, and even tax codes and regulatory rules: anywhere rules can be stated precisely enough to make formal. Fittingly, Hartnett notes Lean was first meant for checking software code, and that checking software is a lot like verifying a proof.
+
+66
+00:10:45.696 --> 00:10:50.175
+<v Bob>Which brings us to the teaser's second question, about the people who write software.
+
+67
+00:10:50.475 --> 00:11:04.541
+<v Alice>That's Joachim Neu's idea. As AI multiplies the code written, we need fewer bugs per line, so he expects more formal verification. AI can produce both the code and a machine-checkable proof that it meets a specification.
+
+68
+00:11:04.841 --> 00:11:08.519
+<v Bob>And what exactly is a specification, a spec?
+
+69
+00:11:08.819 --> 00:11:22.411
+<v Alice>A precise statement of what the software is supposed to do. Think of it as the recipe card: the AI does the cooking, and the checker proves the dish matches the card. Map it back: humans write the spec, and AI handles the algorithm.
+
+70
+00:11:22.711 --> 00:11:25.502
+<v Bob>But what if the recipe card itself is wrong?
+
+71
+00:11:25.802 --> 00:11:39.313
+<v Alice>He flags exactly that: writing specs with AI without careful oversight risks bugs creeping back in by way of the spec. Since the spec is the ground truth, humans have to gatekeep and carefully review contributions.
+
+72
+00:11:39.613 --> 00:11:48.782
+<v Bob>Our episode on coding agents in 2027 said it too: Kleppmann says proofs move the challenge to the spec: did you prove the properties you actually cared about?
+
+73
+00:11:49.082 --> 00:12:04.513
+<v Alice>Same worry, new angle. And here's the answer to the teaser: Neu points to compilers in the 1950s, when some thought they would reduce the number of human programmers, and they were wrong. He expects more human programmers, just doing different jobs.
+
+74
+00:12:04.813 --> 00:12:12.403
+<v Bob>Kominers is back, with Tim Roughgarden, and the title is: we'll all become Gundam pilots. Explain, please.
+
+75
+00:12:12.703 --> 00:12:26.871
+<v Alice>In their own research they find AI isn't replacing their thinking so much as wrapping around it. Their models keep the whole literature in view, spot when a half-formed idea resembles one from a distant field, and stress-test arguments.
+
+76
+00:12:27.171 --> 00:12:29.289
+<v Bob>And where does the Gundam come in?
+
+77
+00:12:29.589 --> 00:12:44.458
+<v Alice>Some call this centaur math, half human, half horse. They prefer the mobile suit from the Japanese anime Mobile Suit Gundam. Picture a giant robot suit: every movement starts with the pilot, but the suit extends and amplifies it.
+
+78
+00:12:44.758 --> 00:12:48.563
+<v Bob>So the AI is the suit, and I'm still the one driving.
+
+79
+00:12:48.863 --> 00:13:04.811
+<v Alice>Right: in economic terms, AI here is a complement to human judgment and taste, not a substitute. Hartnett's Lean users describe the same split: the user has to come up with the big idea of the proof, and the tool helps with smaller steps.
+
+80
+00:13:05.111 --> 00:13:08.440
+<v Bob>So a better pilot gets more out of the machine?
+
+81
+00:13:08.740 --> 00:13:15.099
+<v Alice>That's their 2027 bet: the better the pilot, the more the suit can do with every upgrade.
+
+82
+00:13:15.399 --> 00:13:23.089
+<v Bob>Last theme, making things and living better. Tim Sullivan says we're entering the fourth age of orality. The fourth age of what?
+
+83
+00:13:23.389 --> 00:13:42.230
+<v Alice>Orality means the spoken word. Walter Ong's 1982 book Orality and Literacy described its eras: first no writing at all, like Homer's bards, then the speech of radio and television. Sullivan's fourth age flips things: speech becomes writing, by way of the machine.
+
+84
+00:13:42.530 --> 00:13:45.669
+<v Bob>Like me dictating a prompt instead of typing it?
+
+85
+00:13:45.969 --> 00:14:03.437
+<v Alice>Exactly. Dictation is additive, redundant and looping, the traits Ong gave oral cultures, and the models don't seem to mind. It's like talking to a friend who takes perfect notes and hands you a tidy page, and he even cites turning research papers into podcasts.
+
+86
+00:14:03.737 --> 00:14:06.939
+<v Bob>Hey, that's literally what we do on this show!
+
+87
+00:14:07.239 --> 00:14:21.295
+<v Alice>It is! His worry is that without the discipline of writing, we may lose the habit of stepping back from our own thoughts. His answer: Milton dictated Paradise Lost, and "Literate minds stay literate when they talk."
+
+88
+00:14:21.595 --> 00:14:28.117
+<v Bob>Time for the pushback, because these are investors' predictions. Alice, how much weight should one benchmark carry?
+
+89
+00:14:28.417 --> 00:14:45.718
+<v Alice>With Sam's caveat in mind, carefully. The post is upfront about it: Tretyakov says the benchmark is one he built, and Garimidi calls the right mechanisms an open question. My take: treat these 25 ideas as hypotheses, not a roadmap.
+
+90
+00:14:46.018 --> 00:14:49.951
+<v Bob>And is the formal proof story maybe a little too rosy?
+
+91
+00:14:50.251 --> 00:15:06.867
+<v Alice>Look at the dates. Hartnett's 2020 piece quoted Heather Macbeth of Fordham University saying it would likely be decades before Lean became a research tool. The a16z partners now describe results done within months, and those are their claims, not something we checked.
+
+92
+00:15:07.167 --> 00:15:12.082
+<v Bob>My guess is Theo's collusion warning haunts every agent marketplace on this list.
+
+93
+00:15:12.382 --> 00:15:25.371
+<v Alice>I think so too, and the post names a related risk inside companies: agents acting on authority that should have been revoked. Christian Crowley expects products that make delegation verifiable to close that gap.
+
+94
+00:15:25.671 --> 00:15:30.788
+<v Bob>Let's make it practical. Time for Builder's Corner: what can a builder try this week?
+
+95
+00:15:31.088 --> 00:15:42.161
+<v Alice>Before you build a swarm, run the same task with one agent first. Tretyakov's finding is that for most tasks today a single agent is the better choice, so make it your baseline.
+
+96
+00:15:42.461 --> 00:15:45.837
+<v Bob>And how do I compare one agent and a team fairly?
+
+97
+00:15:46.137 --> 00:15:58.452
+<v Alice>Track cost next to accuracy, the joint goal Kapoor and colleagues argue for, and keep some tasks aside as a holdout set. Add agents only when the numbers say the extra coordination pays for itself.
+
+98
+00:15:58.752 --> 00:16:03.103
+<v Bob>So, one agent first, and a team only if it earns its seat.
+
+99
+00:16:03.403 --> 00:16:15.892
+<v Alice>Now, our takeaways. One: a16z's partners bet that agents will specialize and hire each other, which needs marketplaces with identity, reputation, payments and good rules.
+
+100
+00:16:16.192 --> 00:16:20.845
+<v Bob>Two: start with one agent, and save swarms for the hardest problems.
+
+101
+00:16:21.145 --> 00:16:29.501
+<v Alice>And three: proof is getting cheap. If machines check the logic, the human job moves to the spec, and to piloting the suit.
+
+102
+00:16:29.801 --> 00:16:32.491
+<v Bob>So what do the sources leave unsettled?
+
+103
+00:16:32.791 --> 00:16:40.846
+<v Alice>Which rules agent markets need. Garimidi himself calls it an open question, and Theo's warning shows why the answer matters.
+
+104
+00:16:41.146 --> 00:16:43.472
+<v Bob>And what's still open for the rest of us?
+
+105
+00:16:43.772 --> 00:16:53.963
+<v Alice>Whether we keep the habit of stepping back from our own thoughts when we talk to machines all day. Sullivan bets literate minds stay literate when they talk, and I think that one is worth watching.
+
+106
+00:16:54.263 --> 00:16:59.252
+<v Bob>That's our tour of a16z Frontier's big ideas, eight out of the list.
+
+107
+00:16:59.552 --> 00:17:19.588
+<v Alice>Thanks to the a16z Frontier partners for their post, to The Royal Swedish Academy of Sciences for its prize announcement, and to Kevin Hartnett at Quanta Magazine. Thanks to Mert Cemri and colleagues, Sergio Pastorello and colleagues at VoxEU, Sayash Kapoor and colleagues, and to Maya, Theo and Sam.
+
+108
+00:17:19.888 --> 00:17:24.924
+<v Bob>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

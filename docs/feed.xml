@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Wed, 16 Dec 2026 19:17:46 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 22:51:48 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-17_a-few-of-the-things-were-excited-about-at-the</guid>
+    <title>AI Predictions 2027: Why One Agent Beats a Swarm of Eight (a16z)</title>
+    <link>https://luongnv.com/podcast/#2026-12-17_a-few-of-the-things-were-excited-about-at-the</link>
+    <description>Can one AI agent beat a team of eight? a16z Frontier's big ideas for 2027 say often yes, and predict agents hiring agents and machine-checked proofs.
+
+Bob and Alice unpack eight of the 25 partner bets: agent labor markets, mechanism design, swarms, pod shops, formal rigor, specs, Gundam pilots and orality.
+
+Guests weigh research on why multi-agent systems fail, pricing algorithms that learn to collude, and a critique of agent benchmarks.
+
+Sources:
+- A few of the things we’re excited about at the frontier (2027), a16z Frontier editorial (https://a16zfrontier.com/posts/article/big-ideas-2027/)
+- Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2007, The Royal Swedish Academy of Sciences (https://www.nobelprize.org/prizes/economic-sciences/2007/press-release/)
+- Building the Mathematical Library of the Future, Kevin Hartnett (https://www.quantamagazine.org/building-the-mathematical-library-of-the-future-20201001)
+- Why Do Multi-Agent LLM Systems Fail?, Mert Cemri et al. (https://arxiv.org/abs/2503.13657)
+- Artificial intelligence, algorithmic pricing, and collusion, Sergio Pastorello, Giacomo Calzolari, Vincenzo Denicolo and Emilio Calvano (https://cepr.org/voxeu/columns/artificial-intelligence-algorithmic-pricing-and-collusion)
+- AI Agents That Matter, Sayash Kapoor et al. (https://arxiv.org/abs/2407.01502)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Can one AI agent beat a team of eight? a16z Frontier's big ideas for 2027 say often yes, and predict agents hiring agents and machine-checked proofs.</p><p>Bob and Alice unpack eight of the 25 partner bets: agent labor markets, mechanism design, swarms, pod shops, formal rigor, specs, Gundam pilots and orality.</p><p>Guests weigh research on why multi-agent systems fail, pricing algorithms that learn to collude, and a critique of agent benchmarks.</p><p>Sources:</p><ul><li>A few of the things we’re excited about at the frontier (2027), a16z Frontier editorial: <a href="https://a16zfrontier.com/posts/article/big-ideas-2027/">https://a16zfrontier.com/posts/article/big-ideas-2027/</a></li><li>Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2007, The Royal Swedish Academy of Sciences: <a href="https://www.nobelprize.org/prizes/economic-sciences/2007/press-release/">https://www.nobelprize.org/prizes/economic-sciences/2007/press-release/</a></li><li>Building the Mathematical Library of the Future, Kevin Hartnett: <a href="https://www.quantamagazine.org/building-the-mathematical-library-of-the-future-20201001">https://www.quantamagazine.org/building-the-mathematical-library-of-the-future-20201001</a></li><li>Why Do Multi-Agent LLM Systems Fail?, Mert Cemri et al.: <a href="https://arxiv.org/abs/2503.13657">https://arxiv.org/abs/2503.13657</a></li><li>Artificial intelligence, algorithmic pricing, and collusion, Sergio Pastorello, Giacomo Calzolari, Vincenzo Denicolo and Emilio Calvano: <a href="https://cepr.org/voxeu/columns/artificial-intelligence-algorithmic-pricing-and-collusion">https://cepr.org/voxeu/columns/artificial-intelligence-algorithmic-pricing-and-collusion</a></li><li>AI Agents That Matter, Sayash Kapoor et al.: <a href="https://arxiv.org/abs/2407.01502">https://arxiv.org/abs/2407.01502</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 21:31:24 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-17_a-few-of-the-things-were-excited-about-at-the.mp3?v=3ff3e692" length="16825559" type="audio/mpeg"/>
+    <itunes:duration>1052</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-17_a-few-of-the-things-were-excited-about-at-the/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-16_anthropic-economic-index-report-undercurrents</guid>
     <title>AI and Jobs: Productivity Is Up, Unemployment Hasn't Moved (Anthropic)</title>
