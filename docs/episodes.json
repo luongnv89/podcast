@@ -24,8 +24,50 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-16T19:17:46Z",
+  "updated": "2026-12-17T05:11:52Z",
   "episodes": [
+    {
+      "id": "2026-12-17_morning-edition-thursday-17-december-2026",
+      "title": "Four States Sue AI Labs, Google's Gemini Titanium | AI Daily 17 Dec",
+      "summary": [
+        "Four US states sued OpenAI, Anthropic, Google, Meta and five more AI labs to pause new high-risk AI.",
+        "Google kept its zero-day hunting Gemini Titanium for vetted partners, and shipped a voice model you can interrupt.",
+        "Plus Meta's Muse Video 2, machine-checked Claude-aided abc proofs, and Google's record FTC settlement."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-17T05:08:40Z",
+      "duration_s": 457.581,
+      "size_bytes": 7322425,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-17_morning-edition-thursday-17-december-2026.mp3",
+      "audio_sha256": "3738a60bd4f3480f479e931caa3d2bd17dec2d877d6ea0c1b726f3c4450f2fb6",
+      "transcript": "episodes/2026-12-17_morning-edition-thursday-17-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Thursday 17 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-17-morning.html",
+        "published": "2026-12-16",
+        "kind": "article"
+      },
+      "description": "Four US states sued OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI developers to halt new high-risk AI until outside checks find it safe. Google kept its cyber-defence model, Gemini Titanium, for vetted partners only. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Gemini Titanium's zero-day claims and Gemini Live Duplex 1\n- Meta's Muse Video 2\n- MIT checks of the Claude-aided abc proofs\n- Google's record $1 billion FTC settlement over Gemini and children\n\nSources: The AI Gazette (morning edition)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Four States Sue AI Labs, Google's Gemini Titanium AI Daily 17 Dec (2026-12-17).mp3",
+      "tags": [
+        "Google",
+        "Lawsuits",
+        "OpenAI",
+        "Anthropic",
+        "Meta",
+        "Security"
+      ]
+    },
     {
       "id": "2026-12-16_anthropic-economic-index-report-undercurrents",
       "title": "AI and Jobs: Productivity Is Up, Unemployment Hasn't Moved (Anthropic)",

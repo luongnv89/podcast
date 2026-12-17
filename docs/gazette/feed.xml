@@ -7,7 +7,7 @@
   <description>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Tue, 15 Dec 2026 05:11:35 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 05:11:52 +0000</lastBuildDate>
   <itunes:author>AI Gazette Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,27 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-17_morning-edition-thursday-17-december-2026</guid>
+    <title>Four States Sue AI Labs, Google's Gemini Titanium | AI Daily 17 Dec</title>
+    <link>https://luongnv.com/podcast/?tab=daily#2026-12-17_morning-edition-thursday-17-december-2026</link>
+    <description>Four US states sued OpenAI, Anthropic, Google, Meta and five more AI labs to pause new high-risk AI.
+
+Google kept its zero-day hunting Gemini Titanium for vetted partners, and shipped a voice model you can interrupt.
+
+Plus Meta's Muse Video 2, machine-checked Claude-aided abc proofs, and Google's record FTC settlement.
+
+Source: The AI Gazette, morning edition, Thursday 17 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-17-morning.html)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Four US states sued OpenAI, Anthropic, Google, Meta and five more AI labs to pause new high-risk AI.</p><p>Google kept its zero-day hunting Gemini Titanium for vetted partners, and shipped a voice model you can interrupt.</p><p>Plus Meta's Muse Video 2, machine-checked Claude-aided abc proofs, and Google's record FTC settlement.</p><p>Source: The AI Gazette, morning edition, Thursday 17 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-17-morning.html">https://luongnv.com/news/reports/2026-12-17-morning.html</a></p><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 05:08:40 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-17_morning-edition-thursday-17-december-2026.mp3?v=3738a60b" length="7322425" type="audio/mpeg"/>
+    <itunes:duration>458</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-17_morning-edition-thursday-17-december-2026/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-15_morning-edition-tuesday-15-december-2026</guid>
     <title>OpenAI Skydive Runs Your Mac, Gemini Agent Goes Free | AI Daily 15 Dec</title>

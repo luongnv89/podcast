@@ -1,0 +1,253 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:09.424
+<v Alice>Four US states just asked a judge to pause new AI from OpenAI, Anthropic and seven others. Can a court really hit the brakes?
+
+2
+00:00:09.724 --> 00:00:13.228
+<v Bob>And Google built a hacking model you're not allowed to use.
+
+3
+00:00:17.528 --> 00:00:29.030
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and this is our daily edition: the AI news of the last day, in about eight minutes.
+
+4
+00:00:29.330 --> 00:00:37.048
+<v Bob>And I'm Bob. Everything today comes from The AI Gazette's morning edition. Six stories, and a big week for Google. Let's go.
+
+5
+00:00:37.348 --> 00:00:40.514
+<v Alice>Six stories. Bob, keep it tight.
+
+6
+00:00:40.814 --> 00:00:42.478
+<v Bob>Tight. Promise.
+
+7
+00:00:42.778 --> 00:00:46.966
+<v Alice>The lead story is a court fight. Who's suing whom?
+
+8
+00:00:47.266 --> 00:01:02.263
+<v Bob>The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued on Wednesday in federal court. They named OpenAI, Anthropic, Google, Meta and SpaceX, plus four Chinese developers, including DeepSeek and Alibaba.
+
+9
+00:01:02.563 --> 00:01:04.157
+<v Alice>And what do they want?
+
+10
+00:01:04.457 --> 00:01:17.411
+<v Bob>A judge to halt the training and release of new high-risk AI until its safety can be independently checked. Think of it as a new bridge that stays closed until an outside inspector signs off. Here, the bridge is a frontier model.
+
+11
+00:01:17.711 --> 00:01:19.991
+<v Alice>Do they need a new law for that?
+
+12
+00:01:20.291 --> 00:01:34.352
+<v Bob>No, and that's the point. They lean on old ideas: public nuisance, negligence, and the children's privacy law. According to TechCrunch, they also want each company to spend at least 10 percent of its computing power on safety research.
+
+13
+00:01:34.652 --> 00:01:36.812
+<v Alice>And the safety teams themselves?
+
+14
+00:01:37.112 --> 00:01:47.593
+<v Bob>The complaint makes a sharp claim there. It accuses Meta of employing five people focused mainly on safety and alignment, and SpaceX's AI unit two or three during 2025.
+
+15
+00:01:47.893 --> 00:01:49.759
+<v Alice>What do the companies say?
+
+16
+00:01:50.059 --> 00:02:02.328
+<v Bob>Anthropic told TechCrunch it agrees the most advanced models need independent evaluation required by law, but disagrees with the claims in this lawsuit. And remember: these are allegations. No court has ruled.
+
+17
+00:02:02.628 --> 00:02:06.013
+<v Alice>Now the teaser. Google built a hacking model?
+
+18
+00:02:06.313 --> 00:02:17.096
+<v Bob>A cyber-defence model, Gemini Titanium. It's not on sale. Only approved partners get it: critical-infrastructure operators, allied governments and vetted security firms.
+
+19
+00:02:17.396 --> 00:02:18.679
+<v Alice>Why lock it up?
+
+20
+00:02:18.979 --> 00:02:30.655
+<v Bob>Because it's good at finding holes. Imagine a locksmith who can open any door in town. You hand that skill to the police, not to everyone. Same idea: the model finds software flaws, so Google picks who holds it.
+
+21
+00:02:30.955 --> 00:02:33.030
+<v Alice>Good at finding holes how?
+
+22
+00:02:33.330 --> 00:02:47.837
+<v Bob>Google says five outside groups, given the model for 48 hours, reported more than 100 zero-days in critical systems. And Mandiant says it found every known privilege-escalation path on a test network in under two hours.
+
+23
+00:02:48.137 --> 00:02:49.385
+<v Alice>Who's using it?
+
+24
+00:02:49.685 --> 00:03:00.549
+<v Bob>Wiz is putting it into its Red Agent penetration-testing product. Google names CrowdStrike and Palo Alto Networks among the testers. On Hacker News, readers were cooler: they can't use it.
+
+25
+00:03:00.849 --> 00:03:02.200
+<v Alice>Big claims, though.
+
+26
+00:03:02.500 --> 00:03:08.430
+<v Bob>Google's own, and its partners'. Not independent tests, and the zero-days haven't been published.
+
+27
+00:03:08.730 --> 00:03:12.407
+<v Alice>Google also shipped voice. What's Duplex?
+
+28
+00:03:12.707 --> 00:03:22.979
+<v Bob>Gemini Live Duplex 1 is Google's first full-duplex model. It can see through the camera, listen and speak at the same time. So you can interrupt it mid-sentence, like a person.
+
+29
+00:03:23.279 --> 00:03:25.174
+<v Alice>Versus today's voice bots?
+
+30
+00:03:25.474 --> 00:03:35.665
+<v Bob>Today's are like a walkie-talkie. Over. You wait for your turn. Duplex is a phone call: both people can talk at once. For a voice agent, that means no more awkward waiting.
+
+31
+00:03:35.965 --> 00:03:37.889
+<v Alice>Ha. Over and out.
+
+32
+00:03:38.189 --> 00:03:50.202
+<v Bob>There's also Gemini Live 1, in more than 70 languages and over 2,000 voices. Both are in Google AI Studio, and cached input gets a 95 percent discount for long voice sessions.
+
+33
+00:03:50.502 --> 00:03:53.169
+<v Alice>Meta's turn. Muse Video 2?
+
+34
+00:03:53.469 --> 00:04:03.950
+<v Bob>Video with sound, from text or reference images, in clips of 4 to 30 seconds at 720p. Developers pay 8 cents a second through the Meta Model API.
+
+35
+00:04:04.250 --> 00:04:05.623
+<v Alice>Is it any good?
+
+36
+00:04:05.923 --> 00:04:21.870
+<v Bob>VentureBeat reports it led Arena's text-to-video board on Wednesday, with 1,595 points against 1,539 for Google's Gemini Omni. Picture a cooking contest where the judges vote blind. The model with the best dish tops the board.
+
+37
+00:04:22.170 --> 00:04:23.590
+<v Alice>Where can I use it?
+
+38
+00:04:23.890 --> 00:04:30.621
+<v Bob>It's in Meta's Muse app, and on Runway, Higgsfield and fal. Adobe says it's coming to Firefly too.
+
+39
+00:04:30.921 --> 00:04:33.921
+<v Alice>So the crown could change by tomorrow's dish?
+
+40
+00:04:34.221 --> 00:04:36.715
+<v Bob>Exactly. Scores move daily.
+
+41
+00:04:37.015 --> 00:04:41.157
+<v Alice>An update on the maths story. Claude and the abc conjecture?
+
+42
+00:04:41.457 --> 00:04:53.180
+<v Bob>Quick recap. Anthropic mathematician Levent Alpöge claimed Claude-aided proofs of the abc and Vojta conjectures. But he'd released only 41 Lean statements, with the proofs left blank.
+
+43
+00:04:53.480 --> 00:04:56.062
+<v Alice>A promise with the homework missing.
+
+44
+00:04:56.362 --> 00:05:08.038
+<v Bob>Now the proofs exist. MIT number theorist Andrew Sutherland reports all 41 published statements are proved in Lean, and all 448 checks pass. Plus 60 further theorems.
+
+45
+00:05:08.338 --> 00:05:09.574
+<v Alice>So it's settled?
+
+46
+00:05:09.874 --> 00:05:24.668
+<v Bob>Not quite. Lean is like a strict grammar teacher: it confirms every sentence is correct, not that the essay answers the question. Sutherland says whether the statements say what's intended is a separate question. No paper, and no human referee yet.
+
+47
+00:05:24.968 --> 00:05:29.191
+<v Alice>Last one, and it's serious. Google and the FTC?
+
+48
+00:05:29.491 --> 00:05:42.194
+<v Bob>The FTC says Google will pay 1 billion dollars, the largest penalty ever under the children's privacy rule. Its complaint alleges Google turned Gemini on by default for children under 13 without getting parents' consent.
+
+49
+00:05:42.494 --> 00:05:43.747
+<v Alice>What changes?
+
+50
+00:05:44.047 --> 00:05:59.595
+<v Bob>Under the proposed order, parents and schools get a control that switches children to plain web search, at no extra cost. Think of it as the child lock on a car's back door: the adult decides, not the default. And child data from Gemini is deleted unless parents consented.
+
+51
+00:05:59.895 --> 00:06:02.207
+<v Alice>Did Google accept the charges?
+
+52
+00:06:02.507 --> 00:06:15.468
+<v Bob>Google didn't admit the allegations, CBS News reports. The Commission voted 2 to 0, and a federal court must still enter the order. Its education chief says schools can now use Search without AI Overviews or AI Mode.
+
+53
+00:06:15.768 --> 00:06:19.956
+<v Alice>Reality check, Bob. How much of today is proven?
+
+54
+00:06:20.256 --> 00:06:31.469
+<v Bob>Less than the headlines. The lawsuit is allegations, and the Gazette didn't read the complaint itself. Titanium's numbers are Google's. And the arena scores come from VentureBeat's reading of one day.
+
+55
+00:06:31.769 --> 00:06:35.957
+<v Alice>And the maths proofs still need a human to say they mean what they claim.
+
+56
+00:06:36.257 --> 00:06:39.760
+<v Alice>Builder's Corner. One thing to try this week?
+
+57
+00:06:40.060 --> 00:06:52.457
+<v Bob>If you build voice agents, try Gemini Live Duplex 1 in Google AI Studio. Test one thing: interrupt it mid-sentence, and see whether it stops and picks up your new question. That's the whole promise of full duplex.
+
+58
+00:06:52.757 --> 00:06:54.468
+<v Alice>Today in three lines?
+
+59
+00:06:54.768 --> 00:07:07.037
+<v Bob>One: states are taking frontier AI to court, using old laws. Two: Google is keeping its strongest security model behind a gate. Three: machine-checked maths is moving faster than human review.
+
+60
+00:07:07.337 --> 00:07:11.734
+<v Alice>What I'll watch: does a judge grant that preliminary injunction?
+
+61
+00:07:12.034 --> 00:07:17.836
+<v Bob>And who referees the abc proofs first. My bet: it takes a while. That's just my opinion.
+
+62
+00:07:18.136 --> 00:07:24.577
+<v Alice>All of today's stories come from The AI Gazette, this morning's edition. Thanks to the Gazette for the reporting.
+
+63
+00:07:24.877 --> 00:07:30.981
+<v Bob>See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.
