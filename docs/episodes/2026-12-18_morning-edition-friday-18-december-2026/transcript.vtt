@@ -1,0 +1,237 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.307
+<v Alice>A European lab just shipped the best open model built outside China. And Claude wrote hundreds of biology guesses.
+
+2
+00:00:07.607 --> 00:00:11.257
+<v Bob>Plus a grid warning that could switch off data centres first.
+
+3
+00:00:15.557 --> 00:00:27.825
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and this is our daily edition: the AI news of the last day, in about eight minutes.
+
+4
+00:00:28.125 --> 00:00:36.400
+<v Bob>And I'm Bob. Every story today comes from The AI Gazette, this morning's edition and yesterday afternoon's. Six stories. Let's go.
+
+5
+00:00:36.700 --> 00:00:39.519
+<v Alice>Six stories, eight minutes. Ready?
+
+6
+00:00:39.819 --> 00:00:40.818
+<v Bob>Born ready.
+
+7
+00:00:41.118 --> 00:00:45.075
+<v Alice>Lead story, from Paris. What did Mistral ship?
+
+8
+00:00:45.375 --> 00:00:56.669
+<v Bob>Two open-weight models, in preview: Mistral 5 Flash and Mistral 5 Nano. Both take text and images. And Mistral says they were pre-trained jointly with Nvidia's Nemotron team.
+
+9
+00:00:56.969 --> 00:01:00.298
+<v Alice>Open weights. Explain that for the newcomers?
+
+10
+00:01:00.598 --> 00:01:12.484
+<v Bob>Think of open weights as getting the recipe, not just the meal: you cook it in your own kitchen. In model terms, you run it on your own hardware. Mistral says Nano runs on a single Nvidia Hopper GPU.
+
+11
+00:01:12.784 --> 00:01:14.059
+<v Alice>And is it any good?
+
+12
+00:01:14.359 --> 00:01:29.873
+<v Bob>Here's the key point. Artificial Analysis, which benchmarks models independently, calls Flash the leading open-weight model developed outside China. The API price for Flash is 21 cents per million input tokens. Nano costs half that.
+
+13
+00:01:30.173 --> 00:01:34.140
+<v Alice>A European open model, at that price. Nice.
+
+14
+00:01:34.440 --> 00:01:37.990
+<v Alice>Story two. Anthropic is doing biology now?
+
+15
+00:01:38.290 --> 00:01:53.211
+<v Bob>Anthropic launched Claude Conjectures, an open catalogue of several hundred candidate discoveries in molecular biology. Teams of thousands of Claude agents produced tens of thousands of them over two months, by searching public genome and protein data.
+
+16
+00:01:53.511 --> 00:01:55.673
+<v Alice>Discoveries, or guesses?
+
+17
+00:01:55.973 --> 00:02:11.265
+<v Bob>Guesses with homework. Anthropic says they're supported by computational evidence, but not confirmed by experiment. Imagine a detective handing the police a list of suspects. Smart list! But the arrests still have to happen, and here that means the lab bench.
+
+18
+00:02:11.565 --> 00:02:13.220
+<v Alice>Give me one example.
+
+19
+00:02:13.520 --> 00:02:17.197
+<v Bob>A family of genes that may be smell receptors in sharks.
+
+20
+00:02:17.497 --> 00:02:20.294
+<v Alice>Shark noses. I love this job.
+
+21
+00:02:20.594 --> 00:02:35.214
+<v Bob>And there's money behind it. Labs can apply for 120,000 dollars in cash plus 100,000 dollars in Claude credits per conjecture, up to 100 million dollars in total. The results belong to the labs, null results included.
+
+22
+00:02:35.514 --> 00:02:39.528
+<v Alice>Voice next. Meta is selling its voice model to developers?
+
+23
+00:02:39.828 --> 00:02:51.202
+<v Bob>Yes. Muse Realtime Voice, the speech-to-speech model behind Meta's Muse assistant, is now on the Meta Model API. More than 200 voices in 11 languages, at two cents a minute.
+
+24
+00:02:51.502 --> 00:02:53.647
+<v Alice>What if I ask it something hard?
+
+25
+00:02:53.947 --> 00:03:05.067
+<v Bob>It hands the work to your own agent, and keeps talking meanwhile. Think of it as a receptionist who keeps chatting with you while a colleague fetches your file. So the voice stays live while the real work runs behind it.
+
+26
+00:03:05.367 --> 00:03:06.792
+<v Alice>And Claude?
+
+27
+00:03:07.092 --> 00:03:17.828
+<v Bob>Anthropic launched quick write in beta in the Claude desktop app. Hold a shortcut, and dictate into almost any app. Dictation now covers 60 languages, up from 23.
+
+28
+00:03:18.128 --> 00:03:26.903
+<v Alice>Yesterday on AI Daily we had Gemini Live Duplex 1, Google's first full-duplex model. Everybody wants to talk now.
+
+29
+00:03:27.203 --> 00:03:33.469
+<v Bob>Everybody. My take: voice is becoming the way you boss your agents around, not just a way to chat.
+
+30
+00:03:33.769 --> 00:03:35.967
+<v Alice>Robots! What's pi one?
+
+31
+00:03:36.267 --> 00:03:53.568
+<v Bob>Physical Intelligence, a robotics start-up, announced pi one, a model it calls action-native. And it measured something new: a physical task horizon. That's the length of task, timed by an expert driving the same robot by hand, that the model completes at least half of.
+
+32
+00:03:53.868 --> 00:03:55.321
+<v Alice>And where did it land?
+
+33
+00:03:55.621 --> 00:04:10.542
+<v Bob>Just under 7 minutes, the company says, against 39 seconds for its previous model from eight months ago. It's like a kid going from tying one shoe to packing the whole school bag alone. Longer jobs, start to finish, without a human stepping in.
+
+34
+00:04:10.842 --> 00:04:12.543
+<v Alice>What did it actually do?
+
+35
+00:04:12.843 --> 00:04:18.645
+<v Bob>Cooking a dish, unpacking groceries, putting away laundry, and soldering a wire harness.
+
+36
+00:04:18.945 --> 00:04:23.505
+<v Alice>Laundry. Finally, the robot I actually want.
+
+37
+00:04:23.805 --> 00:04:27.772
+<v Alice>Builders, this one's for you. An agent security test?
+
+38
+00:04:28.072 --> 00:04:45.664
+<v Bob>MLCommons, the industry benchmarking consortium, launched Agentic Security 1.0, its first self-service benchmark for AI agents. Across 13 anonymised models and 8,476 attack runs, agents resisted 60.7 percent of attacks.
+
+39
+00:04:45.964 --> 00:04:48.109
+<v Alice>Which means the rest got through?
+
+40
+00:04:48.409 --> 00:05:05.617
+<v Bob>Worse. In 29.2 percent of attack runs, the agent completed the user's task and also carried out the attacker's forbidden action. Imagine a courier who delivers your parcel on time, and also hands a copy of your keys to a stranger. The job looks done. The damage is invisible.
+
+41
+00:05:05.917 --> 00:05:08.236
+<v Alice>Ouch. Any model safe?
+
+42
+00:05:08.536 --> 00:05:15.843
+<v Bob>No. MLCommons says every system it evaluated, from frontier models to open weight, proved susceptible.
+
+43
+00:05:16.143 --> 00:05:20.412
+<v Alice>Last story: power. What's PJM warning about?
+
+44
+00:05:20.712 --> 00:05:35.239
+<v Bob>PJM runs the grid for 13 US states and Washington, D.C. It says the region must prepare for temporary, controlled customer outages, as early as summer 2027, in parts of Maryland, Washington and Northern Virginia.
+
+45
+00:05:35.539 --> 00:05:37.177
+<v Alice>Because of data centres?
+
+46
+00:05:37.477 --> 00:05:56.712
+<v Bob>Yes. Round-the-clock data-centre demand is growing faster than generation and transmission can be built. Think of it as one guest at a buffet refilling a giant plate faster than the kitchen can cook. So PJM wants standing authority to curtail new large users, or send them to backup generators, before households lose power.
+
+47
+00:05:57.012 --> 00:06:00.516
+<v Alice>So data centres go dark first, not homes?
+
+48
+00:06:00.816 --> 00:06:07.384
+<v Bob>That's the proposal, and it still needs regulators' approval. PJM calls controlled outages a last resort.
+
+49
+00:06:07.684 --> 00:06:11.779
+<v Alice>Quick reality check. How much of this is the companies' own word?
+
+50
+00:06:12.079 --> 00:06:25.625
+<v Bob>A lot. Mistral's models are previews. Physical Intelligence's figures come from its own evaluation, not an outside test. Anthropic says some conjectures will prove false. And MLCommons calls its numbers initial results.
+
+51
+00:06:25.925 --> 00:06:28.964
+<v Alice>Fair. A grain of salt with breakfast, then.
+
+52
+00:06:29.264 --> 00:06:32.686
+<v Alice>Builder's Corner. What should builders do this week?
+
+53
+00:06:32.986 --> 00:06:44.964
+<v Bob>If you run agents, don't stop at checking that the task finished. MLCommons says most successful attacks left the user's request done, so that check would miss them. Also check what else changed in your tools' data.
+
+54
+00:06:45.264 --> 00:06:47.764
+<v Alice>So, today in three lines?
+
+55
+00:06:48.064 --> 00:07:02.167
+<v Bob>One: Mistral gives buyers a strong open model from outside China. Two: AI is starting to propose science, and the lab bench decides. Three: an agent can finish your task and still betray you, so watch more than the finish line.
+
+56
+00:07:02.467 --> 00:07:07.840
+<v Alice>What I'll watch: will other robot labs adopt that task-horizon yardstick?
+
+57
+00:07:08.140 --> 00:07:11.990
+<v Bob>And whether regulators give PJM that power before next summer.
+
+58
+00:07:12.290 --> 00:07:19.671
+<v Alice>Today's stories come from The AI Gazette, this morning's edition and yesterday afternoon's. Thanks to them for the reporting.
+
+59
+00:07:19.971 --> 00:07:25.691
+<v Bob>See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

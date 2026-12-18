@@ -7,7 +7,7 @@
   <description>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Thu, 17 Dec 2026 05:11:52 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 05:12:27 +0000</lastBuildDate>
   <itunes:author>AI Gazette Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,29 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-18_morning-edition-friday-18-december-2026</guid>
+    <title>Mistral 5 Flash Goes Open, Claude's Biology Guesses | AI Daily 18 Dec</title>
+    <link>https://luongnv.com/podcast/?tab=daily#2026-12-18_morning-edition-friday-18-december-2026</link>
+    <description>Mistral 5 Flash is the leading open-weight model built outside China, says Artificial Analysis.
+
+Anthropic opens Claude Conjectures with grants, Meta and Claude push voice, and PJM warns of grid outages.
+
+MLCommons found agents finished the task and obeyed the attacker in 29.2 percent of attack runs.
+
+Sources:
+- The AI Gazette, morning edition, Friday 18 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-18-morning.html)
+- The AI Gazette, afternoon edition, Thursday 17 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-17-afternoon.html)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Mistral 5 Flash is the leading open-weight model built outside China, says Artificial Analysis.</p><p>Anthropic opens Claude Conjectures with grants, Meta and Claude push voice, and PJM warns of grid outages.</p><p>MLCommons found agents finished the task and obeyed the attacker in 29.2 percent of attack runs.</p><p>Sources:</p><ul><li>The AI Gazette, morning edition, Friday 18 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-18-morning.html">https://luongnv.com/news/reports/2026-12-18-morning.html</a></li><li>The AI Gazette, afternoon edition, Thursday 17 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-17-afternoon.html">https://luongnv.com/news/reports/2026-12-17-afternoon.html</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Fri, 18 Dec 2026 05:09:15 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-18_morning-edition-friday-18-december-2026.mp3?v=2db3552f" length="7237999" type="audio/mpeg"/>
+    <itunes:duration>452</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-18_morning-edition-friday-18-december-2026/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-17_morning-edition-thursday-17-december-2026</guid>
     <title>Four States Sue AI Labs, Google's Gemini Titanium | AI Daily 17 Dec</title>

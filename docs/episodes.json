@@ -24,8 +24,61 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-17T22:51:48Z",
+  "updated": "2026-12-18T05:12:27Z",
   "episodes": [
+    {
+      "id": "2026-12-18_morning-edition-friday-18-december-2026",
+      "title": "Mistral 5 Flash Goes Open, Claude's Biology Guesses | AI Daily 18 Dec",
+      "summary": [
+        "Mistral 5 Flash is the leading open-weight model built outside China, says Artificial Analysis.",
+        "Anthropic opens Claude Conjectures with grants, Meta and Claude push voice, and PJM warns of grid outages.",
+        "MLCommons found agents finished the task and obeyed the attacker in 29.2 percent of attack runs."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-18T05:09:15Z",
+      "duration_s": 452.291,
+      "size_bytes": 7237999,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-18_morning-edition-friday-18-december-2026.mp3",
+      "audio_sha256": "2db3552fe3ab16d4f29c5cc2e6922d152ae9b2b417d21c7b694a21c0a7325c59",
+      "transcript": "episodes/2026-12-18_morning-edition-friday-18-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Friday 18 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-18-morning.html",
+        "published": "2026-12-17",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, morning edition, Friday 18 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-18-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Thursday 17 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-17-afternoon.html"
+        }
+      ],
+      "description": "Mistral released Mistral 5 Flash and Nano, open-weight models built with Nvidia, and Artificial Analysis calls Flash the leading open-weight model developed outside China. Anthropic opened Claude Conjectures, biology ideas with grants to test them. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Meta's Muse Realtime Voice and Claude's quick write\n- Physical Intelligence's new robot model\n- MLCommons' agent security test and PJM's power warning\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Mistral 5 Flash Goes Open, Claude's Biology Guesses AI Daily 18 Dec (2026-12-18).mp3",
+      "tags": [
+        "Mistral",
+        "Anthropic",
+        "Open Source",
+        "Meta",
+        "AI Agents"
+      ]
+    },
     {
       "id": "2026-12-17_a-few-of-the-things-were-excited-about-at-the",
       "title": "AI Predictions 2027: Why One Agent Beats a Swarm of Eight (a16z)",
