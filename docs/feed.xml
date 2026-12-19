@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Thu, 17 Dec 2026 22:51:48 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 08:29:18 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with</guid>
+    <title>AI Agents for iOS Apps: Build From 1-Star Reviews (Greg Isenberg)</title>
+    <link>https://luongnv.com/podcast/#2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with</link>
+    <description>Can one person run an iPhone app business with AI agents? Greg Isenberg's X guide says start from apps people pay for and complain about.
+
+Bob and Alice unpack his agent fleet: one folder, a brief per agent, a complaints file built from 1-star reviews, a tester on another model, paywalls and format fit.
+
+Guests weigh TechCrunch reports on AI app churn and the App Store surge, and Escape's scan of vibe-coded apps; Apple and RevenueCat explain the rest.
+
+Sources:
+- How to build a 1 person $80M iOS app company with AI agents (Claude, Gemini, ChatGPT etc), GREG ISENBERG (@gregisenberg) (https://x.com/gregisenberg/status/2134031580272238781)
+- Xcode 26.3 unlocks the power of agentic coding, Apple (https://www.apple.com/newsroom/2026/02/xcode-26-point-3-unlocks-the-power-of-agentic-coding/)
+- The State of Subscription Apps in 10 minutes: lessons, trends, and benchmarks for 2026 | RevenueCat, Lorelei Whitman (https://www.revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026)
+- AI-powered apps struggle with long-term retention, new report shows | TechCrunch, Sarah Perez (https://techcrunch.com/2026/03/10/ai-powered-apps-struggle-with-long-term-retention-new-report-shows/)
+- The App Store is booming again, and AI may be why | TechCrunch, Sarah Perez (https://techcrunch.com/2026/04/18/the-app-store-is-booming-again-and-ai-may-be-why/)
+- Methodology: 2k+ Vulnerabilities in Vibe-Coded Apps, Nohé Hinniger-Foray, Gwendal Mognier and Alexandra Charikova (https://escape.tech/blog/methodology-how-we-discovered-vulnerabilities-apps-built-with-vibe-coding)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Can one person run an iPhone app business with AI agents? Greg Isenberg's X guide says start from apps people pay for and complain about.</p><p>Bob and Alice unpack his agent fleet: one folder, a brief per agent, a complaints file built from 1-star reviews, a tester on another model, paywalls and format fit.</p><p>Guests weigh TechCrunch reports on AI app churn and the App Store surge, and Escape's scan of vibe-coded apps; Apple and RevenueCat explain the rest.</p><p>Sources:</p><ul><li>How to build a 1 person $80M iOS app company with AI agents (Claude, Gemini, ChatGPT etc), GREG ISENBERG (@gregisenberg): <a href="https://x.com/gregisenberg/status/2134031580272238781">https://x.com/gregisenberg/status/2134031580272238781</a></li><li>Xcode 26.3 unlocks the power of agentic coding, Apple: <a href="https://www.apple.com/newsroom/2026/02/xcode-26-point-3-unlocks-the-power-of-agentic-coding/">https://www.apple.com/newsroom/2026/02/xcode-26-point-3-unlocks-the-power-of-agentic-coding/</a></li><li>The State of Subscription Apps in 10 minutes: lessons, trends, and benchmarks for 2026 | RevenueCat, Lorelei Whitman: <a href="https://www.revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026">https://www.revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026</a></li><li>AI-powered apps struggle with long-term retention, new report shows | TechCrunch, Sarah Perez: <a href="https://techcrunch.com/2026/03/10/ai-powered-apps-struggle-with-long-term-retention-new-report-shows/">https://techcrunch.com/2026/03/10/ai-powered-apps-struggle-with-long-term-retention-new-report-shows/</a></li><li>The App Store is booming again, and AI may be why | TechCrunch, Sarah Perez: <a href="https://techcrunch.com/2026/04/18/the-app-store-is-booming-again-and-ai-may-be-why/">https://techcrunch.com/2026/04/18/the-app-store-is-booming-again-and-ai-may-be-why/</a></li><li>Methodology: 2k+ Vulnerabilities in Vibe-Coded Apps, Nohé Hinniger-Foray, Gwendal Mognier and Alexandra Charikova: <a href="https://escape.tech/blog/methodology-how-we-discovered-vulnerabilities-apps-built-with-vibe-coding">https://escape.tech/blog/methodology-how-we-discovered-vulnerabilities-apps-built-with-vibe-coding</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 01:17:02 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with.mp3?v=704c02d3" length="17524806" type="audio/mpeg"/>
+    <itunes:duration>1095</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-17_a-few-of-the-things-were-excited-about-at-the</guid>
     <title>AI Predictions 2027: Why One Agent Beats a Swarm of Eight (a16z)</title>

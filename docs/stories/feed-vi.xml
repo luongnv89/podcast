@@ -7,7 +7,7 @@
   <description>Những câu chuyện nhẹ nhàng trước giờ ngủ cho bé, được kể chậm rãi bằng một giọng kể ấm áp. Mỗi tập kể lại một truyện cổ kinh điển thuộc phạm vi công cộng (Cô bé Lọ Lem, Hansel và Gretel, Vua Midas và nhiều truyện khác) bằng lời lẽ đơn giản, có nhạc nhẹ giữa các cảnh và lời chúc ngủ ngon êm dịu ở cuối. Truyện được kể lại cho hợp với giờ đi ngủ, không có gì quá đáng sợ. Lời kể và giọng đọc được tạo bằng AI, và mỗi tập đều ghi rõ nguồn truyện và nhạc. Có cả bản tiếng Anh và tiếng Pháp.</description>
   <itunes:summary>Những câu chuyện nhẹ nhàng trước giờ ngủ cho bé, được kể chậm rãi bằng một giọng kể ấm áp. Mỗi tập kể lại một truyện cổ kinh điển thuộc phạm vi công cộng (Cô bé Lọ Lem, Hansel và Gretel, Vua Midas và nhiều truyện khác) bằng lời lẽ đơn giản, có nhạc nhẹ giữa các cảnh và lời chúc ngủ ngon êm dịu ở cuối. Truyện được kể lại cho hợp với giờ đi ngủ, không có gì quá đáng sợ. Lời kể và giọng đọc được tạo bằng AI, và mỗi tập đều ghi rõ nguồn truyện và nhạc. Có cả bản tiếng Anh và tiếng Pháp.</itunes:summary>
   <language>vi</language>
-  <lastBuildDate>Tue, 15 Dec 2026 17:05:17 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 08:29:18 +0000</lastBuildDate>
   <itunes:author>Once Upon a Time Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,30 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-18_english-fairy-tales-vi</guid>
+    <title>Cô bé tóc vàng và ba chú gấu: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Flora Annie Steel)</title>
+    <link>https://luongnv.com/podcast/stories/#2026-12-18_english-fairy-tales-vi</link>
+    <description>Cô bé tóc vàng và ba chú gấu, theo English Fairy Tales của Flora Annie Steel (1918), kể lại nhẹ nhàng cho giờ đi ngủ bằng lời của chúng tôi.
+
+Cô bé tóc vàng vào nhà ba chú gấu trong rừng, nếm cháo, ngồi ghế, nằm giường: quá nóng, quá nguội, rồi vừa khéo.
+
+Ba chú gấu về nhà, cô bé tỉnh dậy, nhảy qua cửa sổ và chạy về với mẹ. Nhớ hỏi trước bé nhé. Chúc bé ngủ ngon.
+
+Nguồn: English Fairy Tales, Steel, Flora Annie Webster, 1847-1929 (https://www.gutenberg.org/cache/epub/17034/pg17034-images.html)
+
+Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Carefree", "Call to Adventure", "Golly Gee", "Marty Gots a Plan", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)
+
+Viết và đọc bằng AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Cô bé tóc vàng và ba chú gấu, theo English Fairy Tales của Flora Annie Steel (1918), kể lại nhẹ nhàng cho giờ đi ngủ bằng lời của chúng tôi.</p><p>Cô bé tóc vàng vào nhà ba chú gấu trong rừng, nếm cháo, ngồi ghế, nằm giường: quá nóng, quá nguội, rồi vừa khéo.</p><p>Ba chú gấu về nhà, cô bé tỉnh dậy, nhảy qua cửa sổ và chạy về với mẹ. Nhớ hỏi trước bé nhé. Chúc bé ngủ ngon.</p><p>Nguồn: English Fairy Tales, Steel, Flora Annie Webster, 1847-1929: <a href="https://www.gutenberg.org/cache/epub/17034/pg17034-images.html">https://www.gutenberg.org/cache/epub/17034/pg17034-images.html</a></p><p>Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Carefree", "Call to Adventure", "Golly Gee", "Marty Gots a Plan", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)</p><p>Viết và đọc bằng AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Fri, 18 Dec 2026 20:54:41 +0000</pubDate>
+    <enclosure url="https://luongnv.com/once-upon-a-time-vi-media/2026-12-18_english-fairy-tales-vi.mp3?v=98ae5f7d" length="7621190" type="audio/mpeg"/>
+    <itunes:duration>476</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://luongnv.com/podcast/art/2026-12-18_english-fairy-tales/square.jpg"/>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-18_english-fairy-tales-vi/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-15_alice-s-adventures-in-wonderland-vi</guid>
     <title>Alice ở xứ sở thần tiên: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Lewis Carroll)</title>

@@ -1,0 +1,465 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.774
+<v Bob>Can one person with a folder of AI agents run an iPhone app business that once needed a whole team?
+
+2
+00:00:06.074 --> 00:00:13.158
+<v Alice>Greg Isenberg says the team behind one chat story app is just three people, running nine agent departments.
+
+3
+00:00:13.458 --> 00:00:17.043
+<v Bob>And it all starts with one file of customer complaints?
+
+4
+00:00:21.343 --> 00:00:30.849
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm the one asking. Alice, what are we reading?
+
+5
+00:00:31.149 --> 00:00:41.711
+<v Alice>I'm Alice! It's Greg Isenberg's long X article on building a one-person iOS app company with AI agents, the guide he'd want if he were doing it alone, starting from zero.
+
+6
+00:00:42.011 --> 00:00:47.047
+<v Bob>The headline mentions an app making 80 million dollars a year. Where does that come from?
+
+7
+00:00:47.347 --> 00:00:57.909
+<v Alice>From Greg. The app is heyyyy, and he says its founder, Kenshi Arasaki, walked him through the setup. So that revenue is Greg's report, not a figure we can check.
+
+8
+00:00:58.209 --> 00:01:02.741
+<v Bob>Got it: Greg's numbers, on Greg's word. So what's the big idea?
+
+9
+00:01:03.041 --> 00:01:19.993
+<v Alice>Greg thinks the one-person version is here. A folder of agents finds an app people already pay for and complain about, turns the reviews into one file, then builds, tests, prices and grows a better app. You approve anything that spends money or goes to Apple.
+
+10
+00:01:20.293 --> 00:01:24.006
+<v Bob>First, the fleet. What is it, for a total beginner?
+
+11
+00:01:24.306 --> 00:01:41.436
+<v Alice>It's one folder on your Mac, with an AGENTS file of rules at the top and a short brief for each job: scout, researcher, builder, tester, pricing and growth. Each brief says what that agent is for, which files it reads and writes, and what it must ask you first.
+
+12
+00:01:41.736 --> 00:01:44.682
+<v Bob>So how do six agents talk to each other?
+
+13
+00:01:44.982 --> 00:01:59.775
+<v Alice>Picture a restaurant kitchen where nobody shouts: the order ticket travels from station to station. That's the fleet. The researcher writes a complaints file, the builder reads it, the tester checks the app against it, and growth turns it into hooks.
+
+14
+00:02:00.075 --> 00:02:09.500
+<v Bob>Hold on, we've been here! In our Better AI Agents episode, Greg called memory a folder of plain text files your agent reads before it does anything.
+
+15
+00:02:09.800 --> 00:02:27.407
+<v Alice>Same author, same instinct. On models, Greg says don't overthink it: Claude Code or Codex for the builder, because both connect straight to Xcode, Apple's free tool for making apps. Apple's own post talks up the flexibility to work with the model that best fits your project.
+
+16
+00:02:27.707 --> 00:02:30.143
+<v Bob>And who checks the builder's work?
+
+17
+00:02:30.443 --> 00:02:40.459
+<v Alice>A different model, since models go easy on their own work. It's like proofreading your own essay: you read what you meant, so you skim right past the typo.
+
+18
+00:02:40.759 --> 00:02:48.047
+<v Bob>Ha, models going easy on themselves. Relatable! Okay, so what do I need before any of this works?
+
+19
+00:02:48.347 --> 00:02:58.410
+<v Alice>You need a Mac, because Xcode only runs on a Mac. Then the Apple Developer Program, 99 dollars a year, which lets you use TestFlight and publish to the App Store.
+
+20
+00:02:58.710 --> 00:03:01.482
+<v Bob>Quick one for beginners: what's TestFlight?
+
+21
+00:03:01.782 --> 00:03:12.803
+<v Alice>Apple's way to share your app with outside testers before launch. You get a public link, and Apple allows up to 10,000 outside testers once your first build passes its beta review.
+
+22
+00:03:13.103 --> 00:03:16.049
+<v Bob>And how does the agent get inside Xcode?
+
+23
+00:03:16.349 --> 00:03:31.300
+<v Alice>Through a bridge. Apple's newsroom post on Xcode 26.3 says Xcode makes its capabilities available through the Model Context Protocol, or MCP, an open standard for using any compatible agent or tool with Xcode.
+
+24
+00:03:31.600 --> 00:03:35.533
+<v Bob>MCP. I keep hearing it. What is it, really?
+
+25
+00:03:35.833 --> 00:03:48.202
+<v Alice>Remember our B2A Economy episode? Lena put it this way: think of it as one plug shape for every socket. Xcode offers the socket, and Claude Code, Codex or Cursor bring the plug.
+
+26
+00:03:48.502 --> 00:03:51.882
+<v Bob>Then he says to install skills. What's a skill?
+
+27
+00:03:52.182 --> 00:04:08.757
+<v Alice>A small instruction file that teaches your agent to do one thing well. The models learned Swift from old code, so left alone they write apps the way people did in 2021. Imagine a great cook with an old cookbook: a skill is today's recipe card taped inside the cupboard.
+
+28
+00:04:09.057 --> 00:04:11.922
+<v Bob>Now the scout. Why not just start with an idea?
+
+29
+00:04:12.222 --> 00:04:27.903
+<v Alice>He'd start where people already pay for something they don't like. Apps that launched before 2020 still bring in 69 percent of all subscription revenue, and Lorelei Whitman's summary of RevenueCat's report agrees: older apps still dominate revenue share.
+
+30
+00:04:28.203 --> 00:04:31.497
+<v Bob>Sixty-nine percent in old apps. Wow.
+
+31
+00:04:31.797 --> 00:04:44.576
+<v Alice>So the scout opens Appfigures or Sensor Tower, sorts a category by revenue, and looks for three things in one app: real revenue, a rating under 3.5, and no update in 6 months or more.
+
+32
+00:04:44.876 --> 00:04:46.994
+<v Bob>Why do those three need to line up?
+
+33
+00:04:47.294 --> 00:04:58.239
+<v Alice>Picture a bakery with a long queue and stale bread, where the owner stopped showing up. People keep paying and grumbling, and nobody's listening. That's the app the scout hunts.
+
+34
+00:04:58.539 --> 00:05:03.702
+<v Bob>Okay, so I open the fresh bakery across the street. Can the agent make the shortlist for me?
+
+35
+00:05:04.002 --> 00:05:16.364
+<v Alice>It can do the first pass, but the revenue figures in these tools are estimates. And add one line: "tell me which of these looks tempting but is probably a trap, and why." Agents like to agree with you.
+
+36
+00:05:16.664 --> 00:05:19.564
+<v Bob>So we've got a candidate. What does the researcher do?
+
+37
+00:05:19.864 --> 00:05:35.004
+<v Alice>It reads the reviews, because the App Store already has the complaints written down. A free open source tool pulls them, and the agent clusters the 1 and 2 star reviews into the top 5 complaints, each with real quotes, in one complaints file.
+
+38
+00:05:35.304 --> 00:05:37.994
+<v Bob>And why does one file matter so much?
+
+39
+00:05:38.294 --> 00:05:51.717
+<v Alice>Think of a tailor who measures you before cutting any cloth. The reviews are the measurements: the complaints file tells the agent what to build, then becomes your test list, your App Store screenshots and the first line of your videos.
+
+40
+00:05:52.017 --> 00:05:54.499
+<v Bob>Are all complaints equally useful?
+
+41
+00:05:54.799 --> 00:06:04.258
+<v Alice>Product complaints are the best kind, because you can answer them with a design decision. If the reviews are mostly happy, or only about price, pick the next app.
+
+42
+00:06:04.558 --> 00:06:07.376
+<v Bob>Can I test demand before writing any code?
+
+43
+00:06:07.676 --> 00:06:21.397
+<v Alice>Post about it before it exists: 5 TikTok slideshows of 3 slides, starting with the problem in the customer's own words. Then read the comments: if strangers ask "what app is this?", people want it.
+
+44
+00:06:21.697 --> 00:06:24.863
+<v Bob>Now we build. Is that really the quick part now?
+
+45
+00:06:25.163 --> 00:06:37.525
+<v Alice>Greg says it is. His prompt says: before you build any screen, tell me which complaint it answers. And after every change, the agent runs the app in the simulator, takes a screenshot and checks it.
+
+46
+00:06:37.825 --> 00:06:40.474
+<v Bob>Why does that last part matter so much?
+
+47
+00:06:40.774 --> 00:06:53.890
+<v Alice>Greg says agents got good at iOS this year because they can now see the app running. Apple's post says the same: agents can verify their work visually by capturing Xcode Previews and iterating through builds and fixes.
+
+48
+00:06:54.190 --> 00:06:57.183
+<v Bob>And the AI look? Purple gradients everywhere?
+
+49
+00:06:57.483 --> 00:07:15.759
+<v Alice>Exactly: purple gradients, cards inside cards. The fix is a taste folder with screenshots of apps you love, one line each on why. It's like showing your hairdresser a photo instead of saying make it nice: agents match a reference far better than the word clean.
+
+50
+00:07:16.059 --> 00:07:19.488
+<v Bob>What makes my app better than the old one, not just newer?
+
+51
+00:07:19.788 --> 00:07:36.114
+<v Alice>AI that runs on the phone, for one: Apple's Foundation Models framework works offline, nothing the user types leaves the phone, and you don't pay for inference. It's small, about 4,000 tokens at once, so a receipt, not a 40 page PDF.
+
+52
+00:07:36.414 --> 00:07:39.708
+<v Bob>Then the tester. Why not just trust the builder?
+
+53
+00:07:40.008 --> 00:07:57.820
+<v Alice>Because an agent will tell you the app works, and testing is how you find out if that's true. Greg uses Maestro, an open source tool, to write one test per complaint. If people said the old app loses their data, the test adds something, closes the app, reopens it and checks.
+
+54
+00:07:58.120 --> 00:08:00.985
+<v Bob>So every complaint becomes its own check.
+
+55
+00:08:01.285 --> 00:08:13.728
+<v Alice>Think of each test as a smoke alarm wired to one old complaint. Then find real people in those Reddit threads, be upfront about why you built it, and invite them to try it free. You only need 20.
+
+56
+00:08:14.028 --> 00:08:17.450
+<v Bob>Sam, you've been itching to jump in on the build side.
+
+57
+00:08:17.750 --> 00:08:38.325
+<v Sam>I have. Hinniger-Foray and colleagues, on the Escape blog, analyzed over 5,600 publicly available apps built with vibe coding platforms. They found more than 2,000 vulnerabilities, over 400 exposed secrets, and 175 instances of personal data, including medical records.
+
+58
+00:08:38.625 --> 00:08:42.128
+<v Bob>Ouch. But those were web apps, not iPhone apps, right?
+
+59
+00:08:42.428 --> 00:08:56.786
+<v Sam>Right, mostly from one platform, Lovable, so it's not an iOS study. Their point is that inexperienced users are creating fresh risks. The platform can draft security rules, but they say it's vital for users to review them by hand.
+
+60
+00:08:57.086 --> 00:09:00.973
+<v Bob>So what should a solo builder who isn't an engineer take from that?
+
+61
+00:09:01.273 --> 00:09:11.928
+<v Sam>Hinniger-Foray and colleagues call their results lower-bound estimates, and most weaknesses were reachable without logging in. So someone has to review the security rules by hand before an app goes live.
+
+62
+00:09:12.228 --> 00:09:15.812
+<v Bob>Money time. What's a subscription, and what's a paywall?
+
+63
+00:09:16.112 --> 00:09:32.566
+<v Alice>A subscription is a plan that renews, weekly, monthly or yearly. The paywall is the screen that asks you to pay, showing the real price and how it renews. Greg has RevenueCat handle the subscription and Superwall test paywall versions without an app update.
+
+64
+00:09:32.866 --> 00:09:35.173
+<v Bob>When should the paywall show up?
+
+65
+00:09:35.473 --> 00:09:55.316
+<v Alice>Right after the first win, never on launch: the moment the app does what they came for, like scanning the document. It's like a free sample at the cheese counter: one taste, then the price. Whitman's summary backs the timing: if you don't deliver an aha moment in the first 60 minutes, the subscriber is already gone.
+
+66
+00:09:55.616 --> 00:09:58.515
+<v Bob>Shouldn't it be easy to skip, though, to be nice?
+
+67
+00:09:58.815 --> 00:10:18.898
+<v Alice>Greg says no. In RevenueCat's 2026 report, apps with a hard paywall converted about 5 times better than freemium apps by day 35, roughly 10.7 percent against 2.1. Whitman's summary adds that a year later the retention gap was statistically negligible, 28 percent against 27.
+
+68
+00:10:19.198 --> 00:10:22.070
+<v Bob>And trials? Three days, a week?
+
+69
+00:10:22.370 --> 00:10:42.655
+<v Alice>Start with a 3 day trial and test a longer one. Trials of 17 days or more turned paid about 42 percent of the time, against about 25 for short ones. Whitman's summary adds that about 55 percent of 3-day trial cancellations happen on day zero, so "your 3-day trial is actually a 1-hour trial."
+
+70
+00:10:42.955 --> 00:10:50.161
+<v Bob>A one-hour trial. That's brutal! Maya, you looked at AI apps. Does adding AI help them earn?
+
+71
+00:10:50.461 --> 00:11:07.681
+<v Maya>Hi, Bob. Sarah Perez reported in TechCrunch on RevenueCat's 2026 data: AI-powered apps convert trials to paid 52 percent better than non-AI apps. But people cancel their annual subscriptions 30 percent faster than with non-AI apps, at the median.
+
+72
+00:11:07.981 --> 00:11:11.484
+<v Bob>So AI sells the app, but doesn't keep the customer?
+
+73
+00:11:11.784 --> 00:11:25.637
+<v Maya>That's the report's takeaway: AI can drive strong early monetization, but these apps struggle to sustain their value over time. It's like a flashy shop window that pulls people in, while the shelves behind it decide whether they come back.
+
+74
+00:11:25.937 --> 00:11:32.715
+<v Bob>Growth. Greg says a year after launch the typical new subscription app makes about 72 dollars a month?
+
+75
+00:11:33.015 --> 00:11:42.857
+<v Alice>That's his number. His big idea is content format fit: one way of showing your app that works again and again, even when someone else makes their own version.
+
+76
+00:11:43.157 --> 00:11:46.103
+<v Bob>Content format fit. Unpack that for me.
+
+77
+00:11:46.403 --> 00:12:00.332
+<v Alice>Think of a knock-knock joke: the shape does the work, so it lands whoever tells it. Greg credits Victor Guo, who runs the creator program at Composio, with the idea that your real competition is every other video in the same format.
+
+78
+00:12:00.632 --> 00:12:02.986
+<v Bob>How do I spot a format that's working?
+
+79
+00:12:03.286 --> 00:12:17.215
+<v Alice>Outliers: 1,000,000 views from an account with 1,000 followers tells you the format did the work. So every Monday, the growth agent pulls about 100 recent videos in your niche and groups the outliers by format.
+
+80
+00:12:17.515 --> 00:12:19.904
+<v Bob>And how do I know I've found fit?
+
+81
+00:12:20.204 --> 00:12:31.834
+<v Alice>The same format works 3 times in a row, comments ask what the app is, and trial starts move. Then hand it to 10 small creators, each on a fresh account that only posts about your app.
+
+82
+00:12:32.134 --> 00:12:37.042
+<v Bob>That's a LOT of knock-knock jokes. Theo, is the App Store getting crowded too?
+
+83
+00:12:37.342 --> 00:12:54.104
+<v Theo>Very. Sarah Perez reported in TechCrunch that Appfigures counted worldwide app releases up 60 percent year over year in the first quarter of 2026. On the iOS App Store alone it was 80 percent, and the working hypothesis is that tools like Claude Code or Replit could be behind it.
+
+84
+00:12:54.404 --> 00:12:57.954
+<v Bob>So the fleet is cheap for everyone, including my competition.
+
+85
+00:12:58.254 --> 00:13:13.512
+<v Theo>Exactly. Picture a market street where the rent just dropped: new stalls open everywhere, and not all of them are honest. Perez notes Apple rejected more than 320,000 submissions in 2024 as spam, copies of other apps, or misleading.
+
+86
+00:13:13.812 --> 00:13:17.652
+<v Bob>Which is why Greg won't pay for ads until a video wins on its own?
+
+87
+00:13:17.952 --> 00:13:36.456
+<v Alice>Right, and paid is where a fleet helps most. Greg says top mobile game studios test 3,000 to 5,000 video ads a month with whole buildings of people. The heyyyy team launches about 3,000 a month with 3 people, because an agent department writes, makes and tests them.
+
+88
+00:13:36.756 --> 00:13:41.072
+<v Bob>After launch, that's a lot for one person. How does Greg cope?
+
+89
+00:13:41.372 --> 00:13:58.754
+<v Alice>He turns the fleet into departments, copied from Kenshi's team: according to Greg, 3 people run heyyyy with 9 agent departments, each in its own Slack channel. It costs them about 1,700 dollars a day in models, which they figure buys the work of close to 60 people.
+
+90
+00:13:59.054 --> 00:14:02.348
+<v Bob>Phew. My coffee budget suddenly feels tiny.
+
+91
+00:14:02.648 --> 00:14:14.882
+<v Alice>You won't spend that, Greg says: start on the subscription you already pay for. A department has skills, memory, a way to learn from feedback, a model picked for the work, and a schedule.
+
+92
+00:14:15.182 --> 00:14:17.664
+<v Bob>How many departments does a new app need?
+
+93
+00:14:17.964 --> 00:14:33.639
+<v Alice>Three: one reads everything customers say, one handles content, one looks after the store. But expect bad work at first. Imagine training a new barista: you don't just say wrong, you explain why the milk burned and the rule behind it.
+
+94
+00:14:33.939 --> 00:14:36.804
+<v Bob>And how long until they're actually good?
+
+95
+00:14:37.104 --> 00:14:51.821
+<v Alice>On the heyyyy team it took about 6 rounds to get passable work, and about 20 before a department beat them at its narrow job. Remove checks one at a time as a department earns trust, but always keep one on anything that publishes or spends money.
+
+96
+00:14:52.121 --> 00:15:01.472
+<v Bob>My turn to push back. The 80 million dollars a year, the 3,000 ads a month, the work of 60 people: that's all Greg passing on what Kenshi told him, right?
+
+97
+00:15:01.772 --> 00:15:16.991
+<v Alice>Right, in my view those are a founder's own numbers, not audited ones. Greg himself says many of us probably won't build an app that big. The team that did had spent more than a decade making mobile games, and the agents amplified what they knew.
+
+98
+00:15:17.291 --> 00:15:21.997
+<v Bob>So it's survivorship. We hear about the winner, not all the apps that flopped.
+
+99
+00:15:22.297 --> 00:15:40.760
+<v Alice>Whitman's summary of RevenueCat's data points that way too: the top 25 percent of subscription apps grew monthly revenue by 80 percent or more. The bottom 25 percent shrank by more than 33, and she writes that "the rich get richer, and indie developers struggle to stay afloat."
+
+100
+00:15:41.060 --> 00:15:47.500
+<v Bob>And his feel-good number at the end: two thousand people paying fifty dollars a year is a hundred thousand dollars?
+
+101
+00:15:47.800 --> 00:16:06.378
+<v Alice>That's Greg's arithmetic, and he says it's before Apple's cut. In my view it says nothing about costs either: creators, ads, models, your time. Whitman also notes experienced developers still have an edge, stamina: they know how to maintain an app and build trust with an audience.
+
+102
+00:16:06.678 --> 00:16:10.739
+<v Bob>Fair. So the fleet multiplies what you know, it doesn't replace it.
+
+103
+00:16:11.039 --> 00:16:16.585
+<v Alice>That's Greg's own line: the agents are an amplifier, and they still need someone with taste.
+
+104
+00:16:16.885 --> 00:16:21.793
+<v Bob>Time for Builder's Corner. Alice, what's one thing a listener can try this week?
+
+105
+00:16:22.093 --> 00:16:37.869
+<v Alice>Be your own scout and researcher. Pick one app with real revenue, a rating under 3.5 and no update in 6 months, then have an agent cluster its 1 and 2 star reviews into the top 5 complaints with real quotes, saved to one file.
+
+106
+00:16:38.169 --> 00:16:40.093
+<v Bob>And how do I know it's worth building?
+
+107
+00:16:40.393 --> 00:16:51.176
+<v Alice>Read the 3 star reviews for what's missing, then sort the complaints. If they're mostly about price, move on; if they're about the product, you've got the one file that runs everything.
+
+108
+00:16:51.476 --> 00:16:57.150
+<v Bob>Let me recap. One folder, one brief per agent, and a different model checking the builder's work.
+
+109
+00:16:57.450 --> 00:17:07.003
+<v Alice>And one complaints file that drives the build, the tests and the screenshots. Then a paywall right after the first win, with the annual plan as the default.
+
+110
+00:17:07.303 --> 00:17:09.947
+<v Bob>And on growth, the one habit to keep?
+
+111
+00:17:10.247 --> 00:17:21.540
+<v Alice>Find content format fit before you spend on ads, and keep score in a formats file the agent updates every day. After launch, coach a few departments with feedback that explains why.
+
+112
+00:17:21.840 --> 00:17:24.322
+<v Bob>What's still open for you after all this?
+
+113
+00:17:24.622 --> 00:17:36.171
+<v Alice>Whether the solo version works without a decade of mobile games behind it, as Greg himself flags. And whether AI apps can keep subscribers, since the TechCrunch report says they struggle to retain them.
+
+114
+00:17:36.471 --> 00:17:40.538
+<v Bob>And with so many new apps arriving, can a newcomer still get found?
+
+115
+00:17:40.838 --> 00:17:59.208
+<v Alice>This episode is based on Greg Isenberg's X article on building a one-person iOS app company with AI agents. Thanks to Apple for its newsroom post on Xcode, Lorelei Whitman at RevenueCat, Sarah Perez at TechCrunch for two reports, and Nohé Hinniger-Foray and colleagues at Escape.
+
+116
+00:17:59.508 --> 00:18:08.630
+<v Bob>Pick one app people pay for and complain about, and read its reviews tonight. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

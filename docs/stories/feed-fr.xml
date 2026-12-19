@@ -7,7 +7,7 @@
   <description>Des histoires du soir tout en douceur pour les enfants, racontées lentement par une voix chaleureuse. Chaque épisode reprend un conte classique du domaine public (Cendrillon, Hansel et Gretel, le roi Midas et d'autres) avec des mots simples, une petite musique entre les scènes et une bonne nuit tout en calme. Les contes sont adaptés pour le coucher : rien de trop effrayant. Textes et voix sont créés avec l'IA, et chaque épisode cite sa source et sa musique. Aussi en anglais et en vietnamien.</description>
   <itunes:summary>Des histoires du soir tout en douceur pour les enfants, racontées lentement par une voix chaleureuse. Chaque épisode reprend un conte classique du domaine public (Cendrillon, Hansel et Gretel, le roi Midas et d'autres) avec des mots simples, une petite musique entre les scènes et une bonne nuit tout en calme. Les contes sont adaptés pour le coucher : rien de trop effrayant. Textes et voix sont créés avec l'IA, et chaque épisode cite sa source et sa musique. Aussi en anglais et en vietnamien.</itunes:summary>
   <language>fr</language>
-  <lastBuildDate>Tue, 15 Dec 2026 17:08:45 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 08:29:18 +0000</lastBuildDate>
   <itunes:author>Once Upon a Time Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,30 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-18_english-fairy-tales-fr</guid>
+    <title>Boucle d'or et les trois ours : histoire du soir pour enfants, notre version (d'après Flora Annie Steel)</title>
+    <link>https://luongnv.com/podcast/stories/#2026-12-18_english-fairy-tales-fr</link>
+    <description>Une version douce pour le coucher de Boucle d'or et les trois ours, d'après les English Fairy Tales de Flora Annie Steel (1918), avec nos mots.
+
+Boucle d'or entre dans la maison des trois ours et goûte leur bouillie, leurs chaises et leurs lits : trop chaud, trop froid, juste comme il faut.
+
+Les ours rentrent, Boucle d'or se réveille, saute par la fenêtre et rentre chez elle. Demander d'abord, c'est mieux. Fais de beaux rêves.
+
+Source: English Fairy Tales, Steel, Flora Annie Webster, 1847-1929 (https://www.gutenberg.org/cache/epub/17034/pg17034-images.html)
+
+Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Carefree", "Call to Adventure", "Golly Gee", "Marty Gots a Plan", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)
+
+Écrit et lu avec l'IA (OpenRouter · microsoft/mai-voice-2.1-flash).</description>
+    <content:encoded><![CDATA[<p>Une version douce pour le coucher de Boucle d'or et les trois ours, d'après les English Fairy Tales de Flora Annie Steel (1918), avec nos mots.</p><p>Boucle d'or entre dans la maison des trois ours et goûte leur bouillie, leurs chaises et leurs lits : trop chaud, trop froid, juste comme il faut.</p><p>Les ours rentrent, Boucle d'or se réveille, saute par la fenêtre et rentre chez elle. Demander d'abord, c'est mieux. Fais de beaux rêves.</p><p>Source: English Fairy Tales, Steel, Flora Annie Webster, 1847-1929: <a href="https://www.gutenberg.org/cache/epub/17034/pg17034-images.html">https://www.gutenberg.org/cache/epub/17034/pg17034-images.html</a></p><p>Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Carefree", "Call to Adventure", "Golly Gee", "Marty Gots a Plan", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)</p><p>Écrit et lu avec l'IA (OpenRouter · microsoft/mai-voice-2.1-flash).</p>]]></content:encoded>
+    <pubDate>Fri, 18 Dec 2026 21:00:08 +0000</pubDate>
+    <enclosure url="https://luongnv.com/once-upon-a-time-fr-media/2026-12-18_english-fairy-tales-fr.mp3?v=f1c00ffb" length="9715984" type="audio/mpeg"/>
+    <itunes:duration>607</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://luongnv.com/podcast/art/2026-12-18_english-fairy-tales/square.jpg"/>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-18_english-fairy-tales-fr/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-15_alice-s-adventures-in-wonderland-fr</guid>
     <title>Alice au pays des merveilles : histoire du soir pour enfants, notre version (d'après Lewis Carroll)</title>

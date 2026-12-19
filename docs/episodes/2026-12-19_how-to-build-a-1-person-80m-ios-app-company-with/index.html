@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Agents for iOS Apps: Build From 1-Star Reviews (Greg Isenberg) | Build Wiz AI Show</title>
+<meta name="description" content="Greg Isenberg&#x27;s guide to a one-person iOS app company with AI agents starts from apps people already pay for and complain about. Bob and Alice test his agent fleet against outside data.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="AI Agents for iOS Apps: Build From 1-Star Reviews (Greg Isenberg)">
+<meta property="og:description" content="Greg Isenberg&#x27;s guide to a one-person iOS app company with AI agents starts from apps people already pay for and complain about. Bob and Alice test his agent fleet against outside data.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Agents for iOS Apps: Build From 1-Star Reviews (Greg Isenberg)">
+<meta name="twitter:description" content="Greg Isenberg&#x27;s guide to a one-person iOS app company with AI agents starts from apps people already pay for and complain about. Bob and Alice test his agent fleet against outside data.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "AI Agents for iOS Apps: Build From 1-Star Reviews (Greg Isenberg)",
+ "description": "Greg Isenberg's guide to a one-person iOS app company with AI agents starts from apps people already pay for and complain about. Bob and Alice test his agent fleet against outside data.\n\nIn this episode:\n- One folder of agents, and a tester on another model\n- Bad reviews as the spec, then paywalls and trials\n- Content format fit, creators and agent departments\n\nSources: GREG ISENBERG (@gregisenberg); Apple; Lorelei Whitman; Sarah Perez; Nohé Hinniger-Foray, Gwendal Mognier and Alexandra Charikova\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT18M15S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/ai/"
+ },
+ "datePublished": "2026-12-19T01:17:02Z",
+ "timeRequired": "PT18M15S",
+ "isBasedOn": "https://x.com/gregisenberg/status/2134031580272238781"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 16px; }
+  .tags a { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.86); text-decoration: none; }
+  .tags a:hover { border-color: var(--accent); color: var(--accent); }
+  .tags a:focus-visible { border-radius: 999px; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../ai/">Build Wiz AI Show</a>
+  <h1 id="title">AI Agents for iOS Apps: Build From 1-Star Reviews (Greg Isenberg)</h1>
+  <p class="meta"><span class="dur">18 min</span> · <time datetime="2026-12-19T01:17:02Z">2026-12-19</time> · English</p>
+  <ul class="tags" aria-label="Tags"><li><a href="../../ai/?tag=ai-agents">AI Agents</a></li><li><a href="../../ai/?tag=greg-isenberg">Greg Isenberg</a></li><li><a href="../../ai/?tag=apple">Apple</a></li></ul>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Greg Isenberg&#x27;s guide to a one-person iOS app company with AI agents starts from apps people already pay for and complain about. Bob and Alice test his agent fleet against outside data.
+
+In this episode:
+- One folder of agents, and a tester on another model
+- Bad reviews as the spec, then paywalls and trials
+- Content format fit, creators and agent departments
+
+Sources: GREG ISENBERG (@gregisenberg); Apple; Lorelei Whitman; Sarah Perez; Nohé Hinniger-Foray, Gwendal Mognier and Alexandra Charikova
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../ai/#2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with.mp3" download="Build Wiz AI Show - AI Agents for iOS Apps Build From 1-Star Reviews (Greg Isenberg) (2026-12-19).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="AI Agents for iOS Apps: Build From 1-Star Reviews (Greg Isenberg)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Greg Isenberg&#x27;s guide to a one-person iOS app company with AI agents starts from apps people already pay for and complain about. Bob and Alice test his agent fleet against outside data.
+
+In this episode:
+- One folder of agents, and a tester on another model
+- Bad reviews as the spec, then paywalls and trials
+- Content format fit, creators and agent departments
+
+Sources: GREG ISENBERG (@gregisenberg); Apple; Lorelei Whitman; Sarah Perez; Nohé Hinniger-Foray, Gwendal Mognier and Alexandra Charikova
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://x.com/gregisenberg/status/2134031580272238781" rel="noopener">How to build a 1 person $80M iOS app company with AI agents (Claude, Gemini, ChatGPT etc)</a> by GREG ISENBERG (@gregisenberg)</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Bob:</strong> Can one person with a folder of AI agents run an iPhone app business that once needed a whole team?</p>
+    <p><strong>Alice:</strong> Greg Isenberg says the team behind one chat story app is just three people, running nine agent departments.</p>
+    <p><strong>Bob:</strong> And it all starts with one file of customer complaints? Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm the one asking. Alice, what are we reading?</p>
+    <p><strong>Alice:</strong> I'm Alice! It's Greg Isenberg's long X article on building a one-person iOS app company with AI agents, the guide he'd want if he were doing it alone, starting from zero.</p>
+    <p><strong>Bob:</strong> The headline mentions an app making 80 million dollars a year. Where does that come from?</p>
+    <p><strong>Alice:</strong> From Greg. The app is heyyyy, and he says its founder, Kenshi Arasaki, walked him through the setup. So that revenue is Greg's report, not a figure we can check.</p>
+    <p><strong>Bob:</strong> Got it: Greg's numbers, on Greg's word. So what's the big idea?</p>
+    <p><strong>Alice:</strong> Greg thinks the one-person version is here. A folder of agents finds an app people already pay for and complain about, turns the reviews into one file, then builds, tests, prices and grows a better app. You approve anything that spends money or goes to Apple.</p>
+    <p><strong>Bob:</strong> First, the fleet. What is it, for a total beginner?</p>
+    <p><strong>Alice:</strong> It's one folder on your Mac, with an AGENTS file of rules at the top and a short brief for each job: scout, researcher, builder, tester, pricing and growth. Each brief says what that agent is for, which files it reads and writes, and what it must ask you first.</p>
+    <p><strong>Bob:</strong> So how do six agents talk to each other?</p>
+    <p><strong>Alice:</strong> Picture a restaurant kitchen where nobody shouts: the order ticket travels from station to station. That's the fleet. The researcher writes a complaints file, the builder reads it, the tester checks the app against it, and growth turns it into hooks.</p>
+    <p><strong>Bob:</strong> Hold on, we've been here! In our Better AI Agents episode, Greg called memory a folder of plain text files your agent reads before it does anything.</p>
+    <p><strong>Alice:</strong> Same author, same instinct. On models, Greg says don't overthink it: Claude Code or Codex for the builder, because both connect straight to Xcode, Apple's free tool for making apps. Apple's own post talks up the flexibility to work with the model that best fits your project.</p>
+    <p><strong>Bob:</strong> And who checks the builder's work?</p>
+    <p><strong>Alice:</strong> A different model, since models go easy on their own work. It's like proofreading your own essay: you read what you meant, so you skim right past the typo.</p>
+    <p><strong>Bob:</strong> Ha, models going easy on themselves. Relatable! Okay, so what do I need before any of this works?</p>
+    <p><strong>Alice:</strong> You need a Mac, because Xcode only runs on a Mac. Then the Apple Developer Program, 99 dollars a year, which lets you use TestFlight and publish to the App Store.</p>
+    <p><strong>Bob:</strong> Quick one for beginners: what's TestFlight?</p>
+    <p><strong>Alice:</strong> Apple's way to share your app with outside testers before launch. You get a public link, and Apple allows up to 10,000 outside testers once your first build passes its beta review.</p>
+    <p><strong>Bob:</strong> And how does the agent get inside Xcode?</p>
+    <p><strong>Alice:</strong> Through a bridge. Apple's newsroom post on Xcode 26.3 says Xcode makes its capabilities available through the Model Context Protocol, or MCP, an open standard for using any compatible agent or tool with Xcode.</p>
+    <p><strong>Bob:</strong> MCP. I keep hearing it. What is it, really?</p>
+    <p><strong>Alice:</strong> Remember our B2A Economy episode? Lena put it this way: think of it as one plug shape for every socket. Xcode offers the socket, and Claude Code, Codex or Cursor bring the plug.</p>
+    <p><strong>Bob:</strong> Then he says to install skills. What's a skill?</p>
+    <p><strong>Alice:</strong> A small instruction file that teaches your agent to do one thing well. The models learned Swift from old code, so left alone they write apps the way people did in 2021. Imagine a great cook with an old cookbook: a skill is today's recipe card taped inside the cupboard.</p>
+    <p><strong>Bob:</strong> Now the scout. Why not just start with an idea?</p>
+    <p><strong>Alice:</strong> He'd start where people already pay for something they don't like. Apps that launched before 2020 still bring in 69 percent of all subscription revenue, and Lorelei Whitman's summary of RevenueCat's report agrees: older apps still dominate revenue share.</p>
+    <p><strong>Bob:</strong> Sixty-nine percent in old apps. Wow.</p>
+    <p><strong>Alice:</strong> So the scout opens Appfigures or Sensor Tower, sorts a category by revenue, and looks for three things in one app: real revenue, a rating under 3.5, and no update in 6 months or more.</p>
+    <p><strong>Bob:</strong> Why do those three need to line up?</p>
+    <p><strong>Alice:</strong> Picture a bakery with a long queue and stale bread, where the owner stopped showing up. People keep paying and grumbling, and nobody's listening. That's the app the scout hunts.</p>
+    <p><strong>Bob:</strong> Okay, so I open the fresh bakery across the street. Can the agent make the shortlist for me?</p>
+    <p><strong>Alice:</strong> It can do the first pass, but the revenue figures in these tools are estimates. And add one line: "tell me which of these looks tempting but is probably a trap, and why." Agents like to agree with you.</p>
+    <p><strong>Bob:</strong> So we've got a candidate. What does the researcher do?</p>
+    <p><strong>Alice:</strong> It reads the reviews, because the App Store already has the complaints written down. A free open source tool pulls them, and the agent clusters the 1 and 2 star reviews into the top 5 complaints, each with real quotes, in one complaints file.</p>
+    <p><strong>Bob:</strong> And why does one file matter so much?</p>
+    <p><strong>Alice:</strong> Think of a tailor who measures you before cutting any cloth. The reviews are the measurements: the complaints file tells the agent what to build, then becomes your test list, your App Store screenshots and the first line of your videos.</p>
+    <p><strong>Bob:</strong> Are all complaints equally useful?</p>
+    <p><strong>Alice:</strong> Product complaints are the best kind, because you can answer them with a design decision. If the reviews are mostly happy, or only about price, pick the next app.</p>
+    <p><strong>Bob:</strong> Can I test demand before writing any code?</p>
+    <p><strong>Alice:</strong> Post about it before it exists: 5 TikTok slideshows of 3 slides, starting with the problem in the customer's own words. Then read the comments: if strangers ask "what app is this?", people want it.</p>
+    <p><strong>Bob:</strong> Now we build. Is that really the quick part now?</p>
+    <p><strong>Alice:</strong> Greg says it is. His prompt says: before you build any screen, tell me which complaint it answers. And after every change, the agent runs the app in the simulator, takes a screenshot and checks it.</p>
+    <p><strong>Bob:</strong> Why does that last part matter so much?</p>
+    <p><strong>Alice:</strong> Greg says agents got good at iOS this year because they can now see the app running. Apple's post says the same: agents can verify their work visually by capturing Xcode Previews and iterating through builds and fixes.</p>
+    <p><strong>Bob:</strong> And the AI look? Purple gradients everywhere?</p>
+    <p><strong>Alice:</strong> Exactly: purple gradients, cards inside cards. The fix is a taste folder with screenshots of apps you love, one line each on why. It's like showing your hairdresser a photo instead of saying make it nice: agents match a reference far better than the word clean.</p>
+    <p><strong>Bob:</strong> What makes my app better than the old one, not just newer?</p>
+    <p><strong>Alice:</strong> AI that runs on the phone, for one: Apple's Foundation Models framework works offline, nothing the user types leaves the phone, and you don't pay for inference. It's small, about 4,000 tokens at once, so a receipt, not a 40 page PDF.</p>
+    <p><strong>Bob:</strong> Then the tester. Why not just trust the builder?</p>
+    <p><strong>Alice:</strong> Because an agent will tell you the app works, and testing is how you find out if that's true. Greg uses Maestro, an open source tool, to write one test per complaint. If people said the old app loses their data, the test adds something, closes the app, reopens it and checks.</p>
+    <p><strong>Bob:</strong> So every complaint becomes its own check.</p>
+    <p><strong>Alice:</strong> Think of each test as a smoke alarm wired to one old complaint. Then find real people in those Reddit threads, be upfront about why you built it, and invite them to try it free. You only need 20.</p>
+    <p><strong>Bob:</strong> Sam, you've been itching to jump in on the build side.</p>
+    <p><strong>Sam:</strong> I have. Hinniger-Foray and colleagues, on the Escape blog, analyzed over 5,600 publicly available apps built with vibe coding platforms. They found more than 2,000 vulnerabilities, over 400 exposed secrets, and 175 instances of personal data, including medical records.</p>
+    <p><strong>Bob:</strong> Ouch. But those were web apps, not iPhone apps, right?</p>
+    <p><strong>Sam:</strong> Right, mostly from one platform, Lovable, so it's not an iOS study. Their point is that inexperienced users are creating fresh risks. The platform can draft security rules, but they say it's vital for users to review them by hand.</p>
+    <p><strong>Bob:</strong> So what should a solo builder who isn't an engineer take from that?</p>
+    <p><strong>Sam:</strong> Hinniger-Foray and colleagues call their results lower-bound estimates, and most weaknesses were reachable without logging in. So someone has to review the security rules by hand before an app goes live.</p>
+    <p><strong>Bob:</strong> Money time. What's a subscription, and what's a paywall?</p>
+    <p><strong>Alice:</strong> A subscription is a plan that renews, weekly, monthly or yearly. The paywall is the screen that asks you to pay, showing the real price and how it renews. Greg has RevenueCat handle the subscription and Superwall test paywall versions without an app update.</p>
+    <p><strong>Bob:</strong> When should the paywall show up?</p>
+    <p><strong>Alice:</strong> Right after the first win, never on launch: the moment the app does what they came for, like scanning the document. It's like a free sample at the cheese counter: one taste, then the price. Whitman's summary backs the timing: if you don't deliver an aha moment in the first 60 minutes, the subscriber is already gone.</p>
+    <p><strong>Bob:</strong> Shouldn't it be easy to skip, though, to be nice?</p>
+    <p><strong>Alice:</strong> Greg says no. In RevenueCat's 2026 report, apps with a hard paywall converted about 5 times better than freemium apps by day 35, roughly 10.7 percent against 2.1. Whitman's summary adds that a year later the retention gap was statistically negligible, 28 percent against 27.</p>
+    <p><strong>Bob:</strong> And trials? Three days, a week?</p>
+    <p><strong>Alice:</strong> Start with a 3 day trial and test a longer one. Trials of 17 days or more turned paid about 42 percent of the time, against about 25 for short ones. Whitman's summary adds that about 55 percent of 3-day trial cancellations happen on day zero, so "your 3-day trial is actually a 1-hour trial."</p>
+    <p><strong>Bob:</strong> A one-hour trial. That's brutal! Maya, you looked at AI apps. Does adding AI help them earn?</p>
+    <p><strong>Maya:</strong> Hi, Bob. Sarah Perez reported in TechCrunch on RevenueCat's 2026 data: AI-powered apps convert trials to paid 52 percent better than non-AI apps. But people cancel their annual subscriptions 30 percent faster than with non-AI apps, at the median.</p>
+    <p><strong>Bob:</strong> So AI sells the app, but doesn't keep the customer?</p>
+    <p><strong>Maya:</strong> That's the report's takeaway: AI can drive strong early monetization, but these apps struggle to sustain their value over time. It's like a flashy shop window that pulls people in, while the shelves behind it decide whether they come back.</p>
+    <p><strong>Bob:</strong> Growth. Greg says a year after launch the typical new subscription app makes about 72 dollars a month?</p>
+    <p><strong>Alice:</strong> That's his number. His big idea is content format fit: one way of showing your app that works again and again, even when someone else makes their own version.</p>
+    <p><strong>Bob:</strong> Content format fit. Unpack that for me.</p>
+    <p><strong>Alice:</strong> Think of a knock-knock joke: the shape does the work, so it lands whoever tells it. Greg credits Victor Guo, who runs the creator program at Composio, with the idea that your real competition is every other video in the same format.</p>
+    <p><strong>Bob:</strong> How do I spot a format that's working?</p>
+    <p><strong>Alice:</strong> Outliers: 1,000,000 views from an account with 1,000 followers tells you the format did the work. So every Monday, the growth agent pulls about 100 recent videos in your niche and groups the outliers by format.</p>
+    <p><strong>Bob:</strong> And how do I know I've found fit?</p>
+    <p><strong>Alice:</strong> The same format works 3 times in a row, comments ask what the app is, and trial starts move. Then hand it to 10 small creators, each on a fresh account that only posts about your app.</p>
+    <p><strong>Bob:</strong> That's a LOT of knock-knock jokes. Theo, is the App Store getting crowded too?</p>
+    <p><strong>Theo:</strong> Very. Sarah Perez reported in TechCrunch that Appfigures counted worldwide app releases up 60 percent year over year in the first quarter of 2026. On the iOS App Store alone it was 80 percent, and the working hypothesis is that tools like Claude Code or Replit could be behind it.</p>
+    <p><strong>Bob:</strong> So the fleet is cheap for everyone, including my competition.</p>
+    <p><strong>Theo:</strong> Exactly. Picture a market street where the rent just dropped: new stalls open everywhere, and not all of them are honest. Perez notes Apple rejected more than 320,000 submissions in 2024 as spam, copies of other apps, or misleading.</p>
+    <p><strong>Bob:</strong> Which is why Greg won't pay for ads until a video wins on its own?</p>
+    <p><strong>Alice:</strong> Right, and paid is where a fleet helps most. Greg says top mobile game studios test 3,000 to 5,000 video ads a month with whole buildings of people. The heyyyy team launches about 3,000 a month with 3 people, because an agent department writes, makes and tests them.</p>
+    <p><strong>Bob:</strong> After launch, that's a lot for one person. How does Greg cope?</p>
+    <p><strong>Alice:</strong> He turns the fleet into departments, copied from Kenshi's team: according to Greg, 3 people run heyyyy with 9 agent departments, each in its own Slack channel. It costs them about 1,700 dollars a day in models, which they figure buys the work of close to 60 people.</p>
+    <p><strong>Bob:</strong> Phew. My coffee budget suddenly feels tiny.</p>
+    <p><strong>Alice:</strong> You won't spend that, Greg says: start on the subscription you already pay for. A department has skills, memory, a way to learn from feedback, a model picked for the work, and a schedule.</p>
+    <p><strong>Bob:</strong> How many departments does a new app need?</p>
+    <p><strong>Alice:</strong> Three: one reads everything customers say, one handles content, one looks after the store. But expect bad work at first. Imagine training a new barista: you don't just say wrong, you explain why the milk burned and the rule behind it.</p>
+    <p><strong>Bob:</strong> And how long until they're actually good?</p>
+    <p><strong>Alice:</strong> On the heyyyy team it took about 6 rounds to get passable work, and about 20 before a department beat them at its narrow job. Remove checks one at a time as a department earns trust, but always keep one on anything that publishes or spends money.</p>
+    <p><strong>Bob:</strong> My turn to push back. The 80 million dollars a year, the 3,000 ads a month, the work of 60 people: that's all Greg passing on what Kenshi told him, right?</p>
+    <p><strong>Alice:</strong> Right, in my view those are a founder's own numbers, not audited ones. Greg himself says many of us probably won't build an app that big. The team that did had spent more than a decade making mobile games, and the agents amplified what they knew.</p>
+    <p><strong>Bob:</strong> So it's survivorship. We hear about the winner, not all the apps that flopped.</p>
+    <p><strong>Alice:</strong> Whitman's summary of RevenueCat's data points that way too: the top 25 percent of subscription apps grew monthly revenue by 80 percent or more. The bottom 25 percent shrank by more than 33, and she writes that "the rich get richer, and indie developers struggle to stay afloat."</p>
+    <p><strong>Bob:</strong> And his feel-good number at the end: two thousand people paying fifty dollars a year is a hundred thousand dollars?</p>
+    <p><strong>Alice:</strong> That's Greg's arithmetic, and he says it's before Apple's cut. In my view it says nothing about costs either: creators, ads, models, your time. Whitman also notes experienced developers still have an edge, stamina: they know how to maintain an app and build trust with an audience.</p>
+    <p><strong>Bob:</strong> Fair. So the fleet multiplies what you know, it doesn't replace it.</p>
+    <p><strong>Alice:</strong> That's Greg's own line: the agents are an amplifier, and they still need someone with taste.</p>
+    <p><strong>Bob:</strong> Time for Builder's Corner. Alice, what's one thing a listener can try this week?</p>
+    <p><strong>Alice:</strong> Be your own scout and researcher. Pick one app with real revenue, a rating under 3.5 and no update in 6 months, then have an agent cluster its 1 and 2 star reviews into the top 5 complaints with real quotes, saved to one file.</p>
+    <p><strong>Bob:</strong> And how do I know it's worth building?</p>
+    <p><strong>Alice:</strong> Read the 3 star reviews for what's missing, then sort the complaints. If they're mostly about price, move on; if they're about the product, you've got the one file that runs everything.</p>
+    <p><strong>Bob:</strong> Let me recap. One folder, one brief per agent, and a different model checking the builder's work.</p>
+    <p><strong>Alice:</strong> And one complaints file that drives the build, the tests and the screenshots. Then a paywall right after the first win, with the annual plan as the default.</p>
+    <p><strong>Bob:</strong> And on growth, the one habit to keep?</p>
+    <p><strong>Alice:</strong> Find content format fit before you spend on ads, and keep score in a formats file the agent updates every day. After launch, coach a few departments with feedback that explains why.</p>
+    <p><strong>Bob:</strong> What's still open for you after all this?</p>
+    <p><strong>Alice:</strong> Whether the solo version works without a decade of mobile games behind it, as Greg himself flags. And whether AI apps can keep subscribers, since the TechCrunch report says they struggle to retain them.</p>
+    <p><strong>Bob:</strong> And with so many new apps arriving, can a newcomer still get found?</p>
+    <p><strong>Alice:</strong> This episode is based on Greg Isenberg's X article on building a one-person iOS app company with AI agents. Thanks to Apple for its newsroom post on Xcode, Lorelei Whitman at RevenueCat, Sarah Perez at TechCrunch for two reports, and Nohé Hinniger-Foray and colleagues at Escape.</p>
+    <p><strong>Bob:</strong> Pick one app people pay for and complain about, and read its reviews tonight. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with/", "title": "AI Agents for iOS Apps: Build From 1-Star Reviews (Greg Isenberg)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with", "episode_title": "AI Agents for iOS Apps: Build From 1-Star Reviews (Greg Isenberg)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with", "title": "AI Agents for iOS Apps: Build From 1-Star Reviews (Greg Isenberg)", "summary": ["Can one person run an iPhone app business with AI agents? Greg Isenberg's X guide says start from apps people pay for and complain about.", "Bob and Alice unpack his agent fleet: one folder, a brief per agent, a complaints file built from 1-star reviews, a tester on another model, paywalls and format fit.", "Guests weigh TechCrunch reports on AI app churn and the App Store surge, and Escape's scan of vibe-coded apps; Apple and RevenueCat explain the rest."], "description": "Greg Isenberg's guide to a one-person iOS app company with AI agents starts from apps people already pay for and complain about. Bob and Alice test his agent fleet against outside data.\n\nIn this episode:\n- One folder of agents, and a tester on another model\n- Bad reviews as the spec, then paywalls and trials\n- Content format fit, creators and agent departments\n\nSources: GREG ISENBERG (@gregisenberg); Apple; Lorelei Whitman; Sarah Perez; Nohé Hinniger-Foray, Gwendal Mognier and Alexandra Charikova\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "How to build a 1 person $80M iOS app company with AI agents (Claude, Gemini, ChatGPT etc)", "author": "GREG ISENBERG (@gregisenberg)", "url": "https://x.com/gregisenberg/status/2134031580272238781", "kind": "x"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>

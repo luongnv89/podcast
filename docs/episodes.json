@@ -24,7 +24,7 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-19T05:11:39Z",
+  "updated": "2026-12-19T08:29:18Z",
   "episodes": [
     {
       "id": "2026-12-19_morning-edition-saturday-19-december-2026",
@@ -77,6 +77,226 @@
         "LLMs",
         "OpenAI",
         "Meta"
+      ]
+    },
+    {
+      "id": "2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with",
+      "title": "AI Agents for iOS Apps: Build From 1-Star Reviews (Greg Isenberg)",
+      "summary": [
+        "Can one person run an iPhone app business with AI agents? Greg Isenberg's X guide says start from apps people pay for and complain about.",
+        "Bob and Alice unpack his agent fleet: one folder, a brief per agent, a complaints file built from 1-star reviews, a tester on another model, paywalls and format fit.",
+        "Guests weigh TechCrunch reports on AI app churn and the App Store surge, and Escape's scan of vibe-coded apps; Apple and RevenueCat explain the rest."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-19T01:17:02Z",
+      "duration_s": 1095.23,
+      "size_bytes": 17524806,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with.mp3",
+      "audio_sha256": "704c02d3265b8272caef76ad27d021b9f4886a0cf2fe231925222d6d72b806d9",
+      "transcript": "episodes/2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "How to build a 1 person $80M iOS app company with AI agents (Claude, Gemini, ChatGPT etc)",
+        "author": "GREG ISENBERG (@gregisenberg)",
+        "url": "https://x.com/gregisenberg/status/2134031580272238781",
+        "published": "2026-12-18T21:02:31Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "How to build a 1 person $80M iOS app company with AI agents (Claude, Gemini, ChatGPT etc)",
+          "author": "GREG ISENBERG (@gregisenberg)",
+          "url": "https://x.com/gregisenberg/status/2134031580272238781"
+        },
+        {
+          "title": "Xcode 26.3 unlocks the power of agentic coding",
+          "author": "Apple",
+          "url": "https://www.apple.com/newsroom/2026/02/xcode-26-point-3-unlocks-the-power-of-agentic-coding/"
+        },
+        {
+          "title": "The State of Subscription Apps in 10 minutes: lessons, trends, and benchmarks for 2026 | RevenueCat",
+          "author": "Lorelei Whitman",
+          "url": "https://www.revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026"
+        },
+        {
+          "title": "AI-powered apps struggle with long-term retention, new report shows | TechCrunch",
+          "author": "Sarah Perez",
+          "url": "https://techcrunch.com/2026/03/10/ai-powered-apps-struggle-with-long-term-retention-new-report-shows/"
+        },
+        {
+          "title": "The App Store is booming again, and AI may be why | TechCrunch",
+          "author": "Sarah Perez",
+          "url": "https://techcrunch.com/2026/04/18/the-app-store-is-booming-again-and-ai-may-be-why/"
+        },
+        {
+          "title": "Methodology: 2k+ Vulnerabilities in Vibe-Coded Apps",
+          "author": "Nohé Hinniger-Foray, Gwendal Mognier and Alexandra Charikova",
+          "url": "https://escape.tech/blog/methodology-how-we-discovered-vulnerabilities-apps-built-with-vibe-coding"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Sam",
+          "presents": [
+            "Methodology: 2k+ Vulnerabilities in Vibe-Coded Apps"
+          ]
+        },
+        {
+          "name": "Maya",
+          "presents": [
+            "AI-powered apps struggle with long-term retention, new report shows | TechCrunch"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "The App Store is booming again, and AI may be why | TechCrunch"
+          ]
+        }
+      ],
+      "description": "Greg Isenberg's guide to a one-person iOS app company with AI agents starts from apps people already pay for and complain about. Bob and Alice test his agent fleet against outside data.\n\nIn this episode:\n- One folder of agents, and a tester on another model\n- Bad reviews as the spec, then paywalls and trials\n- Content format fit, creators and agent departments\n\nSources: GREG ISENBERG (@gregisenberg); Apple; Lorelei Whitman; Sarah Perez; Nohé Hinniger-Foray, Gwendal Mognier and Alexandra Charikova\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI Agents for iOS Apps Build From 1-Star Reviews (Greg Isenberg) (2026-12-19).mp3",
+      "tags": [
+        "AI Agents",
+        "Greg Isenberg",
+        "Apple"
+      ]
+    },
+    {
+      "id": "2026-12-18_english-fairy-tales-fr",
+      "title": "Boucle d'or et les trois ours : histoire du soir pour enfants, notre version (d'après Flora Annie Steel)",
+      "summary": [
+        "Une version douce pour le coucher de Boucle d'or et les trois ours, d'après les English Fairy Tales de Flora Annie Steel (1918), avec nos mots.",
+        "Boucle d'or entre dans la maison des trois ours et goûte leur bouillie, leurs chaises et leurs lits : trop chaud, trop froid, juste comme il faut.",
+        "Les ours rentrent, Boucle d'or se réveille, saute par la fenêtre et rentre chez elle. Demander d'abord, c'est mieux. Fais de beaux rêves."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "fr",
+      "format": "bedtime-story",
+      "published": "2026-12-18T21:00:08Z",
+      "duration_s": 607.12,
+      "size_bytes": 9715984,
+      "audio": "https://luongnv.com/once-upon-a-time-fr-media/2026-12-18_english-fairy-tales-fr.mp3",
+      "audio_sha256": "f1c00ffb16fe35f52fc10a39193617a2afddb5d029e24af8996fbe67af105290",
+      "transcript": "episodes/2026-12-18_english-fairy-tales-fr/transcript.vtt",
+      "voices": "OpenRouter · microsoft/mai-voice-2.1-flash",
+      "source": {
+        "title": "English Fairy Tales",
+        "author": "Steel, Flora Annie Webster, 1847-1929",
+        "url": "https://www.gutenberg.org/cache/epub/17034/pg17034-images.html",
+        "published": "2005-11-09",
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Carefree\", \"Call to Adventure\", \"Golly Gee\", \"Marty Gots a Plan\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-18_english-fairy-tales",
+      "image": {
+        "square": "art/2026-12-18_english-fairy-tales/square.jpg",
+        "wide": "art/2026-12-18_english-fairy-tales/wide.jpg",
+        "thumb": "art/2026-12-18_english-fairy-tales/thumb.jpg",
+        "alt": "Pencil drawing of Goldilocks, a girl with golden curls in a pink dress and white apron, holding the little wee bowl of porridge beside a table with a middle-sized bowl and a steaming great big bowl, in the three bears' kitchen."
+      },
+      "description": "Boucle d'or et les trois ours, d'après Flora Annie Steel (English Fairy Tales), notre version pour le soir : une petite fille entre chez trois ours gentils. Un conte tout doux.\n\nDans cet épisode :\n- Bouillie, chaises et lits en trois tailles\n- Trois ours, trois voix\n- Une douce leçon : frapper, demander, dire pardon\n\nSources : Flora Annie Steel, English Fairy Tales (1918), Project Gutenberg\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Boucle d'or et les trois ours histoire du soir pour enfants, notre version (d'après Flora Annie Steel) (2026-12-18).mp3",
+      "tags": [
+        "Joseph Jacobs",
+        "Fairy Tale"
+      ]
+    },
+    {
+      "id": "2026-12-18_english-fairy-tales-vi",
+      "title": "Cô bé tóc vàng và ba chú gấu: truyện kể trước giờ ngủ cho bé, bản kể lại (theo Flora Annie Steel)",
+      "summary": [
+        "Cô bé tóc vàng và ba chú gấu, theo English Fairy Tales của Flora Annie Steel (1918), kể lại nhẹ nhàng cho giờ đi ngủ bằng lời của chúng tôi.",
+        "Cô bé tóc vàng vào nhà ba chú gấu trong rừng, nếm cháo, ngồi ghế, nằm giường: quá nóng, quá nguội, rồi vừa khéo.",
+        "Ba chú gấu về nhà, cô bé tỉnh dậy, nhảy qua cửa sổ và chạy về với mẹ. Nhớ hỏi trước bé nhé. Chúc bé ngủ ngon."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "vi",
+      "format": "bedtime-story",
+      "published": "2026-12-18T20:54:41Z",
+      "duration_s": 476.204,
+      "size_bytes": 7621190,
+      "audio": "https://luongnv.com/once-upon-a-time-vi-media/2026-12-18_english-fairy-tales-vi.mp3",
+      "audio_sha256": "98ae5f7d5a3fb2afc33f219082a1bbd5987eff38e1c9038034376f9811092cc4",
+      "transcript": "episodes/2026-12-18_english-fairy-tales-vi/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "English Fairy Tales",
+        "author": "Steel, Flora Annie Webster, 1847-1929",
+        "url": "https://www.gutenberg.org/cache/epub/17034/pg17034-images.html",
+        "published": "2005-11-09",
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Carefree\", \"Call to Adventure\", \"Golly Gee\", \"Marty Gots a Plan\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-18_english-fairy-tales",
+      "image": {
+        "square": "art/2026-12-18_english-fairy-tales/square.jpg",
+        "wide": "art/2026-12-18_english-fairy-tales/wide.jpg",
+        "thumb": "art/2026-12-18_english-fairy-tales/thumb.jpg",
+        "alt": "Pencil drawing of Goldilocks, a girl with golden curls in a pink dress and white apron, holding the little wee bowl of porridge beside a table with a middle-sized bowl and a steaming great big bowl, in the three bears' kitchen."
+      },
+      "description": "Cô bé tóc vàng và ba chú gấu, theo English Fairy Tales của Flora Annie Steel, kể lại bằng lời của chúng tôi cho giờ đi ngủ: một cô bé vào nhà ba chú gấu hiền lành khi các chú đi dạo. Một câu chuyện thật êm.\n\nTrong tập này:\n- Cháo, ghế và giường đủ ba cỡ\n- Giọng của Gấu Bự, Gấu Vừa và Gấu Nhỏ xíu\n- Bài học nhỏ: gõ cửa, hỏi trước, nói xin lỗi\n\nNguồn: Flora Annie Steel, English Fairy Tales (1918), Project Gutenberg\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Cô bé tóc vàng và ba chú gấu truyện kể trước giờ ngủ cho bé, bản kể lại (theo Flora Annie Steel) (2026-12-18).mp3",
+      "tags": [
+        "Joseph Jacobs",
+        "Fairy Tale"
+      ]
+    },
+    {
+      "id": "2026-12-18_english-fairy-tales",
+      "title": "Goldilocks and the Three Bears: Bedtime Story for Kids, Our Retelling (after Flora Annie Steel)",
+      "summary": [
+        "A gentle bedtime retelling of Goldilocks and the Three Bears, from Flora Annie Steel's English Fairy Tales (1918), in our own words.",
+        "Goldilocks finds the three bears' house in the wood and tries their porridge, their chairs and their beds: too hot, too cold, just right.",
+        "The bears come home, Goldilocks wakes, jumps out of the window and runs home, and we learn to ask first. Sweet dreams."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "en",
+      "format": "bedtime-story",
+      "published": "2026-12-18T20:43:34Z",
+      "duration_s": 490.356,
+      "size_bytes": 7847696,
+      "audio": "https://luongnv.com/once-upon-a-time-en-media/2026-12-18_english-fairy-tales.mp3",
+      "audio_sha256": "f4f1f3ec2b8b8af48523662836f51e84bd46f81996beb3e669458e9a18b67aa8",
+      "transcript": "episodes/2026-12-18_english-fairy-tales/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "English Fairy Tales",
+        "author": "Steel, Flora Annie Webster, 1847-1929",
+        "url": "https://www.gutenberg.org/cache/epub/17034/pg17034-images.html",
+        "published": "2005-11-09",
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Carefree\", \"Call to Adventure\", \"Golly Gee\", \"Marty Gots a Plan\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-18_english-fairy-tales",
+      "image": {
+        "square": "art/2026-12-18_english-fairy-tales/square.jpg",
+        "wide": "art/2026-12-18_english-fairy-tales/wide.jpg",
+        "thumb": "art/2026-12-18_english-fairy-tales/thumb.jpg",
+        "alt": "Pencil drawing of Goldilocks, a girl with golden curls in a pink dress and white apron, holding the little wee bowl of porridge beside a table with a middle-sized bowl and a steaming great big bowl, in the three bears' kitchen."
+      },
+      "description": "Goldilocks and the Three Bears, from Flora Annie Steel's English Fairy Tales, retold in our own words for bedtime: a little girl walks into the house of three kind bears. A cosy, gentle tale.\n\nIn this episode:\n- Porridge, chairs and beds: too hot, too cold, just right\n- Three bears, three voices\n- A gentle lesson: knock, ask first, say sorry\n\nSources: Flora Annie Steel, English Fairy Tales (1918), Project Gutenberg\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Goldilocks and the Three Bears Bedtime Story for Kids, Our Retelling (after Flora Annie Steel) (2026-12-18).mp3",
+      "tags": [
+        "Joseph Jacobs",
+        "Fairy Tale"
       ]
     },
     {
