@@ -7,7 +7,7 @@
   <description>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Fri, 18 Dec 2026 05:12:27 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 05:11:39 +0000</lastBuildDate>
   <itunes:author>AI Gazette Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,29 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-19_morning-edition-saturday-19-december-2026</guid>
+    <title>Anthropic Blocks Pretraining Research, Gemini Helium | AI Daily 19 Dec</title>
+    <link>https://luongnv.com/podcast/?tab=daily#2026-12-19_morning-edition-saturday-19-december-2026</link>
+    <description>Anthropic's next Opus model will block LLM pretraining research, and released Claude models are already trained to improve more slowly at it.
+
+Google's Gemini Helium, OpenAI's GPT-Live-1.2 and Meta's open Muse Glimmer 1.5 lead a busy day for models.
+
+LiteLLM patched critical gateway flaws: builders running its proxy should check their version.
+
+Sources:
+- The AI Gazette, morning edition, Saturday 19 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-19-morning.html)
+- The AI Gazette, afternoon edition, Friday 18 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-18-afternoon.html)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Anthropic's next Opus model will block LLM pretraining research, and released Claude models are already trained to improve more slowly at it.</p><p>Google's Gemini Helium, OpenAI's GPT-Live-1.2 and Meta's open Muse Glimmer 1.5 lead a busy day for models.</p><p>LiteLLM patched critical gateway flaws: builders running its proxy should check their version.</p><p>Sources:</p><ul><li>The AI Gazette, morning edition, Saturday 19 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-19-morning.html">https://luongnv.com/news/reports/2026-12-19-morning.html</a></li><li>The AI Gazette, afternoon edition, Friday 18 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-18-afternoon.html">https://luongnv.com/news/reports/2026-12-18-afternoon.html</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 05:08:27 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-19_morning-edition-saturday-19-december-2026.mp3?v=38a07f2a" length="7717399" type="audio/mpeg"/>
+    <itunes:duration>482</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-19_morning-edition-saturday-19-december-2026/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-18_morning-edition-friday-18-december-2026</guid>
     <title>Mistral 5 Flash Goes Open, Claude's Biology Guesses | AI Daily 18 Dec</title>

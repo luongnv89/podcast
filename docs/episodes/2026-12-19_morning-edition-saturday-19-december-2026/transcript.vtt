@@ -1,0 +1,245 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.764
+<v Alice>Anthropic says its next Opus model will refuse one kind of AI research. Which kind, and why?
+
+2
+00:00:08.064 --> 00:00:14.377
+<v Bob>Plus a verified language with bugs on day one, and a gateway flaw rated 9.9 out of 10.
+
+3
+00:00:18.677 --> 00:00:30.911
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and this is our daily edition: the AI news of the last day, in about eight minutes.
+
+4
+00:00:31.211 --> 00:00:39.730
+<v Bob>And I'm Bob. Every story today comes from The AI Gazette, this morning's edition and yesterday afternoon's. Six stories. Let's go.
+
+5
+00:00:40.030 --> 00:00:43.324
+<v Alice>Six stories on a Saturday morning. Coffee's ready?
+
+6
+00:00:43.624 --> 00:00:44.853
+<v Bob>Second cup already.
+
+7
+00:00:45.153 --> 00:00:49.423
+<v Alice>Lead story. What exactly will Claude refuse to do?
+
+8
+00:00:49.723 --> 00:01:03.141
+<v Bob>Anthropic co-founder Sam McCandlish wrote that, starting with its next Opus model, Claude will block work on LLM pretraining data, tokenizers, model architectures, optimizers and scaling. At all model sizes.
+
+9
+00:01:03.441 --> 00:01:06.387
+<v Alice>So what happens when a researcher hits that wall?
+
+10
+00:01:06.687 --> 00:01:23.001
+<v Bob>The block is visible. In Anthropic's apps, the work falls back to an earlier Claude model, and API developers can opt in to that fallback. Think of it as a library that keeps one shelf locked, but tells you so and hands you an older edition. You know where you stand, and you still get an answer.
+
+11
+00:01:23.301 --> 00:01:25.608
+<v Alice>And the models already out there?
+
+12
+00:01:25.908 --> 00:01:43.500
+<v Bob>Here's the surprise. Since Claude Fable 5.2, released models have been trained to improve more slowly at developing pretraining methods, architectures and kernels. Anthropic says Fable 5.2 scored within noise of an unchanged version on coding and traditional machine-learning tests.
+
+13
+00:01:43.800 --> 00:01:45.430
+<v Alice>Why do this at all?
+
+14
+00:01:45.730 --> 00:02:03.897
+<v Bob>Anthropic says AI can now find compute multipliers, algorithmic gains that cut the chips needed to train a model, and these spread easily. It says that could let dangerous models spread, outpace human control, or help China catch up. Its own internal research models don't have these limits.
+
+15
+00:02:04.197 --> 00:02:08.165
+<v Alice>And in the same window, a safety researcher quit DeepMind?
+
+16
+00:02:08.465 --> 00:02:23.432
+<v Bob>Yes. Neel Nanda, who ran Google DeepMind's mechanistic interpretability team, announced his resignation on X. He wrote that he doesn't think the field is on track to solve AI safety or interpretability in time, and that AI is going too fast.
+
+17
+00:02:23.732 --> 00:02:27.516
+<v Alice>Story two. Google replaced its cheap model already?
+
+18
+00:02:27.816 --> 00:02:41.582
+<v Bob>Google released Gemini Helium, a fast, low-cost model for high-volume work and coding sub-agents. Same API rate as Gemini 4 Hydrogen, which launched about a month ago: 1.50 dollars per million input tokens.
+
+19
+00:02:41.882 --> 00:02:44.318
+<v Alice>So what's new, if the price isn't?
+
+20
+00:02:44.618 --> 00:02:59.539
+<v Bob>Google says Helium matches Hydrogen's top intelligence score while using over 40 percent fewer output tokens. Imagine a taxi with the same fare per mile, but a driver who knows a shorter route. Same price per token, fewer tokens, so a smaller bill.
+
+21
+00:02:59.839 --> 00:03:02.503
+<v Alice>And I hear it has no version number?
+
+22
+00:03:02.803 --> 00:03:10.822
+<v Bob>None. A Google spokesperson told Ars Technica that Gemini is dropping version numbers entirely, to make it easier to pick the right model.
+
+23
+00:03:11.122 --> 00:03:14.451
+<v Alice>Finally! I could never keep them straight.
+
+24
+00:03:14.751 --> 00:03:18.173
+<v Alice>Story three. ChatGPT can watch now?
+
+25
+00:03:18.473 --> 00:03:32.913
+<v Bob>OpenAI released GPT-Live-1.2, a voice model with native full-duplex video. In a ChatGPT voice conversation, it processes speech and frames from the phone camera or a shared phone screen, while it talks.
+
+26
+00:03:33.213 --> 00:03:35.950
+<v Alice>Full-duplex. Explain that one?
+
+27
+00:03:36.250 --> 00:03:53.377
+<v Bob>It's like a phone call instead of a walkie-talkie. Nobody has to say over. Here, the model listens, watches and talks at the same time. And developers get it too, video included, in the OpenAI API, with a new speech eagerness setting that controls how quickly it replies.
+
+28
+00:03:53.677 --> 00:03:54.722
+<v Alice>Any catch?
+
+29
+00:03:55.022 --> 00:04:03.634
+<v Bob>OpenAI itself warns that during live video it may miss quick movements, misread small text, or claim a user completed a step they skipped.
+
+30
+00:04:03.934 --> 00:04:06.880
+<v Alice>So don't let it grade your homework just yet.
+
+31
+00:04:07.180 --> 00:04:09.926
+<v Alice>Story four. More open models?
+
+32
+00:04:10.226 --> 00:04:23.052
+<v Bob>Meta released Muse Glimmer 1.5, a 30-billion-parameter model built to run on a Mac or a PC with a single consumer GPU. The weights are on Hugging Face under the Apache 2.0 licence.
+
+33
+00:04:23.352 --> 00:04:30.815
+<v Alice>Yesterday on AI Daily we had Mistral 5 Flash and Nano, two open-weight models in preview. Now Meta too.
+
+34
+00:04:31.115 --> 00:04:41.932
+<v Bob>Right. And a single consumer GPU matters. It's like a restaurant-grade oven that fits in your home kitchen. In plain terms, a strong coding model on a machine you may already own.
+
+35
+00:04:42.232 --> 00:04:43.607
+<v Alice>Is it actually good?
+
+36
+00:04:43.907 --> 00:04:54.005
+<v Bob>Meta's own table puts it ahead of two Qwen models on most agent and coding tests. For example, 74.1 on DeepSWE, against 63 for a Qwen model.
+
+37
+00:04:54.305 --> 00:04:58.272
+<v Alice>Story five. Anthropic wrote a programming language?
+
+38
+00:04:58.572 --> 00:05:11.224
+<v Bob>It's called Rattle, a Rust-like language, published as an unmaintained research preview on GitHub. The goal: verify programs end to end, all the way down to the executable's bytes on the target processor.
+
+39
+00:05:11.524 --> 00:05:14.905
+<v Alice>Verified. Meaning what, exactly?
+
+40
+00:05:15.205 --> 00:05:32.285
+<v Bob>Imagine a building inspector who checks every single beam against the blueprint. Here, a mathematical proof checks the program against what it was told to do. But within hours, developer Modestas Valauskas reported three bugs in Rattle's formally verified parser: valid programs were rejected.
+
+41
+00:05:32.585 --> 00:05:34.387
+<v Alice>How, if it's proven?
+
+42
+00:05:34.687 --> 00:05:41.847
+<v Bob>The proof holds, he writes, but the grammar it checks against says something slightly different from what its authors probably meant.
+
+43
+00:05:42.147 --> 00:05:45.987
+<v Alice>So the inspector was perfect, and the blueprint was wrong.
+
+44
+00:05:46.287 --> 00:05:52.855
+<v Bob>Exactly. And to be fair, that's one developer's report, and Anthropic hadn't responded in the sources checked.
+
+45
+00:05:53.155 --> 00:05:57.553
+<v Alice>Last story, and it's security. What happened to LiteLLM?
+
+46
+00:05:57.853 --> 00:06:19.670
+<v Bob>LiteLLM is an open-source gateway that sits between a company's apps and its AI model providers, and holds their API keys. Its maintainers published five security advisories. The most severe, rated 9.9 out of 10, lets a caller with any valid virtual key, even one limited to a single model, read the proxy's environment variables, including its master key.
+
+47
+00:06:19.970 --> 00:06:21.352
+<v Alice>In plain words?
+
+48
+00:06:21.652 --> 00:06:30.774
+<v Bob>Think of a hotel key card that should open one room, and it opens the safe behind the front desk. In gateway terms, a limited key could reach the master key.
+
+49
+00:06:31.074 --> 00:06:32.704
+<v Alice>Has anyone exploited it?
+
+50
+00:06:33.004 --> 00:06:37.401
+<v Bob>The advisories don't say, The Hacker News notes. Fixed releases are out.
+
+51
+00:06:37.701 --> 00:06:42.354
+<v Alice>Quick reality check. How much of today is the companies' own word?
+
+52
+00:06:42.654 --> 00:06:53.599
+<v Bob>A lot. Google's benchmark and cost figures are its own. OpenAI's and Meta's comparisons are their own too. And Anthropic says its blocks won't be perfect, and may catch unrelated work.
+
+53
+00:06:53.899 --> 00:06:56.938
+<v Alice>Fair. A grain of salt with breakfast, then.
+
+54
+00:06:57.238 --> 00:07:00.532
+<v Alice>Builder's Corner. What should builders do this week?
+
+55
+00:07:00.832 --> 00:07:15.190
+<v Bob>If you run a LiteLLM proxy, check today that you're on one of the fixed releases in the advisories. The fixes sat under a two-week embargo, available only in LiteLLM's private-registry images, so don't assume your public image already has them.
+
+56
+00:07:15.490 --> 00:07:18.000
+<v Alice>So, today in three lines?
+
+57
+00:07:18.300 --> 00:07:33.261
+<v Bob>One: a frontier lab will now refuse a whole kind of research by default. Two: cheap and small models keep getting better, from Google and Meta. Three: a proof or a key is only as good as what sits behind it, so check your specs and your gateway.
+
+58
+00:07:33.561 --> 00:07:38.167
+<v Alice>What I'll watch: will other labs follow Anthropic and block research too?
+
+59
+00:07:38.467 --> 00:07:41.587
+<v Bob>And how Anthropic answers that Rattle bug report.
+
+60
+00:07:41.887 --> 00:07:49.558
+<v Alice>Today's stories come from The AI Gazette, this morning's edition and yesterday afternoon's. Thanks to them for the reporting.
+
+61
+00:07:49.858 --> 00:07:55.661
+<v Bob>See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

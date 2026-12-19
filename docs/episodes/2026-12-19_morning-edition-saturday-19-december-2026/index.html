@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anthropic Blocks Pretraining Research, Gemini Helium | AI Daily 19 Dec | AI Gazette Show</title>
+<meta name="description" content="Anthropic co-founder Sam McCandlish says Claude will block LLM pretraining research, starting with Anthropic&#x27;s next Opus model. Google&#x27;s Gemini Helium, OpenAI&#x27;s GPT-Live-1.2 and Meta&#x27;s open Muse Glimmer 1.5 also landed. Bob and Alice cover the AI news of the last day.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-19_morning-edition-saturday-19-december-2026/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-19_morning-edition-saturday-19-december-2026/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Gazette Show">
+<meta property="og:title" content="Anthropic Blocks Pretraining Research, Gemini Helium | AI Daily 19 Dec">
+<meta property="og:description" content="Anthropic co-founder Sam McCandlish says Claude will block LLM pretraining research, starting with Anthropic&#x27;s next Opus model. Google&#x27;s Gemini Helium, OpenAI&#x27;s GPT-Live-1.2 and Meta&#x27;s open Muse Glimmer 1.5 also landed. Bob and Alice cover the AI news of the last day.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-19_morning-edition-saturday-19-december-2026/">
+<meta property="og:image" content="https://luongnv.com/podcast/gazette/cover-3000.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-19_morning-edition-saturday-19-december-2026.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Anthropic Blocks Pretraining Research, Gemini Helium | AI Daily 19 Dec">
+<meta name="twitter:description" content="Anthropic co-founder Sam McCandlish says Claude will block LLM pretraining research, starting with Anthropic&#x27;s next Opus model. Google&#x27;s Gemini Helium, OpenAI&#x27;s GPT-Live-1.2 and Meta&#x27;s open Muse Glimmer 1.5 also landed. Bob and Alice cover the AI news of the last day.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/gazette/cover-3000.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "Anthropic Blocks Pretraining Research, Gemini Helium | AI Daily 19 Dec",
+ "description": "Anthropic co-founder Sam McCandlish says Claude will block LLM pretraining research, starting with Anthropic's next Opus model. Google's Gemini Helium, OpenAI's GPT-Live-1.2 and Meta's open Muse Glimmer 1.5 also landed. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Why Anthropic limits Claude, and Neel Nanda leaves DeepMind\n- Gemini Helium, GPT-Live-1.2 and Muse Glimmer 1.5\n- Anthropic's Rattle language and LiteLLM's critical flaws\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-19_morning-edition-saturday-19-december-2026/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/gazette/cover-3000.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-19_morning-edition-saturday-19-december-2026.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT8M2S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "AI Gazette Show",
+  "url": "https://luongnv.com/podcast/gazette/"
+ },
+ "datePublished": "2026-12-19T05:08:27Z",
+ "timeRequired": "PT8M2S",
+ "isBasedOn": "https://luongnv.com/news/reports/2026-12-19-morning.html"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #38BDF8; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 16px; }
+  .tags a { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.86); text-decoration: none; }
+  .tags a:hover { border-color: var(--accent); color: var(--accent); }
+  .tags a:focus-visible { border-radius: 999px; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../gazette/">AI Gazette Show</a>
+  <h1 id="title">Anthropic Blocks Pretraining Research, Gemini Helium | AI Daily 19 Dec</h1>
+  <p class="meta"><span class="dur">8 min</span> · <time datetime="2026-12-19T05:08:27Z">2026-12-19</time> · English</p>
+  <ul class="tags" aria-label="Tags"><li><a href="../../gazette/?tag=anthropic">Anthropic</a></li><li><a href="../../gazette/?tag=google">Google</a></li><li><a href="../../gazette/?tag=llms">LLMs</a></li><li><a href="../../gazette/?tag=openai">OpenAI</a></li><li><a href="../../gazette/?tag=meta">Meta</a></li></ul>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-19_morning-edition-saturday-19-december-2026.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Anthropic co-founder Sam McCandlish says Claude will block LLM pretraining research, starting with Anthropic&#x27;s next Opus model. Google&#x27;s Gemini Helium, OpenAI&#x27;s GPT-Live-1.2 and Meta&#x27;s open Muse Glimmer 1.5 also landed. Bob and Alice cover the AI news of the last day.
+
+In this episode:
+- Why Anthropic limits Claude, and Neel Nanda leaves DeepMind
+- Gemini Helium, GPT-Live-1.2 and Muse Glimmer 1.5
+- Anthropic&#x27;s Rattle language and LiteLLM&#x27;s critical flaws
+
+Sources: The AI Gazette (morning and afternoon editions)
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../gazette/#2026-12-19_morning-edition-saturday-19-december-2026">Listen on AI Gazette Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-19_morning-edition-saturday-19-december-2026.mp3" download="Build Wiz AI Show - Anthropic Blocks Pretraining Research, Gemini Helium AI Daily 19 Dec (2026-12-19).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="Anthropic Blocks Pretraining Research, Gemini Helium | AI Daily 19 Dec" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Anthropic co-founder Sam McCandlish says Claude will block LLM pretraining research, starting with Anthropic&#x27;s next Opus model. Google&#x27;s Gemini Helium, OpenAI&#x27;s GPT-Live-1.2 and Meta&#x27;s open Muse Glimmer 1.5 also landed. Bob and Alice cover the AI news of the last day.
+
+In this episode:
+- Why Anthropic limits Claude, and Neel Nanda leaves DeepMind
+- Gemini Helium, GPT-Live-1.2 and Muse Glimmer 1.5
+- Anthropic&#x27;s Rattle language and LiteLLM&#x27;s critical flaws
+
+Sources: The AI Gazette (morning and afternoon editions)
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://luongnv.com/news/reports/2026-12-19-morning.html" rel="noopener">The AI Gazette, morning edition, Saturday 19 December 2026</a> by The AI Gazette</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Alice:</strong> Anthropic says its next Opus model will refuse one kind of AI research. Which kind, and why?</p>
+    <p><strong>Bob:</strong> Plus a verified language with bugs on day one, and a gateway flaw rated 9.9 out of 10.</p>
+    <p><strong>Alice:</strong> Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and this is our daily edition: the AI news of the last day, in about eight minutes.</p>
+    <p><strong>Bob:</strong> And I'm Bob. Every story today comes from The AI Gazette, this morning's edition and yesterday afternoon's. Six stories. Let's go.</p>
+    <p><strong>Alice:</strong> Six stories on a Saturday morning. Coffee's ready?</p>
+    <p><strong>Bob:</strong> Second cup already.</p>
+    <p><strong>Alice:</strong> Lead story. What exactly will Claude refuse to do?</p>
+    <p><strong>Bob:</strong> Anthropic co-founder Sam McCandlish wrote that, starting with its next Opus model, Claude will block work on LLM pretraining data, tokenizers, model architectures, optimizers and scaling. At all model sizes.</p>
+    <p><strong>Alice:</strong> So what happens when a researcher hits that wall?</p>
+    <p><strong>Bob:</strong> The block is visible. In Anthropic's apps, the work falls back to an earlier Claude model, and API developers can opt in to that fallback. Think of it as a library that keeps one shelf locked, but tells you so and hands you an older edition. You know where you stand, and you still get an answer.</p>
+    <p><strong>Alice:</strong> And the models already out there?</p>
+    <p><strong>Bob:</strong> Here's the surprise. Since Claude Fable 5.2, released models have been trained to improve more slowly at developing pretraining methods, architectures and kernels. Anthropic says Fable 5.2 scored within noise of an unchanged version on coding and traditional machine-learning tests.</p>
+    <p><strong>Alice:</strong> Why do this at all?</p>
+    <p><strong>Bob:</strong> Anthropic says AI can now find compute multipliers, algorithmic gains that cut the chips needed to train a model, and these spread easily. It says that could let dangerous models spread, outpace human control, or help China catch up. Its own internal research models don't have these limits.</p>
+    <p><strong>Alice:</strong> And in the same window, a safety researcher quit DeepMind?</p>
+    <p><strong>Bob:</strong> Yes. Neel Nanda, who ran Google DeepMind's mechanistic interpretability team, announced his resignation on X. He wrote that he doesn't think the field is on track to solve AI safety or interpretability in time, and that AI is going too fast.</p>
+    <p><strong>Alice:</strong> Story two. Google replaced its cheap model already?</p>
+    <p><strong>Bob:</strong> Google released Gemini Helium, a fast, low-cost model for high-volume work and coding sub-agents. Same API rate as Gemini 4 Hydrogen, which launched about a month ago: 1.50 dollars per million input tokens.</p>
+    <p><strong>Alice:</strong> So what's new, if the price isn't?</p>
+    <p><strong>Bob:</strong> Google says Helium matches Hydrogen's top intelligence score while using over 40 percent fewer output tokens. Imagine a taxi with the same fare per mile, but a driver who knows a shorter route. Same price per token, fewer tokens, so a smaller bill.</p>
+    <p><strong>Alice:</strong> And I hear it has no version number?</p>
+    <p><strong>Bob:</strong> None. A Google spokesperson told Ars Technica that Gemini is dropping version numbers entirely, to make it easier to pick the right model.</p>
+    <p><strong>Alice:</strong> Finally! I could never keep them straight. Story three. ChatGPT can watch now?</p>
+    <p><strong>Bob:</strong> OpenAI released GPT-Live-1.2, a voice model with native full-duplex video. In a ChatGPT voice conversation, it processes speech and frames from the phone camera or a shared phone screen, while it talks.</p>
+    <p><strong>Alice:</strong> Full-duplex. Explain that one?</p>
+    <p><strong>Bob:</strong> It's like a phone call instead of a walkie-talkie. Nobody has to say over. Here, the model listens, watches and talks at the same time. And developers get it too, video included, in the OpenAI API, with a new speech eagerness setting that controls how quickly it replies.</p>
+    <p><strong>Alice:</strong> Any catch?</p>
+    <p><strong>Bob:</strong> OpenAI itself warns that during live video it may miss quick movements, misread small text, or claim a user completed a step they skipped.</p>
+    <p><strong>Alice:</strong> So don't let it grade your homework just yet. Story four. More open models?</p>
+    <p><strong>Bob:</strong> Meta released Muse Glimmer 1.5, a 30-billion-parameter model built to run on a Mac or a PC with a single consumer GPU. The weights are on Hugging Face under the Apache 2.0 licence.</p>
+    <p><strong>Alice:</strong> Yesterday on AI Daily we had Mistral 5 Flash and Nano, two open-weight models in preview. Now Meta too.</p>
+    <p><strong>Bob:</strong> Right. And a single consumer GPU matters. It's like a restaurant-grade oven that fits in your home kitchen. In plain terms, a strong coding model on a machine you may already own.</p>
+    <p><strong>Alice:</strong> Is it actually good?</p>
+    <p><strong>Bob:</strong> Meta's own table puts it ahead of two Qwen models on most agent and coding tests. For example, 74.1 on DeepSWE, against 63 for a Qwen model.</p>
+    <p><strong>Alice:</strong> Story five. Anthropic wrote a programming language?</p>
+    <p><strong>Bob:</strong> It's called Rattle, a Rust-like language, published as an unmaintained research preview on GitHub. The goal: verify programs end to end, all the way down to the executable's bytes on the target processor.</p>
+    <p><strong>Alice:</strong> Verified. Meaning what, exactly?</p>
+    <p><strong>Bob:</strong> Imagine a building inspector who checks every single beam against the blueprint. Here, a mathematical proof checks the program against what it was told to do. But within hours, developer Modestas Valauskas reported three bugs in Rattle's formally verified parser: valid programs were rejected.</p>
+    <p><strong>Alice:</strong> How, if it's proven?</p>
+    <p><strong>Bob:</strong> The proof holds, he writes, but the grammar it checks against says something slightly different from what its authors probably meant.</p>
+    <p><strong>Alice:</strong> So the inspector was perfect, and the blueprint was wrong.</p>
+    <p><strong>Bob:</strong> Exactly. And to be fair, that's one developer's report, and Anthropic hadn't responded in the sources checked.</p>
+    <p><strong>Alice:</strong> Last story, and it's security. What happened to LiteLLM?</p>
+    <p><strong>Bob:</strong> LiteLLM is an open-source gateway that sits between a company's apps and its AI model providers, and holds their API keys. Its maintainers published five security advisories. The most severe, rated 9.9 out of 10, lets a caller with any valid virtual key, even one limited to a single model, read the proxy's environment variables, including its master key.</p>
+    <p><strong>Alice:</strong> In plain words?</p>
+    <p><strong>Bob:</strong> Think of a hotel key card that should open one room, and it opens the safe behind the front desk. In gateway terms, a limited key could reach the master key.</p>
+    <p><strong>Alice:</strong> Has anyone exploited it?</p>
+    <p><strong>Bob:</strong> The advisories don't say, The Hacker News notes. Fixed releases are out.</p>
+    <p><strong>Alice:</strong> Quick reality check. How much of today is the companies' own word?</p>
+    <p><strong>Bob:</strong> A lot. Google's benchmark and cost figures are its own. OpenAI's and Meta's comparisons are their own too. And Anthropic says its blocks won't be perfect, and may catch unrelated work.</p>
+    <p><strong>Alice:</strong> Fair. A grain of salt with breakfast, then. Builder's Corner. What should builders do this week?</p>
+    <p><strong>Bob:</strong> If you run a LiteLLM proxy, check today that you're on one of the fixed releases in the advisories. The fixes sat under a two-week embargo, available only in LiteLLM's private-registry images, so don't assume your public image already has them.</p>
+    <p><strong>Alice:</strong> So, today in three lines?</p>
+    <p><strong>Bob:</strong> One: a frontier lab will now refuse a whole kind of research by default. Two: cheap and small models keep getting better, from Google and Meta. Three: a proof or a key is only as good as what sits behind it, so check your specs and your gateway.</p>
+    <p><strong>Alice:</strong> What I'll watch: will other labs follow Anthropic and block research too?</p>
+    <p><strong>Bob:</strong> And how Anthropic answers that Rattle bug report.</p>
+    <p><strong>Alice:</strong> Today's stories come from The AI Gazette, this morning's edition and yesterday afternoon's. Thanks to them for the reporting.</p>
+    <p><strong>Bob:</strong> See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-19_morning-edition-saturday-19-december-2026/", "title": "Anthropic Blocks Pretraining Research, Gemini Helium | AI Daily 19 Dec", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-19_morning-edition-saturday-19-december-2026", "episode_title": "Anthropic Blocks Pretraining Research, Gemini Helium | AI Daily 19 Dec", "show": "Build Wiz AI Show", "episode_language": "en", "category": "daily"}, "ep": {"id": "2026-12-19_morning-edition-saturday-19-december-2026", "title": "Anthropic Blocks Pretraining Research, Gemini Helium | AI Daily 19 Dec", "summary": ["Anthropic's next Opus model will block LLM pretraining research, and released Claude models are already trained to improve more slowly at it.", "Google's Gemini Helium, OpenAI's GPT-Live-1.2 and Meta's open Muse Glimmer 1.5 lead a busy day for models.", "LiteLLM patched critical gateway flaws: builders running its proxy should check their version."], "description": "Anthropic co-founder Sam McCandlish says Claude will block LLM pretraining research, starting with Anthropic's next Opus model. Google's Gemini Helium, OpenAI's GPT-Live-1.2 and Meta's open Muse Glimmer 1.5 also landed. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Why Anthropic limits Claude, and Neel Nanda leaves DeepMind\n- Gemini Helium, GPT-Live-1.2 and Muse Glimmer 1.5\n- Anthropic's Rattle language and LiteLLM's critical flaws\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "daily", "source": {"title": "The AI Gazette, morning edition, Saturday 19 December 2026", "author": "The AI Gazette", "url": "https://luongnv.com/news/reports/2026-12-19-morning.html", "kind": "article"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>
