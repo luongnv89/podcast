@@ -24,7 +24,7 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-19T08:29:18Z",
+  "updated": "2026-12-19T08:34:37Z",
   "episodes": [
     {
       "id": "2026-12-19_morning-edition-saturday-19-december-2026",
@@ -209,9 +209,17 @@
       "description_source": "description.txt",
       "file_name": "Once Upon a Time Show - Boucle d'or et les trois ours histoire du soir pour enfants, notre version (d'après Flora Annie Steel) (2026-12-18).mp3",
       "tags": [
-        "Joseph Jacobs",
+        "Flora Annie Steel",
         "Fairy Tale"
-      ]
+      ],
+      "tags_override": {
+        "add": [
+          "Flora Annie Steel"
+        ],
+        "remove": [
+          "Joseph Jacobs"
+        ]
+      }
     },
     {
       "id": "2026-12-18_english-fairy-tales-vi",
@@ -252,9 +260,17 @@
       "description_source": "description.txt",
       "file_name": "Once Upon a Time Show - Cô bé tóc vàng và ba chú gấu truyện kể trước giờ ngủ cho bé, bản kể lại (theo Flora Annie Steel) (2026-12-18).mp3",
       "tags": [
-        "Joseph Jacobs",
+        "Flora Annie Steel",
         "Fairy Tale"
-      ]
+      ],
+      "tags_override": {
+        "add": [
+          "Flora Annie Steel"
+        ],
+        "remove": [
+          "Joseph Jacobs"
+        ]
+      }
     },
     {
       "id": "2026-12-18_english-fairy-tales",
@@ -295,9 +311,17 @@
       "description_source": "description.txt",
       "file_name": "Once Upon a Time Show - Goldilocks and the Three Bears Bedtime Story for Kids, Our Retelling (after Flora Annie Steel) (2026-12-18).mp3",
       "tags": [
-        "Joseph Jacobs",
+        "Flora Annie Steel",
         "Fairy Tale"
-      ]
+      ],
+      "tags_override": {
+        "add": [
+          "Flora Annie Steel"
+        ],
+        "remove": [
+          "Joseph Jacobs"
+        ]
+      }
     },
     {
       "id": "2026-12-18_morning-edition-friday-18-december-2026",
