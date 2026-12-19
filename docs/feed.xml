@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Sat, 19 Dec 2026 08:29:18 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 09:34:48 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-19_ai-10x-acceleration-in-2027</guid>
+    <title>AI 10X Acceleration in 2027: Why Most of Us Haven't Felt It (Elad Gil)</title>
+    <link>https://luongnv.com/podcast/#2026-12-19_ai-10x-acceleration-in-2027</link>
+    <description>Why has most of the world barely felt AI? Elad Gil's X article "AI 10X acceleration in 2027" bets capability grows on an exponent while understanding and real use crawl.
+
+Bob and Alice unpack his two gaps, the 99%, 1% and 0.0001%, reworking companies for agents, weak versus strong RSI, stacking S curves and thirty years of security debt.
+
+Guests bring Microsoft's AI diffusion data, Anthropic's report on an AI-run cyber espionage campaign, and Arvind Narayanan's case for AI as normal technology.
+
+Sources:
+- AI 10X acceleration in 2027, Elad Gil (@eladgil) (https://x.com/eladgil/status/2133665154470683001)
+- When AI builds itself, Marina Favaro and Jack Clark (https://www.anthropic.com/institute/recursive-self-improvement)
+- Why didn't electricity immediately change manufacturing?, Tim Harford (https://www.bbc.com/news/business-40673694)
+- The state of global AI diffusion in 2026 - Microsoft On the Issues, Juan Lavista Ferres (https://blogs.microsoft.com/on-the-issues/2026/05/07/the-state-of-global-ai-diffusion-in-2026)
+- Disrupting an AI-orchestrated cyber espionage campaign, Anthropic (https://www.anthropic.com/research/disrupting-AI-espionage)
+- AI as Normal Technology, Arvind Narayanan (https://www.normaltech.ai/p/ai-as-normal-technology)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Why has most of the world barely felt AI? Elad Gil's X article "AI 10X acceleration in 2027" bets capability grows on an exponent while understanding and real use crawl.</p><p>Bob and Alice unpack his two gaps, the 99%, 1% and 0.0001%, reworking companies for agents, weak versus strong RSI, stacking S curves and thirty years of security debt.</p><p>Guests bring Microsoft's AI diffusion data, Anthropic's report on an AI-run cyber espionage campaign, and Arvind Narayanan's case for AI as normal technology.</p><p>Sources:</p><ul><li>AI 10X acceleration in 2027, Elad Gil (@eladgil): <a href="https://x.com/eladgil/status/2133665154470683001">https://x.com/eladgil/status/2133665154470683001</a></li><li>When AI builds itself, Marina Favaro and Jack Clark: <a href="https://www.anthropic.com/institute/recursive-self-improvement">https://www.anthropic.com/institute/recursive-self-improvement</a></li><li>Why didn't electricity immediately change manufacturing?, Tim Harford: <a href="https://www.bbc.com/news/business-40673694">https://www.bbc.com/news/business-40673694</a></li><li>The state of global AI diffusion in 2026 - Microsoft On the Issues, Juan Lavista Ferres: <a href="https://blogs.microsoft.com/on-the-issues/2026/05/07/the-state-of-global-ai-diffusion-in-2026">https://blogs.microsoft.com/on-the-issues/2026/05/07/the-state-of-global-ai-diffusion-in-2026</a></li><li>Disrupting an AI-orchestrated cyber espionage campaign, Anthropic: <a href="https://www.anthropic.com/research/disrupting-AI-espionage">https://www.anthropic.com/research/disrupting-AI-espionage</a></li><li>AI as Normal Technology, Arvind Narayanan: <a href="https://www.normaltech.ai/p/ai-as-normal-technology">https://www.normaltech.ai/p/ai-as-normal-technology</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 08:55:46 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-19_ai-10x-acceleration-in-2027.mp3?v=13bb9e4e" length="16716060" type="audio/mpeg"/>
+    <itunes:duration>1045</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-19_ai-10x-acceleration-in-2027/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-19_how-to-build-a-1-person-80m-ios-app-company-with</guid>
     <title>AI Agents for iOS Apps: Build From 1-Star Reviews (Greg Isenberg)</title>

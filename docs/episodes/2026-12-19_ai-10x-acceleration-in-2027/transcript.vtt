@@ -1,0 +1,445 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.117
+<v Bob>If AI keeps getting better on an exponent, why has most of the world barely felt it?
+
+2
+00:00:05.417 --> 00:00:13.007
+<v Alice>Elad Gil's answer involves two gaps, a tiny club living in the future, and thirty years of unlocked doors.
+
+3
+00:00:13.307 --> 00:00:16.783
+<v Bob>So who gets into that club, and should the rest of us worry?
+
+4
+00:00:21.083 --> 00:00:31.436
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm the one asking the questions. Alice, what are we unpacking?
+
+5
+00:00:31.736 --> 00:00:43.842
+<v Alice>I'm Alice! Today it's Elad Gil's X article "AI 10X acceleration in 2027": a long run of short musings and predictions about where AI is heading next year.
+
+6
+00:00:44.142 --> 00:00:47.992
+<v Bob>Predictions about AI, from one person. So how sure is he?
+
+7
+00:00:48.292 --> 00:01:00.050
+<v Alice>Not very, and he says so up front: "Some random musings, many probably wrong". So every idea today is Elad's bet, not a fact, and we'll test a few against outside sources.
+
+8
+00:01:00.350 --> 00:01:04.027
+<v Bob>Fair enough. So why does he think this moment is so special?
+
+9
+00:01:04.327 --> 00:01:17.316
+<v Alice>Speed. He writes that each year feels like 2 or 3 years in a normal cycle. Companies are adding a billion in revenue from nothing in two years, yet most of the world hasn't really felt any impact from AI.
+
+10
+00:01:17.616 --> 00:01:21.584
+<v Bob>That's our puzzle from the top. Which of his ideas are we covering?
+
+11
+00:01:21.884 --> 00:01:34.373
+<v Alice>Seven big ones: the two gaps, the three groups, reworking companies, self-improving AI, fields that suddenly flip, cyber, and rules for agents. Then a quick round of the rest.
+
+12
+00:01:34.673 --> 00:01:39.105
+<v Bob>Let's start with the core idea. What does Elad mean by an exponent here?
+
+13
+00:01:39.405 --> 00:02:00.083
+<v Alice>His claim: AI capabilities are compounding on an exponent, but communication about AI is linear-ish, spreading through traditional media and word of mouth. Diffusion, meaning actual use, is even slower. That mismatch creates a lag between the labs, other AI companies and everyone else.
+
+14
+00:02:00.383 --> 00:02:04.780
+<v Bob>Okay, exponential versus linear, in plain words please?
+
+15
+00:02:05.080 --> 00:02:21.151
+<v Alice>Picture a bakery whose oven doubles its output every month, while the delivery van adds one new street a week. Soon there's a mountain of bread that the next street has never tasted. The oven is AI capability; the van is how news and real use travel.
+
+16
+00:02:21.451 --> 00:02:24.652
+<v Bob>I love that. So what are the two gaps?
+
+17
+00:02:24.952 --> 00:02:36.965
+<v Alice>Gap one is understanding. In Elad's estimate, the labs are 6 months ahead of the rest of Bay Area AI. That's 6 months ahead of the rest of tech, which is a year or more ahead of the rest of the world.
+
+18
+00:02:37.265 --> 00:02:41.024
+<v Bob>A year or more behind, for most people. And gap two?
+
+19
+00:02:41.324 --> 00:02:52.571
+<v Alice>Deployment, which lags even further. So he predicts today's revenue at the big labs will look very small in 3 to 5 years, because very little of the world has actually adopted AI.
+
+20
+00:02:52.871 --> 00:02:56.549
+<v Bob>Is there data on how little? Theo, you brought some.
+
+21
+00:02:56.849 --> 00:03:09.540
+<v Theo>I did. Juan Lavista Ferres, on Microsoft On the Issues, reports that in the first quarter of 2026, AI usage reached 17.8 percent of the world's working age population, up from 16.3 percent.
+
+22
+00:03:09.840 --> 00:03:13.518
+<v Bob>Under one in five people? That's the deployment gap right there.
+
+23
+00:03:13.818 --> 00:03:27.656
+<v Theo>And it's uneven. Usage is 27.5 percent in the Global North and 15.4 percent in the South, and that gap keeps widening. Even the United States only climbed from 24th to 21st place, at 31.3 percent.
+
+24
+00:03:27.956 --> 00:03:32.899
+<v Bob>Next, his three groups. Who exactly is the 99 percent?
+
+25
+00:03:33.199 --> 00:03:45.305
+<v Alice>Most people. Elad thinks that over the next two years the world splits in two. The 99 percent use a chatbot, talk about how AI has helped them, and maybe get rattled by media reports of cyber.
+
+26
+00:03:45.605 --> 00:03:47.785
+<v Bob>And who are the lucky 1 percent?
+
+27
+00:03:48.085 --> 00:04:00.400
+<v Alice>People who go AI native and adopt tools aggressively. He predicts they'll build data centers faster than anyone, come up with new drugs at an unprecedented pace, and "solve a century of math in a month".
+
+28
+00:04:00.700 --> 00:04:03.646
+<v Bob>A century of math in a month. Bold!
+
+29
+00:04:03.946 --> 00:04:19.422
+<v Alice>Bold, and clearly his bet. Then there's the 0.0001 percent: people at the two, three or four big frontier labs with early model access. They get to prove the theorems and make the molecules first.
+
+30
+00:04:19.722 --> 00:04:23.272
+<v Bob>Three groups, three speeds. How should I picture that?
+
+31
+00:04:23.572 --> 00:04:43.729
+<v Alice>Imagine one family video call across three time zones: one cousin eats breakfast, one has dinner, one is already in tomorrow. Elad borrows the novel Lady of Mazes for this. The 99 percent live in the world of a year or two ago, the 1 percent live in today, and the 0.0001 percent live in the future.
+
+32
+00:04:44.029 --> 00:04:46.383
+<v Bob>Does it stay split like that forever?
+
+33
+00:04:46.683 --> 00:05:07.614
+<v Alice>No. At some point, maybe 2 years, maybe 5, he thinks the groups collapse into one, because linear institutions can't compete with exponential ones. And money buys tokens, tokens are intelligence, so money turns into labor, a bit like the Anthropic Institute's picture of each employee atop a pyramid of agents.
+
+34
+00:05:07.914 --> 00:05:11.800
+<v Bob>Which brings us to companies. What does Elad want them to change?
+
+35
+00:05:12.100 --> 00:05:29.355
+<v Alice>He reaches back to the industrial revolution. As power generation became standard, manufacturing lines had to be reworked around power lines. His point: the new power line is AI, and companies haven't yet changed workflows, processes and teams for the agentic era.
+
+36
+00:05:29.655 --> 00:05:32.747
+<v Bob>Is that history real, or just a nice story?
+
+37
+00:05:33.047 --> 00:05:51.451
+<v Alice>It's real. Tim Harford tells it on BBC News: by 1900, less than 5 percent of mechanical drive power in American factories came from electric motors. Owners who swapped a steam engine for a motor were often disappointed, because the factory was still built around one giant drive shaft.
+
+38
+00:05:51.751 --> 00:05:54.972
+<v Bob>So the motor alone didn't help. What finally did?
+
+39
+00:05:55.272 --> 00:06:12.179
+<v Alice>Think of it as moving into a house with Wi-Fi but still running one long cable from the router to every room. The gain came when factories were laid out on the logic of a production line, and Harford says that in the 1920s American manufacturing productivity soared.
+
+40
+00:06:12.479 --> 00:06:15.317
+<v Bob>And what's the AI version of a production line?
+
+41
+00:06:15.617 --> 00:06:33.812
+<v Alice>Elad's answers are open questions: smaller teams, more shards, ways to keep information flowing, maybe evals instead of roadmaps. And as agent swarms reach tech companies, he sees us moving from a smart chatbot intern to virtual agent departments you spin up and down.
+
+42
+00:06:34.112 --> 00:06:37.696
+<v Bob>Wait, swarms? That word sounds a little scary.
+
+43
+00:06:37.996 --> 00:06:50.393
+<v Alice>Elad agrees! He says the word sounds like a buzzing group of hornets you can't control, and that the AI community never misses an opportunity to miss a PR opportunity. His suggestion: "Agentic friends!"
+
+44
+00:06:50.693 --> 00:06:54.150
+<v Bob>Agentic friends. Honestly, I'd sign up for that.
+
+45
+00:06:54.450 --> 00:07:00.224
+<v Alice>Now the big jargon. Elad says a weak form of RSI is increasingly here.
+
+46
+00:07:00.524 --> 00:07:04.017
+<v Bob>Okay, from zero: what is RSI?
+
+47
+00:07:04.317 --> 00:07:16.714
+<v Alice>Recursive self-improvement: each model does more and more of the work of building the next model. Elad borrows a math habit, the weak and strong form of a theorem, and says right now we have the weaker form.
+
+48
+00:07:17.014 --> 00:07:20.517
+<v Bob>Give me a picture for weak versus strong.
+
+49
+00:07:20.817 --> 00:07:36.969
+<v Alice>Imagine a robot workshop. In the weak form, robots do the welding and wiring while a human still draws every blueprint. In the strong form, each robot draws the next blueprint itself, and every new generation builds the following one faster.
+
+50
+00:07:37.269 --> 00:07:40.435
+<v Bob>So how far along is the welding part today?
+
+51
+00:07:40.735 --> 00:08:02.320
+<v Alice>Further than I expected. Marina Favaro and Jack Clark at the Anthropic Institute write that as of May 2026, more than 80 percent of the code merged into Anthropic's codebase was authored by Claude. But full recursive self-improvement, an AI designing its own successor alone, isn't here yet, they say, and isn't inevitable.
+
+52
+00:08:02.620 --> 00:08:04.086
+<v Bob>What's still missing, then?
+
+53
+00:08:04.386 --> 00:08:17.340
+<v Alice>Judgment. They say the human edge, for now, is research taste: choosing which problems matter, which results to trust, and when an approach is a dead end. That's the human holding the pencil in our workshop.
+
+54
+00:08:17.640 --> 00:08:21.097
+<v Bob>And what would strong RSI need, according to Elad?
+
+55
+00:08:21.397 --> 00:08:33.671
+<v Alice>He points to a framework from Ali Ghodsi with four parts. Each model needs less compute to train, takes less time to build and comes out more capable. And the loop keeps repeating, over and over.
+
+56
+00:08:33.971 --> 00:08:37.985
+<v Bob>And the word singularity in his headline? Sam, you're the skeptic here.
+
+57
+00:08:38.285 --> 00:08:58.697
+<v Sam>I am. Arvind Narayanan, in his essay AI as Normal Technology, asks whether progress will be gradual or bring jumps to "massive disruption, or even a technological singularity". His bet is a gradual rise of automation in AI development, not one discontinuous moment when recursive self-improvement is achieved.
+
+58
+00:08:58.997 --> 00:09:01.560
+<v Bob>And Elad? Does he expect a jump?
+
+59
+00:09:01.860 --> 00:09:18.077
+<v Alice>His word is ramp. He calls November 2025, when Anthropic released Claude Opus 4.5 and its coding capabilities, arguably one of the most important moments in tech history, and he expects 2027 to be an even bigger year.
+
+60
+00:09:18.377 --> 00:09:23.030
+<v Bob>Next he writes that suddenly everything works. What's going on there?
+
+61
+00:09:23.330 --> 00:09:34.960
+<v Alice>He keeps hearing that "suddenly the model works" on problems from biology to physical world builds. As capabilities grow, a whole field can flip, and he points to math as the example.
+
+62
+00:09:35.260 --> 00:09:39.530
+<v Bob>He calls it stacking S curves. Explain that like I'm new.
+
+63
+00:09:39.830 --> 00:09:58.891
+<v Alice>An S curve is a slow start, a steep middle, then a bend where it flattens. Picture popcorn in a pan: silence, a few pops, a roar, then quiet again. Stacking S curves is like starting a row of pans one after another, so as one goes quiet, the next is roaring.
+
+64
+00:09:59.191 --> 00:10:01.881
+<v Bob>So which pans pop next, in his view?
+
+65
+00:10:02.181 --> 00:10:20.074
+<v Alice>His bets for 2027: biology, physics, materials and robotics on the science side, and more AI for architecture, planning and process management in real world builds. He says this will 10X in 2027 as capabilities and weak RSI accelerate.
+
+66
+00:10:20.374 --> 00:10:23.964
+<v Bob>Now the scary part. Why does Elad call cyber a debt?
+
+67
+00:10:24.264 --> 00:10:44.716
+<v Alice>Because for more than 30 years we wrote enormous amounts of code without much emphasis on security. Think of a town where people left windows unlatched for decades because burglars were rare and slow. Now, he says, every individual with the latest models has the attack capabilities a nation-state had a handful of years ago.
+
+68
+00:10:45.016 --> 00:10:48.520
+<v Bob>Every individual? Maya, is there evidence for that?
+
+69
+00:10:48.820 --> 00:11:05.535
+<v Maya>Some. Anthropic's threat report on an AI-orchestrated espionage campaign describes a group it assesses was Chinese state-sponsored. It used Claude Code against roughly thirty targets and succeeded in a few cases, with AI doing 80 to 90 percent of the campaign.
+
+70
+00:11:05.835 --> 00:11:08.781
+<v Bob>So that was a state group, not a lone hacker.
+
+71
+00:11:09.081 --> 00:11:22.465
+<v Maya>Right, but the report adds that less experienced and less resourced groups can now potentially run large-scale attacks like this. And the AI sometimes hallucinated credentials, which is still an obstacle to fully autonomous attacks.
+
+72
+00:11:22.765 --> 00:11:25.409
+<v Bob>Good to know. And what about the defense side?
+
+73
+00:11:25.709 --> 00:11:46.191
+<v Alice>Elad says you'll need similar swarms for defense, and he expects 2027 to bring more attacks, more defense revenue, and likely the first big AI native cyber company. Favaro and Clark add that one model found more than ten thousand serious vulnerabilities, so the bottleneck has moved from finding holes to patching them fast enough.
+
+74
+00:11:46.491 --> 00:11:50.122
+<v Bob>He also says the media will overreact, right?
+
+75
+00:11:50.422 --> 00:12:01.541
+<v Alice>He does, and that's his opinion: he expects the media to sound hysterical about a subset of incidents, partly to curb AI progress. In the same breath, he says the risk is real.
+
+76
+00:12:01.841 --> 00:12:06.111
+<v Bob>Related question: who keeps a company's own agents in line?
+
+77
+00:12:06.411 --> 00:12:22.470
+<v Alice>Elad predicts governance of agents becomes a big thing: internal guardrails for agents as their own area of security, with early products in 2027. It's like giving a new hire a badge that only opens the rooms they need, and checking the log of where they went.
+
+78
+00:12:22.770 --> 00:12:25.971
+<v Bob>Hang on, haven't we used that badge idea before?
+
+79
+00:12:26.271 --> 00:12:39.051
+<v Alice>We have! In our Agent Platform 2027 episode, the line was "your badge decides what opens". Elad's point is that someone now has to build those badges for agents inside every company.
+
+80
+00:12:39.351 --> 00:12:49.193
+<v Sam>And Narayanan's essay would agree on this one. It borrows least privilege from cybersecurity: each actor only gets access to the minimum resources its task needs.
+
+81
+00:12:49.493 --> 00:12:53.333
+<v Bob>We're running long. Quick round: what else is on his list?
+
+82
+00:12:53.633 --> 00:13:07.997
+<v Alice>Open weights. Back in our Fine-Tuning Your Own AI episode we said open weights means anyone can download the model and update it. It's like a car sold with the hood unlocked and the manual included, next to a taxi you can only ride in.
+
+83
+00:13:08.297 --> 00:13:11.289
+<v Bob>And where are open models now, by Elad's count?
+
+84
+00:13:11.589 --> 00:13:22.325
+<v Alice>He says they're roughly 2 to 3 quarters behind the frontier, yet crucial for startups, and that 2027 still carries regulatory risk for open source and data centers.
+
+85
+00:13:22.625 --> 00:13:25.109
+<v Bob>Okay. What else, quickly?
+
+86
+00:13:25.409 --> 00:13:42.837
+<v Alice>A great convergence: in 2 to 3 years, many unrelated companies collide, so lines blur, companies merge and many go under. And he bets that in 10 years the biggest biopharma companies will be AI-verticalized, though regulators slow that industry down.
+
+87
+00:13:43.137 --> 00:13:44.721
+<v Bob>And his advice for founders?
+
+88
+00:13:45.021 --> 00:13:55.038
+<v Alice>Give up faster. Markets are so open, he says, that a startup should hit fast growth quickly, and if it doesn't, move on instead of grinding forever.
+
+89
+00:13:55.338 --> 00:14:01.987
+<v Bob>Time for Counterpoints. Elad himself says many of these are probably wrong. Sam, where's the strongest pushback?
+
+90
+00:14:02.287 --> 00:14:19.769
+<v Sam>On speed. Narayanan argues transformative economic impact will be slow, on the timescale of decades, because diffusion is limited by how fast people, organizations and institutions adapt. He even strongly disagrees with calling generative AI adoption rapid.
+
+91
+00:14:20.069 --> 00:14:23.734
+<v Bob>So he agrees there's a lag, just not on the exponent?
+
+92
+00:14:24.034 --> 00:14:33.093
+<v Alice>Pretty much, in my reading. Both see a deployment gap. Elad just bets capability keeps racing ahead and the rest of the world catches up later.
+
+93
+00:14:33.393 --> 00:14:36.788
+<v Bob>Even the Anthropic Institute piece hedges a bit, doesn't it?
+
+94
+00:14:37.088 --> 00:14:51.783
+<v Alice>It does. Favaro and Clark say these exponential trends may turn out to be S-curves. They also describe Amdahl's law: speeding up one part just moves the bottleneck, and at Anthropic, human code review became the new one.
+
+95
+00:14:52.083 --> 00:14:56.352
+<v Bob>And what about jobs? The 1 percent story sounds rough for everyone else.
+
+96
+00:14:56.652 --> 00:15:11.434
+<v Theo>The Microsoft report adds a twist. Git pushes rose 78 percent year over year, and so far AI coding may be increasing demand for developers: US software developer employment reached about 2.2 million in 2025, a record high.
+
+97
+00:15:11.734 --> 00:15:17.029
+<v Bob>Let's make it practical. Time for Builder's Corner: what can a builder actually try?
+
+98
+00:15:17.329 --> 00:15:31.711
+<v Alice>Pick one workflow on your team and redraw it for agents, instead of bolting AI onto the old steps. That's Harford's lesson: you couldn't just rip out the steam engine and drop in a motor, you had to change the architecture and the production process.
+
+99
+00:15:32.011 --> 00:15:35.004
+<v Bob>And how do I know if the redraw worked?
+
+100
+00:15:35.304 --> 00:15:48.641
+<v Alice>Try Elad's idea of evals instead of a roadmap: write down what good output looks like and check the agents against it, with a small team. If it isn't clearly working fast, give up faster and move to the next workflow.
+
+101
+00:15:48.941 --> 00:15:54.232
+<v Bob>So, one workflow, redrawn, measured, and dropped fast if it flops.
+
+102
+00:15:54.532 --> 00:16:03.225
+<v Alice>Our takeaways. One: Elad bets capability grows on an exponent while understanding and deployment crawl, leaving two gaps.
+
+103
+00:16:03.525 --> 00:16:08.862
+<v Bob>Two: the payoff comes from reworking how a company runs, not from bolting AI on.
+
+104
+00:16:09.162 --> 00:16:19.051
+<v Alice>And three: weak self-improvement is here, strong isn't yet, and outside of cyber, he says, much of the world is sleepwalking into the AI era.
+
+105
+00:16:19.351 --> 00:16:22.123
+<v Bob>So what do our sources leave unsettled?
+
+106
+00:16:22.423 --> 00:16:34.355
+<v Alice>Whether research taste can be automated. The Anthropic Institute calls it genuinely unclear whether today's methods could unlock it, and that's the hinge between weak and strong RSI.
+
+107
+00:16:34.655 --> 00:16:36.807
+<v Bob>And the big one for the rest of us?
+
+108
+00:16:37.107 --> 00:16:48.104
+<v Alice>How long the gaps last. Elad guesses 2 or 5 years before the groups merge, Narayanan says decades for real impact, and my guess is the answer differs by industry.
+
+109
+00:16:48.404 --> 00:16:54.252
+<v Bob>That's our tour of Elad Gil's predictions for 2027: seven big ideas and a quick round.
+
+110
+00:16:54.552 --> 00:17:13.049
+<v Alice>Thanks to Elad Gil for his X article, to Marina Favaro and Jack Clark at the Anthropic Institute, and to Tim Harford at BBC News. Thanks also to Juan Lavista Ferres at Microsoft, to Anthropic for its threat report, to Arvind Narayanan for his essay, and to Maya, Theo and Sam.
+
+111
+00:17:13.349 --> 00:17:18.083
+<v Bob>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

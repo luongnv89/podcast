@@ -24,8 +24,99 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-19T08:34:37Z",
+  "updated": "2026-12-19T09:34:48Z",
   "episodes": [
+    {
+      "id": "2026-12-19_ai-10x-acceleration-in-2027",
+      "title": "AI 10X Acceleration in 2027: Why Most of Us Haven't Felt It (Elad Gil)",
+      "summary": [
+        "Why has most of the world barely felt AI? Elad Gil's X article \"AI 10X acceleration in 2027\" bets capability grows on an exponent while understanding and real use crawl.",
+        "Bob and Alice unpack his two gaps, the 99%, 1% and 0.0001%, reworking companies for agents, weak versus strong RSI, stacking S curves and thirty years of security debt.",
+        "Guests bring Microsoft's AI diffusion data, Anthropic's report on an AI-run cyber espionage campaign, and Arvind Narayanan's case for AI as normal technology."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-19T08:55:46Z",
+      "duration_s": 1044.683,
+      "size_bytes": 16716060,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-19_ai-10x-acceleration-in-2027.mp3",
+      "audio_sha256": "13bb9e4e7f6eaa10068b543f29b11e5dae2f3577fc18a43f24c04bdaa889d38f",
+      "transcript": "episodes/2026-12-19_ai-10x-acceleration-in-2027/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "AI 10X acceleration in 2027",
+        "author": "Elad Gil (@eladgil)",
+        "url": "https://x.com/eladgil/status/2133665154470683001",
+        "published": "2026-12-17T20:46:29Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "AI 10X acceleration in 2027",
+          "author": "Elad Gil (@eladgil)",
+          "url": "https://x.com/eladgil/status/2133665154470683001"
+        },
+        {
+          "title": "When AI builds itself",
+          "author": "Marina Favaro and Jack Clark",
+          "url": "https://www.anthropic.com/institute/recursive-self-improvement"
+        },
+        {
+          "title": "Why didn't electricity immediately change manufacturing?",
+          "author": "Tim Harford",
+          "url": "https://www.bbc.com/news/business-40673694"
+        },
+        {
+          "title": "The state of global AI diffusion in 2026 - Microsoft On the Issues",
+          "author": "Juan Lavista Ferres",
+          "url": "https://blogs.microsoft.com/on-the-issues/2026/05/07/the-state-of-global-ai-diffusion-in-2026"
+        },
+        {
+          "title": "Disrupting an AI-orchestrated cyber espionage campaign",
+          "author": "Anthropic",
+          "url": "https://www.anthropic.com/research/disrupting-AI-espionage"
+        },
+        {
+          "title": "AI as Normal Technology",
+          "author": "Arvind Narayanan",
+          "url": "https://www.normaltech.ai/p/ai-as-normal-technology"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Theo",
+          "presents": [
+            "The state of global AI diffusion in 2026 - Microsoft On the Issues"
+          ]
+        },
+        {
+          "name": "Maya",
+          "presents": [
+            "Disrupting an AI-orchestrated cyber espionage campaign"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "AI as Normal Technology"
+          ]
+        }
+      ],
+      "description": "Elad Gil predicts AI capability will keep compounding in 2027 while understanding and real use spread slowly, leaving two gaps. Bob and Alice test his bets against outside evidence.\n\nIn this episode:\n- The two gaps, and the 99%, 1% and 0.0001%\n- Reworking companies for agents, as factories did for electricity\n- Weak vs strong RSI, S curves and AI cyberattacks\n\nSources: Elad Gil (@eladgil); Marina Favaro and Jack Clark; Tim Harford; Juan Lavista Ferres; Anthropic; Arvind Narayanan\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI 10X Acceleration in 2027 Why Most of Us Haven't Felt It (Elad Gil) (2026-12-19).mp3",
+      "tags": [
+        "Elad Gil",
+        "AI Agents",
+        "Security"
+      ]
+    },
     {
       "id": "2026-12-19_morning-edition-saturday-19-december-2026",
       "title": "Anthropic Blocks Pretraining Research, Gemini Helium | AI Daily 19 Dec",
