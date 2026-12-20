@@ -1,0 +1,361 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.902
+<v Alice>Is paying AI labs for cyber defense really like buying a fire extinguisher from the arsonists?
+
+2
+00:00:06.202 --> 00:00:13.409
+<v Bob>Satya Nadella takes that jab seriously. He says an attacker may need just one hole, while defenders must fix every one.
+
+3
+00:00:13.709 --> 00:00:16.701
+<v Alice>So how do defenders ever get ahead?
+
+4
+00:00:21.001 --> 00:00:32.214
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and today I'm the one asking the questions. Bob, what are we unpacking?
+
+5
+00:00:32.514 --> 00:00:48.445
+<v Bob>Hi everyone, I'm Bob. It's an X article by Satya Nadella, "The asymmetry of fire and new physics of cyber". His thesis: things are getting broken faster than they can be fixed, so we must build fire protection for software while the fire is already burning.
+
+6
+00:00:48.745 --> 00:00:53.989
+<v Alice>Fire protection for software. I love that image already. Who's joining us today?
+
+7
+00:00:54.289 --> 00:01:04.689
+<v Bob>Three guests. Theo brings a newspaper column on the bankers' anger, Maya brings an essay on AI agents that hack, and Sam brings a skeptic's case about who wins in the end.
+
+8
+00:01:04.989 --> 00:01:08.492
+<v Alice>And is there one piece of context we should give first?
+
+9
+00:01:08.792 --> 00:01:22.511
+<v Bob>Yes. Satya writes about "our own teams at Microsoft" building products for cyber defense, and about those who provide the infrastructure these models run on. So he speaks for a company with a stake: that's context for his view, not a knock on it.
+
+10
+00:01:22.811 --> 00:01:30.703
+<v Alice>Good to know up front, so we test his plan as an argument. Let's start with that jab: who said it, and why does Satya care?
+
+11
+00:01:31.003 --> 00:01:48.037
+<v Bob>Satya opens with Jamie Dimon, who compared paying frontier AI labs for cyber defense to "buying a fire extinguisher from the arsonists." Satya says he understands the frustration. Imagine the company that sells matches also selling you the sprinkler: you need it, but you resent the bill.
+
+12
+00:01:48.337 --> 00:01:53.071
+<v Alice>Theo, you read the coverage. Where does that frustration come from?
+
+13
+00:01:53.371 --> 00:02:10.927
+<v Theo>Hi, I'm Theo, and this comes from Richard Cantillon's column in The Irish Times. Dimon likened using frontier AI models to defend against cybersecurity threats to buying a fire extinguisher from the arsonists. Cantillon writes that bankers resent paying more and more for a technology that's exposing them to cyber attacks.
+
+14
+00:02:11.227 --> 00:02:14.045
+<v Alice>So it's not just one banker's complaint?
+
+15
+00:02:14.345 --> 00:02:28.223
+<v Theo>No. The column calls it a wider frustration among bankers: AI firms are creating a problem, then charging for the solution. It adds that the cost of updating these systems is, at present, outpacing the savings banks get from AI.
+
+16
+00:02:28.523 --> 00:02:31.771
+<v Alice>Ouch. And how does Satya answer that?
+
+17
+00:02:32.071 --> 00:02:46.342
+<v Bob>He turns it into his own biggest worry: as AI advances, are we breaking more things than we're building? Think of a kitchen where the new stove starts grease fires faster than anyone can buy fire blankets. That kitchen is our software right now.
+
+18
+00:02:46.642 --> 00:02:51.294
+<v Alice>He says there's a new physics of cyber. What does that mean in plain words?
+
+19
+00:02:51.594 --> 00:03:03.480
+<v Bob>First, AI models are finding vulnerabilities everywhere. A vulnerability is a flaw that lets someone in where they shouldn't be. Picture a robot walking your street at night, testing every window on every house.
+
+20
+00:03:03.780 --> 00:03:07.411
+<v Alice>And on the attacker's side, he says the floor has fallen?
+
+21
+00:03:07.711 --> 00:03:24.848
+<v Bob>Right, the floor is the least skill an attack needs. Satya says someone can now send a simple message to an AI agent and unleash a persistent attacker with capabilities that once required a nation-state. It's like a burglar who once needed years of training now just asking a robot to pick the lock.
+
+22
+00:03:25.148 --> 00:03:29.028
+<v Alice>Wait, haven't we heard that nation-state line on this show before?
+
+23
+00:03:29.328 --> 00:03:42.061
+<v Bob>We have, in our Elad Gil episode, why most of us haven't felt it. He said every individual with the latest models has the attack capabilities a nation-state had a handful of years ago. Same alarm, from two directions.
+
+24
+00:03:42.361 --> 00:03:45.562
+<v Alice>Maya, what does your essay add to this picture?
+
+25
+00:03:45.862 --> 00:04:06.363
+<v Maya>Hi, I'm Maya, and this comes from an essay by Heather Adkins, Gadi Evron and Bruce Schneier on Schneier on Security. They write that AI agents are now hacking computers, autonomously, at computer speeds and scale. Anthropic reported disrupting a threat actor that used its model to automate the entire cyberattack process.
+
+26
+00:04:06.663 --> 00:04:10.341
+<v Alice>So this isn't science fiction anymore. Who gains the most?
+
+27
+00:04:10.641 --> 00:04:27.779
+<v Maya>Adkins and colleagues say that by reducing the skill, cost and time needed to find and exploit flaws, AI can turn rare expertise into commodity capabilities. That gives average criminals an outsized advantage. They even talk about a potential singularity event for cyber attackers.
+
+28
+00:04:28.079 --> 00:04:32.894
+<v Alice>That's Satya's fallen floor, with receipts. What does it do to the system?
+
+29
+00:04:33.194 --> 00:04:44.186
+<v Bob>He says it introduces enormous fragility into the system. Think of a dry forest at the end of a long summer, where one spark now travels much further. That dry forest is our connected software.
+
+30
+00:04:44.486 --> 00:04:49.220
+<v Alice>Now the patch window. What's a patch, and why is the window shrinking?
+
+31
+00:04:49.520 --> 00:05:02.299
+<v Bob>A patch is the fix for a flaw, and it's like a locksmith changing a lock after a burglar copied the key. Satya says a business that once had a week to test a critical patch may now have only minutes to get it into production.
+
+32
+00:05:02.599 --> 00:05:06.056
+<v Alice>Minutes, really? Why such a rush?
+
+33
+00:05:06.356 --> 00:05:21.204
+<v Bob>Because attackers may already be exploiting the vulnerability in the wild. In the wild means real attacks on real systems, not a lab demo. Picture burglars already trying that copied key on doors down your street while the locksmith is still driving over.
+
+34
+00:05:21.504 --> 00:05:25.108
+<v Alice>Is there any data on how fast that gap is closing?
+
+35
+00:05:25.408 --> 00:05:43.109
+<v Bob>There is. Mandiant researchers Casey Charrier and Robert Weiner track time-to-exploit, the average time taken to exploit a vulnerability before or after a patch is released. It fell from 63 days in their first period to just five days for vulnerabilities from 2023.
+
+36
+00:05:43.409 --> 00:05:48.352
+<v Alice>From 63 days to five. That's a cliff, not a slope!
+
+37
+00:05:48.652 --> 00:05:58.668
+<v Bob>And they call these conservative estimates, so actual times are almost certainly earlier. Their conclusion is blunt: attackers are able to move quickly enough to beat patching cycles.
+
+38
+00:05:58.968 --> 00:06:04.515
+<v Alice>Then the line from our teaser, one hole versus all of them. Why is that so unfair?
+
+39
+00:06:04.815 --> 00:06:23.602
+<v Bob>Satya says an attacker may need to find only one vulnerability, while defenders have to find and fix every one, along with all its variants. It's like a goalkeeper who must stop every shot, while the striker needs just one goal. A variant is the same flaw in a slightly different shirt, so defenders chase the whole team.
+
+40
+00:06:23.902 --> 00:06:27.452
+<v Alice>So defenders lose on time and on numbers.
+
+41
+00:06:27.752 --> 00:06:46.047
+<v Bob>And it compounds: Satya says we're losing time in a multiplicative way, as each advance in offensive AI capability brings more attacks, and faster ones. Nielsen worries about the same thing, a speed-up without a matching change in social defenses. Imagine a fire that learns to run faster every time it grows.
+
+42
+00:06:46.347 --> 00:06:49.978
+<v Alice>Now the fire itself. Where does the match come in?
+
+43
+00:06:50.278 --> 00:07:08.119
+<v Bob>Satya borrows it from Michael Nielsen, who took down his book Neural Networks and Deep Learning and posted a note in its place. Nielsen writes that fire is easy to make and extremely difficult to defend against. A one-cent matchstick requires hundreds of billions of dollars each year to defend against.
+
+44
+00:07:08.419 --> 00:07:13.792
+<v Alice>One cent against hundreds of billions. That's the asymmetry in the title!
+
+45
+00:07:14.092 --> 00:07:28.868
+<v Bob>Exactly. Nielsen adds that defence is often much harder than offence, and relies on different systems. Satya lists those systems for fire: hearths, fire codes, fire departments and insurance, and it took us centuries to develop them.
+
+46
+00:07:29.168 --> 00:07:32.033
+<v Alice>And with AI, we don't get centuries.
+
+47
+00:07:32.333 --> 00:07:48.438
+<v Bob>No, he says we don't have that time with AI. Nielsen makes the same point about speed: our institutions took decades of concerted work to respond to the last century's dangers. Imagine a town that gets a new kind of fire every year, but needs a generation to write each fire code.
+
+48
+00:07:48.738 --> 00:07:51.731
+<v Alice>And the extinguishers themselves can start fires?
+
+49
+00:07:52.031 --> 00:08:06.685
+<v Bob>That's his worst case. Some of the most powerful tools to fight the fire are expensive and dual use, as capable of starting fires as putting them out. It's like a fire hose that sprays petrol in the wrong hands, which is Dimon's complaint seen from the inside.
+
+50
+00:08:06.985 --> 00:08:09.727
+<v Alice>So what does Satya actually want built?
+
+51
+00:08:10.027 --> 00:08:30.137
+<v Bob>He wishes frontier labs put more effort into defensive advances, such as verification by design, rather than into finding exploits in binaries. He wants a digital stack that is verifiable by design, operates at machine speed, and is self-healing. Think of it as fireproof building materials, instead of an ever better way to find what burns.
+
+52
+00:08:30.437 --> 00:08:33.899
+<v Alice>And he lists three things to do. What's the first one?
+
+53
+00:08:34.199 --> 00:08:48.742
+<v Bob>Give defenders a head start. Those developing AI should limit the proliferation of the most harmful capabilities, and give defenders trusted early access to the most advanced ones. It's like handing the fire brigade the new truck before anyone else gets the keys.
+
+54
+00:08:49.042 --> 00:08:52.719
+<v Alice>The second one sounds like money. He calls it a tax?
+
+55
+00:08:53.019 --> 00:09:07.262
+<v Bob>Reduce the tax. Every time a frontier lab releases a more powerful model, he warns, a business may have to pay more just to stay as secure as the day before. It's like having to buy a stronger lock every time someone sells a better lockpick.
+
+56
+00:09:07.562 --> 00:09:10.938
+<v Alice>Wait, that's the bankers' complaint from earlier!
+
+57
+00:09:11.238 --> 00:09:23.298
+<v Bob>It is. His answer is model systems that can mix and match models from different families, priced at the cost of compute for defenders. He says that requires industry standards and market incentives.
+
+58
+00:09:23.598 --> 00:09:25.824
+<v Alice>And what's the third thing on his list?
+
+59
+00:09:26.124 --> 00:09:42.074
+<v Bob>A new operating point for our digital estates: less visible to attackers through network isolation, and less vulnerable through faster bug finding, faster patching and crypto agility. Picture a building with fire doors that stay shut, and locks you can swap overnight.
+
+60
+00:09:42.374 --> 00:09:46.214
+<v Alice>Crypto agility? Explain that one from zero, please.
+
+61
+00:09:46.514 --> 00:09:59.119
+<v Bob>Think of a hotel that can re-key every room overnight when a master key leaks. Crypto agility is that readiness, for the encryption your systems rely on. Satya lists it as one way to make systems less vulnerable.
+
+62
+00:09:59.419 --> 00:10:03.851
+<v Alice>And he warns about insider risk. How is AI an insider?
+
+63
+00:10:04.151 --> 00:10:22.985
+<v Bob>He wants AI to compress the response time without introducing a new insider risk. Imagine giving a new assistant the master key so they can lock doors faster: handy, until someone fools the assistant. And infrastructure providers, he says, must work together to detect and disrupt attacks originating from that infrastructure.
+
+64
+00:10:23.285 --> 00:10:28.785
+<v Alice>Let me push back. Isn't this a vendor describing a problem his own industry helps create?
+
+65
+00:10:29.085 --> 00:10:39.438
+<v Bob>That's the bankers' case, and Satya doesn't dodge it: the arsonist line is his very first sentence. But Sam, you brought a skeptic who doubts the asymmetry itself.
+
+66
+00:10:39.738 --> 00:10:57.263
+<v Sam>Hi, I'm Sam, and this comes from Bruce Schneier and Barath Raghavan on Schneier on Security, writing about Anthropic's Mythos model. They don't believe an AI that can hack autonomously will create permanent asymmetry between offense and defense. They expect it to be more nuanced than that.
+
+67
+00:10:57.563 --> 00:10:59.878
+<v Alice>So who wins, in their view?
+
+68
+00:11:00.178 --> 00:11:16.921
+<v Sam>Their answer: the defense eventually, probably, especially in systems that are easy to patch and verify, like phones, web browsers and major internet services. But legacy banking and airline systems are networked, and not all of those will get patched as fast as needed.
+
+69
+00:11:17.221 --> 00:11:20.725
+<v Alice>So we're in for a few rough years first?
+
+70
+00:11:21.025 --> 00:11:36.128
+<v Sam>That's their warning: we may see a few years of constant hacks until a new normal, where verification is paramount and software is patched continuously. They also note there's hype and counterhype, reality and marketing, around these announcements.
+
+71
+00:11:36.428 --> 00:11:46.501
+<v Bob>And that new normal sounds a lot like Satya's goal: a stack that is verifiable by design and self-healing. So the two sides differ most on how lopsided the fight stays.
+
+72
+00:11:46.801 --> 00:11:50.687
+<v Alice>Theo, does the money side back up Satya's tax worry?
+
+73
+00:11:50.987 --> 00:12:07.501
+<v Theo>Partly. Cantillon notes that some believe hackers will have the upper hand in the short-term until companies deploy the advanced models to detect and stop threats. And Boston Consulting Group estimated the global banking industry faces a bill of 25 billion dollars to beef up its cybersecurity.
+
+74
+00:12:07.801 --> 00:12:12.836
+<v Alice>Twenty-five billion dollars. That's a lot of fire extinguishers.
+
+75
+00:12:13.136 --> 00:12:22.131
+<v Bob>It is. And Satya names the real tension himself: the time we have against the time it will take to rearchitect the systems the world relies on.
+
+76
+00:12:22.431 --> 00:12:27.897
+<v Alice>Time for Builder's Corner. Bob, what's one thing a builder can do this week?
+
+77
+00:12:28.197 --> 00:12:40.001
+<v Bob>Measure your own patch path: how long from a fix being released to it running in production. Mandiant's report says delaying patching heightens the chance of successful attacks, so that number is your real exposure.
+
+78
+00:12:40.301 --> 00:12:42.955
+<v Alice>And what if a system can't be patched quickly?
+
+79
+00:12:43.255 --> 00:12:56.673
+<v Bob>Then fence it in. Mandiant says segmented architectures and access control should be prioritized, to limit the systems and data hit when exploitation does occur. My take: start with the one old service you dread updating.
+
+80
+00:12:56.973 --> 00:13:00.604
+<v Alice>Let's wrap up. What should listeners remember from all this?
+
+81
+00:13:00.904 --> 00:13:17.985
+<v Bob>First, Satya argues the floor for attacks has fallen and the patch window shrank from a week to minutes. Second, Mandiant's data shows time-to-exploit already fell to five days. Third, his answer is a head start for defenders, a lower tax, and a new operating point.
+
+82
+00:13:18.285 --> 00:13:21.184
+<v Alice>And what's the one image to keep from his article?
+
+83
+00:13:21.484 --> 00:13:31.628
+<v Bob>The one he ends on: humanity learned to harness fire by getting better at containing it. This time, we have to build the hearths and the fire codes while the fire is already burning.
+
+84
+00:13:31.928 --> 00:13:35.861
+<v Alice>Open questions. What do the sources leave unsettled?
+
+85
+00:13:36.161 --> 00:13:44.726
+<v Bob>Who counts as a trusted defender for that early access, and who decides? Satya calls for policies that give it, but doesn't say who would run them.
+
+86
+00:13:45.026 --> 00:13:49.377
+<v Alice>And will defense ever really be priced at the cost of compute, as he hopes?
+
+87
+00:13:49.677 --> 00:13:57.569
+<v Bob>Plus the timing question Nielsen raises: our institutions took decades last time. Can fire codes for software arrive in a few years?
+
+88
+00:13:57.869 --> 00:14:06.144
+<v Alice>That's our episode. Our main source was Satya Nadella's X article, "The asymmetry of fire and new physics of cyber".
+
+89
+00:14:06.444 --> 00:14:22.630
+<v Bob>Thanks to Michael Nielsen, and to Casey Charrier and Robert Weiner at Mandiant. Thanks also to Heather Adkins, Gadi Evron and Bruce Schneier, to Richard Cantillon in The Irish Times, and to Bruce Schneier and Barath Raghavan. And thank you, Theo, Maya and Sam.
+
+90
+00:14:22.930 --> 00:14:28.175
+<v Alice>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

@@ -7,7 +7,7 @@
   <description>Growth and marketing ideas, made clear for the AI era. Each episode takes one source, an article, a study or a talk on marketing, distribution, content or sales, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Growth and marketing ideas, made clear for the AI era. Each episode takes one source, an article, a study or a talk on marketing, distribution, content or sales, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Fri, 11 Dec 2026 19:09:18 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 23:47:17 +0000</lastBuildDate>
   <itunes:author>Marketing in AI Era Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,33 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-19_how-to-grow-on-x-when-nobody-knows-you-exist</guid>
+    <title>Grow on X: Same Four Lines, 1,868 Then 176,602 Views (Max Levoshin)</title>
+    <link>https://luongnv.com/podcast/?tab=marketing#2026-12-19_how-to-grow-on-x-when-nobody-knows-you-exist</link>
+    <description>Max Levoshin's X article "How to grow on X when nobody knows you exist": the same four lines got 1,868 views, then 176,602 nine days later.
+
+Bob and Alice unpack writing for strangers, the feed's first two hours, four-line intros, replies, hooks, saved lists and second versions.
+
+Guests bring Pew data on how little most people post, David McRaney on survivorship bias, and TechCrunch on X paying for Premium engagement.
+
+Sources:
+- How to grow on X when nobody knows you exist, Max | The Chart Guy (@MaximLevoshin) (https://x.com/MaximLevoshin/status/2134111191274328459)
+- Twitter's Recommendation Algorithm, Twitter Team (https://blog.x.com/engineering/en_us/topics/open-source/2023/twitter-recommendation-algorithm)
+- Study finds creator economy is growing with a widening monetization gap, Gen Salinas (https://www.creatorhandbook.net/study-finds-creator-economy-is-growing-with-a-widening-monetization-gap)
+- Key takeaways from our new study of how Americans use Twitter, Adam Hughes and Stefan Wojcik (https://www.pewresearch.org/short-reads/2019/04/24/key-takeaways-from-our-new-study-of-how-americans-use-twitter)
+- Survivorship Bias, David McRaney (https://youarenotsosmart.com/2013/05/23/survivorship-bias/)
+- X changes creator payouts to depend on engagement, not ads | TechCrunch, Sarah Perez (https://techcrunch.com/2024/10/09/x-changes-creator-payouts-to-depend-on-engagement-not-ads)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Max Levoshin's X article "How to grow on X when nobody knows you exist": the same four lines got 1,868 views, then 176,602 nine days later.</p><p>Bob and Alice unpack writing for strangers, the feed's first two hours, four-line intros, replies, hooks, saved lists and second versions.</p><p>Guests bring Pew data on how little most people post, David McRaney on survivorship bias, and TechCrunch on X paying for Premium engagement.</p><p>Sources:</p><ul><li>How to grow on X when nobody knows you exist, Max | The Chart Guy (@MaximLevoshin): <a href="https://x.com/MaximLevoshin/status/2134111191274328459">https://x.com/MaximLevoshin/status/2134111191274328459</a></li><li>Twitter's Recommendation Algorithm, Twitter Team: <a href="https://blog.x.com/engineering/en_us/topics/open-source/2023/twitter-recommendation-algorithm">https://blog.x.com/engineering/en_us/topics/open-source/2023/twitter-recommendation-algorithm</a></li><li>Study finds creator economy is growing with a widening monetization gap, Gen Salinas: <a href="https://www.creatorhandbook.net/study-finds-creator-economy-is-growing-with-a-widening-monetization-gap">https://www.creatorhandbook.net/study-finds-creator-economy-is-growing-with-a-widening-monetization-gap</a></li><li>Key takeaways from our new study of how Americans use Twitter, Adam Hughes and Stefan Wojcik: <a href="https://www.pewresearch.org/short-reads/2019/04/24/key-takeaways-from-our-new-study-of-how-americans-use-twitter">https://www.pewresearch.org/short-reads/2019/04/24/key-takeaways-from-our-new-study-of-how-americans-use-twitter</a></li><li>Survivorship Bias, David McRaney: <a href="https://youarenotsosmart.com/2013/05/23/survivorship-bias/">https://youarenotsosmart.com/2013/05/23/survivorship-bias/</a></li><li>X changes creator payouts to depend on engagement, not ads | TechCrunch, Sarah Perez: <a href="https://techcrunch.com/2024/10/09/x-changes-creator-payouts-to-depend-on-engagement-not-ads">https://techcrunch.com/2024/10/09/x-changes-creator-payouts-to-depend-on-engagement-not-ads</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 09:57:52 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-19_how-to-grow-on-x-when-nobody-knows-you-exist.mp3?v=5a55982a" length="16588998" type="audio/mpeg"/>
+    <itunes:duration>1037</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-19_how-to-grow-on-x-when-nobody-knows-you-exist/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-10_a-masterclass-on-video-storytelling</guid>
     <title>Launch Video Storytelling: Why the Product Waits 54 Seconds (Tuan Le)</title>

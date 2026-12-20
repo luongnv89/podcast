@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Sat, 19 Dec 2026 09:34:48 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 23:47:17 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-20_the-asymmetry-of-fire-and-new-physics-of-cyber</guid>
+    <title>AI Cybersecurity: Minutes, Not a Week, to Patch (Satya Nadella)</title>
+    <link>https://luongnv.com/podcast/#2026-12-20_the-asymmetry-of-fire-and-new-physics-of-cyber</link>
+    <description>Is paying AI labs for cyber defense buying an extinguisher from arsonists? Satya Nadella's X article "The asymmetry of fire and new physics of cyber" takes the jab seriously.
+
+Bob and Alice unpack the fallen attack floor, patch windows shrinking from a week to minutes, Mandiant's time-to-exploit data, Nielsen's match and his three-part plan.
+
+Guests bring Richard Cantillon's Irish Times column, an essay on AI hacking by Adkins, Evron and Schneier, and Schneier and Raghavan's case that defense may win.
+
+Sources:
+- The asymmetry of fire and new physics of cyber, Satya Nadella (@satyanadella) (https://x.com/satyanadella/status/2134674194805731805)
+- Neural Networks and Deep Learning, Michael Nielsen (http://neuralnetworksanddeeplearning.com/)
+- How Low Can You Go? An Analysis of 2023 Time-to-Exploit Trends | Google Cloud Blog, Casey Charrier and Robert Weiner (https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023)
+- Autonomous AI Hacking and the Future of Cybersecurity - Schneier on Security, Heather Adkins, Gadi Evron, and Bruce Schneier (https://www.schneier.com/essays/archives/2025/10/autonomous-ai-hacking-and-the-future-of-cybersecurity.html)
+- Jamie Dimon on AI: ‘Buying a fire extinguisher from the arsonists’, Richard Cantillon (https://www.irishtimes.com/business/2026/12/10/jamie-dimon-on-ai-buying-a-fire-extinguisher-from-the-arsonists/)
+- What Anthropic’s Mythos Means for the Future of Cybersecurity - Schneier on Security, Bruce Schneier and Barath Raghavan (https://www.schneier.com/essays/archives/2026/04/what-anthropics-mythos-means-for-the-future-of-cybersecurity.html)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Is paying AI labs for cyber defense buying an extinguisher from arsonists? Satya Nadella's X article "The asymmetry of fire and new physics of cyber" takes the jab seriously.</p><p>Bob and Alice unpack the fallen attack floor, patch windows shrinking from a week to minutes, Mandiant's time-to-exploit data, Nielsen's match and his three-part plan.</p><p>Guests bring Richard Cantillon's Irish Times column, an essay on AI hacking by Adkins, Evron and Schneier, and Schneier and Raghavan's case that defense may win.</p><p>Sources:</p><ul><li>The asymmetry of fire and new physics of cyber, Satya Nadella (@satyanadella): <a href="https://x.com/satyanadella/status/2134674194805731805">https://x.com/satyanadella/status/2134674194805731805</a></li><li>Neural Networks and Deep Learning, Michael Nielsen: <a href="http://neuralnetworksanddeeplearning.com/">http://neuralnetworksanddeeplearning.com/</a></li><li>How Low Can You Go? An Analysis of 2023 Time-to-Exploit Trends | Google Cloud Blog, Casey Charrier and Robert Weiner: <a href="https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023">https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023</a></li><li>Autonomous AI Hacking and the Future of Cybersecurity - Schneier on Security, Heather Adkins, Gadi Evron, and Bruce Schneier: <a href="https://www.schneier.com/essays/archives/2025/10/autonomous-ai-hacking-and-the-future-of-cybersecurity.html">https://www.schneier.com/essays/archives/2025/10/autonomous-ai-hacking-and-the-future-of-cybersecurity.html</a></li><li>Jamie Dimon on AI: ‘Buying a fire extinguisher from the arsonists’, Richard Cantillon: <a href="https://www.irishtimes.com/business/2026/12/10/jamie-dimon-on-ai-buying-a-fire-extinguisher-from-the-arsonists/">https://www.irishtimes.com/business/2026/12/10/jamie-dimon-on-ai-buying-a-fire-extinguisher-from-the-arsonists/</a></li><li>What Anthropic’s Mythos Means for the Future of Cybersecurity - Schneier on Security, Bruce Schneier and Barath Raghavan: <a href="https://www.schneier.com/essays/archives/2026/04/what-anthropics-mythos-means-for-the-future-of-cybersecurity.html">https://www.schneier.com/essays/archives/2026/04/what-anthropics-mythos-means-for-the-future-of-cybersecurity.html</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Sun, 20 Dec 2026 23:39:47 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-20_the-asymmetry-of-fire-and-new-physics-of-cyber.mp3?v=3e61c0ed" length="13997647" type="audio/mpeg"/>
+    <itunes:duration>875</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-20_the-asymmetry-of-fire-and-new-physics-of-cyber/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-19_ai-10x-acceleration-in-2027</guid>
     <title>AI 10X Acceleration in 2027: Why Most of Us Haven't Felt It (Elad Gil)</title>

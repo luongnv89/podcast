@@ -24,8 +24,99 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-20T04:58:35Z",
+  "updated": "2026-12-20T23:47:17Z",
   "episodes": [
+    {
+      "id": "2026-12-20_the-asymmetry-of-fire-and-new-physics-of-cyber",
+      "title": "AI Cybersecurity: Minutes, Not a Week, to Patch (Satya Nadella)",
+      "summary": [
+        "Is paying AI labs for cyber defense buying an extinguisher from arsonists? Satya Nadella's X article \"The asymmetry of fire and new physics of cyber\" takes the jab seriously.",
+        "Bob and Alice unpack the fallen attack floor, patch windows shrinking from a week to minutes, Mandiant's time-to-exploit data, Nielsen's match and his three-part plan.",
+        "Guests bring Richard Cantillon's Irish Times column, an essay on AI hacking by Adkins, Evron and Schneier, and Schneier and Raghavan's case that defense may win."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-20T23:39:47Z",
+      "duration_s": 874.775,
+      "size_bytes": 13997647,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-20_the-asymmetry-of-fire-and-new-physics-of-cyber.mp3",
+      "audio_sha256": "3e61c0edab2599d31096ad2f560de6057c9c9774c43c88b62aad079caa9a8ac4",
+      "transcript": "episodes/2026-12-20_the-asymmetry-of-fire-and-new-physics-of-cyber/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The asymmetry of fire and new physics of cyber",
+        "author": "Satya Nadella (@satyanadella)",
+        "url": "https://x.com/satyanadella/status/2134674194805731805",
+        "published": "2026-12-20T15:36:03Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "The asymmetry of fire and new physics of cyber",
+          "author": "Satya Nadella (@satyanadella)",
+          "url": "https://x.com/satyanadella/status/2134674194805731805"
+        },
+        {
+          "title": "Neural Networks and Deep Learning",
+          "author": "Michael Nielsen",
+          "url": "http://neuralnetworksanddeeplearning.com/"
+        },
+        {
+          "title": "How Low Can You Go? An Analysis of 2023 Time-to-Exploit Trends | Google Cloud Blog",
+          "author": "Casey Charrier and Robert Weiner",
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023"
+        },
+        {
+          "title": "Autonomous AI Hacking and the Future of Cybersecurity - Schneier on Security",
+          "author": "Heather Adkins, Gadi Evron, and Bruce Schneier",
+          "url": "https://www.schneier.com/essays/archives/2025/10/autonomous-ai-hacking-and-the-future-of-cybersecurity.html"
+        },
+        {
+          "title": "Jamie Dimon on AI: ‘Buying a fire extinguisher from the arsonists’",
+          "author": "Richard Cantillon",
+          "url": "https://www.irishtimes.com/business/2026/12/10/jamie-dimon-on-ai-buying-a-fire-extinguisher-from-the-arsonists/"
+        },
+        {
+          "title": "What Anthropic’s Mythos Means for the Future of Cybersecurity - Schneier on Security",
+          "author": "Bruce Schneier and Barath Raghavan",
+          "url": "https://www.schneier.com/essays/archives/2026/04/what-anthropics-mythos-means-for-the-future-of-cybersecurity.html"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Theo",
+          "presents": [
+            "Jamie Dimon on AI: ‘Buying a fire extinguisher from the arsonists’"
+          ]
+        },
+        {
+          "name": "Maya",
+          "presents": [
+            "Autonomous AI Hacking and the Future of Cybersecurity - Schneier on Security"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "What Anthropic’s Mythos Means for the Future of Cybersecurity - Schneier on Security"
+          ]
+        }
+      ],
+      "description": "In an X article on AI cybersecurity, Satya Nadella argues attackers need one hole while defenders must fix every one, and patch windows shrink from a week to minutes. Bob and Alice test his fire metaphor.\n\nIn this episode:\n- Jamie Dimon's arsonist jab and the bank bill\n- Time-to-exploit: 63 days to five\n- Nielsen's match and a three-part plan\n\nSources: Satya Nadella (@satyanadella); Michael Nielsen; Casey Charrier and Robert Weiner; Heather Adkins, Gadi Evron, and Bruce Schneier; Richard Cantillon; Bruce Schneier and Barath Raghavan\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI Cybersecurity Minutes, Not a Week, to Patch (Satya Nadella) (2026-12-21).mp3",
+      "tags": [
+        "Microsoft",
+        "Satya Nadella",
+        "Security"
+      ]
+    },
     {
       "id": "2026-12-20_afternoon-edition-saturday-19-december-2026",
       "title": "States Sue to Halt New AI, US Blacklists 47 Firms | AI Weekly 20 Dec",
@@ -123,6 +214,95 @@
         "OpenAI",
         "Anthropic",
         "AI Agents"
+      ]
+    },
+    {
+      "id": "2026-12-19_how-to-grow-on-x-when-nobody-knows-you-exist",
+      "title": "Grow on X: Same Four Lines, 1,868 Then 176,602 Views (Max Levoshin)",
+      "summary": [
+        "Max Levoshin's X article \"How to grow on X when nobody knows you exist\": the same four lines got 1,868 views, then 176,602 nine days later.",
+        "Bob and Alice unpack writing for strangers, the feed's first two hours, four-line intros, replies, hooks, saved lists and second versions.",
+        "Guests bring Pew data on how little most people post, David McRaney on survivorship bias, and TechCrunch on X paying for Premium engagement."
+      ],
+      "category": "marketing",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-19T09:57:52Z",
+      "duration_s": 1036.741,
+      "size_bytes": 16588998,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-19_how-to-grow-on-x-when-nobody-knows-you-exist.mp3",
+      "audio_sha256": "5a55982afb8025b26811ec9b3c98eec39786a8f66b75c0b16fe5c94ef2b0d636",
+      "transcript": "episodes/2026-12-19_how-to-grow-on-x-when-nobody-knows-you-exist/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "How to grow on X when nobody knows you exist",
+        "author": "Max | The Chart Guy (@MaximLevoshin)",
+        "url": "https://x.com/MaximLevoshin/status/2134111191274328459",
+        "published": "2026-12-19T02:18:52Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "How to grow on X when nobody knows you exist",
+          "author": "Max | The Chart Guy (@MaximLevoshin)",
+          "url": "https://x.com/MaximLevoshin/status/2134111191274328459"
+        },
+        {
+          "title": "Twitter's Recommendation Algorithm",
+          "author": "Twitter Team",
+          "url": "https://blog.x.com/engineering/en_us/topics/open-source/2023/twitter-recommendation-algorithm"
+        },
+        {
+          "title": "Study finds creator economy is growing with a widening monetization gap",
+          "author": "Gen Salinas",
+          "url": "https://www.creatorhandbook.net/study-finds-creator-economy-is-growing-with-a-widening-monetization-gap"
+        },
+        {
+          "title": "Key takeaways from our new study of how Americans use Twitter",
+          "author": "Adam Hughes and Stefan Wojcik",
+          "url": "https://www.pewresearch.org/short-reads/2019/04/24/key-takeaways-from-our-new-study-of-how-americans-use-twitter"
+        },
+        {
+          "title": "Survivorship Bias",
+          "author": "David McRaney",
+          "url": "https://youarenotsosmart.com/2013/05/23/survivorship-bias/"
+        },
+        {
+          "title": "X changes creator payouts to depend on engagement, not ads | TechCrunch",
+          "author": "Sarah Perez",
+          "url": "https://techcrunch.com/2024/10/09/x-changes-creator-payouts-to-depend-on-engagement-not-ads"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Key takeaways from our new study of how Americans use Twitter"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "Survivorship Bias"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "X changes creator payouts to depend on engagement, not ads | TechCrunch"
+          ]
+        }
+      ],
+      "description": "Max Levoshin says the same four lines about himself got 1,868 views on X one day and 176,602 nine days later. Bob and Alice unpack his playbook for growing on X from zero.\n\nIn this episode:\n- Writing for strangers, and why most posts die\n- What the For You feed rewards early\n- Four-line intros, replies and second versions\n- Survivorship bias and X's creator pay\n\nSources: How to grow on X when nobody knows you exist (Max Levoshin); Twitter Team; Adam Hughes and Stefan Wojcik; David McRaney; Sarah Perez; Gen Salinas\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Grow on X Same Four Lines, 1,868 Then 176,602 Views (Max Levoshin) (2026-12-19).mp3",
+      "tags": [
+        "Social Media"
       ]
     },
     {
