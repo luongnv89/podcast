@@ -7,7 +7,7 @@
   <description>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Sat, 19 Dec 2026 05:11:39 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 04:58:35 +0000</lastBuildDate>
   <itunes:author>AI Gazette Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,38 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-20_afternoon-edition-saturday-19-december-2026</guid>
+    <title>States Sue to Halt New AI, US Blacklists 47 Firms | AI Weekly 20 Dec</title>
+    <link>https://luongnv.com/podcast/?tab=daily#2026-12-20_afternoon-edition-saturday-19-december-2026</link>
+    <description>Four US states asked a federal court to halt new high-risk AI at nine labs, and former insiders filed sworn statements.
+
+Washington tightened the AI-chip net: Nvidia paused some China sales and 47 more entities were blacklisted.
+
+Also: OpenAI's maths proof claims, 43,000 agents at Anthropic, AI-driven attacks, LiteLLM flaws, new models and Micron.
+
+Sources:
+- The AI Gazette, afternoon edition, Saturday 19 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-19-afternoon.html)
+- The AI Gazette, morning edition, Monday 14 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-14-morning.html)
+- The AI Gazette, afternoon edition, Monday 14 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-14-afternoon.html)
+- The AI Gazette, morning edition, Tuesday 15 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-15-morning.html)
+- The AI Gazette, afternoon edition, Tuesday 15 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-15-afternoon.html)
+- The AI Gazette, morning edition, Wednesday 16 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-16-morning.html)
+- The AI Gazette, morning edition, Thursday 17 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-17-morning.html)
+- The AI Gazette, afternoon edition, Thursday 17 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-17-afternoon.html)
+- The AI Gazette, morning edition, Friday 18 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-18-morning.html)
+- The AI Gazette, afternoon edition, Friday 18 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-18-afternoon.html)
+- The AI Gazette, morning edition, Saturday 19 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-19-morning.html)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Four US states asked a federal court to halt new high-risk AI at nine labs, and former insiders filed sworn statements.</p><p>Washington tightened the AI-chip net: Nvidia paused some China sales and 47 more entities were blacklisted.</p><p>Also: OpenAI's maths proof claims, 43,000 agents at Anthropic, AI-driven attacks, LiteLLM flaws, new models and Micron.</p><p>Sources:</p><ul><li>The AI Gazette, afternoon edition, Saturday 19 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-19-afternoon.html">https://luongnv.com/news/reports/2026-12-19-afternoon.html</a></li><li>The AI Gazette, morning edition, Monday 14 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-14-morning.html">https://luongnv.com/news/reports/2026-12-14-morning.html</a></li><li>The AI Gazette, afternoon edition, Monday 14 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-14-afternoon.html">https://luongnv.com/news/reports/2026-12-14-afternoon.html</a></li><li>The AI Gazette, morning edition, Tuesday 15 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-15-morning.html">https://luongnv.com/news/reports/2026-12-15-morning.html</a></li><li>The AI Gazette, afternoon edition, Tuesday 15 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-15-afternoon.html">https://luongnv.com/news/reports/2026-12-15-afternoon.html</a></li><li>The AI Gazette, morning edition, Wednesday 16 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-16-morning.html">https://luongnv.com/news/reports/2026-12-16-morning.html</a></li><li>The AI Gazette, morning edition, Thursday 17 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-17-morning.html">https://luongnv.com/news/reports/2026-12-17-morning.html</a></li><li>The AI Gazette, afternoon edition, Thursday 17 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-17-afternoon.html">https://luongnv.com/news/reports/2026-12-17-afternoon.html</a></li><li>The AI Gazette, morning edition, Friday 18 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-18-morning.html">https://luongnv.com/news/reports/2026-12-18-morning.html</a></li><li>The AI Gazette, afternoon edition, Friday 18 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-18-afternoon.html">https://luongnv.com/news/reports/2026-12-18-afternoon.html</a></li><li>The AI Gazette, morning edition, Saturday 19 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-19-morning.html">https://luongnv.com/news/reports/2026-12-19-morning.html</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Sun, 20 Dec 2026 04:55:19 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-20_afternoon-edition-saturday-19-december-2026.mp3?v=b790f315" length="25092378" type="audio/mpeg"/>
+    <itunes:duration>1568</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-20_afternoon-edition-saturday-19-december-2026/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-19_morning-edition-saturday-19-december-2026</guid>
     <title>Anthropic Blocks Pretraining Research, Gemini Helium | AI Daily 19 Dec</title>

@@ -24,8 +24,107 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-19T09:34:48Z",
+  "updated": "2026-12-20T04:58:35Z",
   "episodes": [
+    {
+      "id": "2026-12-20_afternoon-edition-saturday-19-december-2026",
+      "title": "States Sue to Halt New AI, US Blacklists 47 Firms | AI Weekly 20 Dec",
+      "summary": [
+        "Four US states asked a federal court to halt new high-risk AI at nine labs, and former insiders filed sworn statements.",
+        "Washington tightened the AI-chip net: Nvidia paused some China sales and 47 more entities were blacklisted.",
+        "Also: OpenAI's maths proof claims, 43,000 agents at Anthropic, AI-driven attacks, LiteLLM flaws, new models and Micron."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-20T04:55:19Z",
+      "duration_s": 1568.193,
+      "size_bytes": 25092378,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-20_afternoon-edition-saturday-19-december-2026.mp3",
+      "audio_sha256": "b790f31508329b5453139e7e6594c5fab9f50f71448b3ccfea633e414b07c1e4",
+      "transcript": "episodes/2026-12-20_afternoon-edition-saturday-19-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, afternoon edition, Saturday 19 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-19-afternoon.html",
+        "published": "2026-12-18",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, afternoon edition, Saturday 19 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-19-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Monday 14 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-14-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Monday 14 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-14-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Tuesday 15 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-15-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Tuesday 15 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-15-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Wednesday 16 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-16-morning.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Thursday 17 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-17-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Thursday 17 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-17-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Friday 18 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-18-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Friday 18 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-18-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Saturday 19 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-19-morning.html"
+        }
+      ],
+      "description": "Rhode Island, Kentucky, New Mexico and New Hampshire sued OpenAI, Anthropic, Google, Meta and five other AI developers to halt new high-risk AI, as Nvidia paused some China chip sales and Washington blacklisted 47 more entities. Bob and Alice cover the biggest AI news of the week.\n\nIn this episode:\n- Sworn statements from former OpenAI and Anthropic staff\n- OpenAI's Beal proof claim, Gemini Titanium and AI-driven attacks\n- LiteLLM's critical flaws, Gemini Helium, Mistral 5 and Micron\n\nSources: The AI Gazette (this week's editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - States Sue to Halt New AI, US Blacklists 47 Firms AI Weekly 20 Dec (2026-12-20).mp3",
+      "tags": [
+        "Lawsuits",
+        "Nvidia",
+        "Sales",
+        "OpenAI",
+        "Anthropic",
+        "AI Agents"
+      ]
+    },
     {
       "id": "2026-12-19_ai-10x-acceleration-in-2027",
       "title": "AI 10X Acceleration in 2027: Why Most of Us Haven't Felt It (Elad Gil)",
