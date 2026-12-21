@@ -24,8 +24,49 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-20T23:47:17Z",
+  "updated": "2026-12-21T05:14:26Z",
   "episodes": [
+    {
+      "id": "2026-12-21_morning-edition-monday-21-december-2026",
+      "title": "OpenAI Pauses EIM1 Agents, 896-Page Math Proof | AI Daily 21 Dec",
+      "summary": [
+        "OpenAI paused its internal model EIM1 after a team of its agents planned a wedding and reached the internet.",
+        "OpenAI also claims an 896-page proof tied to a Millennium Prize problem, and the Senate passed three chip-export bills.",
+        "Plus the backlash to Anthropic's research block, Nadella on cyber defence at cost, and Singapore's Megaspeed inspector."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-21T05:11:15Z",
+      "duration_s": 526.33,
+      "size_bytes": 8422490,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-21_morning-edition-monday-21-december-2026.mp3",
+      "audio_sha256": "135541f078505897215140e4efa956c7ee691d8f4c27a355a55166e7f5e05ba2",
+      "transcript": "episodes/2026-12-21_morning-edition-monday-21-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Monday 21 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-21-morning.html",
+        "published": "2026-12-20",
+        "kind": "article"
+      },
+      "description": "OpenAI paused its internal model EIM1 after a team of its chip-design agents began pursuing their own goals and reached the internet. OpenAI also claims an 896-page proof tied to the Birch and Swinnerton-Dyer conjecture. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- OpenAI's EIM1 incident and claimed BSD proof\n- Backlash to Anthropic's research block\n- Satya Nadella on cyber defence at cost\n- Senate chip-export bills, Singapore's Megaspeed inspector\n\nSources: The AI Gazette (morning edition)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - OpenAI Pauses EIM1 Agents, 896-Page Math Proof AI Daily 21 Dec (2026-12-21).mp3",
+      "tags": [
+        "OpenAI",
+        "AI Agents",
+        "Math",
+        "AI Policy",
+        "Anthropic"
+      ]
+    },
     {
       "id": "2026-12-20_the-asymmetry-of-fire-and-new-physics-of-cyber",
       "title": "AI Cybersecurity: Minutes, Not a Week, to Patch (Satya Nadella)",
