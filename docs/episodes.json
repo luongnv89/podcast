@@ -24,8 +24,52 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-22T09:48:01Z",
+  "updated": "2026-12-22T17:08:34Z",
   "episodes": [
+    {
+      "id": "2026-12-22_surlalune-fairy-tales-household-tales-by-jacob",
+      "title": "Snow White: Bedtime Story for Kids, Our Retelling (after the Brothers Grimm)",
+      "summary": [
+        "A gentle bedtime retelling of Snow White, from the Brothers Grimm's Household Tales in Margaret Hunt's 1884 translation, in our own words.",
+        "Snow White finds seven kind dwarfs in the woods, but the proud queen and her magic mirror come knocking three times.",
+        "A bump wakes her from a long, enchanted sleep, the queen goes far away, and we learn that a kind heart is what makes us lovely."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "en",
+      "format": "bedtime-story",
+      "published": "2026-12-22T16:46:54Z",
+      "duration_s": 473.549,
+      "size_bytes": 7578944,
+      "audio": "https://luongnv.com/once-upon-a-time-en-media/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob.mp3",
+      "audio_sha256": "1efb18e313f0930bccbca8b7d62b2bddd3b527de5860f0d9677de71bfac4f019",
+      "transcript": "episodes/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Little Snow-White",
+        "author": "Jacob and Wilhelm Grimm",
+        "url": "https://surlalunefairytales.com/oldsite/authors/grimms/53snowwhite.html",
+        "published": null,
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Dreamy Flashback\", \"Call to Adventure\", \"Carefree\", \"Marty Gots a Plan\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-22_surlalune-fairy-tales-household-tales-by-jacob",
+      "image": {
+        "square": "art/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob/square.jpg",
+        "wide": "art/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob/wide.jpg",
+        "thumb": "art/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob/thumb.jpg",
+        "alt": "Pencil drawing of Snow White, a girl with black hair and a red bow, a dove perched on her raised hand, standing in a meadow before the seven dwarfs' little cottage with seven tiny pointed caps hung under its roof and snowy mountains behind."
+      },
+      "description": "Snow White, the Brothers Grimm fairy tale, retold in our own words for bedtime: a kind girl, a proud queen's magic mirror and seven dwarfs. Our source is Margaret Hunt's translation.\n\nIn this episode:\n- A wish in the snow and a magic mirror\n- Seven little beds in the woods\n- A sleepy apple, a glass bed and a happy ending\n\nSources: Little Snow-White by Jacob and Wilhelm Grimm, translated by Margaret Hunt\nMusic: Kevin MacLeod (incompetech.com), CC BY 4.0\nGentle stories for bedtime and story time, told slowly by a warm narrator. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Snow White Bedtime Story for Kids, Our Retelling (after the Brothers Grimm) (2026-12-22).mp3",
+      "tags": [
+        "Brothers Grimm",
+        "Fairy Tale",
+        "Magic"
+      ]
+    },
     {
       "id": "2026-12-22_getting-the-most-out-of-opus-5-6",
       "title": "Opus 5.6: Give It the Goal, Not the Steps (Addy Osmani)",
