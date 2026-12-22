@@ -24,8 +24,52 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-22T17:11:54Z",
+  "updated": "2026-12-22T17:15:10Z",
   "episodes": [
+    {
+      "id": "2026-12-22_surlalune-fairy-tales-household-tales-by-jacob-fr",
+      "title": "Blanche-Neige : histoire du soir pour enfants, notre version (d'après les frères Grimm)",
+      "summary": [
+        "Blanche-Neige racontée avec nos mots pour le coucher, d'après les Contes des frères Grimm traduits en anglais par Margaret Hunt en 1884.",
+        "Blanche-Neige trouve sept gentils nains au fond des bois, mais la reine orgueilleuse et son miroir magique viennent frapper trois fois.",
+        "Un petit choc la réveille d'un long sommeil enchanté, la reine s'en va très loin, et l'on apprend que c'est un cœur gentil qui rend beau."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "fr",
+      "format": "bedtime-story",
+      "published": "2026-12-22T17:05:22Z",
+      "duration_s": 598.28,
+      "size_bytes": 9574296,
+      "audio": "https://luongnv.com/once-upon-a-time-fr-media/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob-fr.mp3",
+      "audio_sha256": "dd423e2d80fb00cc613ea013257c1339eeaee08238bde48932ab3b358c269875",
+      "transcript": "episodes/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob-fr/transcript.vtt",
+      "voices": "OpenRouter · microsoft/mai-voice-2.1-flash",
+      "source": {
+        "title": "Little Snow-White",
+        "author": "Jacob and Wilhelm Grimm",
+        "url": "https://surlalunefairytales.com/oldsite/authors/grimms/53snowwhite.html",
+        "published": null,
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Dreamy Flashback\", \"Call to Adventure\", \"Carefree\", \"Marty Gots a Plan\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-22_surlalune-fairy-tales-household-tales-by-jacob",
+      "image": {
+        "square": "art/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob/square.jpg",
+        "wide": "art/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob/wide.jpg",
+        "thumb": "art/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob/thumb.jpg",
+        "alt": "Pencil drawing of Snow White, a girl with black hair and a red bow, a dove perched on her raised hand, standing in a meadow before the seven dwarfs' little cottage with seven tiny pointed caps hung under its roof and snowy mountains behind."
+      },
+      "description": "Blanche-Neige, le conte des frères Grimm, notre version avec nos mots au coucher : une enfant au grand cœur, le miroir d'une reine orgueilleuse et sept nains. D'après la traduction de Margaret Hunt.\n\nDans cet épisode :\n- Un vœu dans la neige et un miroir magique\n- Sept petits lits au fond des bois\n- Une pomme qui endort et une fin heureuse\n\nSources : Little Snow-White, Jacob et Wilhelm Grimm, trad. Margaret Hunt\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Blanche-Neige histoire du soir pour enfants, notre version (d'après les frères Grimm) (2026-12-22).mp3",
+      "tags": [
+        "Brothers Grimm",
+        "Fairy Tale",
+        "Magic"
+      ]
+    },
     {
       "id": "2026-12-22_surlalune-fairy-tales-household-tales-by-jacob-vi",
       "title": "Bạch Tuyết: truyện kể trước giờ ngủ cho bé, bản kể lại (theo anh em Grimm)",

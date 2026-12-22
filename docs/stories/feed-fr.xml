@@ -7,7 +7,7 @@
   <description>Des histoires du soir tout en douceur pour les enfants, racontées lentement par une voix chaleureuse. Chaque épisode reprend un conte classique du domaine public (Cendrillon, Hansel et Gretel, le roi Midas et d'autres) avec des mots simples, une petite musique entre les scènes et une bonne nuit tout en calme. Les contes sont adaptés pour le coucher : rien de trop effrayant. Textes et voix sont créés avec l'IA, et chaque épisode cite sa source et sa musique. Aussi en anglais et en vietnamien.</description>
   <itunes:summary>Des histoires du soir tout en douceur pour les enfants, racontées lentement par une voix chaleureuse. Chaque épisode reprend un conte classique du domaine public (Cendrillon, Hansel et Gretel, le roi Midas et d'autres) avec des mots simples, une petite musique entre les scènes et une bonne nuit tout en calme. Les contes sont adaptés pour le coucher : rien de trop effrayant. Textes et voix sont créés avec l'IA, et chaque épisode cite sa source et sa musique. Aussi en anglais et en vietnamien.</itunes:summary>
   <language>fr</language>
-  <lastBuildDate>Sat, 19 Dec 2026 08:29:18 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 17:15:10 +0000</lastBuildDate>
   <itunes:author>Once Upon a Time Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,30 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-22_surlalune-fairy-tales-household-tales-by-jacob-fr</guid>
+    <title>Blanche-Neige : histoire du soir pour enfants, notre version (d'après les frères Grimm)</title>
+    <link>https://luongnv.com/podcast/stories/#2026-12-22_surlalune-fairy-tales-household-tales-by-jacob-fr</link>
+    <description>Blanche-Neige racontée avec nos mots pour le coucher, d'après les Contes des frères Grimm traduits en anglais par Margaret Hunt en 1884.
+
+Blanche-Neige trouve sept gentils nains au fond des bois, mais la reine orgueilleuse et son miroir magique viennent frapper trois fois.
+
+Un petit choc la réveille d'un long sommeil enchanté, la reine s'en va très loin, et l'on apprend que c'est un cœur gentil qui rend beau.
+
+Source: Little Snow-White, Jacob and Wilhelm Grimm (https://surlalunefairytales.com/oldsite/authors/grimms/53snowwhite.html)
+
+Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Dreamy Flashback", "Call to Adventure", "Carefree", "Marty Gots a Plan", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)
+
+Écrit et lu avec l'IA (OpenRouter · microsoft/mai-voice-2.1-flash).</description>
+    <content:encoded><![CDATA[<p>Blanche-Neige racontée avec nos mots pour le coucher, d'après les Contes des frères Grimm traduits en anglais par Margaret Hunt en 1884.</p><p>Blanche-Neige trouve sept gentils nains au fond des bois, mais la reine orgueilleuse et son miroir magique viennent frapper trois fois.</p><p>Un petit choc la réveille d'un long sommeil enchanté, la reine s'en va très loin, et l'on apprend que c'est un cœur gentil qui rend beau.</p><p>Source: Little Snow-White, Jacob and Wilhelm Grimm: <a href="https://surlalunefairytales.com/oldsite/authors/grimms/53snowwhite.html">https://surlalunefairytales.com/oldsite/authors/grimms/53snowwhite.html</a></p><p>Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Dreamy Flashback", "Call to Adventure", "Carefree", "Marty Gots a Plan", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)</p><p>Écrit et lu avec l'IA (OpenRouter · microsoft/mai-voice-2.1-flash).</p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 17:05:22 +0000</pubDate>
+    <enclosure url="https://luongnv.com/once-upon-a-time-fr-media/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob-fr.mp3?v=dd423e2d" length="9574296" type="audio/mpeg"/>
+    <itunes:duration>598</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://luongnv.com/podcast/art/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob/square.jpg"/>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob-fr/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-18_english-fairy-tales-fr</guid>
     <title>Boucle d'or et les trois ours : histoire du soir pour enfants, notre version (d'après Flora Annie Steel)</title>
