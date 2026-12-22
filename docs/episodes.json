@@ -24,8 +24,51 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-22T17:08:34Z",
+  "updated": "2026-12-22T17:11:54Z",
   "episodes": [
+    {
+      "id": "2026-12-22_surlalune-fairy-tales-household-tales-by-jacob-vi",
+      "title": "Bạch Tuyết: truyện kể trước giờ ngủ cho bé, bản kể lại (theo anh em Grimm)",
+      "summary": [
+        "Bạch Tuyết kể lại bằng lời của chúng tôi cho giờ đi ngủ, theo Truyện cổ anh em Grimm, bản dịch tiếng Anh năm 1884 của Margaret Hunt.",
+        "Bạch Tuyết tìm thấy bảy chú lùn tốt bụng trong rừng sâu, nhưng hoàng hậu kiêu ngạo và chiếc gương thần ba lần tìm đến gõ cửa.",
+        "Một cú xóc nhẹ đánh thức cô khỏi giấc ngủ dài, hoàng hậu bỏ đi thật xa, và bé hiểu rằng tấm lòng tốt mới làm nên vẻ đẹp."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "vi",
+      "format": "bedtime-story",
+      "published": "2026-12-22T16:58:30Z",
+      "duration_s": 457.75,
+      "size_bytes": 7326112,
+      "audio": "https://luongnv.com/once-upon-a-time-vi-media/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob-vi.mp3",
+      "audio_sha256": "83e8604799c1b4a31d0712871f369ac2e5aadc31208c1c33ae7fb3c7eb5c4cb7",
+      "transcript": "episodes/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob-vi/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Little Snow-White",
+        "author": "Jacob and Wilhelm Grimm",
+        "url": "https://surlalunefairytales.com/oldsite/authors/grimms/53snowwhite.html",
+        "published": null,
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Dreamy Flashback\", \"Call to Adventure\", \"Carefree\", \"Marty Gots a Plan\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-22_surlalune-fairy-tales-household-tales-by-jacob",
+      "image": {
+        "square": "art/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob/square.jpg",
+        "wide": "art/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob/wide.jpg",
+        "thumb": "art/2026-12-22_surlalune-fairy-tales-household-tales-by-jacob/thumb.jpg",
+        "alt": "Pencil drawing of Snow White, a girl with black hair and a red bow, a dove perched on her raised hand, standing in a meadow before the seven dwarfs' little cottage with seven tiny pointed caps hung under its roof and snowy mountains behind."
+      },
+      "description": "Bạch Tuyết, truyện cổ anh em Grimm, kể lại bằng lời của chúng tôi cho giờ đi ngủ: cô bé tốt bụng, gương thần của hoàng hậu kiêu ngạo và bảy chú lùn. Bản kể theo bản dịch của Margaret Hunt.\n\nTrong tập này:\n- Điều ước giữa trời tuyết và chiếc gương thần\n- Bảy chiếc giường nhỏ giữa rừng\n- Quả táo thần và kết thúc có hậu\n\nNguồn: Little Snow-White của Jacob và Wilhelm Grimm, Margaret Hunt dịch\nNhạc: Kevin MacLeod (incompetech.com), CC BY 4.0\nNhững câu chuyện nhẹ nhàng cho giờ đi ngủ và giờ kể chuyện, được kể chậm rãi bằng một giọng đọc ấm áp. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Bạch Tuyết truyện kể trước giờ ngủ cho bé, bản kể lại (theo anh em Grimm) (2026-12-22).mp3",
+      "tags": [
+        "Brothers Grimm",
+        "Fairy Tale"
+      ]
+    },
     {
       "id": "2026-12-22_surlalune-fairy-tales-household-tales-by-jacob",
       "title": "Snow White: Bedtime Story for Kids, Our Retelling (after the Brothers Grimm)",
