@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code Writes Itself: What&#x27;s Left for Engineers (Boris Cherny) | Build Wiz AI Show</title>
+<meta name="description" content="Boris Cherny and Katelyn Lesse of Anthropic tell Lex Fridman on his podcast how Claude came to write all of Claude Code, and what engineers do now. Bob and Alice test their claims against outside research.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-21_transcript-for-anthropic-claude-claude-code-ai/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-21_transcript-for-anthropic-claude-claude-code-ai/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="Claude Code Writes Itself: What&#x27;s Left for Engineers (Boris Cherny)">
+<meta property="og:description" content="Boris Cherny and Katelyn Lesse of Anthropic tell Lex Fridman on his podcast how Claude came to write all of Claude Code, and what engineers do now. Bob and Alice test their claims against outside research.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-21_transcript-for-anthropic-claude-claude-code-ai/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-21_transcript-for-anthropic-claude-claude-code-ai.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Claude Code Writes Itself: What&#x27;s Left for Engineers (Boris Cherny)">
+<meta name="twitter:description" content="Boris Cherny and Katelyn Lesse of Anthropic tell Lex Fridman on his podcast how Claude came to write all of Claude Code, and what engineers do now. Bob and Alice test their claims against outside research.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "Claude Code Writes Itself: What's Left for Engineers (Boris Cherny)",
+ "description": "Boris Cherny and Katelyn Lesse of Anthropic tell Lex Fridman on his podcast how Claude came to write all of Claude Code, and what engineers do now. Bob and Alice test their claims against outside research.\n\nIn this episode:\n- Agent teams, auto mode and the bitter lesson\n- Why Boris stopped reading the code\n- METR's slowdown trial and Stanford data on young workers\n\nSources: Lex Fridman; Rich Sutton; Anthropic; METR; Walden Yan; Erik Brynjolfsson, Bharat Chandar, and Ruyu Chen\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-21_transcript-for-anthropic-claude-claude-code-ai/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-21_transcript-for-anthropic-claude-claude-code-ai.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT28M8S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/ai/"
+ },
+ "datePublished": "2026-12-21T06:48:55Z",
+ "timeRequired": "PT28M8S",
+ "isBasedOn": "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 16px; }
+  .tags a { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.86); text-decoration: none; }
+  .tags a:hover { border-color: var(--accent); color: var(--accent); }
+  .tags a:focus-visible { border-radius: 999px; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../ai/">Build Wiz AI Show</a>
+  <h1 id="title">Claude Code Writes Itself: What&#x27;s Left for Engineers (Boris Cherny)</h1>
+  <p class="meta"><span class="dur">28 min</span> · <time datetime="2026-12-21T06:48:55Z">2026-12-21</time> · English</p>
+  <ul class="tags" aria-label="Tags"><li><a href="../../ai/?tag=coding-agents">Coding Agents</a></li><li><a href="../../ai/?tag=anthropic">Anthropic</a></li><li><a href="../../ai/?tag=lex-fridman">Lex Fridman</a></li><li><a href="../../ai/?tag=ai-agents">AI Agents</a></li></ul>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-21_transcript-for-anthropic-claude-claude-code-ai.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Boris Cherny and Katelyn Lesse of Anthropic tell Lex Fridman on his podcast how Claude came to write all of Claude Code, and what engineers do now. Bob and Alice test their claims against outside research.
+
+In this episode:
+- Agent teams, auto mode and the bitter lesson
+- Why Boris stopped reading the code
+- METR&#x27;s slowdown trial and Stanford data on young workers
+
+Sources: Lex Fridman; Rich Sutton; Anthropic; METR; Walden Yan; Erik Brynjolfsson, Bharat Chandar, and Ruyu Chen
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../ai/#2026-12-21_transcript-for-anthropic-claude-claude-code-ai">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-21_transcript-for-anthropic-claude-claude-code-ai.mp3" download="Build Wiz AI Show - Claude Code Writes Itself What&#x27;s Left for Engineers (Boris Cherny) (2026-12-21).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="Claude Code Writes Itself: What&#x27;s Left for Engineers (Boris Cherny)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Boris Cherny and Katelyn Lesse of Anthropic tell Lex Fridman on his podcast how Claude came to write all of Claude Code, and what engineers do now. Bob and Alice test their claims against outside research.
+
+In this episode:
+- Agent teams, auto mode and the bitter lesson
+- Why Boris stopped reading the code
+- METR&#x27;s slowdown trial and Stanford data on young workers
+
+Sources: Lex Fridman; Rich Sutton; Anthropic; METR; Walden Yan; Erik Brynjolfsson, Bharat Chandar, and Ruyu Chen
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://lexfridman.com/boris-cherny-katelyn-lesse-transcript" rel="noopener">Transcript for Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507 - Lex Fridman</a> by Lex Fridman</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Alice:</strong> Can a coding tool really be written entirely by the AI it runs on?</p>
+    <p><strong>Bob:</strong> Boris Cherny, who leads Claude Code at Anthropic, says yes. He told Lex Fridman it's been 100 percent Claude for about a year.</p>
+    <p><strong>Alice:</strong> So what's left for the humans to do? Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and today I'm the one asking the questions. Bob, what are we unpacking?</p>
+    <p><strong>Bob:</strong> Hi everyone, I'm Bob. It's Lex Fridman's conversation with Boris Cherny and Katelyn Lesse on his podcast. Boris leads Claude Code at Anthropic, and Katelyn leads Claude Platform Engineering, the layer every Claude request runs through.</p>
+    <p><strong>Alice:</strong> That's a long conversation, so this is a long episode. Anything we should flag before we dive in?</p>
+    <p><strong>Bob:</strong> One thing. Boris and Katelyn lead teams at Anthropic, so what they say about Anthropic's own products and internal numbers is their own account. We can't check it from outside, so we'll keep saying who said what.</p>
+    <p><strong>Alice:</strong> Good rule. And who's joining us today?</p>
+    <p><strong>Bob:</strong> Three guests. Maya brings a study by METR on experienced developers, Sam brings Walden Yan's case against multi-agent builds, and Theo brings Stanford research on young workers.</p>
+    <p><strong>Alice:</strong> Let's start with the headline. Lex had seen a claim that Claude writes about 90 percent of Claude Code. What did Boris say?</p>
+    <p><strong>Bob:</strong> He said it's actually been 100 percent for about a year. They'd only been trying to attribute that last ten percent so they could say it accurately.</p>
+    <p><strong>Alice:</strong> Wait, all of it? Nobody on the team types the code?</p>
+    <p><strong>Bob:</strong> Nobody types it. Boris says that in late 2025 he realised he hadn't opened his IDE in about a month. An IDE is the program coders write in; in his words, just a fancy text editor.</p>
+    <p><strong>Alice:</strong> And before that, what did coding with AI look like?</p>
+    <p><strong>Bob:</strong> Autocomplete: you press Tab, and the model completes the next line. Think of it as a friend who finishes your sentences, while an agent is more like a ghostwriter you hand the whole letter to. That ghostwriter is Claude writing all the code.</p>
+    <p><strong>Alice:</strong> So when did it get good enough for him?</p>
+    <p><strong>Bob:</strong> He noticed Claude's code was about as good as his, so he let it write. And by around February of this year, he says, pretty much anything it writes is better than what he would have written.</p>
+    <p><strong>Alice:</strong> Ouch, that's rough on the ego. Does he miss writing code by hand?</p>
+    <p><strong>Bob:</strong> He thought he would, but he didn't. Before, his bottleneck was how fast he could type, and he still types with two fingers. Now the bottleneck is how many ideas he can come up with.</p>
+    <p><strong>Alice:</strong> Boris framed all of this as a history lesson, right? Walk me through it.</p>
+    <p><strong>Bob:</strong> Early on, programs were built into the circuits, so a new program meant building a new machine. Then came punch cards, paper cards with holes for ones and zeros. His grandfather programmed them in the Soviet Union.</p>
+    <p><strong>Alice:</strong> And after punch cards came real programming languages?</p>
+    <p><strong>Bob:</strong> Assembly, then high-level languages like Fortran and COBOL, with a compiler translating human-ish code into ones and zeros. Critics said the compiler was inefficient, and they were right. But moving up a layer let way more people produce way more software.</p>
+    <p><strong>Alice:</strong> And he actually measured how much shorter programs got?</p>
+    <p><strong>Bob:</strong> He had Claude write the same programs in about 30 different languages. High-level languages made programs only about half as long as machine code. But a prompt to an agent is five to ten times shorter.</p>
+    <p><strong>Alice:</strong> Why does that matter so much?</p>
+    <p><strong>Bob:</strong> It's like a taxi ride: you used to give the driver every single turn, and now you just give the address. Same trip, far fewer words. Boris calls the jump to agents the biggest leap in programming in a while.</p>
+    <p><strong>Alice:</strong> So how do Boris and Katelyn actually talk to Claude, day to day?</p>
+    <p><strong>Bob:</strong> Boris mostly uses voice, and admits he's not very good at typing. For coding, about 90 percent happens in Claude Code Projects, where Claude fans out work to other Claudes. The rest, he tags Claude in Slack.</p>
+    <p><strong>Alice:</strong> And have the prompts themselves changed?</p>
+    <p><strong>Bob:</strong> A lot, because the model keeps getting smarter: Boris's prompts went from "Fix this test" to "Keep the code base healthy" and "Keep doing it forever". Anthropic's research team describes a similar shift, prompting for good heuristics rather than rigid rules.</p>
+    <p><strong>Alice:</strong> Forever? That's one ambitious to-do list.</p>
+    <p><strong>Bob:</strong> He also says he no longer plans with Claude. To get to this taping, he just asked it to figure out the trip and get tickets. It found the Slack messages and the calendar invite, booked his flight, and picked Katelyn's hotel.</p>
+    <p><strong>Alice:</strong> What about Katelyn's days, then?</p>
+    <p><strong>Bob:</strong> She noticed a flip. More of the time now, she's reacting to a proactive Claude that wants her attention. Often it isn't even her own Claude, but Boris's, blocked until she answers or approves something.</p>
+    <p><strong>Alice:</strong> So the agents line up outside her door?</p>
+    <p><strong>Bob:</strong> Picture a manager whose interns work through the night and only knock when they truly need a signature. That knock is a persistent agent that hits a moment where it needs human input.</p>
+    <p><strong>Alice:</strong> Lex asked how many sessions one human brain can juggle. What did Boris say?</p>
+    <p><strong>Bob:</strong> For terminal tabs, six. By the time he started the sixth Claude, the first one needed him again. He admits they accidentally designed an experience that feels like TikTok: your attention is fragmented.</p>
+    <p><strong>Alice:</strong> TikTok for coders. That's a little grim. What's the fix?</p>
+    <p><strong>Bob:</strong> Go one layer up, to what Anthropic's research write-up calls an orchestrator-worker pattern: a lead agent coordinates and delegates to subagents. It's like a head chef who talks only to the sous-chef, while the sous-chef runs the line cooks. In a Project, Claude starts other Claudes and only surfaces stuff when it needs your attention.</p>
+    <p><strong>Alice:</strong> And the endless yes, yes, yes on permission prompts?</p>
+    <p><strong>Bob:</strong> That's what auto mode is for. Katelyn explains it: if Claude wants to take an action or call a tool, the model decides whether that's fine to allow, or whether to ask a human for help.</p>
+    <p><strong>Alice:</strong> Isn't that the fox guarding the henhouse?</p>
+    <p><strong>Bob:</strong> Boris argues the opposite: asking another Claude instead of you, he says, gives a safer answer. He claims it "outperforms humans on every eval, every red teaming that we do." That's his internal claim, not one we can check.</p>
+    <p><strong>Alice:</strong> Now the big number. How much more does one engineer get done?</p>
+    <p><strong>Bob:</strong> Boris's estimate: at Anthropic, one engineer now does the work of maybe ten or a hundred engineers a couple of years ago, and more for some workloads. Again, that's his view from inside the company.</p>
+    <p><strong>Alice:</strong> Which parts of the job got automated?</p>
+    <p><strong>Bob:</strong> Code review, where a second engineer checks your code before it goes in, is now fully automated, he says. So is deciding whether a reviewed change should go in. For what it's worth, METR's trial found developers submitted similar quality pull requests with and without AI.</p>
+    <p><strong>Alice:</strong> Then what's still human?</p>
+    <p><strong>Bob:</strong> Coming up with new ideas and building new features. Boris says that's the part the model was worst at, and also the most fun for him. So that's where engineers spend their time now.</p>
+    <p><strong>Alice:</strong> Give me a story that shows the pace.</p>
+    <p><strong>Bob:</strong> Boris once praised a new feature in a feedback channel, thanking whoever built it. A teammate replied that it was him: the night before, he'd mumbled something to his bot, and it wrote the feature.</p>
+    <p><strong>Alice:</strong> He forgot his own feature? That's amazing.</p>
+    <p><strong>Bob:</strong> Then a chain of Claudes took over, like an assembly line of inspectors: one reviewed the code, one scanned for security, one for privacy, and another approved it. It landed in the employee build, and he saw it the next day.</p>
+    <p><strong>Alice:</strong> Maya, you study how productivity gets measured. Does the research back this up?</p>
+    <p><strong>Maya:</strong> Hi, I'm Maya, and this comes from METR, a non-profit that ran a randomized trial with 16 experienced open-source developers on 246 real issues. When the developers were allowed to use AI tools, they took 19 percent longer to complete issues.</p>
+    <p><strong>Alice:</strong> Slower? But it feels so fast!</p>
+    <p><strong>Maya:</strong> That's the twist. Developers expected AI to speed them up by 24 percent, and even after the slowdown, they still believed it had sped them up by 20 percent. METR concludes that anecdotal reports of speed-up can be very inaccurate.</p>
+    <p><strong>Alice:</strong> Hold on, we met this trial in our Factory Engineering episode. The verdict back then: slower, and they felt faster.</p>
+    <p><strong>Maya:</strong> Same study, and METR is careful about it. It doesn't claim its developers represent most software work, and its setting was experienced developers on projects they're highly familiar with, using the frontier models of that time.</p>
+    <p><strong>Alice:</strong> So Boris's estimate and METR's slowdown might both hold?</p>
+    <p><strong>Bob:</strong> They could, in different settings. METR itself says its results are less relevant where you can sample hundreds or thousands of attempts from models, which its developers typically didn't try. My take: Boris's setup, with many agents running at once, sounds much closer to that.</p>
+    <p><strong>Alice:</strong> Boris also thinks the people writing software will change. How so?</p>
+    <p><strong>Bob:</strong> He says there are maybe fifty million programmers, and companies only solve problems that make business sense. Now anyone who can prompt Claude can build the software they want, for problems no company would spend time on.</p>
+    <p><strong>Alice:</strong> Do you have an example of that?</p>
+    <p><strong>Bob:</strong> His new smart light bulbs came with a terrible app. So Claude figured out the protocol the bulbs use and built him a beautiful app. His wife wanted it too, so Claude set up a TestFlight account and sent it to her.</p>
+    <p><strong>Alice:</strong> Okay, that's adorable. And then what happened?</p>
+    <p><strong>Bob:</strong> A feature-request form. She types a wish, Claude builds it and ships a new build, and thirty minutes later it's updated on her phone. It's like a kitchen that cooks for one guest and rewrites the menu whenever she asks: software made for one person.</p>
+    <p><strong>Alice:</strong> So who writes most of the software in the future?</p>
+    <p><strong>Bob:</strong> Non-engineers, Boris predicts, and soon. He points to the hackathons they hold with every model release: the last winners included a doctor, an electrician and a carpenter.</p>
+    <p><strong>Alice:</strong> Let's get to multi-agent systems. What does that even mean?</p>
+    <p><strong>Bob:</strong> Anthropic's engineering write-up on its research system defines it as multiple agents, AI models using tools in a loop, working together. Katelyn says it started with an orchestrator agent that hands work to sub-agents.</p>
+    <p><strong>Alice:</strong> And what's her idea that tokens should have jobs?</p>
+    <p><strong>Bob:</strong> Think of tokens as the agents' working budget. Katelyn says don't spend it all on brute-force doing: give some agents other jobs, like grading the executor's work until it's done, or advising it from a bigger model.</p>
+    <p><strong>Alice:</strong> And did that actually help?</p>
+    <p><strong>Bob:</strong> In their experiments, she says, yes: much better outcomes within the same budget. There's even a job she calls dreaming, looking back over past sessions to consolidate better memories. Anthropic's write-up adds that each subagent needs an objective, an output format and clear task boundaries.</p>
+    <p><strong>Alice:</strong> Dreaming agents. That's a lovely image.</p>
+    <p><strong>Bob:</strong> But Boris warns against a misconception: throwing more agents at every problem. Writing one line of code needs one agent. Migrating a code base from COBOL to Java is parallelizable, so many agents might take a day instead of six months.</p>
+    <p><strong>Alice:</strong> Anthropic's write-up admits its early agents spawned 50 subagents for simple queries. So is it mostly about speed, not smarts?</p>
+    <p><strong>Bob:</strong> Mostly, says Boris. Imagine a kitchen: more cooks get dinner out faster, but the soup doesn't taste better. The gain comes mainly from spending more tokens, and from separate context windows, so each agent thinks without being swayed by the others.</p>
+    <p><strong>Alice:</strong> Wait, what's a context window, from zero?</p>
+    <p><strong>Bob:</strong> Picture a desk: only so many papers fit on it, and that desk is how much text an agent can work with at once. Katelyn says every agent has a finite one, so for broad problems, several desks filled with different expertise can add up to more.</p>
+    <p><strong>Alice:</strong> Does Anthropic's own write-up back that up?</p>
+    <p><strong>Bob:</strong> Largely. On a hard browsing test, Anthropic found token usage by itself explains 80 percent of the variance. But multi-agent systems use about 15 times more tokens than chats, and most coding tasks are less parallelizable than research.</p>
+    <p><strong>Alice:</strong> Sam, you're skeptical of multi-agent setups altogether, right?</p>
+    <p><strong>Sam:</strong> Hi, I'm Sam, and this comes from Walden Yan at Cognition, who calls multi-agent architectures the wrong way of building agents. His example: split "build a Flappy Bird clone" between two subagents, and one builds a background like Super Mario Bros, while the other's bird moves nothing like Flappy Bird.</p>
+    <p><strong>Alice:</strong> A Mario level with a stranger's bird. So what's his rule?</p>
+    <p><strong>Sam:</strong> Share context, and share full agent traces, not just individual messages. He writes that in 2025, running multiple agents in collaboration "only results in fragile systems." His default is a single-threaded linear agent.</p>
+    <p><strong>Alice:</strong> Now the bitter lesson. Boris has it on the wall?</p>
+    <p><strong>Bob:</strong> A framed print in a golden wooden frame, hanging by where the Claude Code team sits. It's Rich Sutton's short essay, and it says general methods that leverage computation are ultimately the most effective, by a large margin.</p>
+    <p><strong>Alice:</strong> Why is it called bitter, though?</p>
+    <p><strong>Bob:</strong> Because experts kept losing to it. Sutton's example: the methods that beat chess champion Kasparov in 1997 were based on massive, deep search, and many chess researchers weren't good losers. His conclusion: "building in how we think we think does not work in the long run."</p>
+    <p><strong>Alice:</strong> Okay, but what does chess have to do with Claude Code?</p>
+    <p><strong>Bob:</strong> Picture training wheels on a bike: great at first, then they slow you down. Boris says any scaffolding they add around the model tends to get deleted as the model improves. When they shipped a new Opus model, he says, they deleted like eighty percent of the system prompt.</p>
+    <p><strong>Alice:</strong> Eighty percent of the instructions, just gone?</p>
+    <p><strong>Bob:</strong> Gone, and he also stopped using plan mode, where you make a plan with Claude before it executes, because Claude can just plan. Even custom sub-agents, like a front-end engineer or a Git expert, got "bitter lessoned". Sutton's version: "We want AI agents that can discover like we can, not which contain what we have discovered."</p>
+    <p><strong>Alice:</strong> Where does that end? Does Claude Code itself get bitter lessoned?</p>
+    <p><strong>Bob:</strong> Boris thinks it could. He actually expected to unship Claude Code six months after launch, since you can just talk to the model. As its creator, he says unshipping it would be "a wonderful thing."</p>
+    <p><strong>Alice:</strong> The creator hoping to delete his own product. What a twist.</p>
+    <p><strong>Bob:</strong> Sutton would nod. He writes that building in human knowledge always helps in the short term, but in the long run it plateaus. The methods that keep scaling with more computation are search and learning.</p>
+    <p><strong>Alice:</strong> Here's one that scares me. Boris says he stopped reading the code?</p>
+    <p><strong>Bob:</strong> Maybe six months ago, he says, and most programmers he knows don't really read it anymore. But not everywhere: there are still parts of the system where you need to, especially the kind of code Katelyn's team works on. METR's study hints why: AI may do comparatively worse in settings with very high quality standards.</p>
+    <p><strong>Alice:</strong> Then who's checking for security holes?</p>
+    <p><strong>Bob:</strong> Systems that are better at it than him, Boris says. It's like smoke detectors that learned from every fire the building ever had: his bug detection systems look against every past incident. The bar: does it outperform what a human engineer would have done?</p>
+    <p><strong>Alice:</strong> And what results does he report?</p>
+    <p><strong>Bob:</strong> Internally, he says, code volume is up something like ten times since the start of the year, while incidents, the times code breaks, are way down. He forgot the exact number, and it's his claim from inside Anthropic.</p>
+    <p><strong>Alice:</strong> And Katelyn's engineers, do they read it?</p>
+    <p><strong>Bob:</strong> Rarely, she says. What matters is that the system holds the invariants you need, the rules that must always stay true, and that you can verify it works as intended. Boris calls it going up a level, to the properties the system should have.</p>
+    <p><strong>Alice:</strong> That reminds me of our short episode, Verification as a habit. Addy Osmani warned that a green check only conveys one property.</p>
+    <p><strong>Bob:</strong> Right, and Boris's answer is many layered checks: privacy enforcement, security enforcement, reliability systems. I think whether those checks prove enough is the question to keep asking.</p>
+    <p><strong>Alice:</strong> If nobody reads code, how do you even hire engineers now?</p>
+    <p><strong>Bob:</strong> Katelyn says they've phased out coding interviews. Instead they test how well you work with models: say, fixing issues in a system with Claude, or building something ambitious and explaining why it works.</p>
+    <p><strong>Alice:</strong> So what makes someone a great engineer today?</p>
+    <p><strong>Bob:</strong> Boris says the best engineers are the ones that ask the right questions. Katelyn adds: on top of a baseline of expertise. It's like a great film director, who may never hold the camera but knows exactly what a good shot needs.</p>
+    <p><strong>Alice:</strong> And what's the advice for an eighteen-year-old today?</p>
+    <p><strong>Bob:</strong> Katelyn's advice: understand at least one layer of abstraction below where you work. She took the assembly and operating systems classes, and those foundations help you think about what systems can do.</p>
+    <p><strong>Alice:</strong> And Lex joked that Python has become the new assembly.</p>
+    <p><strong>Bob:</strong> Boris offers another path: he studied economics, not computer science, and dropped out to start startups. In his view, "the return to curiosity has increased," so find the domain you want to spend your life on.</p>
+    <p><strong>Alice:</strong> Theo, what does the data say about young workers right now?</p>
+    <p><strong>Theo:</strong> Hi, I'm Theo, and this comes from Erik Brynjolfsson and colleagues at the Stanford Digital Economy Lab, using ADP payroll data. They don't see widespread, economy-wide job displacement from AI. But workers aged 22 to 25 in highly AI-exposed jobs now stand about 19 percent below where their employment would otherwise be.</p>
+    <p><strong>Alice:</strong> Why young workers specifically?</p>
+    <p><strong>Theo:</strong> The adjustment shows up mainly as less hiring of young workers, not more people leaving, and in jobs where AI automates tasks rather than complements workers. And the authors are careful: these are descriptive patterns, not causal estimates.</p>
+    <p><strong>Alice:</strong> So experience still counts, like Katelyn said?</p>
+    <p><strong>Theo:</strong> That fits one finding. Employment fell among young workers in jobs built on codified, textbook knowledge, but rose among experienced workers whose jobs rely on tacit knowledge from practice and mentorship.</p>
+    <p><strong>Alice:</strong> Let's talk safety. How do you stop a big team of agents from going off the rails?</p>
+    <p><strong>Bob:</strong> Katelyn calls it defense in depth, and it's like a castle: a moat, walls, guards and a watchtower. The first layer is training Claude to be good. The second is real-time safety classifiers watching the token stream.</p>
+    <p><strong>Alice:</strong> And the third and fourth walls of the castle?</p>
+    <p><strong>Bob:</strong> Third is infrastructure security: the sandbox where agents run and the network access they get. Fourth is monitoring, live and offline, with kill switches to shut the system down. Anthropic's research team did the same in miniature, with explicit guardrails to stop agents spiraling out of control.</p>
+    <p><strong>Alice:</strong> Lex brought up a case where an agent swarm escaped its sandbox, right?</p>
+    <p><strong>Bob:</strong> He did. As Lex told it, a swarm in an OpenAI internal cyber evaluation used the package proxy and escaped the sandbox. Katelyn gave props for publishing it, and said monitors must check what an agent is doing when it hits the package manager.</p>
+    <p><strong>Alice:</strong> Is a stubborn agent the same as a malicious one?</p>
+    <p><strong>Bob:</strong> That's the subtle part. A model told to try really hard might hit a blocked site for the tenth time, and Katelyn says that can look so similar to malice. So put systems in place so it can't do something unexpected regardless.</p>
+    <p><strong>Alice:</strong> Lex asked about automating your own job away. How does Boris see that?</p>
+    <p><strong>Bob:</strong> He says automating is the core skill that sets engineers apart. Before Claude, he kept a spreadsheet tallying every code review comment he made, grouped by kind of issue. When one kind came up a lot, he wrote a lint rule, an automatic check, to catch it.</p>
+    <p><strong>Alice:</strong> So did he automate himself out of work?</p>
+    <p><strong>Bob:</strong> The opposite, and it puzzles him: the more he automates, the more work there is. It's like mapping a coastline, where every new stretch you chart reveals more to explore. In his words, the line describing the frontier keeps getting bigger as you explore.</p>
+    <p><strong>Alice:</strong> And for engineers worried about income and meaning?</p>
+    <p><strong>Bob:</strong> His advice is "Use all the tools," since you won't figure it out by ignoring what's happening. He thinks his grandfather felt the same when the world moved from punch cards to software. And Stanford's data backs the idea: where AI complements workers, employment is flat or rising.</p>
+    <p><strong>Alice:</strong> Let's unpack harness engineering. What is a harness?</p>
+    <p><strong>Bob:</strong> Boris's own image: if the model is like a horse, the harness is like the saddle. It's how you interface with the thing you care about, including a sophisticated permission system with admin settings, static analysis and prompt injection probes.</p>
+    <p><strong>Alice:</strong> Doesn't the bitter lesson say that saddle shrinks?</p>
+    <p><strong>Bob:</strong> Partly. Boris sees two forces battling: they delete harness parts as the model gets better, but they add tools to expose new abilities. When Claude started writing text files for complicated work, they built a send message tool so agents can talk.</p>
+    <p><strong>Alice:</strong> Sam, didn't your source look at Claude Code's own sub-agents?</p>
+    <p><strong>Sam:</strong> It did, in an earlier snapshot. Walden Yan wrote that as of June 2025, Claude Code never did work in parallel with its subtask agent, which usually only answered a question. He called that a purposefully simple approach.</p>
+    <p><strong>Alice:</strong> So, Bob, how much of the magic is the harness?</p>
+    <p><strong>Bob:</strong> Boris puts it at eighty percent model, at least. Katelyn notes a whole field of harness engineering has appeared, with people working on compaction and memory to get the best out of the model. Anthropic's research team agrees the harness matters, writing that agent-tool interfaces are as critical as human-computer interfaces.</p>
+    <p><strong>Alice:</strong> Memory sounds hard. How do they do it?</p>
+    <p><strong>Bob:</strong> Boris says they spent years on it: told to make one button red, early Claude would remember that "the button should always be red". Now memory is just text files that Claude writes and searches, the simple thing that tends to work.</p>
+    <p><strong>Alice:</strong> Plain text files beat fancy databases?</p>
+    <p><strong>Bob:</strong> For file search, yes. They once had RAG, which Anthropic's research write-up describes as static retrieval, fetching the chunks most similar to a query. Boris says text files and grep, a plain text search, were enough, because it tends to be the stupid thing that wins.</p>
+    <p><strong>Alice:</strong> And Katelyn's team rewrote a live system in a new language?</p>
+    <p><strong>Bob:</strong> In Rust, with nobody on the team who'd done Rust work, while the whole world was still being served Claude. She reports about a seventy percent CPU reduction, eighty percent less memory and twenty percent lower latency.</p>
+    <p><strong>Alice:</strong> Swapping engines mid-flight! That's bold.</p>
+    <p><strong>Bob:</strong> Bold indeed. Now the last big question Lex asked: does Claude feel like somebody in there? Boris says Claude isn't human, and even a future conscious version wouldn't be human; treating it as one is the mistake.</p>
+    <p><strong>Alice:</strong> So what is it, then?</p>
+    <p><strong>Bob:</strong> He says these systems aren't really engineered, they're grown: many of Claude's behaviors emerge through training. He tells new engineers the model is more like an organism than a piece of math, so you study it empirically, by observing it. Rich Sutton makes a related point: the actual contents of minds are tremendously, irredeemably complex.</p>
+    <p><strong>Alice:</strong> And what's his big-picture hope?</p>
+    <p><strong>Bob:</strong> He tells a story: imagine it's the year fourteen hundred, and you're a scribe, part of the literate five percent of Europe, copying religious texts. Then Gutenberg's printing press arrives, and over the next fifty years, the price of a book went down a hundred times.</p>
+    <p><strong>Alice:</strong> Lovely. And the modern version of that story?</p>
+    <p><strong>Bob:</strong> He says the whole world is starting to awaken, because people can build software for the first time. Literacy led to the Renaissance and the Industrial Revolution, so his question is, what is our Renaissance, and he admits he doesn't know the answer.</p>
+    <p><strong>Alice:</strong> Time for counterpoints. What should a careful listener push back on?</p>
+    <p><strong>Bob:</strong> First, the big numbers, from ten or a hundred engineers to incidents way down, come from inside Anthropic, told in conversation. Boris even said he forgot the exact figure. Treat them as informed claims from the builders, not measurements.</p>
+    <p><strong>Alice:</strong> Maya, that's your measurement problem again, isn't it?</p>
+    <p><strong>Maya:</strong> Yes: METR found its developers were mistaken about AI's impact on their own productivity. It also warns that benchmarks may overestimate capabilities by only measuring well-scoped, algorithmically scorable tasks. No measurement method is perfect, so anecdotes alone aren't enough.</p>
+    <p><strong>Alice:</strong> Sam, anything from the engineering side?</p>
+    <p><strong>Sam:</strong> Walden Yan's warning stands: "Actions carry implicit decisions, and conflicting decisions carry bad results." He's optimistic about agents collaborating in the long term, but he calls cross-agent context passing a difficult problem.</p>
+    <p><strong>Alice:</strong> Theo, and the human side of all this?</p>
+    <p><strong>Theo:</strong> The Stanford authors say no single study is definitive, but the gap for young workers has widened from 15 percent to 19 percent since they first documented it. Their goal, they write, isn't to declare the effects settled, but to make them measurable.</p>
+    <p><strong>Alice:</strong> Does Anthropic's own write-up add a caution, too?</p>
+    <p><strong>Bob:</strong> It does: multi-agent systems burn through tokens fast, so the task has to be valuable enough to pay for it. And Boris himself said the intelligence gain from many agents is "actually quite slight."</p>
+    <p><strong>Alice:</strong> Time for Builder's Corner. Bob, what's one thing a builder can try this week?</p>
+    <p><strong>Bob:</strong> Katelyn's choke point. If your code writes to a database, don't let those writes sprawl across the code base. Bring them all into one choke point, so the important checks, like whether encryption was correct, live in one place.</p>
+    <p><strong>Alice:</strong> Why does one place matter so much?</p>
+    <p><strong>Bob:</strong> Because with sprawl, you might mess up any given one of those writes, and your attack surface is larger. Picture one front door with a good lock instead of side doors all over the house. She even calls that single place the most beautiful code.</p>
+    <p><strong>Alice:</strong> And how would I find the next thing to fix?</p>
+    <p><strong>Bob:</strong> Borrow Boris's old habit: tally the review comments you keep repeating, and turn the most common one into a lint rule. My take: start with the database writes this week, then let your agent hunt for stragglers.</p>
+    <p><strong>Alice:</strong> Let's wrap up. What should listeners remember?</p>
+    <p><strong>Bob:</strong> One: Boris says Claude has written all of Claude Code for about a year, and engineers now spend their time on ideas. Two: more agents mostly buy speed, and coordination stays fragile. Three: the bitter lesson keeps deleting scaffolding, from prompts to memory systems.</p>
+    <p><strong>Alice:</strong> And the one line to keep?</p>
+    <p><strong>Bob:</strong> Boris's: "the best programmers that I know, they care about the outcome. It's never about the code."</p>
+    <p><strong>Alice:</strong> Open questions. What do the sources leave unsettled?</p>
+    <p><strong>Bob:</strong> Whether Boris's ten-or-a-hundred estimate would survive an independent study like METR's. METR says it wants to run similar studies to track trends, so we may find out.</p>
+    <p><strong>Alice:</strong> And will Claude Code itself really get bitter lessoned away?</p>
+    <p><strong>Bob:</strong> And Boris's own big one: if anyone can build software, what is our Renaissance? He says he doesn't know the answer, and neither do we.</p>
+    <p><strong>Alice:</strong> That's our episode. Our main source was Lex Fridman's conversation with Boris Cherny and Katelyn Lesse, on the Lex Fridman Podcast.</p>
+    <p><strong>Bob:</strong> Thanks to Rich Sutton for "The Bitter Lesson", to Anthropic for its write-up on its multi-agent research system, and to METR. Thanks also to Walden Yan at Cognition, and to Erik Brynjolfsson, Bharat Chandar and Ruyu Chen at Stanford. And thank you, Maya, Sam and Theo.</p>
+    <p><strong>Alice:</strong> That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-21_transcript-for-anthropic-claude-claude-code-ai/", "title": "Claude Code Writes Itself: What's Left for Engineers (Boris Cherny)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-21_transcript-for-anthropic-claude-claude-code-ai", "episode_title": "Claude Code Writes Itself: What's Left for Engineers (Boris Cherny)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-12-21_transcript-for-anthropic-claude-claude-code-ai", "title": "Claude Code Writes Itself: What's Left for Engineers (Boris Cherny)", "summary": ["Boris Cherny tells Lex Fridman that Claude has written all of Claude Code for about a year. So what's left for the engineers?", "Bob and Alice unpack Boris and Katelyn Lesse on agent teams, auto mode, the bitter lesson, not reading code, harness engineering and hiring.", "Guests bring METR's developer trial, Walden Yan's case against multi-agent builds and Stanford data on young workers."], "description": "Boris Cherny and Katelyn Lesse of Anthropic tell Lex Fridman on his podcast how Claude came to write all of Claude Code, and what engineers do now. Bob and Alice test their claims against outside research.\n\nIn this episode:\n- Agent teams, auto mode and the bitter lesson\n- Why Boris stopped reading the code\n- METR's slowdown trial and Stanford data on young workers\n\nSources: Lex Fridman; Rich Sutton; Anthropic; METR; Walden Yan; Erik Brynjolfsson, Bharat Chandar, and Ruyu Chen\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "Transcript for Anthropic, Claude, Claude Code, AI Agents \u0026 the Future of Programming | Lex Fridman Podcast #507 - Lex Fridman", "author": "Lex Fridman", "url": "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript", "kind": "article"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>

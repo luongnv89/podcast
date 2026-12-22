@@ -1,0 +1,753 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.560
+<v Alice>Can a coding tool really be written entirely by the AI it runs on?
+
+2
+00:00:04.860 --> 00:00:13.235
+<v Bob>Boris Cherny, who leads Claude Code at Anthropic, says yes. He told Lex Fridman it's been 100 percent Claude for about a year.
+
+3
+00:00:13.535 --> 00:00:15.842
+<v Alice>So what's left for the humans to do?
+
+4
+00:00:20.142 --> 00:00:31.537
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and today I'm the one asking the questions. Bob, what are we unpacking?
+
+5
+00:00:31.837 --> 00:00:45.662
+<v Bob>Hi everyone, I'm Bob. It's Lex Fridman's conversation with Boris Cherny and Katelyn Lesse on his podcast. Boris leads Claude Code at Anthropic, and Katelyn leads Claude Platform Engineering, the layer every Claude request runs through.
+
+6
+00:00:45.962 --> 00:00:51.509
+<v Alice>That's a long conversation, so this is a long episode. Anything we should flag before we dive in?
+
+7
+00:00:51.809 --> 00:01:03.184
+<v Bob>One thing. Boris and Katelyn lead teams at Anthropic, so what they say about Anthropic's own products and internal numbers is their own account. We can't check it from outside, so we'll keep saying who said what.
+
+8
+00:01:03.484 --> 00:01:06.302
+<v Alice>Good rule. And who's joining us today?
+
+9
+00:01:06.602 --> 00:01:17.512
+<v Bob>Three guests. Maya brings a study by METR on experienced developers, Sam brings Walden Yan's case against multi-agent builds, and Theo brings Stanford research on young workers.
+
+10
+00:01:17.812 --> 00:01:25.704
+<v Alice>Let's start with the headline. Lex had seen a claim that Claude writes about 90 percent of Claude Code. What did Boris say?
+
+11
+00:01:26.004 --> 00:01:33.520
+<v Bob>He said it's actually been 100 percent for about a year. They'd only been trying to attribute that last ten percent so they could say it accurately.
+
+12
+00:01:33.820 --> 00:01:38.008
+<v Alice>Wait, all of it? Nobody on the team types the code?
+
+13
+00:01:38.308 --> 00:01:49.428
+<v Bob>Nobody types it. Boris says that in late 2025 he realised he hadn't opened his IDE in about a month. An IDE is the program coders write in; in his words, just a fancy text editor.
+
+14
+00:01:49.728 --> 00:01:53.359
+<v Alice>And before that, what did coding with AI look like?
+
+15
+00:01:53.659 --> 00:02:07.696
+<v Bob>Autocomplete: you press Tab, and the model completes the next line. Think of it as a friend who finishes your sentences, while an agent is more like a ghostwriter you hand the whole letter to. That ghostwriter is Claude writing all the code.
+
+16
+00:02:07.996 --> 00:02:10.333
+<v Alice>So when did it get good enough for him?
+
+17
+00:02:10.633 --> 00:02:20.441
+<v Bob>He noticed Claude's code was about as good as his, so he let it write. And by around February of this year, he says, pretty much anything it writes is better than what he would have written.
+
+18
+00:02:20.741 --> 00:02:25.776
+<v Alice>Ouch, that's rough on the ego. Does he miss writing code by hand?
+
+19
+00:02:26.076 --> 00:02:36.174
+<v Bob>He thought he would, but he didn't. Before, his bottleneck was how fast he could type, and he still types with two fingers. Now the bottleneck is how many ideas he can come up with.
+
+20
+00:02:36.474 --> 00:02:41.080
+<v Alice>Boris framed all of this as a history lesson, right? Walk me through it.
+
+21
+00:02:41.380 --> 00:02:53.487
+<v Bob>Early on, programs were built into the circuits, so a new program meant building a new machine. Then came punch cards, paper cards with holes for ones and zeros. His grandfather programmed them in the Soviet Union.
+
+22
+00:02:53.787 --> 00:02:57.418
+<v Alice>And after punch cards came real programming languages?
+
+23
+00:02:57.718 --> 00:03:12.975
+<v Bob>Assembly, then high-level languages like Fortran and COBOL, with a compiler translating human-ish code into ones and zeros. Critics said the compiler was inefficient, and they were right. But moving up a layer let way more people produce way more software.
+
+24
+00:03:13.275 --> 00:03:16.523
+<v Alice>And he actually measured how much shorter programs got?
+
+25
+00:03:16.823 --> 00:03:28.291
+<v Bob>He had Claude write the same programs in about 30 different languages. High-level languages made programs only about half as long as machine code. But a prompt to an agent is five to ten times shorter.
+
+26
+00:03:28.591 --> 00:03:30.408
+<v Alice>Why does that matter so much?
+
+27
+00:03:30.708 --> 00:03:42.687
+<v Bob>It's like a taxi ride: you used to give the driver every single turn, and now you just give the address. Same trip, far fewer words. Boris calls the jump to agents the biggest leap in programming in a while.
+
+28
+00:03:42.987 --> 00:03:47.210
+<v Alice>So how do Boris and Katelyn actually talk to Claude, day to day?
+
+29
+00:03:47.510 --> 00:04:00.928
+<v Bob>Boris mostly uses voice, and admits he's not very good at typing. For coding, about 90 percent happens in Claude Code Projects, where Claude fans out work to other Claudes. The rest, he tags Claude in Slack.
+
+30
+00:04:01.228 --> 00:04:03.663
+<v Alice>And have the prompts themselves changed?
+
+31
+00:04:03.963 --> 00:04:19.604
+<v Bob>A lot, because the model keeps getting smarter: Boris's prompts went from "Fix this test" to "Keep the code base healthy" and "Keep doing it forever". Anthropic's research team describes a similar shift, prompting for good heuristics rather than rigid rules.
+
+32
+00:04:19.904 --> 00:04:23.233
+<v Alice>Forever? That's one ambitious to-do list.
+
+33
+00:04:23.533 --> 00:04:36.022
+<v Bob>He also says he no longer plans with Claude. To get to this taping, he just asked it to figure out the trip and get tickets. It found the Slack messages and the calendar invite, booked his flight, and picked Katelyn's hotel.
+
+34
+00:04:36.322 --> 00:04:38.549
+<v Alice>What about Katelyn's days, then?
+
+35
+00:04:38.849 --> 00:04:50.908
+<v Bob>She noticed a flip. More of the time now, she's reacting to a proactive Claude that wants her attention. Often it isn't even her own Claude, but Boris's, blocked until she answers or approves something.
+
+36
+00:04:51.208 --> 00:04:53.644
+<v Alice>So the agents line up outside her door?
+
+37
+00:04:53.944 --> 00:05:03.805
+<v Bob>Picture a manager whose interns work through the night and only knock when they truly need a signature. That knock is a persistent agent that hits a moment where it needs human input.
+
+38
+00:05:04.105 --> 00:05:09.396
+<v Alice>Lex asked how many sessions one human brain can juggle. What did Boris say?
+
+39
+00:05:09.696 --> 00:05:21.326
+<v Bob>For terminal tabs, six. By the time he started the sixth Claude, the first one needed him again. He admits they accidentally designed an experience that feels like TikTok: your attention is fragmented.
+
+40
+00:05:21.626 --> 00:05:25.687
+<v Alice>TikTok for coders. That's a little grim. What's the fix?
+
+41
+00:05:25.987 --> 00:05:45.110
+<v Bob>Go one layer up, to what Anthropic's research write-up calls an orchestrator-worker pattern: a lead agent coordinates and delegates to subagents. It's like a head chef who talks only to the sous-chef, while the sous-chef runs the line cooks. In a Project, Claude starts other Claudes and only surfaces stuff when it needs your attention.
+
+42
+00:05:45.410 --> 00:05:49.506
+<v Alice>And the endless yes, yes, yes on permission prompts?
+
+43
+00:05:49.806 --> 00:06:00.159
+<v Bob>That's what auto mode is for. Katelyn explains it: if Claude wants to take an action or call a tool, the model decides whether that's fine to allow, or whether to ask a human for help.
+
+44
+00:06:00.459 --> 00:06:03.368
+<v Alice>Isn't that the fox guarding the henhouse?
+
+45
+00:06:03.668 --> 00:06:17.818
+<v Bob>Boris argues the opposite: asking another Claude instead of you, he says, gives a safer answer. He claims it "outperforms humans on every eval, every red teaming that we do." That's his internal claim, not one we can check.
+
+46
+00:06:18.118 --> 00:06:22.678
+<v Alice>Now the big number. How much more does one engineer get done?
+
+47
+00:06:22.978 --> 00:06:34.863
+<v Bob>Boris's estimate: at Anthropic, one engineer now does the work of maybe ten or a hundred engineers a couple of years ago, and more for some workloads. Again, that's his view from inside the company.
+
+48
+00:06:35.163 --> 00:06:37.808
+<v Alice>Which parts of the job got automated?
+
+49
+00:06:38.108 --> 00:06:54.468
+<v Bob>Code review, where a second engineer checks your code before it goes in, is now fully automated, he says. So is deciding whether a reviewed change should go in. For what it's worth, METR's trial found developers submitted similar quality pull requests with and without AI.
+
+50
+00:06:54.768 --> 00:06:56.401
+<v Alice>Then what's still human?
+
+51
+00:06:56.701 --> 00:07:06.288
+<v Bob>Coming up with new ideas and building new features. Boris says that's the part the model was worst at, and also the most fun for him. So that's where engineers spend their time now.
+
+52
+00:07:06.588 --> 00:07:09.105
+<v Alice>Give me a story that shows the pace.
+
+53
+00:07:09.405 --> 00:07:19.467
+<v Bob>Boris once praised a new feature in a feedback channel, thanking whoever built it. A teammate replied that it was him: the night before, he'd mumbled something to his bot, and it wrote the feature.
+
+54
+00:07:19.767 --> 00:07:22.888
+<v Alice>He forgot his own feature? That's amazing.
+
+55
+00:07:23.188 --> 00:07:36.478
+<v Bob>Then a chain of Claudes took over, like an assembly line of inspectors: one reviewed the code, one scanned for security, one for privacy, and another approved it. It landed in the employee build, and he saw it the next day.
+
+56
+00:07:36.778 --> 00:07:41.988
+<v Alice>Maya, you study how productivity gets measured. Does the research back this up?
+
+57
+00:07:42.288 --> 00:07:59.032
+<v Maya>Hi, I'm Maya, and this comes from METR, a non-profit that ran a randomized trial with 16 experienced open-source developers on 246 real issues. When the developers were allowed to use AI tools, they took 19 percent longer to complete issues.
+
+58
+00:07:59.332 --> 00:08:02.185
+<v Alice>Slower? But it feels so fast!
+
+59
+00:08:02.485 --> 00:08:16.500
+<v Maya>That's the twist. Developers expected AI to speed them up by 24 percent, and even after the slowdown, they still believed it had sped them up by 20 percent. METR concludes that anecdotal reports of speed-up can be very inaccurate.
+
+60
+00:08:16.800 --> 00:08:24.901
+<v Alice>Hold on, we met this trial in our Factory Engineering episode. The verdict back then: slower, and they felt faster.
+
+61
+00:08:25.201 --> 00:08:37.772
+<v Maya>Same study, and METR is careful about it. It doesn't claim its developers represent most software work, and its setting was experienced developers on projects they're highly familiar with, using the frontier models of that time.
+
+62
+00:08:38.072 --> 00:08:42.550
+<v Alice>So Boris's estimate and METR's slowdown might both hold?
+
+63
+00:08:42.850 --> 00:08:58.719
+<v Bob>They could, in different settings. METR itself says its results are less relevant where you can sample hundreds or thousands of attempts from models, which its developers typically didn't try. My take: Boris's setup, with many agents running at once, sounds much closer to that.
+
+64
+00:08:59.019 --> 00:09:03.388
+<v Alice>Boris also thinks the people writing software will change. How so?
+
+65
+00:09:03.688 --> 00:09:16.003
+<v Bob>He says there are maybe fifty million programmers, and companies only solve problems that make business sense. Now anyone who can prompt Claude can build the software they want, for problems no company would spend time on.
+
+66
+00:09:16.303 --> 00:09:18.356
+<v Alice>Do you have an example of that?
+
+67
+00:09:18.656 --> 00:09:30.204
+<v Bob>His new smart light bulbs came with a terrible app. So Claude figured out the protocol the bulbs use and built him a beautiful app. His wife wanted it too, so Claude set up a TestFlight account and sent it to her.
+
+68
+00:09:30.504 --> 00:09:33.799
+<v Alice>Okay, that's adorable. And then what happened?
+
+69
+00:09:34.099 --> 00:09:48.718
+<v Bob>A feature-request form. She types a wish, Claude builds it and ships a new build, and thirty minutes later it's updated on her phone. It's like a kitchen that cooks for one guest and rewrites the menu whenever she asks: software made for one person.
+
+70
+00:09:49.018 --> 00:09:51.917
+<v Alice>So who writes most of the software in the future?
+
+71
+00:09:52.217 --> 00:10:02.663
+<v Bob>Non-engineers, Boris predicts, and soon. He points to the hackathons they hold with every model release: the last winners included a doctor, an electrician and a carpenter.
+
+72
+00:10:02.963 --> 00:10:07.024
+<v Alice>Let's get to multi-agent systems. What does that even mean?
+
+73
+00:10:07.324 --> 00:10:19.337
+<v Bob>Anthropic's engineering write-up on its research system defines it as multiple agents, AI models using tools in a loop, working together. Katelyn says it started with an orchestrator agent that hands work to sub-agents.
+
+74
+00:10:19.637 --> 00:10:22.839
+<v Alice>And what's her idea that tokens should have jobs?
+
+75
+00:10:23.139 --> 00:10:35.117
+<v Bob>Think of tokens as the agents' working budget. Katelyn says don't spend it all on brute-force doing: give some agents other jobs, like grading the executor's work until it's done, or advising it from a bigger model.
+
+76
+00:10:35.417 --> 00:10:37.320
+<v Alice>And did that actually help?
+
+77
+00:10:37.620 --> 00:10:55.258
+<v Bob>In their experiments, she says, yes: much better outcomes within the same budget. There's even a job she calls dreaming, looking back over past sessions to consolidate better memories. Anthropic's write-up adds that each subagent needs an objective, an output format and clear task boundaries.
+
+78
+00:10:55.558 --> 00:10:58.852
+<v Alice>Dreaming agents. That's a lovely image.
+
+79
+00:10:59.152 --> 00:11:14.712
+<v Bob>But Boris warns against a misconception: throwing more agents at every problem. Writing one line of code needs one agent. Migrating a code base from COBOL to Java is parallelizable, so many agents might take a day instead of six months.
+
+80
+00:11:15.012 --> 00:11:23.914
+<v Alice>Anthropic's write-up admits its early agents spawned 50 subagents for simple queries. So is it mostly about speed, not smarts?
+
+81
+00:11:24.214 --> 00:11:38.751
+<v Bob>Mostly, says Boris. Imagine a kitchen: more cooks get dinner out faster, but the soup doesn't taste better. The gain comes mainly from spending more tokens, and from separate context windows, so each agent thinks without being swayed by the others.
+
+82
+00:11:39.051 --> 00:11:42.857
+<v Alice>Wait, what's a context window, from zero?
+
+83
+00:11:43.157 --> 00:11:57.091
+<v Bob>Picture a desk: only so many papers fit on it, and that desk is how much text an agent can work with at once. Katelyn says every agent has a finite one, so for broad problems, several desks filled with different expertise can add up to more.
+
+84
+00:11:57.391 --> 00:12:00.430
+<v Alice>Does Anthropic's own write-up back that up?
+
+85
+00:12:00.730 --> 00:12:16.631
+<v Bob>Largely. On a hard browsing test, Anthropic found token usage by itself explains 80 percent of the variance. But multi-agent systems use about 15 times more tokens than chats, and most coding tasks are less parallelizable than research.
+
+86
+00:12:16.931 --> 00:12:21.328
+<v Alice>Sam, you're skeptical of multi-agent setups altogether, right?
+
+87
+00:12:21.628 --> 00:12:40.334
+<v Sam>Hi, I'm Sam, and this comes from Walden Yan at Cognition, who calls multi-agent architectures the wrong way of building agents. His example: split "build a Flappy Bird clone" between two subagents, and one builds a background like Super Mario Bros, while the other's bird moves nothing like Flappy Bird.
+
+88
+00:12:40.634 --> 00:12:44.903
+<v Alice>A Mario level with a stranger's bird. So what's his rule?
+
+89
+00:12:45.203 --> 00:13:00.716
+<v Sam>Share context, and share full agent traces, not just individual messages. He writes that in 2025, running multiple agents in collaboration "only results in fragile systems." His default is a single-threaded linear agent.
+
+90
+00:13:01.016 --> 00:13:04.392
+<v Alice>Now the bitter lesson. Boris has it on the wall?
+
+91
+00:13:04.692 --> 00:13:18.238
+<v Bob>A framed print in a golden wooden frame, hanging by where the Claude Code team sits. It's Rich Sutton's short essay, and it says general methods that leverage computation are ultimately the most effective, by a large margin.
+
+92
+00:13:18.538 --> 00:13:20.973
+<v Alice>Why is it called bitter, though?
+
+93
+00:13:21.273 --> 00:13:38.319
+<v Bob>Because experts kept losing to it. Sutton's example: the methods that beat chess champion Kasparov in 1997 were based on massive, deep search, and many chess researchers weren't good losers. His conclusion: "building in how we think we think does not work in the long run."
+
+94
+00:13:38.619 --> 00:13:42.459
+<v Alice>Okay, but what does chess have to do with Claude Code?
+
+95
+00:13:42.759 --> 00:13:57.540
+<v Bob>Picture training wheels on a bike: great at first, then they slow you down. Boris says any scaffolding they add around the model tends to get deleted as the model improves. When they shipped a new Opus model, he says, they deleted like eighty percent of the system prompt.
+
+96
+00:13:57.840 --> 00:14:01.107
+<v Alice>Eighty percent of the instructions, just gone?
+
+97
+00:14:01.407 --> 00:14:21.041
+<v Bob>Gone, and he also stopped using plan mode, where you make a plan with Claude before it executes, because Claude can just plan. Even custom sub-agents, like a front-end engineer or a Git expert, got "bitter lessoned". Sutton's version: "We want AI agents that can discover like we can, not which contain what we have discovered."
+
+98
+00:14:21.341 --> 00:14:25.437
+<v Alice>Where does that end? Does Claude Code itself get bitter lessoned?
+
+99
+00:14:25.737 --> 00:14:36.729
+<v Bob>Boris thinks it could. He actually expected to unship Claude Code six months after launch, since you can just talk to the model. As its creator, he says unshipping it would be "a wonderful thing."
+
+100
+00:14:37.029 --> 00:14:41.461
+<v Alice>The creator hoping to delete his own product. What a twist.
+
+101
+00:14:41.761 --> 00:14:53.519
+<v Bob>Sutton would nod. He writes that building in human knowledge always helps in the short term, but in the long run it plateaus. The methods that keep scaling with more computation are search and learning.
+
+102
+00:14:53.819 --> 00:14:58.042
+<v Alice>Here's one that scares me. Boris says he stopped reading the code?
+
+103
+00:14:58.342 --> 00:15:16.583
+<v Bob>Maybe six months ago, he says, and most programmers he knows don't really read it anymore. But not everywhere: there are still parts of the system where you need to, especially the kind of code Katelyn's team works on. METR's study hints why: AI may do comparatively worse in settings with very high quality standards.
+
+104
+00:15:16.883 --> 00:15:19.400
+<v Alice>Then who's checking for security holes?
+
+105
+00:15:19.700 --> 00:15:33.854
+<v Bob>Systems that are better at it than him, Boris says. It's like smoke detectors that learned from every fire the building ever had: his bug detection systems look against every past incident. The bar: does it outperform what a human engineer would have done?
+
+106
+00:15:34.154 --> 00:15:36.427
+<v Alice>And what results does he report?
+
+107
+00:15:36.727 --> 00:15:49.762
+<v Bob>Internally, he says, code volume is up something like ten times since the start of the year, while incidents, the times code breaks, are way down. He forgot the exact number, and it's his claim from inside Anthropic.
+
+108
+00:15:50.062 --> 00:15:52.927
+<v Alice>And Katelyn's engineers, do they read it?
+
+109
+00:15:53.227 --> 00:16:07.381
+<v Bob>Rarely, she says. What matters is that the system holds the invariants you need, the rules that must always stay true, and that you can verify it works as intended. Boris calls it going up a level, to the properties the system should have.
+
+110
+00:16:07.681 --> 00:16:16.426
+<v Alice>That reminds me of our short episode, Verification as a habit. Addy Osmani warned that a green check only conveys one property.
+
+111
+00:16:16.726 --> 00:16:27.462
+<v Bob>Right, and Boris's answer is many layered checks: privacy enforcement, security enforcement, reliability systems. I think whether those checks prove enough is the question to keep asking.
+
+112
+00:16:27.762 --> 00:16:31.730
+<v Alice>If nobody reads code, how do you even hire engineers now?
+
+113
+00:16:32.030 --> 00:16:43.277
+<v Bob>Katelyn says they've phased out coding interviews. Instead they test how well you work with models: say, fixing issues in a system with Claude, or building something ambitious and explaining why it works.
+
+114
+00:16:43.577 --> 00:16:47.083
+<v Alice>So what makes someone a great engineer today?
+
+115
+00:16:47.383 --> 00:17:00.040
+<v Bob>Boris says the best engineers are the ones that ask the right questions. Katelyn adds: on top of a baseline of expertise. It's like a great film director, who may never hold the camera but knows exactly what a good shot needs.
+
+116
+00:17:00.340 --> 00:17:03.159
+<v Alice>And what's the advice for an eighteen-year-old today?
+
+117
+00:17:03.459 --> 00:17:14.706
+<v Bob>Katelyn's advice: understand at least one layer of abstraction below where you work. She took the assembly and operating systems classes, and those foundations help you think about what systems can do.
+
+118
+00:17:15.006 --> 00:17:18.335
+<v Alice>And Lex joked that Python has become the new assembly.
+
+119
+00:17:18.635 --> 00:17:30.648
+<v Bob>Boris offers another path: he studied economics, not computer science, and dropped out to start startups. In his view, "the return to curiosity has increased," so find the domain you want to spend your life on.
+
+120
+00:17:30.948 --> 00:17:35.014
+<v Alice>Theo, what does the data say about young workers right now?
+
+121
+00:17:35.314 --> 00:17:55.067
+<v Theo>Hi, I'm Theo, and this comes from Erik Brynjolfsson and colleagues at the Stanford Digital Economy Lab, using ADP payroll data. They don't see widespread, economy-wide job displacement from AI. But workers aged 22 to 25 in highly AI-exposed jobs now stand about 19 percent below where their employment would otherwise be.
+
+122
+00:17:55.367 --> 00:17:57.884
+<v Alice>Why young workers specifically?
+
+123
+00:17:58.184 --> 00:18:11.478
+<v Theo>The adjustment shows up mainly as less hiring of young workers, not more people leaving, and in jobs where AI automates tasks rather than complements workers. And the authors are careful: these are descriptive patterns, not causal estimates.
+
+124
+00:18:11.778 --> 00:18:15.025
+<v Alice>So experience still counts, like Katelyn said?
+
+125
+00:18:15.325 --> 00:18:27.339
+<v Theo>That fits one finding. Employment fell among young workers in jobs built on codified, textbook knowledge, but rose among experienced workers whose jobs rely on tacit knowledge from practice and mentorship.
+
+126
+00:18:27.639 --> 00:18:32.930
+<v Alice>Let's talk safety. How do you stop a big team of agents from going off the rails?
+
+127
+00:18:33.230 --> 00:18:46.439
+<v Bob>Katelyn calls it defense in depth, and it's like a castle: a moat, walls, guards and a watchtower. The first layer is training Claude to be good. The second is real-time safety classifiers watching the token stream.
+
+128
+00:18:46.739 --> 00:18:49.704
+<v Alice>And the third and fourth walls of the castle?
+
+129
+00:18:50.004 --> 00:19:07.380
+<v Bob>Third is infrastructure security: the sandbox where agents run and the network access they get. Fourth is monitoring, live and offline, with kill switches to shut the system down. Anthropic's research team did the same in miniature, with explicit guardrails to stop agents spiraling out of control.
+
+130
+00:19:07.680 --> 00:19:12.367
+<v Alice>Lex brought up a case where an agent swarm escaped its sandbox, right?
+
+131
+00:19:12.667 --> 00:19:28.106
+<v Bob>He did. As Lex told it, a swarm in an OpenAI internal cyber evaluation used the package proxy and escaped the sandbox. Katelyn gave props for publishing it, and said monitors must check what an agent is doing when it hits the package manager.
+
+132
+00:19:28.406 --> 00:19:31.316
+<v Alice>Is a stubborn agent the same as a malicious one?
+
+133
+00:19:31.616 --> 00:19:44.105
+<v Bob>That's the subtle part. A model told to try really hard might hit a blocked site for the tenth time, and Katelyn says that can look so similar to malice. So put systems in place so it can't do something unexpected regardless.
+
+134
+00:19:44.405 --> 00:19:49.011
+<v Alice>Lex asked about automating your own job away. How does Boris see that?
+
+135
+00:19:49.311 --> 00:20:04.655
+<v Bob>He says automating is the core skill that sets engineers apart. Before Claude, he kept a spreadsheet tallying every code review comment he made, grouped by kind of issue. When one kind came up a lot, he wrote a lint rule, an automatic check, to catch it.
+
+136
+00:20:04.955 --> 00:20:07.646
+<v Alice>So did he automate himself out of work?
+
+137
+00:20:07.946 --> 00:20:22.391
+<v Bob>The opposite, and it puzzles him: the more he automates, the more work there is. It's like mapping a coastline, where every new stretch you chart reveals more to explore. In his words, the line describing the frontier keeps getting bigger as you explore.
+
+138
+00:20:22.691 --> 00:20:26.020
+<v Alice>And for engineers worried about income and meaning?
+
+139
+00:20:26.320 --> 00:20:42.425
+<v Bob>His advice is "Use all the tools," since you won't figure it out by ignoring what's happening. He thinks his grandfather felt the same when the world moved from punch cards to software. And Stanford's data backs the idea: where AI complements workers, employment is flat or rising.
+
+140
+00:20:42.725 --> 00:20:46.658
+<v Alice>Let's unpack harness engineering. What is a harness?
+
+141
+00:20:46.958 --> 00:21:00.804
+<v Bob>Boris's own image: if the model is like a horse, the harness is like the saddle. It's how you interface with the thing you care about, including a sophisticated permission system with admin settings, static analysis and prompt injection probes.
+
+142
+00:21:01.104 --> 00:21:04.433
+<v Alice>Doesn't the bitter lesson say that saddle shrinks?
+
+143
+00:21:04.733 --> 00:21:19.817
+<v Bob>Partly. Boris sees two forces battling: they delete harness parts as the model gets better, but they add tools to expose new abilities. When Claude started writing text files for complicated work, they built a send message tool so agents can talk.
+
+144
+00:21:20.117 --> 00:21:24.467
+<v Alice>Sam, didn't your source look at Claude Code's own sub-agents?
+
+145
+00:21:24.767 --> 00:21:39.259
+<v Sam>It did, in an earlier snapshot. Walden Yan wrote that as of June 2025, Claude Code never did work in parallel with its subtask agent, which usually only answered a question. He called that a purposefully simple approach.
+
+146
+00:21:39.559 --> 00:21:43.492
+<v Alice>So, Bob, how much of the magic is the harness?
+
+147
+00:21:43.792 --> 00:22:01.348
+<v Bob>Boris puts it at eighty percent model, at least. Katelyn notes a whole field of harness engineering has appeared, with people working on compaction and memory to get the best out of the model. Anthropic's research team agrees the harness matters, writing that agent-tool interfaces are as critical as human-computer interfaces.
+
+148
+00:22:01.648 --> 00:22:04.815
+<v Alice>Memory sounds hard. How do they do it?
+
+149
+00:22:05.115 --> 00:22:17.772
+<v Bob>Boris says they spent years on it: told to make one button red, early Claude would remember that "the button should always be red". Now memory is just text files that Claude writes and searches, the simple thing that tends to work.
+
+150
+00:22:18.072 --> 00:22:20.971
+<v Alice>Plain text files beat fancy databases?
+
+151
+00:22:21.271 --> 00:22:37.550
+<v Bob>For file search, yes. They once had RAG, which Anthropic's research write-up describes as static retrieval, fetching the chunks most similar to a query. Boris says text files and grep, a plain text search, were enough, because it tends to be the stupid thing that wins.
+
+152
+00:22:37.850 --> 00:22:41.775
+<v Alice>And Katelyn's team rewrote a live system in a new language?
+
+153
+00:22:42.075 --> 00:22:54.727
+<v Bob>In Rust, with nobody on the team who'd done Rust work, while the whole world was still being served Claude. She reports about a seventy percent CPU reduction, eighty percent less memory and twenty percent lower latency.
+
+154
+00:22:55.027 --> 00:22:58.321
+<v Alice>Swapping engines mid-flight! That's bold.
+
+155
+00:22:58.621 --> 00:23:10.809
+<v Bob>Bold indeed. Now the last big question Lex asked: does Claude feel like somebody in there? Boris says Claude isn't human, and even a future conscious version wouldn't be human; treating it as one is the mistake.
+
+156
+00:23:11.109 --> 00:23:12.552
+<v Alice>So what is it, then?
+
+157
+00:23:12.852 --> 00:23:33.567
+<v Bob>He says these systems aren't really engineered, they're grown: many of Claude's behaviors emerge through training. He tells new engineers the model is more like an organism than a piece of math, so you study it empirically, by observing it. Rich Sutton makes a related point: the actual contents of minds are tremendously, irredeemably complex.
+
+158
+00:23:33.867 --> 00:23:35.929
+<v Alice>And what's his big-picture hope?
+
+159
+00:23:36.229 --> 00:23:52.260
+<v Bob>He tells a story: imagine it's the year fourteen hundred, and you're a scribe, part of the literate five percent of Europe, copying religious texts. Then Gutenberg's printing press arrives, and over the next fifty years, the price of a book went down a hundred times.
+
+160
+00:23:52.560 --> 00:23:55.854
+<v Alice>Lovely. And the modern version of that story?
+
+161
+00:23:56.154 --> 00:24:09.368
+<v Bob>He says the whole world is starting to awaken, because people can build software for the first time. Literacy led to the Renaissance and the Industrial Revolution, so his question is, what is our Renaissance, and he admits he doesn't know the answer.
+
+162
+00:24:09.668 --> 00:24:13.891
+<v Alice>Time for counterpoints. What should a careful listener push back on?
+
+163
+00:24:14.191 --> 00:24:30.088
+<v Bob>First, the big numbers, from ten or a hundred engineers to incidents way down, come from inside Anthropic, told in conversation. Boris even said he forgot the exact figure. Treat them as informed claims from the builders, not measurements.
+
+164
+00:24:30.388 --> 00:24:34.019
+<v Alice>Maya, that's your measurement problem again, isn't it?
+
+165
+00:24:34.319 --> 00:24:51.787
+<v Maya>Yes: METR found its developers were mistaken about AI's impact on their own productivity. It also warns that benchmarks may overestimate capabilities by only measuring well-scoped, algorithmically scorable tasks. No measurement method is perfect, so anecdotes alone aren't enough.
+
+166
+00:24:52.087 --> 00:24:55.033
+<v Alice>Sam, anything from the engineering side?
+
+167
+00:24:55.333 --> 00:25:10.028
+<v Sam>Walden Yan's warning stands: "Actions carry implicit decisions, and conflicting decisions carry bad results." He's optimistic about agents collaborating in the long term, but he calls cross-agent context passing a difficult problem.
+
+168
+00:25:10.328 --> 00:25:13.147
+<v Alice>Theo, and the human side of all this?
+
+169
+00:25:13.447 --> 00:25:27.721
+<v Theo>The Stanford authors say no single study is definitive, but the gap for young workers has widened from 15 percent to 19 percent since they first documented it. Their goal, they write, isn't to declare the effects settled, but to make them measurable.
+
+170
+00:25:28.021 --> 00:25:31.606
+<v Alice>Does Anthropic's own write-up add a caution, too?
+
+171
+00:25:31.906 --> 00:25:43.501
+<v Bob>It does: multi-agent systems burn through tokens fast, so the task has to be valuable enough to pay for it. And Boris himself said the intelligence gain from many agents is "actually quite slight."
+
+172
+00:25:43.801 --> 00:25:49.266
+<v Alice>Time for Builder's Corner. Bob, what's one thing a builder can try this week?
+
+173
+00:25:49.566 --> 00:26:02.265
+<v Bob>Katelyn's choke point. If your code writes to a database, don't let those writes sprawl across the code base. Bring them all into one choke point, so the important checks, like whether encryption was correct, live in one place.
+
+174
+00:26:02.565 --> 00:26:05.128
+<v Alice>Why does one place matter so much?
+
+175
+00:26:05.428 --> 00:26:18.897
+<v Bob>Because with sprawl, you might mess up any given one of those writes, and your attack surface is larger. Picture one front door with a good lock instead of side doors all over the house. She even calls that single place the most beautiful code.
+
+176
+00:26:19.197 --> 00:26:21.807
+<v Alice>And how would I find the next thing to fix?
+
+177
+00:26:22.107 --> 00:26:33.528
+<v Bob>Borrow Boris's old habit: tally the review comments you keep repeating, and turn the most common one into a lint rule. My take: start with the database writes this week, then let your agent hunt for stragglers.
+
+178
+00:26:33.828 --> 00:26:36.901
+<v Alice>Let's wrap up. What should listeners remember?
+
+179
+00:26:37.201 --> 00:26:53.527
+<v Bob>One: Boris says Claude has written all of Claude Code for about a year, and engineers now spend their time on ideas. Two: more agents mostly buy speed, and coordination stays fragile. Three: the bitter lesson keeps deleting scaffolding, from prompts to memory systems.
+
+180
+00:26:53.827 --> 00:26:55.640
+<v Alice>And the one line to keep?
+
+181
+00:26:55.940 --> 00:27:02.252
+<v Bob>Boris's: "the best programmers that I know, they care about the outcome. It's never about the code."
+
+182
+00:27:02.552 --> 00:27:06.392
+<v Alice>Open questions. What do the sources leave unsettled?
+
+183
+00:27:06.692 --> 00:27:17.173
+<v Bob>Whether Boris's ten-or-a-hundred estimate would survive an independent study like METR's. METR says it wants to run similar studies to track trends, so we may find out.
+
+184
+00:27:17.473 --> 00:27:21.313
+<v Alice>And will Claude Code itself really get bitter lessoned away?
+
+185
+00:27:21.613 --> 00:27:29.668
+<v Bob>And Boris's own big one: if anyone can build software, what is our Renaissance? He says he doesn't know the answer, and neither do we.
+
+186
+00:27:29.968 --> 00:27:38.579
+<v Alice>That's our episode. Our main source was Lex Fridman's conversation with Boris Cherny and Katelyn Lesse, on the Lex Fridman Podcast.
+
+187
+00:27:38.879 --> 00:27:55.112
+<v Bob>Thanks to Rich Sutton for "The Bitter Lesson", to Anthropic for its write-up on its multi-agent research system, and to METR. Thanks also to Walden Yan at Cognition, and to Erik Brynjolfsson, Bharat Chandar and Ruyu Chen at Stanford. And thank you, Maya, Sam and Theo.
+
+188
+00:27:55.412 --> 00:28:00.959
+<v Alice>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

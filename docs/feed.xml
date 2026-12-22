@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Sun, 20 Dec 2026 23:47:17 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 07:23:51 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-21_transcript-for-anthropic-claude-claude-code-ai</guid>
+    <title>Claude Code Writes Itself: What's Left for Engineers (Boris Cherny)</title>
+    <link>https://luongnv.com/podcast/#2026-12-21_transcript-for-anthropic-claude-claude-code-ai</link>
+    <description>Boris Cherny tells Lex Fridman that Claude has written all of Claude Code for about a year. So what's left for the engineers?
+
+Bob and Alice unpack Boris and Katelyn Lesse on agent teams, auto mode, the bitter lesson, not reading code, harness engineering and hiring.
+
+Guests bring METR's developer trial, Walden Yan's case against multi-agent builds and Stanford data on young workers.
+
+Sources:
+- Transcript for Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507 - Lex Fridman, Lex Fridman (https://lexfridman.com/boris-cherny-katelyn-lesse-transcript)
+- The Bitter Lesson, Rich Sutton (http://www.incompleteideas.net/IncIdeas/BitterLesson.html)
+- How we built our multi-agent research system, Anthropic (https://www.anthropic.com/engineering/multi-agent-research-system)
+- Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity, METR (https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)
+- Don’t Build Multi-Agents, Walden Yan (https://cognition.ai/blog/dont-build-multi-agents)
+- No Widespread Displacement, but the AI Employment Gap for Young Workers Has Widened to 19% - Stanford Digital Economy Lab, Erik Brynjolfsson, Bharat Chandar, and Ruyu Chen (https://digitaleconomy.stanford.edu/news/canariesaug26)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Boris Cherny tells Lex Fridman that Claude has written all of Claude Code for about a year. So what's left for the engineers?</p><p>Bob and Alice unpack Boris and Katelyn Lesse on agent teams, auto mode, the bitter lesson, not reading code, harness engineering and hiring.</p><p>Guests bring METR's developer trial, Walden Yan's case against multi-agent builds and Stanford data on young workers.</p><p>Sources:</p><ul><li>Transcript for Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507 - Lex Fridman, Lex Fridman: <a href="https://lexfridman.com/boris-cherny-katelyn-lesse-transcript">https://lexfridman.com/boris-cherny-katelyn-lesse-transcript</a></li><li>The Bitter Lesson, Rich Sutton: <a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html">http://www.incompleteideas.net/IncIdeas/BitterLesson.html</a></li><li>How we built our multi-agent research system, Anthropic: <a href="https://www.anthropic.com/engineering/multi-agent-research-system">https://www.anthropic.com/engineering/multi-agent-research-system</a></li><li>Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity, METR: <a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/</a></li><li>Don’t Build Multi-Agents, Walden Yan: <a href="https://cognition.ai/blog/dont-build-multi-agents">https://cognition.ai/blog/dont-build-multi-agents</a></li><li>No Widespread Displacement, but the AI Employment Gap for Young Workers Has Widened to 19% - Stanford Digital Economy Lab, Erik Brynjolfsson, Bharat Chandar, and Ruyu Chen: <a href="https://digitaleconomy.stanford.edu/news/canariesaug26">https://digitaleconomy.stanford.edu/news/canariesaug26</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Mon, 21 Dec 2026 06:48:55 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-21_transcript-for-anthropic-claude-claude-code-ai.mp3?v=7ca228f6" length="27002033" type="audio/mpeg"/>
+    <itunes:duration>1688</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-21_transcript-for-anthropic-claude-claude-code-ai/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-20_the-asymmetry-of-fire-and-new-physics-of-cyber</guid>
     <title>AI Cybersecurity: Minutes, Not a Week, to Patch (Satya Nadella)</title>

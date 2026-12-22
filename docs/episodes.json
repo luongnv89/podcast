@@ -24,8 +24,100 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-21T05:14:26Z",
+  "updated": "2026-12-22T07:23:51Z",
   "episodes": [
+    {
+      "id": "2026-12-21_transcript-for-anthropic-claude-claude-code-ai",
+      "title": "Claude Code Writes Itself: What's Left for Engineers (Boris Cherny)",
+      "summary": [
+        "Boris Cherny tells Lex Fridman that Claude has written all of Claude Code for about a year. So what's left for the engineers?",
+        "Bob and Alice unpack Boris and Katelyn Lesse on agent teams, auto mode, the bitter lesson, not reading code, harness engineering and hiring.",
+        "Guests bring METR's developer trial, Walden Yan's case against multi-agent builds and Stanford data on young workers."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-21T06:48:55Z",
+      "duration_s": 1687.559,
+      "size_bytes": 27002033,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-21_transcript-for-anthropic-claude-claude-code-ai.mp3",
+      "audio_sha256": "7ca228f613d78882303c0a13bf53170e32c8fe41c87598d6fc6e495eba780e0d",
+      "transcript": "episodes/2026-12-21_transcript-for-anthropic-claude-claude-code-ai/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Transcript for Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507 - Lex Fridman",
+        "author": "Lex Fridman",
+        "url": "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript",
+        "published": "2026-12-20T21:24:25Z",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "Transcript for Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507 - Lex Fridman",
+          "author": "Lex Fridman",
+          "url": "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript"
+        },
+        {
+          "title": "The Bitter Lesson",
+          "author": "Rich Sutton",
+          "url": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html"
+        },
+        {
+          "title": "How we built our multi-agent research system",
+          "author": "Anthropic",
+          "url": "https://www.anthropic.com/engineering/multi-agent-research-system"
+        },
+        {
+          "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+          "author": "METR",
+          "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+        },
+        {
+          "title": "Don’t Build Multi-Agents",
+          "author": "Walden Yan",
+          "url": "https://cognition.ai/blog/dont-build-multi-agents"
+        },
+        {
+          "title": "No Widespread Displacement, but the AI Employment Gap for Young Workers Has Widened to 19% - Stanford Digital Economy Lab",
+          "author": "Erik Brynjolfsson, Bharat Chandar, and Ruyu Chen",
+          "url": "https://digitaleconomy.stanford.edu/news/canariesaug26"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "Don’t Build Multi-Agents"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "No Widespread Displacement, but the AI Employment Gap for Young Workers Has Widened to 19% - Stanford Digital Economy Lab"
+          ]
+        }
+      ],
+      "description": "Boris Cherny and Katelyn Lesse of Anthropic tell Lex Fridman on his podcast how Claude came to write all of Claude Code, and what engineers do now. Bob and Alice test their claims against outside research.\n\nIn this episode:\n- Agent teams, auto mode and the bitter lesson\n- Why Boris stopped reading the code\n- METR's slowdown trial and Stanford data on young workers\n\nSources: Lex Fridman; Rich Sutton; Anthropic; METR; Walden Yan; Erik Brynjolfsson, Bharat Chandar, and Ruyu Chen\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Claude Code Writes Itself What's Left for Engineers (Boris Cherny) (2026-12-21).mp3",
+      "tags": [
+        "Coding Agents",
+        "Anthropic",
+        "Lex Fridman",
+        "AI Agents"
+      ]
+    },
     {
       "id": "2026-12-21_morning-edition-monday-21-december-2026",
       "title": "OpenAI Pauses EIM1 Agents, 896-Page Math Proof | AI Daily 21 Dec",
