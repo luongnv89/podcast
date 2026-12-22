@@ -181,6 +181,70 @@ class WaitTest(unittest.TestCase):
                 self.assertEqual(clock.now - start, expected)
 
 
+class RemoteTest(unittest.TestCase):
+    """The origins accepted for a media repo (#75). ``ssh -G`` is always mocked."""
+
+    def accepted(self, remote: str, hosts: dict[str, str] | None = None) -> bool:
+        """``hosts``: what ``ssh -G`` resolves; None when it must not run at all."""
+        ssh = mock.Mock(side_effect=AssertionError("ssh -G must not run") if hosts is None else hosts.get)
+        with mock.patch.object(publish, "ssh_hostname", ssh):
+            return publish.is_github_remote(remote, BUILDWIZ)
+
+    def test_github_forms_pass_without_ssh(self) -> None:
+        for remote in (f"git@github.com:{BUILDWIZ}.git", f"https://github.com/{BUILDWIZ}.git"):
+            with self.subTest(remote=remote):
+                self.assertTrue(self.accepted(remote))
+
+    def test_only_an_alias_of_github_passes(self) -> None:
+        hosts = {"gh-luongnv89": "github.com", "evil": "evil.example", "sub": "github.com.evil.example",
+                 "ssh443": "ssh.github.com"}
+        for alias in (*hosts, "unknown"):
+            for remote in (f"git@{alias}:{BUILDWIZ}", f"ssh://git@{alias}/{BUILDWIZ}"):
+                for suffix in ("", ".git"):
+                    with self.subTest(remote=remote + suffix):
+                        self.assertEqual(self.accepted(remote + suffix, hosts), alias == "gh-luongnv89")
+
+    def test_another_repo_or_form_is_refused_without_ssh(self) -> None:
+        name = BUILDWIZ.split("/")[1]
+        for remote in (
+            "git@gh:luongnv89/buildwiz-ai-show-media.git", f"git@gh:someone/{name}.git", f"git@gh:Luongnv89/{name}.git",
+            f"git@gh:{BUILDWIZ}.git.git", f"git@gh:{BUILDWIZ}/extra.git", f"git@gh:x/{BUILDWIZ}.git",
+            f"git@gh:/{BUILDWIZ}.git", f"git@gh:{BUILDWIZ}.git/", f"git@gh:{BUILDWIZ}.git\n",
+            f"ssh://git@gh:22/{BUILDWIZ}.git", f"ssh://gh/{BUILDWIZ}.git", f"deploy@gh:{BUILDWIZ}.git",
+            f"gh:{BUILDWIZ}.git", f"https://gh/{BUILDWIZ}.git", f"http://github.com/{BUILDWIZ}.git",
+            f"https://github.com/someone/{name}.git", f"https://token@github.com/{BUILDWIZ}.git",
+            f"git@-oProxyCommand=id:{BUILDWIZ}.git", f"git@gh;id:{BUILDWIZ}.git", f"ssh://git@$(id)/{BUILDWIZ}.git",
+            f"/tmp/{BUILDWIZ}.git", "",
+        ):
+            with self.subTest(remote=remote):
+                self.assertFalse(self.accepted(remote))
+
+    def test_the_repo_name_is_not_a_pattern(self) -> None:
+        with mock.patch.object(publish, "ssh_hostname", return_value="github.com"):
+            self.assertTrue(publish.is_github_remote("git@gh:someone/a.b.git", "someone/a.b"))
+            self.assertFalse(publish.is_github_remote("git@gh:someone/axb.git", "someone/a.b"))
+
+    def test_ssh_hostname(self) -> None:
+        done = functools.partial(subprocess.CompletedProcess, ["ssh"])
+        for result, expected in (
+            (done(0, "user git\nhostname GitHub.com\nport 22\n"), "github.com"), (done(0, "user git\n"), None),
+            (done(0, "hostname \n"), None), (done(255, "hostname github.com\n"), None),
+            (FileNotFoundError("ssh"), None), (subprocess.TimeoutExpired("ssh", 10), None),
+        ):
+            with self.subTest(result=result), mock.patch.object(publish.subprocess, "run", side_effect=[result]) as run:
+                self.assertEqual(publish.ssh_hostname("gh-luongnv89"), expected)
+                self.assertEqual(run.call_args.args, (["ssh", "-G", "--", "gh-luongnv89"],))
+                self.assertEqual(run.call_args.kwargs["timeout"], 10)
+                self.assertNotIn("shell", run.call_args.kwargs)
+
+    def test_an_unsafe_alias_never_reaches_ssh(self) -> None:
+        with mock.patch.object(publish.subprocess, "run") as run:
+            for alias in ("-oProxyCommand=id", "-F", "", "gh id", "gh;id", "$(id)", ".gh", "gh\n"):
+                with self.subTest(alias=alias):
+                    self.assertIsNone(publish.ssh_hostname(alias))
+        run.assert_not_called()
+
+
 class UrlTest(Tmp):
     def test_pages_and_release_urls(self) -> None:
         self.assertEqual(publish.pages_url(BUILDWIZ, EP), PAGES_URL)
@@ -568,6 +632,20 @@ class PagesMediaTest(Tmp):
         with self.assertRaisesRegex(publish.UploadError, "not a git checkout of its own"):
             self.media(STORIES_FR).publish(EP, self.mp3, SHA)
         self.assertEqual(self.origin_log(), ["docs: add README"])
+
+    def test_the_ssh_alias_origin_of_this_repo_only(self) -> None:
+        # git-auto-switch rewrites origin to git@<alias>:... (#75).
+        checkout = self.media().checkout()
+        media = publish.PagesMedia(BUILDWIZ, root=self.checkouts)
+        for repo, host, error in (
+            (BUILDWIZ, "github.com", "git pull --ff-only origin main failed"),  # past the check; no SSH in tests
+            (BUILDWIZ, "evil.example", "has origin .*, expected 'git@github.com:"),
+            (STORIES_FR, "github.com", "has origin .*, expected 'git@github.com:"),
+        ):
+            _git_in(checkout, "remote", "set-url", "origin", f"git@gh-luongnv89:{repo}.git")
+            with (self.subTest(repo=repo, host=host), mock.patch.object(publish, "ssh_hostname", return_value=host),
+                  self.assertRaisesRegex(publish.UploadError, error)):
+                media.checkout()
 
     def test_a_failed_clone_is_an_upload_error(self) -> None:
         with self.assertRaisesRegex(publish.UploadError, "git clone"):

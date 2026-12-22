@@ -130,9 +130,12 @@ does not play ("Could not load audio"). Those releases are kept as they are. `Gh
   `$PODCAST_MEDIA_CHECKOUTS/<repo name>`, default `~/workspace/media/<repo name>`
   (`media_checkouts()`, `scripts/publish.py:606,623`); on the bot's machine that is
   `/home/adminuser/workspace/media/`. A missing checkout is cloned over SSH from
-  `git@github.com:<repo>.git` (`ssh_remote()`, `scripts/publish.py:629`). An existing one must
-  be a checkout of its own, on `main`, with that `origin`, or the run stops
-  (`PagesMedia.checkout()`, `scripts/publish.py:748`). Each run starts with
+  `git@github.com:<repo>.git` (`ssh_remote()`, `scripts/publish.py:675`). An existing one must
+  be a checkout of its own, on `main`, with that repo as `origin`, or the run stops
+  (`PagesMedia.checkout()`, `scripts/publish.py:825`). Accepted origins (`is_github_remote()`,
+  `scripts/publish.py:699`): `git@github.com:<repo>.git`, `https://github.com/<repo>.git`, and
+  `git@<alias>:<repo>` or `ssh://git@<alias>/<repo>` (`.git` optional) when `ssh -G <alias>`
+  prints `hostname github.com`, such as git-auto-switch's `gh-luongnv89`. Each run starts with
   `git pull --ff-only origin main`. If that fails because of the publisher's own earlier
   unpushed `feat: add|update <id>` commits, they are rebased onto origin once.
 - **Publishing an episode** (`PagesMedia.publish()`, `scripts/publish.py:808`): copy
@@ -192,7 +195,7 @@ does not play ("Could not load audio"). Those releases are kept as they are. `Gh
   `docs/` unchanged.
 - `PODCAST_MEDIA_REPO_OVERRIDE=owner/name` sends every upload to that one repo (tests,
   emergencies). Its checkout is `$PODCAST_MEDIA_CHECKOUTS/<name>`, with origin
-  `git@github.com:owner/name.git`, and its URL is `https://<owner>.github.io/<name>/<id>.mp3`
+  `git@github.com:owner/name.git` (or another accepted form of it), and its URL is `https://<owner>.github.io/<name>/<id>.mp3`
   (or the owner's custom domain). The site's player only accepts the four repos above
   (`mediaUrl()`, `docs/site.js:1204`). After parsing, it accepts no credentials and only
   origin `https://luongnv.com` with a path that `PAGES_PATH` (`docs/site.js:1202`) matches

@@ -8,6 +8,8 @@ Since podcast #33 it pushes episode audio to the media repos with ``git`` over S
 checkouts in ``$PODCAST_MEDIA_CHECKOUTS``. So every test gets that variable pointing at an
 empty folder of its own (never the bot's checkouts), ``GIT_SSH_COMMAND=false`` (no git over
 SSH at all) and ``PODCAST_MEDIA_WAIT=0``, and a ``git`` command naming github.com is refused.
+Fixture repos ignore the user's global and system git config (git-auto-switch sets a global
+``core.hooksPath`` whose hook refuses the test email, #75).
 (``media_fake`` sets the same variables for ``python3 -m unittest``, which has no conftest.)
 
 ``gh`` is refused by its basename (``gh``, ``/usr/bin/gh``, ``gh.exe``), as the program or
@@ -85,6 +87,8 @@ def _no_gh_no_network(monkeypatch: pytest.MonkeyPatch, tmp_path_factory: pytest.
 
     monkeypatch.setenv("PODCAST_MEDIA_CHECKOUTS", str(tmp_path_factory.mktemp("media-checkouts")))
     monkeypatch.setenv("GIT_SSH_COMMAND", "false")
+    monkeypatch.setenv("GIT_CONFIG_GLOBAL", os.devnull)
+    monkeypatch.setenv("GIT_CONFIG_NOSYSTEM", "1")
     monkeypatch.setenv("PODCAST_MEDIA_WAIT", "0")
     monkeypatch.setattr(subprocess, "Popen", GuardedPopen)
     monkeypatch.setattr(socket.socket, "connect", connect)

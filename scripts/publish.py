@@ -676,6 +676,36 @@ def ssh_remote(repo: str) -> str:
     return f"git@github.com:{repo}.git"
 
 
+_SSH_HOST = r"[A-Za-z0-9][A-Za-z0-9._-]*"
+
+
+def ssh_hostname(alias: str) -> str | None:
+    """The HostName ``ssh -G`` resolves for an SSH host alias, lower-cased; None if unknown."""
+    if not re.fullmatch(_SSH_HOST, alias):
+        return None
+    try:
+        proc = subprocess.run(["ssh", "-G", "--", alias], capture_output=True, text=True, timeout=10, check=False)
+    except (OSError, subprocess.SubprocessError):
+        return None
+    if proc.returncode != 0:
+        return None
+    for line in proc.stdout.splitlines():
+        key, _, value = line.strip().partition(" ")
+        if key.lower() == "hostname":
+            return value.strip().lower() or None
+    return None
+
+
+def is_github_remote(remote: str, repo: str) -> bool:
+    """Whether ``remote`` is ``repo`` (exact owner and name) on github.com: over SSH, over
+    HTTPS, or through an SSH host alias that ``ssh -G`` resolves to github.com
+    (git-auto-switch rewrites origin to one, such as ``git@gh-luongnv89:...``; #75)."""
+    if remote in (ssh_remote(repo), f"https://github.com/{repo}.git"):
+        return True
+    match = re.fullmatch(rf"(?:git@({_SSH_HOST}):|ssh://git@({_SSH_HOST})/){re.escape(repo)}(?:\.git)?", remote)
+    return match is not None and ssh_hostname(match[1] or match[2]) == "github.com"
+
+
 def _media_wait() -> float:
     try:
         return max(0.0, float(os.environ.get(MEDIA_WAIT_ENV) or MEDIA_WAIT_DEFAULT))
@@ -753,8 +783,9 @@ class PagesMedia:
 
     The checkout is ``root/<repo name>`` (``root`` defaults to ``media_checkouts()``). It
     is cloned from ``remote(repo)`` (default ``git@github.com:<repo>.git``) when missing;
-    an existing one must be a checkout of its own, on ``main``, with that ``origin`` (so an
-    override repo never pushes through another repo's checkout). ``verify``, ``wait``,
+    an existing one must be a checkout of its own, on ``main``, with that ``origin`` or
+    another form of the same GitHub repo (``is_github_remote()``), so an override repo never
+    pushes through another repo's checkout. ``verify``, ``wait``,
     ``sleep`` and ``clock`` go to ``wait_until_live()`` (tests pass fakes)."""
 
     def __init__(
@@ -804,7 +835,7 @@ class PagesMedia:
         if top.returncode != 0 or Path(top.stdout.strip()).resolve() != self.path.resolve():
             raise UploadError(f"{self.repo}: {self.path} is not a git checkout of its own")
         origin = self._git("remote", "get-url", "origin").stdout.strip()
-        if origin != self.remote:
+        if origin != self.remote and not is_github_remote(origin, self.repo):
             raise UploadError(f"{self.repo}: {self.path} has origin {origin or 'none'!r}, expected {self.remote!r}")
         branch = self._git("symbolic-ref", "-q", "--short", "HEAD").stdout.strip()
         if branch != "main":

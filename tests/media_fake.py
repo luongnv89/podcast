@@ -17,6 +17,9 @@ from pathlib import Path
 os.environ["PODCAST_MEDIA_CHECKOUTS"] = "/dev/null/podcast-tests-use-a-fake-media"
 os.environ["GIT_SSH_COMMAND"] = "false"
 os.environ["PODCAST_MEDIA_WAIT"] = "0"
+# Fixture repos never read the user's git config or its hooks (#75).
+os.environ["GIT_CONFIG_GLOBAL"] = os.devnull
+os.environ["GIT_CONFIG_NOSYSTEM"] = "1"
 
 
 class FakeMedia:
