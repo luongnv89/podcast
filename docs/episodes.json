@@ -24,8 +24,98 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-22T07:39:16Z",
+  "updated": "2026-12-22T09:48:01Z",
   "episodes": [
+    {
+      "id": "2026-12-22_getting-the-most-out-of-opus-5-6",
+      "title": "Opus 5.6: Give It the Goal, Not the Steps (Addy Osmani)",
+      "summary": [
+        "Addy Osmani of Anthropic says Opus 5.6 does its best work when you give it the goal and a way to score it. So should you stop writing out the steps?",
+        "Bob and Alice unpack his tests: a self-taught chess engine, drawings and screenshots, mid-project changes, mouse control, follow-up rounds and how much checking to ask for.",
+        "Guests bring Artificial Analysis's scores, The Next Web's report on Anthropic's agent teams and Simon Willison's review of the launch."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-22T09:12:13Z",
+      "duration_s": 1036.206,
+      "size_bytes": 16580626,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-22_getting-the-most-out-of-opus-5-6.mp3",
+      "audio_sha256": "e8fe5cb345ad4e846d82f66eae0ee7e513657ecdfb4c3925af3f690278d02610",
+      "transcript": "episodes/2026-12-22_getting-the-most-out-of-opus-5-6/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Getting the most out of Opus 5.6",
+        "author": "Addy Osmani (@addyosmani)",
+        "url": "https://x.com/addyosmani/status/2135271682311168394",
+        "published": "2026-12-22T07:10:15Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "Getting the most out of Opus 5.6",
+          "author": "Addy Osmani (@addyosmani)",
+          "url": "https://x.com/addyosmani/status/2135271682311168394"
+        },
+        {
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "author": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "title": "Best practices for Claude Code - Claude Code Docs",
+          "author": "Anthropic",
+          "url": "https://www.anthropic.com/engineering/claude-code-best-practices"
+        },
+        {
+          "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2",
+          "author": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "title": "Anthropic AI agents hit 43,000 at once, eight for every employee",
+          "author": "Ana Maria Constantin",
+          "url": "https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees"
+        },
+        {
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "author": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "Anthropic AI agents hit 43,000 at once, eight for every employee"
+          ]
+        }
+      ],
+      "description": "Addy Osmani of Anthropic says Claude Opus 5.6 works best when you give it the goal and a way to score it, not the steps. In his chess test, it trained its own neural network and beat Opus 5.5's engines 98 times out of 100.\n\nIn this episode:\n- Drawings, screenshots and what doesn't match up\n- Setting how much it checks its own work\n- Outside scores and Simon Willison's doubts\n\nSources: Addy Osmani (@addyosmani); Anthropic; Best practices for Claude Code - Claude Code Docs; Artificial Analysis; Ana Maria Constantin; Simon Willison\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Opus 5.6 Give It the Goal, Not the Steps (Addy Osmani) (2026-12-22).mp3",
+      "tags": [
+        "Addy Osmani",
+        "Anthropic"
+      ]
+    },
     {
       "id": "2026-12-22_morning-edition-tuesday-22-december-2026",
       "title": "Claude Opus 5.6, 4,000 Malicious Agent Skills | AI Daily 22 Dec",

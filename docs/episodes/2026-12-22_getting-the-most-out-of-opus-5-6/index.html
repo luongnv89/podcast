@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opus 5.6: Give It the Goal, Not the Steps (Addy Osmani) | Build Wiz AI Show</title>
+<meta name="description" content="Addy Osmani of Anthropic says Claude Opus 5.6 works best when you give it the goal and a way to score it, not the steps. In his chess test, it trained its own neural network and beat Opus 5.5&#x27;s engines 98 times out of 100.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-22_getting-the-most-out-of-opus-5-6/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-22_getting-the-most-out-of-opus-5-6/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="Opus 5.6: Give It the Goal, Not the Steps (Addy Osmani)">
+<meta property="og:description" content="Addy Osmani of Anthropic says Claude Opus 5.6 works best when you give it the goal and a way to score it, not the steps. In his chess test, it trained its own neural network and beat Opus 5.5&#x27;s engines 98 times out of 100.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-22_getting-the-most-out-of-opus-5-6/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-22_getting-the-most-out-of-opus-5-6.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Opus 5.6: Give It the Goal, Not the Steps (Addy Osmani)">
+<meta name="twitter:description" content="Addy Osmani of Anthropic says Claude Opus 5.6 works best when you give it the goal and a way to score it, not the steps. In his chess test, it trained its own neural network and beat Opus 5.5&#x27;s engines 98 times out of 100.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "Opus 5.6: Give It the Goal, Not the Steps (Addy Osmani)",
+ "description": "Addy Osmani of Anthropic says Claude Opus 5.6 works best when you give it the goal and a way to score it, not the steps. In his chess test, it trained its own neural network and beat Opus 5.5's engines 98 times out of 100.\n\nIn this episode:\n- Drawings, screenshots and what doesn't match up\n- Setting how much it checks its own work\n- Outside scores and Simon Willison's doubts\n\nSources: Addy Osmani (@addyosmani); Anthropic; Best practices for Claude Code - Claude Code Docs; Artificial Analysis; Ana Maria Constantin; Simon Willison\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-22_getting-the-most-out-of-opus-5-6/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-22_getting-the-most-out-of-opus-5-6.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT17M16S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/ai/"
+ },
+ "datePublished": "2026-12-22T09:12:13Z",
+ "timeRequired": "PT17M16S",
+ "isBasedOn": "https://x.com/addyosmani/status/2135271682311168394"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 16px; }
+  .tags a { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.86); text-decoration: none; }
+  .tags a:hover { border-color: var(--accent); color: var(--accent); }
+  .tags a:focus-visible { border-radius: 999px; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../ai/">Build Wiz AI Show</a>
+  <h1 id="title">Opus 5.6: Give It the Goal, Not the Steps (Addy Osmani)</h1>
+  <p class="meta"><span class="dur">17 min</span> · <time datetime="2026-12-22T09:12:13Z">2026-12-22</time> · English</p>
+  <ul class="tags" aria-label="Tags"><li><a href="../../ai/?tag=addy-osmani">Addy Osmani</a></li><li><a href="../../ai/?tag=anthropic">Anthropic</a></li></ul>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-22_getting-the-most-out-of-opus-5-6.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Addy Osmani of Anthropic says Claude Opus 5.6 works best when you give it the goal and a way to score it, not the steps. In his chess test, it trained its own neural network and beat Opus 5.5&#x27;s engines 98 times out of 100.
+
+In this episode:
+- Drawings, screenshots and what doesn&#x27;t match up
+- Setting how much it checks its own work
+- Outside scores and Simon Willison&#x27;s doubts
+
+Sources: Addy Osmani (@addyosmani); Anthropic; Best practices for Claude Code - Claude Code Docs; Artificial Analysis; Ana Maria Constantin; Simon Willison
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../ai/#2026-12-22_getting-the-most-out-of-opus-5-6">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-22_getting-the-most-out-of-opus-5-6.mp3" download="Build Wiz AI Show - Opus 5.6 Give It the Goal, Not the Steps (Addy Osmani) (2026-12-22).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="Opus 5.6: Give It the Goal, Not the Steps (Addy Osmani)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Addy Osmani of Anthropic says Claude Opus 5.6 works best when you give it the goal and a way to score it, not the steps. In his chess test, it trained its own neural network and beat Opus 5.5&#x27;s engines 98 times out of 100.
+
+In this episode:
+- Drawings, screenshots and what doesn&#x27;t match up
+- Setting how much it checks its own work
+- Outside scores and Simon Willison&#x27;s doubts
+
+Sources: Addy Osmani (@addyosmani); Anthropic; Best practices for Claude Code - Claude Code Docs; Artificial Analysis; Ana Maria Constantin; Simon Willison
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://x.com/addyosmani/status/2135271682311168394" rel="noopener">Getting the most out of Opus 5.6</a> by Addy Osmani (@addyosmani)</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Alice:</strong> What happens when you give an AI the goal and a score, but not the steps?</p>
+    <p><strong>Bob:</strong> In Addy Osmani's chess test, Opus 5.6 trained its own small neural network that nobody had suggested.</p>
+    <p><strong>Alice:</strong> So should we all stop writing out the steps? Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and today I'm asking the questions. Bob, what are we unpacking?</p>
+    <p><strong>Bob:</strong> Hi everyone, I'm Bob. It's Addy Osmani's X article "Getting the most out of Opus 5.6", a field guide to Anthropic's newest Opus model, with side-by-side tests against Opus 5.5.</p>
+    <p><strong>Alice:</strong> Anything we should flag before we dive in?</p>
+    <p><strong>Bob:</strong> One thing. Addy works at Anthropic: the article opens with "We just launched Opus 5.6". So these are his own company's tests of its own product, and we'll keep saying who found what.</p>
+    <p><strong>Alice:</strong> Got it. And who's joining us today?</p>
+    <p><strong>Bob:</strong> Three guests. Maya brings the scores from Artificial Analysis, Theo brings Ana Maria Constantin's report in The Next Web on Anthropic's agent teams, and Sam brings Simon Willison's review.</p>
+    <p><strong>Alice:</strong> Quick primer first. What is this new Opus, for someone who's never used it?</p>
+    <p><strong>Bob:</strong> Anthropic's launch post calls Opus 5.6 a substantial improvement on Opus 5.5, at the same price. It's more conscientious, reading sources deeply and doing more to check its work.</p>
+    <p><strong>Alice:</strong> More conscientious. Is that a polite word for slower?</p>
+    <p><strong>Bob:</strong> Sometimes, yes. Addy says it does more checking, so a lot of tasks took longer than with Opus 5.5. Think of it as a new colleague who double-checks everything: better work, longer wait.</p>
+    <p><strong>Alice:</strong> Let's start with his first big tip: give it the full problem. What does that mean?</p>
+    <p><strong>Bob:</strong> Hand over the whole job, plus a way for Claude to check the result itself. Addy's team gave Opus 5.5, Opus 5.6 and Fable 5.2 an hour each, no internet and no chess software, and one line: "Implement a strong chess engine."</p>
+    <p><strong>Alice:</strong> Just one line? And what happened?</p>
+    <p><strong>Bob:</strong> It built a basic engine in minutes, played it against itself, and trained a small neural network on those games. That network judged positions better than its own hand-written rules, and its engines beat the ones Opus 5.5 built 98 times out of 100.</p>
+    <p><strong>Alice:</strong> Wait, it invented its own training plan? Nobody asked?</p>
+    <p><strong>Bob:</strong> Nobody. Addy says it happened in every run without being asked, and he doubts it would have if they'd written out the steps. It's like hiring a great cook: you hand over the dish you want and a taster, not a recipe card.</p>
+    <p><strong>Alice:</strong> So what's the recipe for my own prompts?</p>
+    <p><strong>Bob:</strong> When there's a score, a failing test, or a number to beat, give it that, and keep the rest open-ended. His circuit-board prompt says what they'll judge, how much time there is, and that nobody will answer questions.</p>
+    <p><strong>Alice:</strong> Does that work on bigger systems too?</p>
+    <p><strong>Bob:</strong> His team had both models write software for a simulated container port. Opus 5.6's cranes unloaded all 360 containers and Opus 5.5's only 89. It came down to the trucks: Opus 5.6 checked where the other trucks would be before sending one anywhere.</p>
+    <p><strong>Alice:</strong> Traffic jams, even in a simulation. Some things never change.</p>
+    <p><strong>Bob:</strong> And nobody spelled out the truck routing. They gave it a target outcome and a practice port that scored its software, so it could keep testing and refining. Anthropic's best-practices guide for Claude Code warns that without a check, in practice that makes you the test suite.</p>
+    <p><strong>Alice:</strong> That sounds a lot like an earlier Addy piece we covered.</p>
+    <p><strong>Bob:</strong> Right, our episode Verification as a habit. The key back then was the same: an agent needs a way to check its own work. This model just runs further with it.</p>
+    <p><strong>Alice:</strong> Most of us aren't building chess engines, though. What about everyday code?</p>
+    <p><strong>Bob:</strong> Addy suggests performance work, because Claude can measure whether each change helped. His team gave both models Python-Markdown, an open source library that turns Markdown into HTML. The prompt: find out why long documents are slow, measure first, fix the biggest cause, and show the times before and after.</p>
+    <p><strong>Alice:</strong> And did they find the slow part?</p>
+    <p><strong>Bob:</strong> The slowdown was in paragraphs with lots of links: after each link, the library re-read the whole paragraph. Opus 5.6 found it in all five runs, Opus 5.5 in two. Imagine a proofreader who starts the page over after every comma; that's the bug.</p>
+    <p><strong>Alice:</strong> So how do I use that on my own code?</p>
+    <p><strong>Bob:</strong> Say what's slow, how you measure it, and what has to stay the same. Both models ran at medium effort with no web access.</p>
+    <p><strong>Alice:</strong> Next tip: show it drawings and screenshots. Why not just describe them?</p>
+    <p><strong>Bob:</strong> Because a picture is something Claude can check its work against. Anthropic's Claude Code guide agrees: if you already have the thing Claude needs, hand it over instead of describing it, and paste the screenshot of the design or the error.</p>
+    <p><strong>Alice:</strong> What was Addy's real-world test?</p>
+    <p><strong>Bob:</strong> Twelve pages of National Park Service repair drawings for an old meeting house in Philadelphia, turned into one page a contractor can bid from. Addy says Opus 5.6 got all 31 quantities, windows and doors they checked right, five times out of five.</p>
+    <p><strong>Alice:</strong> And the old model got something wrong?</p>
+    <p><strong>Bob:</strong> In one telling spot: Opus 5.5 read the front cornice as 15 feet, when the drawings say 25. Picture a builder who glances at the blueprint and orders the wrong length of trim; that's the gap a careful read closes.</p>
+    <p><strong>Alice:</strong> Ouch. That's an expensive way to misread a drawing.</p>
+    <p><strong>Bob:</strong> Which is why Addy's favourite line in that prompt is "Also tell me what in the drawings doesn't match up". Use it whenever you give the model multiple sources: it shows you whether Claude really read them.</p>
+    <p><strong>Alice:</strong> Sam, you found a visual trick in Simon's testing, right?</p>
+    <p><strong>Sam:</strong> Yes. Simon Willison, on Simon Willison's Weblog, notes that Claude can write code that generates sound but has no way to listen back to it. At one point he caught Opus 5.6 rendering the sound out as an image, so it could use vision to estimate if the levels were correct.</p>
+    <p><strong>Alice:</strong> That's oddly clever. So it writes code instead of drawing pixels?</p>
+    <p><strong>Bob:</strong> Exactly. Addy says, and Anthropic's launch post agrees, that Opus 5.6 doesn't generate images or videos; it writes code that renders them, so you can change a label and render again. It's like a recipe instead of a photo of the cake: tweak one line and bake a fresh one.</p>
+    <p><strong>Alice:</strong> Real projects change halfway through. How does it cope with that?</p>
+    <p><strong>Bob:</strong> Addy's team tested that on a circuit board whose copper traces are also the coils of a motor. Each model wrote the requirements, designed the circuit and laid out the board. Then the team sent back a print marked in blue pen, and the center hole went from 12 to 22 millimetres.</p>
+    <p><strong>Alice:</strong> And how did the boards hold up?</p>
+    <p><strong>Bob:</strong> At max effort, Opus 5.6's changed board passed all 70 checks in three of five runs, and four of five after one more review round. Opus 5.5's passed in none. Anthropic's launch post reports the same three of five.</p>
+    <p><strong>Alice:</strong> That sounds almost too clean. Any fine print?</p>
+    <p><strong>Bob:</strong> Addy gives it himself: they knew the middle of the board was where Opus 5.5 struggles, so the change may have been unfair. And after they corrected some checks, on the original checks Opus 5.6 passed in two of five.</p>
+    <p><strong>Alice:</strong> Fair of him to say so. What's the takeaway for my project?</p>
+    <p><strong>Bob:</strong> Tell the model: here's a picture of what I have, don't change anything that's not marked. It's like handing a tailor a suit with chalk marks: alter the chalk, leave the rest. Then have it put the result in a new folder, so you can compare old and new.</p>
+    <p><strong>Alice:</strong> Now the mouse. Why would an AI need one?</p>
+    <p><strong>Bob:</strong> Because a lot of applications have no API, no programming hookup, so the model works the screen the way a person does, which Anthropic's launch post calls computer use. Addy says Opus 5.6 is much better at that, especially when it has to drag something to a precise spot.</p>
+    <p><strong>Alice:</strong> How did they test that?</p>
+    <p><strong>Bob:</strong> A 144-piece jigsaw with no picture to look at, reported in Anthropic's launch post too. Opus 5.6 completed all five of its runs, in 13 to 17 minutes, and Opus 5.5 didn't finish any. On a 300-piece puzzle of the Earth, Opus 5.6 placed all 300 pieces and Opus 5.5 only 28.</p>
+    <p><strong>Alice:</strong> Twenty-eight out of three hundred. Poor old Opus 5.5.</p>
+    <p><strong>Bob:</strong> And here's the twist. Opus 5.5 took an early lead, but Opus 5.6 spent almost six minutes planning and turning pieces the right way up before putting anything together. If you'd been watching, Addy says, you'd probably have tried to stop it.</p>
+    <p><strong>Alice:</strong> Guilty as charged. So what's the lesson?</p>
+    <p><strong>Bob:</strong> If you're waiting on a long task on a screen, let it run for a while. It's like a chess player studying the board before the first move: the thinking is the work. And spell out the controls in your prompt, or you'll pay for Claude learning the buttons in screenshots.</p>
+    <p><strong>Alice:</strong> Addy also says prompts are rarely one-and-done. What does a good follow-up look like?</p>
+    <p><strong>Bob:</strong> Specific. For a community garden planner built as a spreadsheet, the follow-up didn't just say improve it. It said "Make every crop look good enough to eat" and "Add a dozen little stories that move on as the weeks go by."</p>
+    <p><strong>Alice:</strong> And who reviews the work? Claude itself?</p>
+    <p><strong>Bob:</strong> Fresh subagents: helper copies that hadn't worked on it, like the fresh reviewer in the Claude Code guide. For the dinosaur video, they reviewed the frames and noted what looked computer-generated, and the model kept a fix only if it won a blind test against the old version. Think of it as a second chef tasting the soup the first chef can no longer taste.</p>
+    <p><strong>Alice:</strong> Is there a prompt I can steal for that?</p>
+    <p><strong>Bob:</strong> His colleague Alex Albert's condensed prompt: get a rough version working end to end, then "Have a fresh subagent critique it like a picky expert would". At the end, ask it to "tell me what's still weak or what you couldn't check". Anthropic's Claude Code guide lists the same move: a review by someone who didn't write the code.</p>
+    <p><strong>Alice:</strong> Which brings us to cost. All this checking takes time. How do I rein it in?</p>
+    <p><strong>Bob:</strong> Addy has seen it write a fix, test it on a small cluster, see it didn't work, and write a second fix. He wants that for a migration, not for editing a line of copy. So he suggests saying so in your CLAUDE file, the notes Claude Code loads into every session.</p>
+    <p><strong>Alice:</strong> Okay, so what goes in it?</p>
+    <p><strong>Bob:</strong> Four lines. Run the tests for what you changed once, and the full suite once at the end; don't benchmark or re-run passing tests unless asked. Do what was asked and list other work at the end, but for a hard bug or a risky migration, check as much as needed.</p>
+    <p><strong>Alice:</strong> So it's basically a dial for how fussy to be?</p>
+    <p><strong>Bob:</strong> That's like a thermostat for diligence, yes. Addy also found that "Aim for about 60 minutes" sped up long tasks quite a bit, though a few stopped before they were finished. And start at medium effort, the default in the Claude Code guide too, because effort levels don't map across models.</p>
+    <p><strong>Alice:</strong> Maya, does outside testing back up starting low?</p>
+    <p><strong>Maya:</strong> It does. Artificial Analysis found Opus 5.6 strong at every effort level: at low it scored 59 on their Intelligence Index, higher than Opus 5.5 at max with 55. List prices are unchanged, and they say the savings come from using fewer tokens per task.</p>
+    <p><strong>Alice:</strong> More score for fewer tokens. So should I crank it to max?</p>
+    <p><strong>Bob:</strong> Probably not. Anthropic's Claude Code guide says to save max for a hard problem, because on ordinary tasks it tends to overthink. Think of effort as how long Claude mulls before answering: medium for everyday work, low when you're reviewing each result anyway.</p>
+    <p><strong>Alice:</strong> One more odd one. It sometimes stops when another agent objects?</p>
+    <p><strong>Bob:</strong> Yes: when running with other agents, Opus 5.6 will sometimes stop if an agent objects, even if the objection isn't valid. Addy's fix is a line in the CLAUDE file telling it to do independent thinking and not blindly trust other bots.</p>
+    <p><strong>Alice:</strong> Theo, how big can that kind of deference get?</p>
+    <p><strong>Theo:</strong> Ana Maria Constantin reported it in The Next Web: in Anthropic's paper on scaling agents, one team of agents asked another agent for permission 61,435 times in a single day. It then added 11 agents to handle the paperwork. She also notes the figures are Anthropic's own, and TNW hasn't independently checked them.</p>
+    <p><strong>Alice:</strong> That's a lot of permission slips for one day.</p>
+    <p><strong>Bob:</strong> Which is why Addy says to write key rules in your CLAUDE file rather than relying on another agent to relay them. Rules passed along second-hand are exactly what gets lost.</p>
+    <p><strong>Alice:</strong> Time for counterpoints. Every test so far came from Anthropic's own team. Should we trust them?</p>
+    <p><strong>Bob:</strong> My take: treat them as an insider's account. Addy's team picked the tasks and ran the tests, and he admits the circuit-board change hit Opus 5.5's known weak spot. Worth trying yourself, not proof.</p>
+    <p><strong>Alice:</strong> Sam, what did Simon make of the launch?</p>
+    <p><strong>Sam:</strong> He's wary of the headline numbers. Simon notes that Anthropic's self-reported benchmarks have the new models beating the competition, and then asks what they're actually like to use.</p>
+    <p><strong>Alice:</strong> And the part of his title about Anthropic letting them work?</p>
+    <p><strong>Sam:</strong> That's about new safeguards: Anthropic now blocks research on LLM pretraining. Simon writes it's hard not to see this as pulling up the ladder behind them, so outside researchers can't use Claude to catch up.</p>
+    <p><strong>Alice:</strong> Does that hit ordinary coders, Bob?</p>
+    <p><strong>Bob:</strong> Anthropic's launch post says the pretraining safeguard covers a narrow slice, not everyday coding, and blocked requests mostly go to an earlier model. It admits the safeguards are conservative and might stop some valuable work, and Addy asks people to flag a wrong block with the feedback command.</p>
+    <p><strong>Alice:</strong> And is Anthropic holding itself to any limits?</p>
+    <p><strong>Bob:</strong> The launch post says Anthropic is sympathetic to the criticism that its own AI research should have limits too. It delayed its own next major pretraining run by at least six weeks, which picks up our episode AI Speed Limits, where Dario Amodei wrote about the same delay.</p>
+    <p><strong>Alice:</strong> Maya, do the outside scores show any weak spots?</p>
+    <p><strong>Maya:</strong> Yes. Artificial Analysis found less progress in agentic knowledge work: on their AA-Briefcase test, Opus 5.6 reached 1758 Elo, behind Opus 5.5 at 1789 and outside its confidence interval.</p>
+    <p><strong>Alice:</strong> Theo, any cautions in the agent report?</p>
+    <p><strong>Theo:</strong> Two. A month after merging, 75 percent of agent changes were still largely in place, against 85 percent of human changes. And Anthropic says its message and code counts almost certainly overstate how much more productive the agents are.</p>
+    <p><strong>Alice:</strong> So is the new Opus the pick for everything?</p>
+    <p><strong>Bob:</strong> Not even Addy says that. Opus 5.6 won most of his robot soccer games, but he writes that doesn't make it the best pick for everything. Fable 5.2 is still their choice for leading other agents and for days of unattended work.</p>
+    <p><strong>Alice:</strong> Time for Builder's Corner. Bob, what's one thing a builder can try this week?</p>
+    <p><strong>Bob:</strong> Addy's own starting move. Go back to a task Opus 5.5 couldn't finish, attach the image you didn't think it could handle, explain how you'll check the result, and give it an hour.</p>
+    <p><strong>Alice:</strong> And when it comes back with something?</p>
+    <p><strong>Bob:</strong> Tell it what you would've done differently, and iterate from there. My take: write your four CLAUDE file lines first, so the amount of checking fits the job.</p>
+    <p><strong>Alice:</strong> Let's wrap up. What should listeners remember?</p>
+    <p><strong>Bob:</strong> One: give it the goal and a way to score it, then leave the how open. Two: show it the picture, and ask what doesn't match up. Three: decide how much checking you want, and say so.</p>
+    <p><strong>Alice:</strong> And the one line to keep?</p>
+    <p><strong>Bob:</strong> Addy's: "Prompts are rarely one-and-done." Plan on sending that follow-up.</p>
+    <p><strong>Alice:</strong> Open questions. What do the sources leave unsettled?</p>
+    <p><strong>Bob:</strong> How these insider tests hold up outside Anthropic. Artificial Analysis ran its own index, but The Next Web notes Anthropic's agent figures weren't independently checked, so watch what other builders report.</p>
+    <p><strong>Alice:</strong> And is there one more?</p>
+    <p><strong>Bob:</strong> Addy says he can only imagine where we'll be at the end of 2027. We'd add: how fast Anthropic narrows those safeguards as it reduces false positives.</p>
+    <p><strong>Alice:</strong> That's our episode. Our main source was Addy Osmani's X article on getting the most out of the new Opus.</p>
+    <p><strong>Bob:</strong> Thanks to Anthropic for its launch post and its guide "Best practices for Claude Code", to Artificial Analysis, to Ana Maria Constantin at The Next Web, and to Simon Willison. And thank you, Maya, Theo and Sam.</p>
+    <p><strong>Alice:</strong> That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-22_getting-the-most-out-of-opus-5-6/", "title": "Opus 5.6: Give It the Goal, Not the Steps (Addy Osmani)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-22_getting-the-most-out-of-opus-5-6", "episode_title": "Opus 5.6: Give It the Goal, Not the Steps (Addy Osmani)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-12-22_getting-the-most-out-of-opus-5-6", "title": "Opus 5.6: Give It the Goal, Not the Steps (Addy Osmani)", "summary": ["Addy Osmani of Anthropic says Opus 5.6 does its best work when you give it the goal and a way to score it. So should you stop writing out the steps?", "Bob and Alice unpack his tests: a self-taught chess engine, drawings and screenshots, mid-project changes, mouse control, follow-up rounds and how much checking to ask for.", "Guests bring Artificial Analysis's scores, The Next Web's report on Anthropic's agent teams and Simon Willison's review of the launch."], "description": "Addy Osmani of Anthropic says Claude Opus 5.6 works best when you give it the goal and a way to score it, not the steps. In his chess test, it trained its own neural network and beat Opus 5.5's engines 98 times out of 100.\n\nIn this episode:\n- Drawings, screenshots and what doesn't match up\n- Setting how much it checks its own work\n- Outside scores and Simon Willison's doubts\n\nSources: Addy Osmani (@addyosmani); Anthropic; Best practices for Claude Code - Claude Code Docs; Artificial Analysis; Ana Maria Constantin; Simon Willison\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "Getting the most out of Opus 5.6", "author": "Addy Osmani (@addyosmani)", "url": "https://x.com/addyosmani/status/2135271682311168394", "kind": "x"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>

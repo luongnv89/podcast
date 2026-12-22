@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Tue, 22 Dec 2026 07:23:51 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 09:48:01 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-22_getting-the-most-out-of-opus-5-6</guid>
+    <title>Opus 5.6: Give It the Goal, Not the Steps (Addy Osmani)</title>
+    <link>https://luongnv.com/podcast/#2026-12-22_getting-the-most-out-of-opus-5-6</link>
+    <description>Addy Osmani of Anthropic says Opus 5.6 does its best work when you give it the goal and a way to score it. So should you stop writing out the steps?
+
+Bob and Alice unpack his tests: a self-taught chess engine, drawings and screenshots, mid-project changes, mouse control, follow-up rounds and how much checking to ask for.
+
+Guests bring Artificial Analysis's scores, The Next Web's report on Anthropic's agent teams and Simon Willison's review of the launch.
+
+Sources:
+- Getting the most out of Opus 5.6, Addy Osmani (@addyosmani) (https://x.com/addyosmani/status/2135271682311168394)
+- Introducing Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic (https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+- Best practices for Claude Code - Claude Code Docs, Anthropic (https://www.anthropic.com/engineering/claude-code-best-practices)
+- Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2, Artificial Analysis (https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)
+- Anthropic AI agents hit 43,000 at once, eight for every employee, Ana Maria Constantin (https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees)
+- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you, Simon Willison (https://simonwillison.net/2026/Dec/21/claude-5-6/)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Addy Osmani of Anthropic says Opus 5.6 does its best work when you give it the goal and a way to score it. So should you stop writing out the steps?</p><p>Bob and Alice unpack his tests: a self-taught chess engine, drawings and screenshots, mid-project changes, mouse control, follow-up rounds and how much checking to ask for.</p><p>Guests bring Artificial Analysis's scores, The Next Web's report on Anthropic's agent teams and Simon Willison's review of the launch.</p><p>Sources:</p><ul><li>Getting the most out of Opus 5.6, Addy Osmani (@addyosmani): <a href="https://x.com/addyosmani/status/2135271682311168394">https://x.com/addyosmani/status/2135271682311168394</a></li><li>Introducing Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic: <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</a></li><li>Best practices for Claude Code - Claude Code Docs, Anthropic: <a href="https://www.anthropic.com/engineering/claude-code-best-practices">https://www.anthropic.com/engineering/claude-code-best-practices</a></li><li>Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2, Artificial Analysis: <a href="https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6">https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</a></li><li>Anthropic AI agents hit 43,000 at once, eight for every employee, Ana Maria Constantin: <a href="https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees">https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees</a></li><li>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you, Simon Willison: <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">https://simonwillison.net/2026/Dec/21/claude-5-6/</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 09:12:13 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-22_getting-the-most-out-of-opus-5-6.mp3?v=e8fe5cb3" length="16580626" type="audio/mpeg"/>
+    <itunes:duration>1036</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-22_getting-the-most-out-of-opus-5-6/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-21_transcript-for-anthropic-claude-claude-code-ai</guid>
     <title>Claude Code Writes Itself: What's Left for Engineers (Boris Cherny)</title>

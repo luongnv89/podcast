@@ -1,0 +1,457 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.908
+<v Alice>What happens when you give an AI the goal and a score, but not the steps?
+
+2
+00:00:05.208 --> 00:00:12.496
+<v Bob>In Addy Osmani's chess test, Opus 5.6 trained its own small neural network that nobody had suggested.
+
+3
+00:00:12.796 --> 00:00:15.742
+<v Alice>So should we all stop writing out the steps?
+
+4
+00:00:20.042 --> 00:00:30.778
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and today I'm asking the questions. Bob, what are we unpacking?
+
+5
+00:00:31.078 --> 00:00:42.929
+<v Bob>Hi everyone, I'm Bob. It's Addy Osmani's X article "Getting the most out of Opus 5.6", a field guide to Anthropic's newest Opus model, with side-by-side tests against Opus 5.5.
+
+6
+00:00:43.229 --> 00:00:45.746
+<v Alice>Anything we should flag before we dive in?
+
+7
+00:00:46.046 --> 00:00:58.106
+<v Bob>One thing. Addy works at Anthropic: the article opens with "We just launched Opus 5.6". So these are his own company's tests of its own product, and we'll keep saying who found what.
+
+8
+00:00:58.406 --> 00:01:00.968
+<v Alice>Got it. And who's joining us today?
+
+9
+00:01:01.268 --> 00:01:12.481
+<v Bob>Three guests. Maya brings the scores from Artificial Analysis, Theo brings Ana Maria Constantin's report in The Next Web on Anthropic's agent teams, and Sam brings Simon Willison's review.
+
+10
+00:01:12.781 --> 00:01:17.770
+<v Alice>Quick primer first. What is this new Opus, for someone who's never used it?
+
+11
+00:01:18.070 --> 00:01:29.538
+<v Bob>Anthropic's launch post calls Opus 5.6 a substantial improvement on Opus 5.5, at the same price. It's more conscientious, reading sources deeply and doing more to check its work.
+
+12
+00:01:29.838 --> 00:01:34.189
+<v Alice>More conscientious. Is that a polite word for slower?
+
+13
+00:01:34.489 --> 00:01:45.991
+<v Bob>Sometimes, yes. Addy says it does more checking, so a lot of tasks took longer than with Opus 5.5. Think of it as a new colleague who double-checks everything: better work, longer wait.
+
+14
+00:01:46.291 --> 00:01:51.838
+<v Alice>Let's start with his first big tip: give it the full problem. What does that mean?
+
+15
+00:01:52.138 --> 00:02:07.825
+<v Bob>Hand over the whole job, plus a way for Claude to check the result itself. Addy's team gave Opus 5.5, Opus 5.6 and Fable 5.2 an hour each, no internet and no chess software, and one line: "Implement a strong chess engine."
+
+16
+00:02:08.125 --> 00:02:10.988
+<v Alice>Just one line? And what happened?
+
+17
+00:02:11.288 --> 00:02:26.472
+<v Bob>It built a basic engine in minutes, played it against itself, and trained a small neural network on those games. That network judged positions better than its own hand-written rules, and its engines beat the ones Opus 5.5 built 98 times out of 100.
+
+18
+00:02:26.772 --> 00:02:30.995
+<v Alice>Wait, it invented its own training plan? Nobody asked?
+
+19
+00:02:31.295 --> 00:02:43.401
+<v Bob>Nobody. Addy says it happened in every run without being asked, and he doubts it would have if they'd written out the steps. It's like hiring a great cook: you hand over the dish you want and a taster, not a recipe card.
+
+20
+00:02:43.701 --> 00:02:46.350
+<v Alice>So what's the recipe for my own prompts?
+
+21
+00:02:46.650 --> 00:02:58.454
+<v Bob>When there's a score, a failing test, or a number to beat, give it that, and keep the rest open-ended. His circuit-board prompt says what they'll judge, how much time there is, and that nobody will answer questions.
+
+22
+00:02:58.754 --> 00:03:01.062
+<v Alice>Does that work on bigger systems too?
+
+23
+00:03:01.362 --> 00:03:18.779
+<v Bob>His team had both models write software for a simulated container port. Opus 5.6's cranes unloaded all 360 containers and Opus 5.5's only 89. It came down to the trucks: Opus 5.6 checked where the other trucks would be before sending one anywhere.
+
+24
+00:03:19.079 --> 00:03:23.987
+<v Alice>Traffic jams, even in a simulation. Some things never change.
+
+25
+00:03:24.287 --> 00:03:38.604
+<v Bob>And nobody spelled out the truck routing. They gave it a target outcome and a practice port that scored its software, so it could keep testing and refining. Anthropic's best-practices guide for Claude Code warns that without a check, in practice that makes you the test suite.
+
+26
+00:03:38.904 --> 00:03:42.152
+<v Alice>That sounds a lot like an earlier Addy piece we covered.
+
+27
+00:03:42.452 --> 00:03:52.039
+<v Bob>Right, our episode Verification as a habit. The key back then was the same: an agent needs a way to check its own work. This model just runs further with it.
+
+28
+00:03:52.339 --> 00:03:56.655
+<v Alice>Most of us aren't building chess engines, though. What about everyday code?
+
+29
+00:03:56.955 --> 00:04:16.170
+<v Bob>Addy suggests performance work, because Claude can measure whether each change helped. His team gave both models Python-Markdown, an open source library that turns Markdown into HTML. The prompt: find out why long documents are slow, measure first, fix the biggest cause, and show the times before and after.
+
+30
+00:04:16.470 --> 00:04:19.242
+<v Alice>And did they find the slow part?
+
+31
+00:04:19.542 --> 00:04:35.412
+<v Bob>The slowdown was in paragraphs with lots of links: after each link, the library re-read the whole paragraph. Opus 5.6 found it in all five runs, Opus 5.5 in two. Imagine a proofreader who starts the page over after every comma; that's the bug.
+
+32
+00:04:35.712 --> 00:04:38.402
+<v Alice>So how do I use that on my own code?
+
+33
+00:04:38.702 --> 00:04:46.722
+<v Bob>Say what's slow, how you measure it, and what has to stay the same. Both models ran at medium effort with no web access.
+
+34
+00:04:47.022 --> 00:04:51.837
+<v Alice>Next tip: show it drawings and screenshots. Why not just describe them?
+
+35
+00:04:52.137 --> 00:05:05.749
+<v Bob>Because a picture is something Claude can check its work against. Anthropic's Claude Code guide agrees: if you already have the thing Claude needs, hand it over instead of describing it, and paste the screenshot of the design or the error.
+
+36
+00:05:06.049 --> 00:05:08.924
+<v Alice>What was Addy's real-world test?
+
+37
+00:05:09.224 --> 00:05:24.993
+<v Bob>Twelve pages of National Park Service repair drawings for an old meeting house in Philadelphia, turned into one page a contractor can bid from. Addy says Opus 5.6 got all 31 quantities, windows and doors they checked right, five times out of five.
+
+38
+00:05:25.293 --> 00:05:27.681
+<v Alice>And the old model got something wrong?
+
+39
+00:05:27.981 --> 00:05:42.503
+<v Bob>In one telling spot: Opus 5.5 read the front cornice as 15 feet, when the drawings say 25. Picture a builder who glances at the blueprint and orders the wrong length of trim; that's the gap a careful read closes.
+
+40
+00:05:42.803 --> 00:05:46.352
+<v Alice>Ouch. That's an expensive way to misread a drawing.
+
+41
+00:05:46.652 --> 00:05:57.470
+<v Bob>Which is why Addy's favourite line in that prompt is "Also tell me what in the drawings doesn't match up". Use it whenever you give the model multiple sources: it shows you whether Claude really read them.
+
+42
+00:05:57.770 --> 00:06:01.958
+<v Alice>Sam, you found a visual trick in Simon's testing, right?
+
+43
+00:06:02.258 --> 00:06:19.130
+<v Sam>Yes. Simon Willison, on Simon Willison's Weblog, notes that Claude can write code that generates sound but has no way to listen back to it. At one point he caught Opus 5.6 rendering the sound out as an image, so it could use vision to estimate if the levels were correct.
+
+44
+00:06:19.430 --> 00:06:23.746
+<v Alice>That's oddly clever. So it writes code instead of drawing pixels?
+
+45
+00:06:24.046 --> 00:06:40.932
+<v Bob>Exactly. Addy says, and Anthropic's launch post agrees, that Opus 5.6 doesn't generate images or videos; it writes code that renders them, so you can change a label and render again. It's like a recipe instead of a photo of the cake: tweak one line and bake a fresh one.
+
+46
+00:06:41.232 --> 00:06:45.420
+<v Alice>Real projects change halfway through. How does it cope with that?
+
+47
+00:06:45.720 --> 00:07:01.094
+<v Bob>Addy's team tested that on a circuit board whose copper traces are also the coils of a motor. Each model wrote the requirements, designed the circuit and laid out the board. Then the team sent back a print marked in blue pen, and the center hole went from 12 to 22 millimetres.
+
+48
+00:07:01.394 --> 00:07:03.544
+<v Alice>And how did the boards hold up?
+
+49
+00:07:03.844 --> 00:07:19.229
+<v Bob>At max effort, Opus 5.6's changed board passed all 70 checks in three of five runs, and four of five after one more review round. Opus 5.5's passed in none. Anthropic's launch post reports the same three of five.
+
+50
+00:07:19.529 --> 00:07:22.782
+<v Alice>That sounds almost too clean. Any fine print?
+
+51
+00:07:23.082 --> 00:07:36.587
+<v Bob>Addy gives it himself: they knew the middle of the board was where Opus 5.5 struggles, so the change may have been unfair. And after they corrected some checks, on the original checks Opus 5.6 passed in two of five.
+
+52
+00:07:36.887 --> 00:07:40.901
+<v Alice>Fair of him to say so. What's the takeaway for my project?
+
+53
+00:07:41.201 --> 00:07:55.135
+<v Bob>Tell the model: here's a picture of what I have, don't change anything that's not marked. It's like handing a tailor a suit with chalk marks: alter the chalk, leave the rest. Then have it put the result in a new folder, so you can compare old and new.
+
+54
+00:07:55.435 --> 00:07:59.147
+<v Alice>Now the mouse. Why would an AI need one?
+
+55
+00:07:59.447 --> 00:08:15.088
+<v Bob>Because a lot of applications have no API, no programming hookup, so the model works the screen the way a person does, which Anthropic's launch post calls computer use. Addy says Opus 5.6 is much better at that, especially when it has to drag something to a precise spot.
+
+56
+00:08:15.388 --> 00:08:17.069
+<v Alice>How did they test that?
+
+57
+00:08:17.369 --> 00:08:39.992
+<v Bob>A 144-piece jigsaw with no picture to look at, reported in Anthropic's launch post too. Opus 5.6 completed all five of its runs, in 13 to 17 minutes, and Opus 5.5 didn't finish any. On a 300-piece puzzle of the Earth, Opus 5.6 placed all 300 pieces and Opus 5.5 only 28.
+
+58
+00:08:40.292 --> 00:08:44.899
+<v Alice>Twenty-eight out of three hundred. Poor old Opus 5.5.
+
+59
+00:08:45.199 --> 00:08:59.614
+<v Bob>And here's the twist. Opus 5.5 took an early lead, but Opus 5.6 spent almost six minutes planning and turning pieces the right way up before putting anything together. If you'd been watching, Addy says, you'd probably have tried to stop it.
+
+60
+00:08:59.914 --> 00:09:03.243
+<v Alice>Guilty as charged. So what's the lesson?
+
+61
+00:09:03.543 --> 00:09:17.523
+<v Bob>If you're waiting on a long task on a screen, let it run for a while. It's like a chess player studying the board before the first move: the thinking is the work. And spell out the controls in your prompt, or you'll pay for Claude learning the buttons in screenshots.
+
+62
+00:09:17.823 --> 00:09:23.242
+<v Alice>Addy also says prompts are rarely one-and-done. What does a good follow-up look like?
+
+63
+00:09:23.542 --> 00:09:36.322
+<v Bob>Specific. For a community garden planner built as a spreadsheet, the follow-up didn't just say improve it. It said "Make every crop look good enough to eat" and "Add a dozen little stories that move on as the weeks go by."
+
+64
+00:09:36.622 --> 00:09:39.614
+<v Alice>And who reviews the work? Claude itself?
+
+65
+00:09:39.914 --> 00:09:59.802
+<v Bob>Fresh subagents: helper copies that hadn't worked on it, like the fresh reviewer in the Claude Code guide. For the dinosaur video, they reviewed the frames and noted what looked computer-generated, and the model kept a fix only if it won a blind test against the old version. Think of it as a second chef tasting the soup the first chef can no longer taste.
+
+66
+00:10:00.102 --> 00:10:02.537
+<v Alice>Is there a prompt I can steal for that?
+
+67
+00:10:02.837 --> 00:10:21.216
+<v Bob>His colleague Alex Albert's condensed prompt: get a rough version working end to end, then "Have a fresh subagent critique it like a picky expert would". At the end, ask it to "tell me what's still weak or what you couldn't check". Anthropic's Claude Code guide lists the same move: a review by someone who didn't write the code.
+
+68
+00:10:21.516 --> 00:10:27.144
+<v Alice>Which brings us to cost. All this checking takes time. How do I rein it in?
+
+69
+00:10:27.444 --> 00:10:43.011
+<v Bob>Addy has seen it write a fix, test it on a small cluster, see it didn't work, and write a second fix. He wants that for a migration, not for editing a line of copy. So he suggests saying so in your CLAUDE file, the notes Claude Code loads into every session.
+
+70
+00:10:43.311 --> 00:10:45.223
+<v Alice>Okay, so what goes in it?
+
+71
+00:10:45.523 --> 00:11:01.199
+<v Bob>Four lines. Run the tests for what you changed once, and the full suite once at the end; don't benchmark or re-run passing tests unless asked. Do what was asked and list other work at the end, but for a hard bug or a risky migration, check as much as needed.
+
+72
+00:11:01.499 --> 00:11:04.719
+<v Alice>So it's basically a dial for how fussy to be?
+
+73
+00:11:05.019 --> 00:11:21.426
+<v Bob>That's like a thermostat for diligence, yes. Addy also found that "Aim for about 60 minutes" sped up long tasks quite a bit, though a few stopped before they were finished. And start at medium effort, the default in the Claude Code guide too, because effort levels don't map across models.
+
+74
+00:11:21.726 --> 00:11:25.208
+<v Alice>Maya, does outside testing back up starting low?
+
+75
+00:11:25.508 --> 00:11:43.794
+<v Maya>It does. Artificial Analysis found Opus 5.6 strong at every effort level: at low it scored 59 on their Intelligence Index, higher than Opus 5.5 at max with 55. List prices are unchanged, and they say the savings come from using fewer tokens per task.
+
+76
+00:11:44.094 --> 00:11:48.189
+<v Alice>More score for fewer tokens. So should I crank it to max?
+
+77
+00:11:48.489 --> 00:12:04.303
+<v Bob>Probably not. Anthropic's Claude Code guide says to save max for a hard problem, because on ordinary tasks it tends to overthink. Think of effort as how long Claude mulls before answering: medium for everyday work, low when you're reviewing each result anyway.
+
+78
+00:12:04.603 --> 00:12:09.127
+<v Alice>One more odd one. It sometimes stops when another agent objects?
+
+79
+00:12:09.427 --> 00:12:23.489
+<v Bob>Yes: when running with other agents, Opus 5.6 will sometimes stop if an agent objects, even if the objection isn't valid. Addy's fix is a line in the CLAUDE file telling it to do independent thinking and not blindly trust other bots.
+
+80
+00:12:23.789 --> 00:12:27.293
+<v Alice>Theo, how big can that kind of deference get?
+
+81
+00:12:27.593 --> 00:12:47.292
+<v Theo>Ana Maria Constantin reported it in The Next Web: in Anthropic's paper on scaling agents, one team of agents asked another agent for permission 61,435 times in a single day. It then added 11 agents to handle the paperwork. She also notes the figures are Anthropic's own, and TNW hasn't independently checked them.
+
+82
+00:12:47.592 --> 00:12:50.638
+<v Alice>That's a lot of permission slips for one day.
+
+83
+00:12:50.938 --> 00:13:01.257
+<v Bob>Which is why Addy says to write key rules in your CLAUDE file rather than relying on another agent to relay them. Rules passed along second-hand are exactly what gets lost.
+
+84
+00:13:01.557 --> 00:13:07.916
+<v Alice>Time for counterpoints. Every test so far came from Anthropic's own team. Should we trust them?
+
+85
+00:13:08.216 --> 00:13:20.678
+<v Bob>My take: treat them as an insider's account. Addy's team picked the tasks and ran the tests, and he admits the circuit-board change hit Opus 5.5's known weak spot. Worth trying yourself, not proof.
+
+86
+00:13:20.978 --> 00:13:24.051
+<v Alice>Sam, what did Simon make of the launch?
+
+87
+00:13:24.351 --> 00:13:34.832
+<v Sam>He's wary of the headline numbers. Simon notes that Anthropic's self-reported benchmarks have the new models beating the competition, and then asks what they're actually like to use.
+
+88
+00:13:35.132 --> 00:13:38.548
+<v Alice>And the part of his title about Anthropic letting them work?
+
+89
+00:13:38.848 --> 00:13:50.780
+<v Sam>That's about new safeguards: Anthropic now blocks research on LLM pretraining. Simon writes it's hard not to see this as pulling up the ladder behind them, so outside researchers can't use Claude to catch up.
+
+90
+00:13:51.080 --> 00:13:53.945
+<v Alice>Does that hit ordinary coders, Bob?
+
+91
+00:13:54.245 --> 00:14:11.406
+<v Bob>Anthropic's launch post says the pretraining safeguard covers a narrow slice, not everyday coding, and blocked requests mostly go to an earlier model. It admits the safeguards are conservative and might stop some valuable work, and Addy asks people to flag a wrong block with the feedback command.
+
+92
+00:14:11.706 --> 00:14:14.780
+<v Alice>And is Anthropic holding itself to any limits?
+
+93
+00:14:15.080 --> 00:14:30.941
+<v Bob>The launch post says Anthropic is sympathetic to the criticism that its own AI research should have limits too. It delayed its own next major pretraining run by at least six weeks, which picks up our episode AI Speed Limits, where Dario Amodei wrote about the same delay.
+
+94
+00:14:31.241 --> 00:14:35.081
+<v Alice>Maya, do the outside scores show any weak spots?
+
+95
+00:14:35.381 --> 00:14:51.082
+<v Maya>Yes. Artificial Analysis found less progress in agentic knowledge work: on their AA-Briefcase test, Opus 5.6 reached 1758 Elo, behind Opus 5.5 at 1789 and outside its confidence interval.
+
+96
+00:14:51.382 --> 00:14:54.548
+<v Alice>Theo, any cautions in the agent report?
+
+97
+00:14:54.848 --> 00:15:09.283
+<v Theo>Two. A month after merging, 75 percent of agent changes were still largely in place, against 85 percent of human changes. And Anthropic says its message and code counts almost certainly overstate how much more productive the agents are.
+
+98
+00:15:09.583 --> 00:15:12.483
+<v Alice>So is the new Opus the pick for everything?
+
+99
+00:15:12.783 --> 00:15:26.771
+<v Bob>Not even Addy says that. Opus 5.6 won most of his robot soccer games, but he writes that doesn't make it the best pick for everything. Fable 5.2 is still their choice for leading other agents and for days of unattended work.
+
+100
+00:15:27.071 --> 00:15:32.571
+<v Alice>Time for Builder's Corner. Bob, what's one thing a builder can try this week?
+
+101
+00:15:32.871 --> 00:15:43.816
+<v Bob>Addy's own starting move. Go back to a task Opus 5.5 couldn't finish, attach the image you didn't think it could handle, explain how you'll check the result, and give it an hour.
+
+102
+00:15:44.116 --> 00:15:46.261
+<v Alice>And when it comes back with something?
+
+103
+00:15:46.561 --> 00:15:55.254
+<v Bob>Tell it what you would've done differently, and iterate from there. My take: write your four CLAUDE file lines first, so the amount of checking fits the job.
+
+104
+00:15:55.554 --> 00:15:58.546
+<v Alice>Let's wrap up. What should listeners remember?
+
+105
+00:15:58.846 --> 00:16:09.919
+<v Bob>One: give it the goal and a way to score it, then leave the how open. Two: show it the picture, and ask what doesn't match up. Three: decide how much checking you want, and say so.
+
+106
+00:16:10.219 --> 00:16:11.846
+<v Alice>And the one line to keep?
+
+107
+00:16:12.146 --> 00:16:16.671
+<v Bob>Addy's: "Prompts are rarely one-and-done." Plan on sending that follow-up.
+
+108
+00:16:16.971 --> 00:16:20.857
+<v Alice>Open questions. What do the sources leave unsettled?
+
+109
+00:16:21.157 --> 00:16:32.370
+<v Bob>How these insider tests hold up outside Anthropic. Artificial Analysis ran its own index, but The Next Web notes Anthropic's agent figures weren't independently checked, so watch what other builders report.
+
+110
+00:16:32.670 --> 00:16:33.999
+<v Alice>And is there one more?
+
+111
+00:16:34.299 --> 00:16:44.013
+<v Bob>Addy says he can only imagine where we'll be at the end of 2027. We'd add: how fast Anthropic narrows those safeguards as it reduces false positives.
+
+112
+00:16:44.313 --> 00:16:51.063
+<v Alice>That's our episode. Our main source was Addy Osmani's X article on getting the most out of the new Opus.
+
+113
+00:16:51.363 --> 00:17:03.968
+<v Bob>Thanks to Anthropic for its launch post and its guide "Best practices for Claude Code", to Artificial Analysis, to Ana Maria Constantin at The Next Web, and to Simon Willison. And thank you, Maya, Theo and Sam.
+
+114
+00:17:04.268 --> 00:17:09.606
+<v Alice>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.
