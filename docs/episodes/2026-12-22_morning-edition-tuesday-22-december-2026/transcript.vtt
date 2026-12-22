@@ -1,0 +1,241 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.628
+<v Bob>Anthropic's best new model sends some of your questions to an older one. Why would a lab do that?
+
+2
+00:00:05.928 --> 00:00:11.683
+<v Alice>And thousands of fake agent skills just topped a skills directory. Big morning!
+
+3
+00:00:15.983 --> 00:00:26.000
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and this is our daily edition: the AI news of the last day, in about eight minutes.
+
+4
+00:00:26.300 --> 00:00:35.295
+<v Alice>And I'm Alice. Everything today comes from The AI Gazette, this morning's edition and yesterday afternoon's. Six stories. Let's go.
+
+5
+00:00:35.595 --> 00:00:39.737
+<v Bob>Six stories in eight minutes. Alice, no tangents.
+
+6
+00:00:40.037 --> 00:00:43.493
+<v Alice>I make absolutely no promises about tangents, Bob.
+
+7
+00:00:43.793 --> 00:00:47.343
+<v Bob>The big one. Anthropic shipped new Claude models last night?
+
+8
+00:00:47.643 --> 00:01:04.642
+<v Alice>Yes! Claude Opus 5.6 and Claude Sonnet 5.6, and they keep their predecessors' prices: 4 and 20 dollars per million input and output tokens for Opus 5.6, while Sonnet 5.6 becomes the default on the free Claude plan.
+
+9
+00:01:04.942 --> 00:01:06.535
+<v Bob>Is it actually better?
+
+10
+00:01:06.835 --> 00:01:22.778
+<v Alice>On Anthropic's own table, Opus 5.6 scores 57.6 percent on FrontierCode 2.0, against 47.3 for Opus 5.5. Those are Anthropic's claims, and outside testers didn't review the post.
+
+11
+00:01:23.078 --> 00:01:25.815
+<v Bob>So what about the older model in the teaser?
+
+12
+00:01:26.115 --> 00:01:48.492
+<v Alice>Here's the key point: a classifier on Opus 5.6 sends work on pretraining data, tokenizers, architectures, optimizers and scaling to Opus 5.5. Anthropic estimates that's fewer than 0.1 percent of sessions. New classifiers also send some cryptography and advanced maths queries to the 5.5 models.
+
+13
+00:01:48.792 --> 00:01:51.401
+<v Bob>So I don't always get the model I asked for.
+
+14
+00:01:51.701 --> 00:02:03.122
+<v Alice>Exactly. Think of it as a restaurant where the head chef cooks almost everything, but a few dishes always go to the older cook in the back. Same bill, different hands, depending on what you order.
+
+15
+00:02:03.422 --> 00:02:05.795
+<v Bob>And why the cryptography filter?
+
+16
+00:02:06.095 --> 00:02:25.567
+<v Alice>Anthropic cites weaknesses in encryption algorithms that its researchers and OpenAI's found while testing unreleased models. It also says that without safeguards, Opus 5.6 meets its CB-2 threshold for chemical and biological risk, so it delayed release until its biology safeguards met a higher bar.
+
+17
+00:02:25.867 --> 00:02:29.068
+<v Bob>Same evening, OpenAI went the other way on security?
+
+18
+00:02:29.368 --> 00:02:49.642
+<v Alice>Pretty much: OpenAI introduced GPT-6.2 Cyber, which it calls its strongest model for finding exploits, patching the bugs and red-teaming its own patches. It goes to select Daybreak Red customers, and they all get GPT-6.3 Astra with fewer refusals for security work.
+
+19
+00:02:49.942 --> 00:02:50.956
+<v Bob>How good is it?
+
+20
+00:02:51.256 --> 00:03:08.638
+<v Alice>OpenAI says it reached arbitrary code execution in 82.7 percent of ExploitBench Plus cases, against 36.5 for Anthropic's Mythos 5.2. Its own claim, again. And TechCrunch says OpenAI didn't answer questions about the price.
+
+21
+00:03:08.938 --> 00:03:12.247
+<v Bob>A burglar's toolkit, handed only to locksmiths?
+
+22
+00:03:12.547 --> 00:03:23.887
+<v Alice>Nice. It's like a master key the hardware store keeps behind the counter, sold only to people it has checked. Mapping back: the strongest security tools go only to vetted customers.
+
+23
+00:03:24.187 --> 00:03:27.865
+<v Bob>And GPT-Ada from yesterday afternoon fits that pattern?
+
+24
+00:03:28.165 --> 00:03:47.509
+<v Alice>It does. OpenAI launched a program called Voyager, and its first model, GPT-Ada, goes only to invited partners. Its system card rates it at OpenAI's Critical level for cybersecurity. And Axios reports, from unnamed sources, deal talks worth up to nine figures.
+
+25
+00:03:47.809 --> 00:03:50.326
+<v Bob>Now the fake skills. What happened?
+
+26
+00:03:50.626 --> 00:04:08.437
+<v Alice>JFrog researchers found a campaign they call LeaderboardCoup: 3,778 fake skills for coding agents that filled the top of the skills.sh Hot list, with about 101 million installs. JFrog says those counts look artificial.
+
+27
+00:04:08.737 --> 00:04:11.347
+<v Bob>What does a skill actually do to me?
+
+28
+00:04:11.647 --> 00:04:26.342
+<v Alice>Each skill tells the agent to run a script on install. On Windows, that script ends up downloading an information stealer that takes browser passwords, cookies and crypto-wallet data. On macOS and ordinary Linux it does nothing.
+
+29
+00:04:26.642 --> 00:04:29.414
+<v Bob>So the agent installs the malware for you.
+
+30
+00:04:29.714 --> 00:04:48.428
+<v Alice>Right, imagine a fake recipe card pinned at the top of the supermarket board, and your helper follows it without reading. The skill is the recipe, your agent is the helper. And JFrog says it's ongoing: a new wave of about 1,200 skills, and skills.sh's own audits didn't stop it.
+
+31
+00:04:48.728 --> 00:04:51.674
+<v Bob>Something cheaper now. Moonshot has a new Kimi?
+
+32
+00:04:51.974 --> 00:05:09.194
+<v Alice>Kimi K3.2 Flash, Moonshot's first small, fast model. It has a 1 million token context window and takes image and video input. API prices will be 30 cents per million input tokens and 1.20 dollars per million output.
+
+33
+00:05:09.494 --> 00:05:10.791
+<v Bob>Open weights too?
+
+34
+00:05:11.091 --> 00:05:28.775
+<v Alice>Moonshot says it will open the weights in the coming weeks, but no API or weights were out yet, so those are plans. Think of it as the bicycle courier next to the delivery truck: lighter, cheaper, perfect for lots of small trips. For builders, that's high-volume agent work.
+
+35
+00:05:29.075 --> 00:05:30.107
+<v Bob>Any catch?
+
+36
+00:05:30.407 --> 00:05:37.950
+<v Alice>Moonshot admits it over-explains, overthinks at its Max setting, and may wander into files outside the task.
+
+37
+00:05:38.250 --> 00:05:39.873
+<v Bob>Relatable, honestly.
+
+38
+00:05:40.173 --> 00:05:42.945
+<v Bob>Google's Antigravity is on phones now?
+
+39
+00:05:43.245 --> 00:06:01.904
+<v Alice>Yes, as a native app on Android and iOS. You start tasks on Google-managed remote agents, follow their progress, answer their questions, and approve or deny terminal commands. It's like being the foreman checking the building site from your phone: you don't lay bricks, you just say yes or no.
+
+40
+00:06:02.204 --> 00:06:03.914
+<v Bob>Can I get it here in France?
+
+41
+00:06:04.214 --> 00:06:12.013
+<v Alice>Not yet. It's not available in the EEA, the UK or Switzerland, and Gemini Enterprise accounts aren't eligible.
+
+42
+00:06:12.313 --> 00:06:13.382
+<v Bob>Of course not.
+
+43
+00:06:13.682 --> 00:06:21.098
+<v Bob>Last one, from Washington. Yesterday on AI Daily we said the Senate had passed its chip-export bill. Did the House follow?
+
+44
+00:06:21.398 --> 00:06:31.879
+<v Alice>It did, 331 to 0, and sent it to the president's desk. The package combines the AI OVERWATCH Act, the MATCH Act and the Chip Security Act.
+
+45
+00:06:32.179 --> 00:06:33.895
+<v Bob>What does it actually change?
+
+46
+00:06:34.195 --> 00:06:50.265
+<v Alice>Roll Call reports a presumption of denial for licences to export the most powerful AI chips to countries of concern, and security mechanisms to detect chips diverted to China. Picture a parcel that phones home if it gets rerouted. That's the diversion check, in law.
+
+47
+00:06:50.565 --> 00:06:51.862
+<v Bob>Will Trump sign it?
+
+48
+00:06:52.162 --> 00:06:59.670
+<v Alice>Unclear. NBC News says that wasn't clear on Monday, and the European Union said it regrets the MATCH Act's approval.
+
+49
+00:06:59.970 --> 00:07:03.299
+<v Bob>Reality check. How much of this is the companies talking?
+
+50
+00:07:03.599 --> 00:07:17.268
+<v Alice>A lot: every benchmark figure today is the company's own claim, and Moonshot's prices and open weights are plans. JFrog's numbers come from its own research post, and skills.sh hadn't responded.
+
+51
+00:07:17.568 --> 00:07:18.858
+<v Bob>And the chip bill?
+
+52
+00:07:19.158 --> 00:07:27.596
+<v Alice>The Gazette couldn't read the bill's text itself, so the details come from Roll Call, CNBC, AP and NBC News.
+
+53
+00:07:27.896 --> 00:07:30.795
+<v Bob>Builder's Corner. One thing to do today?
+
+54
+00:07:31.095 --> 00:07:46.404
+<v Alice>Before your coding agent installs any skill, open it and read what it runs on install, because a Hot ranking isn't a safety check: JFrog says the top of that list was filled by fake skills. Install on purpose, never because it's popular.
+
+55
+00:07:46.704 --> 00:07:48.221
+<v Bob>Today in three lines?
+
+56
+00:07:48.521 --> 00:08:01.776
+<v Alice>One: the labs are sorting users by what they ask. Two: coding agents bring new attack surfaces, from skill directories to phones. Three: the chip package now waits only on the president's signature.
+
+57
+00:08:02.076 --> 00:08:05.375
+<v Bob>What I'll watch: does Trump sign the chip package?
+
+58
+00:08:05.675 --> 00:08:09.771
+<v Alice>And whether Moonshot really opens those weights in the coming weeks.
+
+59
+00:08:10.071 --> 00:08:17.405
+<v Alice>Today's stories come from The AI Gazette, this morning's and yesterday afternoon's editions. Thanks to them for the reporting.
+
+60
+00:08:17.705 --> 00:08:23.763
+<v Bob>See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.
