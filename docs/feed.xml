@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Tue, 22 Dec 2026 09:48:01 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 07:15:26 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-23_we-are-entering-the-software-singularity</guid>
+    <title>Software Singularity: When Code Gets Faster Than Plans (Boris Cherny)</title>
+    <link>https://luongnv.com/podcast/#2026-12-23_we-are-entering-the-software-singularity</link>
+    <description>Boris Cherny, who started the Claude Code team, argues software is entering a singularity: faster to build than to plan.
+
+Friction fell in three eras, machine code, high-level languages and prompting; the hosts explain it with Coase and Vinge.
+
+Guests weigh METR's developer trial, Narayanan and Kapoor's normal-technology view and Spolsky's leaky abstractions.
+
+Sources:
+- We are entering the software singularity, Boris Cherny (https://borischerny.com/ai/2026/12/21/software-singularity.html)
+- Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1991, The Royal Swedish Academy of Sciences (https://www.nobelprize.org/prizes/economic-sciences/1991/press-release/)
+- The Coming Technological Singularity, Vernor Vinge (https://edoras.sdsu.edu/~vinge/misc/singularity.html)
+- Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity, METR (https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)
+- AI as Normal Technology, Arvind Narayanan (https://www.normaltech.ai/p/ai-as-normal-technology)
+- The Law of Leaky Abstractions, Joel Spolsky (https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Boris Cherny, who started the Claude Code team, argues software is entering a singularity: faster to build than to plan.</p><p>Friction fell in three eras, machine code, high-level languages and prompting; the hosts explain it with Coase and Vinge.</p><p>Guests weigh METR's developer trial, Narayanan and Kapoor's normal-technology view and Spolsky's leaky abstractions.</p><p>Sources:</p><ul><li>We are entering the software singularity, Boris Cherny: <a href="https://borischerny.com/ai/2026/12/21/software-singularity.html">https://borischerny.com/ai/2026/12/21/software-singularity.html</a></li><li>Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1991, The Royal Swedish Academy of Sciences: <a href="https://www.nobelprize.org/prizes/economic-sciences/1991/press-release/">https://www.nobelprize.org/prizes/economic-sciences/1991/press-release/</a></li><li>The Coming Technological Singularity, Vernor Vinge: <a href="https://edoras.sdsu.edu/~vinge/misc/singularity.html">https://edoras.sdsu.edu/~vinge/misc/singularity.html</a></li><li>Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity, METR: <a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/</a></li><li>AI as Normal Technology, Arvind Narayanan: <a href="https://www.normaltech.ai/p/ai-as-normal-technology">https://www.normaltech.ai/p/ai-as-normal-technology</a></li><li>The Law of Leaky Abstractions, Joel Spolsky: <a href="https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/">https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Wed, 23 Dec 2026 07:12:10 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-23_we-are-entering-the-software-singularity.mp3?v=991771d4" length="15966240" type="audio/mpeg"/>
+    <itunes:duration>998</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-23_we-are-entering-the-software-singularity/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-22_getting-the-most-out-of-opus-5-6</guid>
     <title>Opus 5.6: Give It the Goal, Not the Steps (Addy Osmani)</title>

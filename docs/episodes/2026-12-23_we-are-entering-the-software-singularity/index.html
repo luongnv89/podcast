@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software Singularity: When Code Gets Faster Than Plans (Boris Cherny) | Build Wiz AI Show</title>
+<meta name="description" content="Boris Cherny, who started the Claude Code team at Anthropic, argues we are entering the software singularity: the point where software becomes faster to build than to plan. If code is no longer the limit, is our imagination?">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-23_we-are-entering-the-software-singularity/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-23_we-are-entering-the-software-singularity/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="Software Singularity: When Code Gets Faster Than Plans (Boris Cherny)">
+<meta property="og:description" content="Boris Cherny, who started the Claude Code team at Anthropic, argues we are entering the software singularity: the point where software becomes faster to build than to plan. If code is no longer the limit, is our imagination?">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-23_we-are-entering-the-software-singularity/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-23_we-are-entering-the-software-singularity.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Software Singularity: When Code Gets Faster Than Plans (Boris Cherny)">
+<meta name="twitter:description" content="Boris Cherny, who started the Claude Code team at Anthropic, argues we are entering the software singularity: the point where software becomes faster to build than to plan. If code is no longer the limit, is our imagination?">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "Software Singularity: When Code Gets Faster Than Plans (Boris Cherny)",
+ "description": "Boris Cherny, who started the Claude Code team at Anthropic, argues we are entering the software singularity: the point where software becomes faster to build than to plan. If code is no longer the limit, is our imagination?\n\nIn this episode:\n- Friction and transaction costs, from machine code to prompting\n- Why he says tiny teams now ship what once took hundreds\n- What METR's developer trial and the skeptics say\n\nSources: Boris Cherny; The Royal Swedish Academy of Sciences; Vernor Vinge; METR; Arvind Narayanan; Joel Spolsky\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-23_we-are-entering-the-software-singularity/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-23_we-are-entering-the-software-singularity.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT16M38S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/ai/"
+ },
+ "datePublished": "2026-12-23T07:12:10Z",
+ "timeRequired": "PT16M38S",
+ "isBasedOn": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 16px; }
+  .tags a { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.86); text-decoration: none; }
+  .tags a:hover { border-color: var(--accent); color: var(--accent); }
+  .tags a:focus-visible { border-radius: 999px; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../ai/">Build Wiz AI Show</a>
+  <h1 id="title">Software Singularity: When Code Gets Faster Than Plans (Boris Cherny)</h1>
+  <p class="meta"><span class="dur">17 min</span> · <time datetime="2026-12-23T07:12:10Z">2026-12-23</time> · English</p>
+  <ul class="tags" aria-label="Tags"><li><a href="../../ai/?tag=boris-cherny">Boris Cherny</a></li><li><a href="../../ai/?tag=coding-agents">Coding Agents</a></li><li><a href="../../ai/?tag=anthropic">Anthropic</a></li><li><a href="../../ai/?tag=prompting">Prompting</a></li></ul>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-23_we-are-entering-the-software-singularity.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Boris Cherny, who started the Claude Code team at Anthropic, argues we are entering the software singularity: the point where software becomes faster to build than to plan. If code is no longer the limit, is our imagination?
+
+In this episode:
+- Friction and transaction costs, from machine code to prompting
+- Why he says tiny teams now ship what once took hundreds
+- What METR&#x27;s developer trial and the skeptics say
+
+Sources: Boris Cherny; The Royal Swedish Academy of Sciences; Vernor Vinge; METR; Arvind Narayanan; Joel Spolsky
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../ai/#2026-12-23_we-are-entering-the-software-singularity">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-23_we-are-entering-the-software-singularity.mp3" download="Build Wiz AI Show - Software Singularity When Code Gets Faster Than Plans (Boris Cherny) (2026-12-23).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="Software Singularity: When Code Gets Faster Than Plans (Boris Cherny)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Boris Cherny, who started the Claude Code team at Anthropic, argues we are entering the software singularity: the point where software becomes faster to build than to plan. If code is no longer the limit, is our imagination?
+
+In this episode:
+- Friction and transaction costs, from machine code to prompting
+- Why he says tiny teams now ship what once took hundreds
+- What METR&#x27;s developer trial and the skeptics say
+
+Sources: Boris Cherny; The Royal Swedish Academy of Sciences; Vernor Vinge; METR; Arvind Narayanan; Joel Spolsky
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://borischerny.com/ai/2026/12/21/software-singularity.html" rel="noopener">We are entering the software singularity</a> by Boris Cherny</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Alice:</strong> What happens when building software gets faster than planning it?</p>
+    <p><strong>Bob:</strong> Boris Cherny's Claude Code team went from six-month roadmaps to one month, and then gave up on long-term roadmapping altogether.</p>
+    <p><strong>Alice:</strong> So is this a singularity, or just a very fast team? Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and today I'm asking the questions. Bob, what's on the table?</p>
+    <p><strong>Bob:</strong> Hi everyone, I'm Bob. It's Boris Cherny's blog post "We are entering the software singularity", from December 21, 2026. His claim: the time it takes to build software is collapsing.</p>
+    <p><strong>Alice:</strong> And who is Boris, for anyone new to him?</p>
+    <p><strong>Bob:</strong> He started the Claude Code team at Anthropic, and he says Claude Code is written using Claude. So he builds the very kind of tool he's writing about: these are bets from someone with a stake, and we'll keep saying who claims what.</p>
+    <p><strong>Alice:</strong> Fair enough. Who's helping us test those bets today?</p>
+    <p><strong>Bob:</strong> Three guests. Maya brings METR's study of developers using AI, Sam brings Arvind Narayanan and Sayash Kapoor's essay on AI as normal technology, and Lena brings Joel Spolsky's law of leaky abstractions.</p>
+    <p><strong>Alice:</strong> Quick primer first. What does he mean by software, and what does he mean by singularity?</p>
+    <p><strong>Bob:</strong> Software here is the whole road from an idea in your head to a program in production. And singularity is a word he borrows from older thinkers he names: Good, Vinge, Kurzweil and Hanson. His version is narrower, and we'll get there at the end.</p>
+    <p><strong>Alice:</strong> Let's start with his key word: friction. What is it?</p>
+    <p><strong>Bob:</strong> Boris defines friction as the overhead between what a person wants and a machine doing it. And he adds that economists might call it transaction cost.</p>
+    <p><strong>Alice:</strong> Transaction cost sounds like a bank fee. Is it?</p>
+    <p><strong>Bob:</strong> When Ronald Coase got the economics Nobel in 1991, the Royal Swedish Academy of Sciences pointed to hidden costs. Beyond making and shipping things, there's preparing, entering into and monitoring contracts. Think of it as the paperwork tax on every deal.</p>
+    <p><strong>Alice:</strong> So in software, what's the paperwork exactly?</p>
+    <p><strong>Bob:</strong> Everything between wanting a program and having it run. It's like ordering a sandwich through three translators: the longer the chain, the more you pay and the more gets lost. Boris uses how much code a program takes as an imperfect proxy, and the Nobel citation adds the cost of managing organizations.</p>
+    <p><strong>Alice:</strong> And he says that friction has dropped in big steps?</p>
+    <p><strong>Bob:</strong> Three eras, in his telling. Machine code and assembly from 1948 to 1957, high-level languages from 1957 to 2024, and prompting AI from 2024 to the present.</p>
+    <p><strong>Alice:</strong> So the whole software era only began in 1948?</p>
+    <p><strong>Bob:</strong> That's his start date: we began loading instructions into a computer's memory, instead of using physical punch cards and switches.</p>
+    <p><strong>Alice:</strong> What changed with high-level languages, for someone who's never coded?</p>
+    <p><strong>Bob:</strong> They were closer to English than to the ones and zeros of the hardware, and a tool called the compiler took over some of the hard work. Imagine going from assembling a car to simply turning the key. Boris says friction dropped by an order of magnitude.</p>
+    <p><strong>Alice:</strong> So fewer keystrokes. But who else got in the door?</p>
+    <p><strong>Bob:</strong> That's the bigger story. It took less specialized education, so more people could program, demand for programmers grew, and software ballooned. Over the better part of a century, it went from government and research to powering transportation, finance, health care and entertainment.</p>
+    <p><strong>Alice:</strong> So by now, software should be solving everything, right?</p>
+    <p><strong>Bob:</strong> No, and this is his twist: the vast majority of problems software could solve weren't solved, because there were still relatively few programmers. Much of the time, he writes, the cost was simply too high to be worth it.</p>
+    <p><strong>Alice:</strong> So the bottleneck was people, not ideas.</p>
+    <p><strong>Bob:</strong> Picture a town with one plumber: plenty of dripping taps, and most never get fixed. Lower the friction, and Boris says software reaches a much broader set of problems. Coase's citation notes these costs account for a considerable share of all resources used in the economy.</p>
+    <p><strong>Alice:</strong> Now the third era. What happens when we just ask in plain words?</p>
+    <p><strong>Bob:</strong> Boris says a few years ago friction dropped again, by another order of magnitude, as large language models got powerful enough to create programs from prompts instead of hand-written code. It's like going from cooking every dish yourself to telling a chef what you're craving.</p>
+    <p><strong>Alice:</strong> And how long can that chef cook alone now?</p>
+    <p><strong>Bob:</strong> He says the length of task a model can finish on its own, measured in skilled human time, was about fifty minutes in March 2025. Now he puts it at roughly thirty to forty hours, often longer in practice, though METR warns that benchmarks can overestimate real ability, and also underestimate it.</p>
+    <p><strong>Alice:</strong> From under an hour to dozens of hours? That's a leap!</p>
+    <p><strong>Bob:</strong> And it shows in who writes the code. When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later it was more than 80 percent, and today he says it's nearly 100 percent.</p>
+    <p><strong>Alice:</strong> So does Boris still type any code himself?</p>
+    <p><strong>Bob:</strong> He says he hasn't written a line by hand in over a year. And it's not just Anthropic: at Google, he writes, the share of new code written by AI tripled, to three-quarters, in about a year and a half.</p>
+    <p><strong>Alice:</strong> Let's talk speed. What does Boris see inside his own company?</p>
+    <p><strong>Bob:</strong> At Anthropic, he writes, one product engineer now produces what 10 to 100 engineers used to a couple of years ago. And he says the rate of increase is itself accelerating, for the products they build, not for model research.</p>
+    <p><strong>Alice:</strong> That's a huge claim. Maya, has anyone measured AI speed-ups from the outside?</p>
+    <p><strong>Maya:</strong> Not cleanly. METR ran a randomized trial with 16 experienced open-source developers on 246 real issues. With AI tools allowed, they took 19 percent longer, yet afterwards they still believed AI had sped them up by 20 percent.</p>
+    <p><strong>Alice:</strong> Slower, but feeling faster. We met that trial in our Factory Engineering episode.</p>
+    <p><strong>Bob:</strong> Which is why we keep saying these are Boris's figures. And speed isn't his only claim: he says quality went up too.</p>
+    <p><strong>Alice:</strong> More code usually means more bugs, though. Doesn't it?</p>
+    <p><strong>Bob:</strong> He claims the opposite: shipped defects have decreased substantially, and reliability and performance have improved. Many of his colleagues have stopped writing, debugging and optimizing code by hand.</p>
+    <p><strong>Alice:</strong> Has it all gone smoothly, then?</p>
+    <p><strong>Bob:</strong> No, and he's candid about it. In March he shipped a bug that made Claude forgetful for two weeks, and it made it past every human and automated check they had.</p>
+    <p><strong>Alice:</strong> Claude was forgetful for two weeks? Very on-brand for an AI.</p>
+    <p><strong>Bob:</strong> When they replayed the review with all the code in view, the model of the day still missed it, and the next model, released ten weeks later, caught it. Boris treats each failure like a test case: he examines it, iterates, and automates the fix so it doesn't happen again.</p>
+    <p><strong>Alice:</strong> So where does the rest of the speed come from?</p>
+    <p><strong>Bob:</strong> From clearing bottlenecks one by one, across design, coding, code review, merging and security review. Their infrastructure is code too, so the model is double-leveraged: it writes the code and makes delivering it cheaper. It's like a cook who also redesigns the kitchen between orders.</p>
+    <p><strong>Alice:</strong> And the people side? Teams must look very different now.</p>
+    <p><strong>Bob:</strong> Very. He says one or two engineers often own products and features that once needed dozens or hundreds of engineers. And very small teams are building new programming languages, browsers and operating systems.</p>
+    <p><strong>Alice:</strong> Tiny teams, giant projects. Does economics have a word for that?</p>
+    <p><strong>Bob:</strong> Coase gives us a lens, and linking it here is my take, not Boris's. The Nobel citation says a firm expands until one more task costs more inside it than through a contract on markets; with zero transaction costs, no firms would arise. It's like a household choosing what to make and what to buy: change the costs, and the household changes.</p>
+    <p><strong>Alice:</strong> Now back to our teaser. What happened to those roadmaps?</p>
+    <p><strong>Bob:</strong> When Boris started the Claude Code team, they built six-month roadmaps. The first took four to six months to complete, the next two to three months, then one month, and they have since given up on long-term roadmapping.</p>
+    <p><strong>Alice:</strong> So no plan at all? That sounds like chaos.</p>
+    <p><strong>Bob:</strong> Not chaos: the team sets a goal and a shared approach, then individuals and sub-teams decide how to get there. Imagine a road trip where everyone agrees on the city, but nobody prints turn-by-turn directions, because the roads keep changing.</p>
+    <p><strong>Alice:</strong> So if coding isn't the hard part anymore, what is?</p>
+    <p><strong>Bob:</strong> He says most of the work is now articulating what should be built: the product problem, the high-level system design, and the process for verifying assumptions. Once those are clear, they hand execution to Claude. It's like an architect whose drawings get built overnight: the drawing becomes the job.</p>
+    <p><strong>Alice:</strong> Sam, do your skeptics buy that part?</p>
+    <p><strong>Sam:</strong> That part, yes. Arvind Narayanan and Sayash Kapoor, in their essay AI as Normal Technology, write that specifying what is desired is a surprisingly big part of the overall effort. They see specification and oversight as where human work will sit.</p>
+    <p><strong>Alice:</strong> So even the skeptics agree the spec is the job.</p>
+    <p><strong>Bob:</strong> And Boris goes further: he says we now have a new programming language. As we've moved up the abstraction ladder, the new higher-level language for expressing code turns out to be English, or Japanese, or Spanish.</p>
+    <p><strong>Alice:</strong> Our own words as code. How does he picture that?</p>
+    <p><strong>Bob:</strong> He imagines explaining Chromium to a programmer in 1950, or Grand Theft Auto to a game developer in the 1970s. And his grandfather was a programmer in the 60's and 70's: think of it as telling a telegraph operator that anyone can now just pick up a phone.</p>
+    <p><strong>Alice:</strong> And what would he tell his grandfather, exactly?</p>
+    <p><strong>Bob:</strong> That prompting now lets non-engineers write the software of their choosing in the blink of an eye. Both ideas, he says, must have sounded impossible a few decades ago.</p>
+    <p><strong>Alice:</strong> Lena, does a new abstraction ever come for free?</p>
+    <p><strong>Lena:</strong> Not according to Joel Spolsky. In "The Law of Leaky Abstractions" on Joel on Software, he writes: "All non-trivial abstractions, to some degree, are leaky". His example: your car's wipers and roof abstract away the rain, but you still can't drive as fast when it's raining.</p>
+    <p><strong>Alice:</strong> So plain English would leak too?</p>
+    <p><strong>Lena:</strong> His essay says it about code-generation tools in general: abstractions save us time working, but they don't save us time learning. When one leaks, the only way to cope is to learn how it works and what it's hiding.</p>
+    <p><strong>Alice:</strong> Does Boris say anything about those leaks?</p>
+    <p><strong>Bob:</strong> He half agrees. He says that in some cases it still takes significant human effort to steer the model to correct code, coherent systems and usable products. He struggles with that, and expects more advanced models to improve it soon.</p>
+    <p><strong>Alice:</strong> Okay, the big word. What is a singularity in the first place?</p>
+    <p><strong>Bob:</strong> The classic version comes from Vernor Vinge's 1993 essay "The Coming Technological Singularity". He argued technology would soon create entities with greater than human intelligence, and called it a point where our models must be discarded and a new reality rules.</p>
+    <p><strong>Alice:</strong> That sounds like a movie trailer. Did he give a date?</p>
+    <p><strong>Bob:</strong> He did: he'd be surprised if it came before 2005 or after 2030. And he quoted Good, who called the first ultraintelligent machine the last invention that man need ever make. Picture a car's headlights at night: the singularity is the point past which you can't see the road.</p>
+    <p><strong>Alice:</strong> So how is Boris's version different?</p>
+    <p><strong>Bob:</strong> Much narrower: he defines the software singularity as the point at which software becomes faster to build than to plan. It doesn't require machines smarter than we are, only ones that turn an idea into working software faster than we can decide what comes next. Vinge, by contrast, wrote that superhumanity is the essence of the Singularity.</p>
+    <p><strong>Alice:</strong> So the bottleneck moves from the code to us.</p>
+    <p><strong>Bob:</strong> In his words, the limit is no longer the code; it's his own ability to imagine what's next. It's like a printing press that runs faster than the authors can write: the ideas become the bottleneck. And he adds, carefully, that perhaps it's the first evidence of a general singularity in the making.</p>
+    <p><strong>Alice:</strong> That "perhaps" is doing heavy lifting. Time for counterpoints: Maya, how far does METR's result reach?</p>
+    <p><strong>Maya:</strong> Not as far as headlines suggest, and METR says so. The developers used frontier models at the time of the study. METR doesn't claim they represent most software development, or that AI won't speed up developers in the near future.</p>
+    <p><strong>Alice:</strong> So it's a snapshot, not a verdict. Sam, what's the bigger skeptic's view?</p>
+    <p><strong>Sam:</strong> Narayanan and Kapoor argue that big economic impacts will be slow, on the timescale of decades, because diffusion is limited by how fast people, organizations and institutions can adapt. They also see a gap between self-contained coding problems, where AI excels, and real-world software engineering, where its impact appears to be modest.</p>
+    <p><strong>Alice:</strong> Doesn't Boris admit something like that himself?</p>
+    <p><strong>Bob:</strong> He does. He says some large infrastructure projects still take many months, and in most cases the slowdown comes from coordination with non-engineering functions, other teams, or a company's own processes. So even in his telling, people and process are often the slow part.</p>
+    <p><strong>Alice:</strong> And quality? More code with fewer bugs sounds almost too good.</p>
+    <p><strong>Bob:</strong> That's the claim to watch. In our episode Why AI Software Factories Fail, the point was that training rewards passing tests, not good design, with no penalty for eroding codebase maintainability. Boris reports fewer shipped defects, but that's measured inside his own team.</p>
+    <p><strong>Alice:</strong> And the stake we flagged at the start?</p>
+    <p><strong>Bob:</strong> My take: it still stands. He started the Claude Code team, and most of his numbers come from his own company, so treat them as an insider's bets worth testing, not settled fact.</p>
+    <p><strong>Alice:</strong> Time for Builder's Corner. Bob, what's one thing a builder can try this week?</p>
+    <p><strong>Bob:</strong> Borrow Boris's split. Before your next feature, write down three things: the product problem, the high-level system design, and how you'll verify your assumptions. Then hand execution to your coding agent and see what comes back.</p>
+    <p><strong>Alice:</strong> And if it comes back wrong?</p>
+    <p><strong>Bob:</strong> Do what he does with failures: treat it as a test case, examine it, iterate, and automate the fix so it doesn't happen again.</p>
+    <p><strong>Alice:</strong> Let's wrap up. What should listeners remember?</p>
+    <p><strong>Bob:</strong> One: friction, the cost between wanting software and having it, has dropped in three big steps. Two: Boris says the hard part is now saying clearly what to build. Three: outside evidence like METR's trial is more mixed, so measure your own speed-up.</p>
+    <p><strong>Alice:</strong> And the one line to keep?</p>
+    <p><strong>Bob:</strong> Boris's own: "the limit is no longer the code". In his view, the limit is now our ability to imagine what's next.</p>
+    <p><strong>Alice:</strong> Open questions. What do the sources leave unsettled?</p>
+    <p><strong>Bob:</strong> Boris asks it himself: what will exist a decade from now that sounds impossible to us today? And whether this narrow software singularity is, as he puts it, perhaps the first evidence of a general one.</p>
+    <p><strong>Alice:</strong> And will the outside numbers catch up with his?</p>
+    <p><strong>Bob:</strong> That's the one we'd watch. METR's trial points to slower gains, Boris points to a phase shift, and only more measurement outside one company will settle it.</p>
+    <p><strong>Alice:</strong> That's our episode. Our main source was Boris Cherny's blog post "We are entering the software singularity".</p>
+    <p><strong>Bob:</strong> Thanks also to the Royal Swedish Academy of Sciences for its Nobel citation of Ronald Coase, and to Vernor Vinge and METR. Thanks to Arvind Narayanan and Sayash Kapoor, and to Joel Spolsky. And thank you, Maya, Sam and Lena.</p>
+    <p><strong>Alice:</strong> That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-23_we-are-entering-the-software-singularity/", "title": "Software Singularity: When Code Gets Faster Than Plans (Boris Cherny)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-23_we-are-entering-the-software-singularity", "episode_title": "Software Singularity: When Code Gets Faster Than Plans (Boris Cherny)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-12-23_we-are-entering-the-software-singularity", "title": "Software Singularity: When Code Gets Faster Than Plans (Boris Cherny)", "summary": ["Boris Cherny, who started the Claude Code team, argues software is entering a singularity: faster to build than to plan.", "Friction fell in three eras, machine code, high-level languages and prompting; the hosts explain it with Coase and Vinge.", "Guests weigh METR's developer trial, Narayanan and Kapoor's normal-technology view and Spolsky's leaky abstractions."], "description": "Boris Cherny, who started the Claude Code team at Anthropic, argues we are entering the software singularity: the point where software becomes faster to build than to plan. If code is no longer the limit, is our imagination?\n\nIn this episode:\n- Friction and transaction costs, from machine code to prompting\n- Why he says tiny teams now ship what once took hundreds\n- What METR's developer trial and the skeptics say\n\nSources: Boris Cherny; The Royal Swedish Academy of Sciences; Vernor Vinge; METR; Arvind Narayanan; Joel Spolsky\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "We are entering the software singularity", "author": "Boris Cherny", "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html", "kind": "article"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>

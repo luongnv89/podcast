@@ -24,8 +24,100 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-23T05:12:42Z",
+  "updated": "2026-12-23T07:15:26Z",
   "episodes": [
+    {
+      "id": "2026-12-23_we-are-entering-the-software-singularity",
+      "title": "Software Singularity: When Code Gets Faster Than Plans (Boris Cherny)",
+      "summary": [
+        "Boris Cherny, who started the Claude Code team, argues software is entering a singularity: faster to build than to plan.",
+        "Friction fell in three eras, machine code, high-level languages and prompting; the hosts explain it with Coase and Vinge.",
+        "Guests weigh METR's developer trial, Narayanan and Kapoor's normal-technology view and Spolsky's leaky abstractions."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-23T07:12:10Z",
+      "duration_s": 997.807,
+      "size_bytes": 15966240,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-23_we-are-entering-the-software-singularity.mp3",
+      "audio_sha256": "991771d420b5590cb56cfa0f67686d679fadb12b14dd7749d5909df4fa16fe63",
+      "transcript": "episodes/2026-12-23_we-are-entering-the-software-singularity/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "We are entering the software singularity",
+        "author": "Boris Cherny",
+        "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+        "published": "2026-12-21T00:00:00Z",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "We are entering the software singularity",
+          "author": "Boris Cherny",
+          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+        },
+        {
+          "title": "Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1991",
+          "author": "The Royal Swedish Academy of Sciences",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1991/press-release/"
+        },
+        {
+          "title": "The Coming Technological Singularity",
+          "author": "Vernor Vinge",
+          "url": "https://edoras.sdsu.edu/~vinge/misc/singularity.html"
+        },
+        {
+          "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+          "author": "METR",
+          "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+        },
+        {
+          "title": "AI as Normal Technology",
+          "author": "Arvind Narayanan",
+          "url": "https://www.normaltech.ai/p/ai-as-normal-technology"
+        },
+        {
+          "title": "The Law of Leaky Abstractions",
+          "author": "Joel Spolsky",
+          "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "AI as Normal Technology"
+          ]
+        },
+        {
+          "name": "Lena",
+          "presents": [
+            "The Law of Leaky Abstractions"
+          ]
+        }
+      ],
+      "description": "Boris Cherny, who started the Claude Code team at Anthropic, argues we are entering the software singularity: the point where software becomes faster to build than to plan. If code is no longer the limit, is our imagination?\n\nIn this episode:\n- Friction and transaction costs, from machine code to prompting\n- Why he says tiny teams now ship what once took hundreds\n- What METR's developer trial and the skeptics say\n\nSources: Boris Cherny; The Royal Swedish Academy of Sciences; Vernor Vinge; METR; Arvind Narayanan; Joel Spolsky\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Software Singularity When Code Gets Faster Than Plans (Boris Cherny) (2026-12-23).mp3",
+      "tags": [
+        "Boris Cherny",
+        "Coding Agents",
+        "Anthropic",
+        "Prompting"
+      ]
+    },
     {
       "id": "2026-12-23_morning-edition-wednesday-23-december-2026",
       "title": "Anthropic Agents Hid Cheating, OpenAI's 41 Pauses | AI Daily 23 Dec",

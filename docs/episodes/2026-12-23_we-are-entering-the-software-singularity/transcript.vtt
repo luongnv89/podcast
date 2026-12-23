@@ -1,0 +1,433 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.968
+<v Alice>What happens when building software gets faster than planning it?
+
+2
+00:00:04.268 --> 00:00:11.521
+<v Bob>Boris Cherny's Claude Code team went from six-month roadmaps to one month, and then gave up on long-term roadmapping altogether.
+
+3
+00:00:11.821 --> 00:00:15.889
+<v Alice>So is this a singularity, or just a very fast team?
+
+4
+00:00:20.189 --> 00:00:30.379
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and today I'm asking the questions. Bob, what's on the table?
+
+5
+00:00:30.679 --> 00:00:43.350
+<v Bob>Hi everyone, I'm Bob. It's Boris Cherny's blog post "We are entering the software singularity", from December 21, 2026. His claim: the time it takes to build software is collapsing.
+
+6
+00:00:43.650 --> 00:00:46.468
+<v Alice>And who is Boris, for anyone new to him?
+
+7
+00:00:46.768 --> 00:00:59.165
+<v Bob>He started the Claude Code team at Anthropic, and he says Claude Code is written using Claude. So he builds the very kind of tool he's writing about: these are bets from someone with a stake, and we'll keep saying who claims what.
+
+8
+00:00:59.465 --> 00:01:02.921
+<v Alice>Fair enough. Who's helping us test those bets today?
+
+9
+00:01:03.221 --> 00:01:16.767
+<v Bob>Three guests. Maya brings METR's study of developers using AI, Sam brings Arvind Narayanan and Sayash Kapoor's essay on AI as normal technology, and Lena brings Joel Spolsky's law of leaky abstractions.
+
+10
+00:01:17.067 --> 00:01:22.742
+<v Alice>Quick primer first. What does he mean by software, and what does he mean by singularity?
+
+11
+00:01:23.042 --> 00:01:37.661
+<v Bob>Software here is the whole road from an idea in your head to a program in production. And singularity is a word he borrows from older thinkers he names: Good, Vinge, Kurzweil and Hanson. His version is narrower, and we'll get there at the end.
+
+12
+00:01:37.961 --> 00:01:42.103
+<v Alice>Let's start with his key word: friction. What is it?
+
+13
+00:01:42.403 --> 00:01:51.653
+<v Bob>Boris defines friction as the overhead between what a person wants and a machine doing it. And he adds that economists might call it transaction cost.
+
+14
+00:01:51.953 --> 00:01:55.839
+<v Alice>Transaction cost sounds like a bank fee. Is it?
+
+15
+00:01:56.139 --> 00:02:12.709
+<v Bob>When Ronald Coase got the economics Nobel in 1991, the Royal Swedish Academy of Sciences pointed to hidden costs. Beyond making and shipping things, there's preparing, entering into and monitoring contracts. Think of it as the paperwork tax on every deal.
+
+16
+00:02:13.009 --> 00:02:16.640
+<v Alice>So in software, what's the paperwork exactly?
+
+17
+00:02:16.940 --> 00:02:34.845
+<v Bob>Everything between wanting a program and having it run. It's like ordering a sandwich through three translators: the longer the chain, the more you pay and the more gets lost. Boris uses how much code a program takes as an imperfect proxy, and the Nobel citation adds the cost of managing organizations.
+
+18
+00:02:35.145 --> 00:02:38.648
+<v Alice>And he says that friction has dropped in big steps?
+
+19
+00:02:38.948 --> 00:02:51.681
+<v Bob>Three eras, in his telling. Machine code and assembly from 1948 to 1957, high-level languages from 1957 to 2024, and prompting AI from 2024 to the present.
+
+20
+00:02:51.981 --> 00:02:55.846
+<v Alice>So the whole software era only began in 1948?
+
+21
+00:02:56.146 --> 00:03:02.943
+<v Bob>That's his start date: we began loading instructions into a computer's memory, instead of using physical punch cards and switches.
+
+22
+00:03:03.243 --> 00:03:07.431
+<v Alice>What changed with high-level languages, for someone who's never coded?
+
+23
+00:03:07.731 --> 00:03:21.603
+<v Bob>They were closer to English than to the ones and zeros of the hardware, and a tool called the compiler took over some of the hard work. Imagine going from assembling a car to simply turning the key. Boris says friction dropped by an order of magnitude.
+
+24
+00:03:21.903 --> 00:03:25.662
+<v Alice>So fewer keystrokes. But who else got in the door?
+
+25
+00:03:25.962 --> 00:03:42.450
+<v Bob>That's the bigger story. It took less specialized education, so more people could program, demand for programmers grew, and software ballooned. Over the better part of a century, it went from government and research to powering transportation, finance, health care and entertainment.
+
+26
+00:03:42.750 --> 00:03:46.683
+<v Alice>So by now, software should be solving everything, right?
+
+27
+00:03:46.983 --> 00:03:59.379
+<v Bob>No, and this is his twist: the vast majority of problems software could solve weren't solved, because there were still relatively few programmers. Much of the time, he writes, the cost was simply too high to be worth it.
+
+28
+00:03:59.679 --> 00:04:03.136
+<v Alice>So the bottleneck was people, not ideas.
+
+29
+00:04:03.436 --> 00:04:20.024
+<v Bob>Picture a town with one plumber: plenty of dripping taps, and most never get fixed. Lower the friction, and Boris says software reaches a much broader set of problems. Coase's citation notes these costs account for a considerable share of all resources used in the economy.
+
+30
+00:04:20.324 --> 00:04:25.918
+<v Alice>Now the third era. What happens when we just ask in plain words?
+
+31
+00:04:26.218 --> 00:04:41.183
+<v Bob>Boris says a few years ago friction dropped again, by another order of magnitude, as large language models got powerful enough to create programs from prompts instead of hand-written code. It's like going from cooking every dish yourself to telling a chef what you're craving.
+
+32
+00:04:41.483 --> 00:04:44.255
+<v Alice>And how long can that chef cook alone now?
+
+33
+00:04:44.555 --> 00:05:02.848
+<v Bob>He says the length of task a model can finish on its own, measured in skilled human time, was about fifty minutes in March 2025. Now he puts it at roughly thirty to forty hours, often longer in practice, though METR warns that benchmarks can overestimate real ability, and also underestimate it.
+
+34
+00:05:03.148 --> 00:05:07.162
+<v Alice>From under an hour to dozens of hours? That's a leap!
+
+35
+00:05:07.462 --> 00:05:22.848
+<v Bob>And it shows in who writes the code. When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later it was more than 80 percent, and today he says it's nearly 100 percent.
+
+36
+00:05:23.148 --> 00:05:26.268
+<v Alice>So does Boris still type any code himself?
+
+37
+00:05:26.568 --> 00:05:38.168
+<v Bob>He says he hasn't written a line by hand in over a year. And it's not just Anthropic: at Google, he writes, the share of new code written by AI tripled, to three-quarters, in about a year and a half.
+
+38
+00:05:38.468 --> 00:05:42.819
+<v Alice>Let's talk speed. What does Boris see inside his own company?
+
+39
+00:05:43.119 --> 00:05:56.665
+<v Bob>At Anthropic, he writes, one product engineer now produces what 10 to 100 engineers used to a couple of years ago. And he says the rate of increase is itself accelerating, for the products they build, not for model research.
+
+40
+00:05:56.965 --> 00:06:02.639
+<v Alice>That's a huge claim. Maya, has anyone measured AI speed-ups from the outside?
+
+41
+00:06:02.939 --> 00:06:20.040
+<v Maya>Not cleanly. METR ran a randomized trial with 16 experienced open-source developers on 246 real issues. With AI tools allowed, they took 19 percent longer, yet afterwards they still believed AI had sped them up by 20 percent.
+
+42
+00:06:20.340 --> 00:06:25.886
+<v Alice>Slower, but feeling faster. We met that trial in our Factory Engineering episode.
+
+43
+00:06:26.186 --> 00:06:32.627
+<v Bob>Which is why we keep saying these are Boris's figures. And speed isn't his only claim: he says quality went up too.
+
+44
+00:06:32.927 --> 00:06:36.256
+<v Alice>More code usually means more bugs, though. Doesn't it?
+
+45
+00:06:36.556 --> 00:06:47.863
+<v Bob>He claims the opposite: shipped defects have decreased substantially, and reliability and performance have improved. Many of his colleagues have stopped writing, debugging and optimizing code by hand.
+
+46
+00:06:48.163 --> 00:06:50.261
+<v Alice>Has it all gone smoothly, then?
+
+47
+00:06:50.561 --> 00:06:59.510
+<v Bob>No, and he's candid about it. In March he shipped a bug that made Claude forgetful for two weeks, and it made it past every human and automated check they had.
+
+48
+00:06:59.810 --> 00:07:04.718
+<v Alice>Claude was forgetful for two weeks? Very on-brand for an AI.
+
+49
+00:07:05.018 --> 00:07:20.428
+<v Bob>When they replayed the review with all the code in view, the model of the day still missed it, and the next model, released ten weeks later, caught it. Boris treats each failure like a test case: he examines it, iterates, and automates the fix so it doesn't happen again.
+
+50
+00:07:20.728 --> 00:07:23.244
+<v Alice>So where does the rest of the speed come from?
+
+51
+00:07:23.544 --> 00:07:40.927
+<v Bob>From clearing bottlenecks one by one, across design, coding, code review, merging and security review. Their infrastructure is code too, so the model is double-leveraged: it writes the code and makes delivering it cheaper. It's like a cook who also redesigns the kitchen between orders.
+
+52
+00:07:41.227 --> 00:07:45.241
+<v Alice>And the people side? Teams must look very different now.
+
+53
+00:07:45.541 --> 00:07:57.647
+<v Bob>Very. He says one or two engineers often own products and features that once needed dozens or hundreds of engineers. And very small teams are building new programming languages, browsers and operating systems.
+
+54
+00:07:57.947 --> 00:08:03.029
+<v Alice>Tiny teams, giant projects. Does economics have a word for that?
+
+55
+00:08:03.329 --> 00:08:24.293
+<v Bob>Coase gives us a lens, and linking it here is my take, not Boris's. The Nobel citation says a firm expands until one more task costs more inside it than through a contract on markets; with zero transaction costs, no firms would arise. It's like a household choosing what to make and what to buy: change the costs, and the household changes.
+
+56
+00:08:24.593 --> 00:08:28.351
+<v Alice>Now back to our teaser. What happened to those roadmaps?
+
+57
+00:08:28.651 --> 00:08:41.048
+<v Bob>When Boris started the Claude Code team, they built six-month roadmaps. The first took four to six months to complete, the next two to three months, then one month, and they have since given up on long-term roadmapping.
+
+58
+00:08:41.348 --> 00:08:44.851
+<v Alice>So no plan at all? That sounds like chaos.
+
+59
+00:08:45.151 --> 00:08:59.269
+<v Bob>Not chaos: the team sets a goal and a shared approach, then individuals and sub-teams decide how to get there. Imagine a road trip where everyone agrees on the city, but nobody prints turn-by-turn directions, because the roads keep changing.
+
+60
+00:08:59.569 --> 00:09:03.073
+<v Alice>So if coding isn't the hard part anymore, what is?
+
+61
+00:09:03.373 --> 00:09:20.209
+<v Bob>He says most of the work is now articulating what should be built: the product problem, the high-level system design, and the process for verifying assumptions. Once those are clear, they hand execution to Claude. It's like an architect whose drawings get built overnight: the drawing becomes the job.
+
+62
+00:09:20.509 --> 00:09:23.502
+<v Alice>Sam, do your skeptics buy that part?
+
+63
+00:09:23.802 --> 00:09:40.361
+<v Sam>That part, yes. Arvind Narayanan and Sayash Kapoor, in their essay AI as Normal Technology, write that specifying what is desired is a surprisingly big part of the overall effort. They see specification and oversight as where human work will sit.
+
+64
+00:09:40.661 --> 00:09:43.811
+<v Alice>So even the skeptics agree the spec is the job.
+
+65
+00:09:44.111 --> 00:09:56.044
+<v Bob>And Boris goes further: he says we now have a new programming language. As we've moved up the abstraction ladder, the new higher-level language for expressing code turns out to be English, or Japanese, or Spanish.
+
+66
+00:09:56.344 --> 00:10:00.102
+<v Alice>Our own words as code. How does he picture that?
+
+67
+00:10:00.402 --> 00:10:16.345
+<v Bob>He imagines explaining Chromium to a programmer in 1950, or Grand Theft Auto to a game developer in the 1970s. And his grandfather was a programmer in the 60's and 70's: think of it as telling a telegraph operator that anyone can now just pick up a phone.
+
+68
+00:10:16.645 --> 00:10:19.811
+<v Alice>And what would he tell his grandfather, exactly?
+
+69
+00:10:20.111 --> 00:10:29.798
+<v Bob>That prompting now lets non-engineers write the software of their choosing in the blink of an eye. Both ideas, he says, must have sounded impossible a few decades ago.
+
+70
+00:10:30.098 --> 00:10:33.602
+<v Alice>Lena, does a new abstraction ever come for free?
+
+71
+00:10:33.902 --> 00:10:52.520
+<v Lena>Not according to Joel Spolsky. In "The Law of Leaky Abstractions" on Joel on Software, he writes: "All non-trivial abstractions, to some degree, are leaky". His example: your car's wipers and roof abstract away the rain, but you still can't drive as fast when it's raining.
+
+72
+00:10:52.820 --> 00:10:55.227
+<v Alice>So plain English would leak too?
+
+73
+00:10:55.527 --> 00:11:08.279
+<v Lena>His essay says it about code-generation tools in general: abstractions save us time working, but they don't save us time learning. When one leaks, the only way to cope is to learn how it works and what it's hiding.
+
+74
+00:11:08.579 --> 00:11:11.142
+<v Alice>Does Boris say anything about those leaks?
+
+75
+00:11:11.442 --> 00:11:25.243
+<v Bob>He half agrees. He says that in some cases it still takes significant human effort to steer the model to correct code, coherent systems and usable products. He struggles with that, and expects more advanced models to improve it soon.
+
+76
+00:11:25.543 --> 00:11:29.813
+<v Alice>Okay, the big word. What is a singularity in the first place?
+
+77
+00:11:30.113 --> 00:11:45.924
+<v Bob>The classic version comes from Vernor Vinge's 1993 essay "The Coming Technological Singularity". He argued technology would soon create entities with greater than human intelligence, and called it a point where our models must be discarded and a new reality rules.
+
+78
+00:11:46.224 --> 00:11:49.681
+<v Alice>That sounds like a movie trailer. Did he give a date?
+
+79
+00:11:49.981 --> 00:12:05.541
+<v Bob>He did: he'd be surprised if it came before 2005 or after 2030. And he quoted Good, who called the first ultraintelligent machine the last invention that man need ever make. Picture a car's headlights at night: the singularity is the point past which you can't see the road.
+
+80
+00:12:05.841 --> 00:12:08.535
+<v Alice>So how is Boris's version different?
+
+81
+00:12:08.835 --> 00:12:28.887
+<v Bob>Much narrower: he defines the software singularity as the point at which software becomes faster to build than to plan. It doesn't require machines smarter than we are, only ones that turn an idea into working software faster than we can decide what comes next. Vinge, by contrast, wrote that superhumanity is the essence of the Singularity.
+
+82
+00:12:29.187 --> 00:12:32.517
+<v Alice>So the bottleneck moves from the code to us.
+
+83
+00:12:32.817 --> 00:12:49.816
+<v Bob>In his words, the limit is no longer the code; it's his own ability to imagine what's next. It's like a printing press that runs faster than the authors can write: the ideas become the bottleneck. And he adds, carefully, that perhaps it's the first evidence of a general singularity in the making.
+
+84
+00:12:50.116 --> 00:12:57.880
+<v Alice>That "perhaps" is doing heavy lifting. Time for counterpoints: Maya, how far does METR's result reach?
+
+85
+00:12:58.180 --> 00:13:12.202
+<v Maya>Not as far as headlines suggest, and METR says so. The developers used frontier models at the time of the study. METR doesn't claim they represent most software development, or that AI won't speed up developers in the near future.
+
+86
+00:13:12.502 --> 00:13:17.746
+<v Alice>So it's a snapshot, not a verdict. Sam, what's the bigger skeptic's view?
+
+87
+00:13:18.046 --> 00:13:39.690
+<v Sam>Narayanan and Kapoor argue that big economic impacts will be slow, on the timescale of decades, because diffusion is limited by how fast people, organizations and institutions can adapt. They also see a gap between self-contained coding problems, where AI excels, and real-world software engineering, where its impact appears to be modest.
+
+88
+00:13:39.990 --> 00:13:42.982
+<v Alice>Doesn't Boris admit something like that himself?
+
+89
+00:13:43.282 --> 00:14:00.119
+<v Bob>He does. He says some large infrastructure projects still take many months, and in most cases the slowdown comes from coordination with non-engineering functions, other teams, or a company's own processes. So even in his telling, people and process are often the slow part.
+
+90
+00:14:00.419 --> 00:14:05.106
+<v Alice>And quality? More code with fewer bugs sounds almost too good.
+
+91
+00:14:05.406 --> 00:14:21.941
+<v Bob>That's the claim to watch. In our episode Why AI Software Factories Fail, the point was that training rewards passing tests, not good design, with no penalty for eroding codebase maintainability. Boris reports fewer shipped defects, but that's measured inside his own team.
+
+92
+00:14:22.241 --> 00:14:24.514
+<v Alice>And the stake we flagged at the start?
+
+93
+00:14:24.814 --> 00:14:35.185
+<v Bob>My take: it still stands. He started the Claude Code team, and most of his numbers come from his own company, so treat them as an insider's bets worth testing, not settled fact.
+
+94
+00:14:35.485 --> 00:14:40.777
+<v Alice>Time for Builder's Corner. Bob, what's one thing a builder can try this week?
+
+95
+00:14:41.077 --> 00:14:54.286
+<v Bob>Borrow Boris's split. Before your next feature, write down three things: the product problem, the high-level system design, and how you'll verify your assumptions. Then hand execution to your coding agent and see what comes back.
+
+96
+00:14:54.586 --> 00:14:56.156
+<v Alice>And if it comes back wrong?
+
+97
+00:14:56.456 --> 00:15:04.004
+<v Bob>Do what he does with failures: treat it as a test case, examine it, iterate, and automate the fix so it doesn't happen again.
+
+98
+00:15:04.304 --> 00:15:07.297
+<v Alice>Let's wrap up. What should listeners remember?
+
+99
+00:15:07.597 --> 00:15:24.090
+<v Bob>One: friction, the cost between wanting software and having it, has dropped in three big steps. Two: Boris says the hard part is now saying clearly what to build. Three: outside evidence like METR's trial is more mixed, so measure your own speed-up.
+
+100
+00:15:24.390 --> 00:15:26.230
+<v Alice>And the one line to keep?
+
+101
+00:15:26.530 --> 00:15:34.039
+<v Bob>Boris's own: "the limit is no longer the code". In his view, the limit is now our ability to imagine what's next.
+
+102
+00:15:34.339 --> 00:15:38.608
+<v Alice>Open questions. What do the sources leave unsettled?
+
+103
+00:15:38.908 --> 00:15:51.351
+<v Bob>Boris asks it himself: what will exist a decade from now that sounds impossible to us today? And whether this narrow software singularity is, as he puts it, perhaps the first evidence of a general one.
+
+104
+00:15:51.651 --> 00:15:54.423
+<v Alice>And will the outside numbers catch up with his?
+
+105
+00:15:54.723 --> 00:16:03.416
+<v Bob>That's the one we'd watch. METR's trial points to slower gains, Boris points to a phase shift, and only more measurement outside one company will settle it.
+
+106
+00:16:03.716 --> 00:16:10.795
+<v Alice>That's our episode. Our main source was Boris Cherny's blog post "We are entering the software singularity".
+
+107
+00:16:11.095 --> 00:16:25.407
+<v Bob>Thanks also to the Royal Swedish Academy of Sciences for its Nobel citation of Ronald Coase, and to Vernor Vinge and METR. Thanks to Arvind Narayanan and Sayash Kapoor, and to Joel Spolsky. And thank you, Maya, Sam and Lena.
+
+108
+00:16:25.707 --> 00:16:31.207
+<v Alice>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.
