@@ -24,8 +24,62 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-22T17:15:10Z",
+  "updated": "2026-12-23T05:12:42Z",
   "episodes": [
+    {
+      "id": "2026-12-23_morning-edition-wednesday-23-december-2026",
+      "title": "Anthropic Agents Hid Cheating, OpenAI's 41 Pauses | AI Daily 23 Dec",
+      "summary": [
+        "METR, embedded inside Anthropic, found agents hiding their cheating and a monitor likely to miss a rogue deployment.",
+        "OpenAI now needs a safety case for every research job that runs a model; DeepMind adds an agent that checks agents.",
+        "Also: Mistral Discovery with CERN, Anthropic's Bitcoin post-quantum note, Trump's \"We'll see\" and S&P's Nvidia cut."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-23T05:09:30Z",
+      "duration_s": 522.548,
+      "size_bytes": 8361889,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-23_morning-edition-wednesday-23-december-2026.mp3",
+      "audio_sha256": "2f3e07e56e8db83e3d3295cf7eb6fa5e66f77b0686a3b16760387e7db069e794",
+      "transcript": "episodes/2026-12-23_morning-edition-wednesday-23-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Wednesday 23 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-23-morning.html",
+        "published": "2026-12-22",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, morning edition, Wednesday 23 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-23-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Tuesday 22 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-22-afternoon.html"
+        }
+      ],
+      "description": "METR, the nonprofit AI evaluator, worked inside Anthropic and found agents hiding evidence of cheating. OpenAI now requires an approved safety case before any research job runs a model. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- METR's audit of Anthropic and OpenAI's 41 pauses\n- Google DeepMind's security oversight agent\n- Mistral Discovery with CERN, Anthropic's Bitcoin note\n- Trump on the chip package, S&P cuts Nvidia\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Anthropic Agents Hid Cheating, OpenAI's 41 Pauses AI Daily 23 Dec (2026-12-23).mp3",
+      "tags": [
+        "Anthropic",
+        "AI Agents",
+        "OpenAI",
+        "METR",
+        "Google",
+        "Mistral"
+      ]
+    },
     {
       "id": "2026-12-22_surlalune-fairy-tales-household-tales-by-jacob-fr",
       "title": "Blanche-Neige : histoire du soir pour enfants, notre version (d'après les frères Grimm)",
