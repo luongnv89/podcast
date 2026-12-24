@@ -1,0 +1,421 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.432
+<v Alice>What did Stripe's founders say the moment someone agreed to try their product?
+
+2
+00:00:04.732 --> 00:00:12.879
+<v Bob>Paul Graham tells that story in a 2013 essay, with advice that sounds backwards for a startup: do things that don't scale.
+
+3
+00:00:13.179 --> 00:00:16.253
+<v Alice>So how can the slow way be the way to grow?
+
+4
+00:00:20.553 --> 00:00:31.162
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and today I'm the one asking. Bob, what are we unpacking?
+
+5
+00:00:31.462 --> 00:00:44.671
+<v Bob>Hi everyone, I'm Bob. It's Paul Graham's essay "Do Things that Don't Scale", from July 2013. Reid Hoffman calls him the co-founder of Y Combinator, and Graham says this is some of the most common advice they give there.
+
+6
+00:00:44.971 --> 00:00:49.531
+<v Alice>That's a long time ago in startup years. Do his examples still hold up?
+
+7
+00:00:49.831 --> 00:00:56.817
+<v Bob>They're from that era, so we'll keep saying it's his 2013 view, and bring in newer sources and three guests to test it.
+
+8
+00:00:57.117 --> 00:01:01.595
+<v Alice>Quick primer first. What does it even mean for something to scale?
+
+9
+00:01:01.895 --> 00:01:18.302
+<v Bob>Think of a printed recipe versus a home-cooked dinner: print the recipe once and anyone can use it, but you cook each dinner by hand. Work that doesn't scale is the dinner. Graham starts with a myth: build a better mousetrap and people beat a path to your door, or the market must not exist.
+
+10
+00:01:18.602 --> 00:01:20.573
+<v Alice>And what's wrong with that myth?
+
+11
+00:01:20.873 --> 00:01:34.250
+<v Bob>Startups take off because the founders make them take off, he writes. His image is the crank that car engines had before electric starters: once the engine was going it kept going, but getting it started was a separate, laborious job.
+
+12
+00:01:34.550 --> 00:01:38.355
+<v Alice>So the founder is the hand on the crank. What's the first turn?
+
+13
+00:01:38.655 --> 00:01:47.905
+<v Bob>Recruiting users manually: the most common unscalable thing founders have to do at the start, he says. You can't wait for users to come to you. You have to go out and get them.
+
+14
+00:01:48.205 --> 00:01:52.939
+<v Alice>Even a company like Stripe? Payments sound like something people would line up for.
+
+15
+00:01:53.239 --> 00:02:05.636
+<v Bob>Graham says if anyone could have sat back and waited, it was Stripe, and yet they're famous within YC for aggressive early user acquisition. At YC they even have a name for the technique: the "Collison installation".
+
+16
+00:02:05.936 --> 00:02:10.257
+<v Alice>Okay, that's our teaser question. What did they actually say?
+
+17
+00:02:10.557 --> 00:02:26.790
+<v Bob>More diffident founders ask "Will you try our beta?" and promise to send a link. The Collison brothers said "Right then, give me your laptop", and set people up on the spot. Think of a bike shop that adjusts your saddle right there instead of handing you a flyer: the setup happens before you've left the door.
+
+18
+00:02:27.090 --> 00:02:31.231
+<v Alice>Give me your laptop! That's bold. Why don't more founders do it?
+
+19
+00:02:31.531 --> 00:02:41.676
+<v Bob>Two reasons, he says. One is shyness and laziness: they'd rather write code than talk to strangers and probably be rejected. The other is that the numbers seem so small at first.
+
+20
+00:02:41.976 --> 00:02:46.199
+<v Alice>And small numbers can't be how the famous startups began, right?
+
+21
+00:02:46.499 --> 00:03:00.386
+<v Bob>That's the mistake, he says: underestimating compound growth. With 100 users, you need 10 more next week to grow 10 percent a week. Keep that up and after a year you'll have 14,000 users, and after 2 years, 2 million.
+
+22
+00:03:00.686 --> 00:03:08.868
+<v Alice>That echoes our First 100 Customers episode: the sheet said do at least 100 outreaches by hand before you automate anything.
+
+23
+00:03:09.168 --> 00:03:21.182
+<v Bob>Reid Hoffman puts it plainly in his Masters of Scale episode: you don't start with 100 million users, you start with a few. So stop thinking big, he says, start thinking small, and win them over one by one.
+
+24
+00:03:21.482 --> 00:03:25.624
+<v Alice>Airbnb is the other famous story here. What did they do?
+
+25
+00:03:25.924 --> 00:03:42.001
+<v Bob>Graham calls Airbnb a classic example. Marketplaces are so hard to get rolling, he says, that you should expect heroic measures at first. For Airbnb, that meant going door to door in New York, recruiting new users and helping existing ones improve their listings.
+
+26
+00:03:42.301 --> 00:03:46.013
+<v Alice>Door to door in New York? Whose idea was that?
+
+27
+00:03:46.313 --> 00:03:58.164
+<v Bob>Brian Chesky tells it himself in Reid Hoffman's Masters of Scale episode. Graham asked where their users were, heard "a few people in New York", and told them to go to their users and get their customers one by one.
+
+28
+00:03:58.464 --> 00:04:02.578
+<v Alice>Surely Chesky pushed back. That can't scale, can it?
+
+29
+00:04:02.878 --> 00:04:16.209
+<v Bob>He did: "But that won't scale". Graham answered that this is the only time you'll be small enough to meet all your customers and make something directly for them. So Chesky and Joe Gebbia commuted to New York and knocked on their hosts' doors.
+
+30
+00:04:16.509 --> 00:04:19.931
+<v Alice>Did a few weeks of house calls really matter that much?
+
+31
+00:04:20.231 --> 00:04:38.333
+<v Bob>Graham says early Airbnb was so fragile that about 30 days of engaging in person with users made the difference between success and failure. Chesky's rule was do everything by hand until it was painful: photos, then photographers, spreadsheets, an intern, and finally a system.
+
+32
+00:04:38.633 --> 00:04:42.984
+<v Alice>So why do outsiders miss how fragile a young startup is?
+
+33
+00:04:43.284 --> 00:04:59.603
+<v Bob>They judge larval startups by the standards of established ones, he says. It's like looking at a newborn baby and concluding this tiny creature could never accomplish anything: that's a critic sizing up a startup in its first months. The big danger is that you'll dismiss your startup yourself.
+
+34
+00:04:59.903 --> 00:05:03.278
+<v Alice>Say I've got my first handful of users. Then what?
+
+35
+00:05:03.578 --> 00:05:16.915
+<v Bob>Make them happy, with extraordinary measures. For as long as they could, Wufoo sent each new user a hand-written thank-you note. Your first users, Graham says, should feel signing up was one of the best choices they ever made.
+
+36
+00:05:17.215 --> 00:05:20.846
+<v Alice>A hand-written note from a software company? I'd frame it.
+
+37
+00:05:21.146 --> 00:05:29.967
+<v Bob>Tim Cook doesn't send you a hand-written note after you buy a laptop, he writes. He can't. But you can: that's one advantage of being small.
+
+38
+00:05:30.267 --> 00:05:33.039
+<v Alice>But won't all that attention break once you grow?
+
+39
+00:05:33.339 --> 00:05:49.572
+<v Bob>Graham's answer: you have nothing to lose. Having too many users to do so much for would be a great problem to have, and delighting customers scales better than you'd expect. He has never once seen a startup lured down a blind alley by trying too hard to make its first users happy.
+
+40
+00:05:49.872 --> 00:05:53.045
+<v Alice>What does going all out look like in practice?
+
+41
+00:05:53.345 --> 00:06:07.105
+<v Bob>Patrick Collison tells Hoffman that Stripe wrote a bot to page one of the team if a chat question went unanswered for 30 seconds. Chesky's version: when you bought an iPhone, Steve Jobs didn't come sleep on your couch, but he did.
+
+42
+00:06:07.405 --> 00:06:11.547
+<v Alice>A pager for chat messages at night. That's dedication.
+
+43
+00:06:11.847 --> 00:06:31.528
+<v Bob>Borrowing Steve Jobs's phrase, he says that early on it's the experience of being your user that should be "insanely great", not the product. You can give that with an early, buggy product if you make up the difference with attentiveness. Imagine a tiny restaurant where the chef asks how the soup is: the soup isn't perfect yet, but you'll be back.
+
+44
+00:06:31.828 --> 00:06:35.378
+<v Alice>Next he talks about fire. What's burning?
+
+45
+00:06:35.678 --> 00:06:50.223
+<v Bob>Sometimes the right unscalable trick is a deliberately narrow market. Picture a campfire: you keep it small and contained until it's really hot, and only then add more logs. That's his image for winning one tight group of users before going wide.
+
+46
+00:06:50.523 --> 00:06:53.817
+<v Alice>Which company is the textbook example of that?
+
+47
+00:06:54.117 --> 00:07:10.478
+<v Bob>Facebook. At first it was just for Harvard students, a potential market of a few thousand people, but because they felt it was really for them, a critical mass signed up. Zuckerberg told Graham that course lists for each school were a lot of work, but made students feel the site was their natural home.
+
+48
+00:07:10.778 --> 00:07:15.465
+<v Alice>Okay, and for a startup that sells to other companies, who's the campfire?
+
+49
+00:07:15.765 --> 00:07:30.547
+<v Bob>Usually other startups, he says: they're open to new things, and when they succeed they grow fast, and you with them. Joe Schmidt's advice to AI services teams at Andreessen Horowitz rhymes with it: pick the right customers and start small in scope.
+
+50
+00:07:30.847 --> 00:07:34.461
+<v Alice>What about hardware? You can't hand-craft a factory.
+
+51
+00:07:34.761 --> 00:07:52.736
+<v Bob>He calls it "pulling a Meraki": its founders assembled their routers themselves, and Pebble assembled its first several hundred watches. When you're the factory, he says, you tweak the design faster and learn things you'd never have known. Pebble's Eric Migicovsky learned "how valuable it was to source good screws".
+
+52
+00:07:53.036 --> 00:07:56.284
+<v Alice>Good screws. I didn't see that lesson coming.
+
+53
+00:07:56.584 --> 00:08:15.545
+<v Bob>For startups selling to companies there's a softer version: pick a single user and act as if you were consultants building something just for them. Think of a tailor fitting one suit to one customer: once it fits perfectly, you often find other people wear the same size. In Graham's words, that first user is the form for your mold.
+
+54
+00:08:15.845 --> 00:08:18.535
+<v Alice>Isn't that just consulting with extra steps?
+
+55
+00:08:18.835 --> 00:08:30.814
+<v Bob>He admits consulting is the canonical example of work that doesn't scale. It's safe, he says, as long as you're not being paid for it: once customers pay you by the hour for that attention, they expect you to do everything.
+
+56
+00:08:31.114 --> 00:08:34.791
+<v Alice>Does any of this still happen now, with AI companies?
+
+57
+00:08:35.091 --> 00:08:54.726
+<v Lena>Hi, I'm Lena, and this comes from Joe Schmidt at Andreessen Horowitz, in "Trading Margin for Moat". He writes that enterprises buying AI are like your grandma getting an iPhone: they want to use it, but they need you to set it up. That job often falls to a professional services employee, sometimes rebranded as a forward deployed engineer.
+
+58
+00:08:55.026 --> 00:08:58.166
+<v Alice>So even the big AI labs do things by hand?
+
+59
+00:08:58.466 --> 00:09:12.778
+<v Lena>Even OpenAI and Anthropic have been hiring forward deployed engineers, he notes: when he wrote it, 22 of the 311 open roles on OpenAI's careers page. One tip of his is simply "Be there in person".
+
+60
+00:09:13.078 --> 00:09:16.250
+<v Alice>Then there's the version where you play the machine yourself?
+
+61
+00:09:16.550 --> 00:09:31.343
+<v Bob>His most extreme variant: you don't just use your software, you yourself become the software. With few users, you do by hand what you plan to automate later. You launch faster, and when you automate yourself out of the loop, you know exactly what to build.
+
+62
+00:09:31.643 --> 00:09:35.704
+<v Alice>Give me a real example of a person pretending to be software.
+
+63
+00:09:36.004 --> 00:09:49.351
+<v Bob>Stripe again. Its "instant" merchant accounts were the founders manually signing users up for traditional merchant accounts behind the scenes. Graham says when manual parts look like software, it starts to have aspects of a practical joke.
+
+64
+00:09:49.651 --> 00:09:54.162
+<v Alice>A practical joke on your own customers? Is there a proper name for this?
+
+65
+00:09:54.462 --> 00:10:13.790
+<v Bob>Designers call it the Wizard of Oz method, Maria Rosala and Sara Paul explain at Nielsen Norman Group. It's an interface that appears autonomous but is fully or partly controlled by a human. It's like the wizard in the story, a giant head that turns out to be an ordinary man pulling levers behind a curtain: your app is the head.
+
+66
+00:10:14.090 --> 00:10:17.292
+<v Alice>Does anyone outside a design lab actually use it?
+
+67
+00:10:17.592 --> 00:10:29.652
+<v Bob>Zappos is their famous example: founder Nick Swinmurn bought shoes at a local store and mailed them himself. They add that it lowers the risk of costly technologies like generative AI, before you spend money building them.
+
+68
+00:10:29.952 --> 00:10:34.037
+<v Alice>Isn't it scary, though, running a business by hand behind a curtain?
+
+69
+00:10:34.337 --> 00:10:49.651
+<v Bob>A little frightening, Graham admits, but less frightening than the far more common case: something automatic that doesn't yet solve anyone's problems. His rule: if you can solve someone's problem manually, do it for as long as you can, then gradually automate the bottlenecks.
+
+70
+00:10:49.951 --> 00:11:01.802
+<v Alice>Our Kyle Jeong's Playbook episode, on making a product launch go viral, ended like this: you either pay people for tweets, or you invest real time upfront. Is Graham against launches?
+
+71
+00:11:02.102 --> 00:11:21.098
+<v Bob>Against the Big Launch as a strategy, yes. Some founders, he says, think startups are projectiles rather than powered aircraft, and want to launch in 8 publications at once, with embargoes, on a Tuesday. Think of a firework versus a plane: one is all bang at the start, the other keeps flying because its engines keep running.
+
+72
+00:11:21.398 --> 00:11:26.480
+<v Alice>The Tuesday detail is painfully specific. So what should a launch do?
+
+73
+00:11:26.780 --> 00:11:39.739
+<v Bob>Bring in some initial core of users, that's all. How you're doing a few months later depends more on how happy you made those users than on how many there were. Hoffman says it too: hand-serve your customers and win them over one by one.
+
+74
+00:11:40.039 --> 00:11:45.647
+<v Alice>I honestly can't name one. And big partnerships, the kind founders call their big break?
+
+75
+00:11:45.947 --> 00:12:00.694
+<v Bob>Same trap, he says: six months later, founders say it was way more work than expected for practically nothing. Any strategy that omits the effort, a big launch or a big partner, is suspect. You have to make an extraordinary effort at the start.
+
+76
+00:12:00.994 --> 00:12:05.303
+<v Alice>He ends on a math word, vectors. Translate that for me?
+
+77
+00:12:05.603 --> 00:12:22.301
+<v Bob>Think of a startup idea as a pair, he says: what you'll build, plus the unscalable things you'll do at first to get it going. Imagine a recipe card with two lines: the dish, and how you'll get the first people to taste it. Hoffman's version of that second line: dream big, and act small.
+
+78
+00:12:22.601 --> 00:12:28.705
+<v Alice>Time for counterpoints. Theo, hand-holding sounds lovely, but what does it cost?
+
+79
+00:12:29.005 --> 00:12:47.281
+<v Theo>Hi, I'm Theo, and this comes from Martin Casado and Matt Bornstein at Andreessen Horowitz, on the new business of AI. They write that many AI companies can look more like services companies. Their gross margins are often in the 50 to 60 percent range, well below the 60 to 80 percent or more of comparable software businesses.
+
+80
+00:12:47.581 --> 00:12:50.747
+<v Alice>Why does human work drag the margins down?
+
+81
+00:12:51.047 --> 00:13:05.318
+<v Theo>Service businesses sell each project exactly once and scale linearly at best, they explain. And many AI apps rely on humans in the loop to stay accurate. Their summary: you can replace the services firm, but you can't completely replace the services.
+
+82
+00:13:05.618 --> 00:13:10.561
+<v Alice>So hand work can become a trap, not a phase. Does Graham see that?
+
+83
+00:13:10.861 --> 00:13:22.875
+<v Bob>Partly: he draws the line at being paid by the hour. And Reid Hoffman warns that moving from the handcrafted phase to massive scale is a challenging transition, because it needs two opposing mindsets.
+
+84
+00:13:23.175 --> 00:13:27.316
+<v Alice>Sam, what about faking the machine? Is that always harmless?
+
+85
+00:13:27.616 --> 00:13:49.601
+<v Sam>Hi, I'm Sam, and this comes from Olivia Solon in the Guardian, on the rise of "pseudo-AI". Some companies, she reports, secretly depend on humans while claiming to have scalable AI tech. In 2017, Expensify admitted that humans transcribed at least some receipts, posted to low-paid workers on Amazon's Mechanical Turk.
+
+86
+00:13:49.901 --> 00:13:53.323
+<v Alice>So where's the ethical line with a human behind the curtain?
+
+87
+00:13:53.623 --> 00:14:08.196
+<v Sam>Alison Darcy, a psychologist who founded the mental health chatbot Woebot, calls it the Wizard of Oz design technique, and said it wasn't appropriate for her service. Her words: "Not deceiving people is very clearly one of those ethical principles".
+
+88
+00:14:08.496 --> 00:14:22.465
+<v Bob>Rosala and Paul say research sessions that involve deception need a debrief, so participants learn accurate information. My take: a human behind the curtain can be fine, but telling customers it's a machine when it isn't crosses the line.
+
+89
+00:14:22.765 --> 00:14:31.221
+<v Alice>And my take: most examples here are companies that made it. We rarely hear from founders who did all this and still failed.
+
+90
+00:14:31.521 --> 00:14:40.771
+<v Bob>Fair point. His own footnote adds a test: if you have no way to find users to recruit manually, the idea is probably a bad one, at least for those founders.
+
+91
+00:14:41.071 --> 00:14:47.431
+<v Alice>Time for Builder's Corner. Bob, what's one unscalable thing a builder can do this week?
+
+92
+00:14:47.731 --> 00:14:58.386
+<v Bob>Take the next person who agrees to try your product, and don't send a link: do a Collison installation and set them up on the spot. Then watch them use it, the feedback Graham says you'll miss once you're big.
+
+93
+00:14:58.686 --> 00:15:02.491
+<v Alice>And if my AI agent still needs me behind the scenes for some steps?
+
+94
+00:15:02.791 --> 00:15:16.423
+<v Bob>Then do those steps by hand on purpose, and note each one: Graham says that when you finally automate yourself out of the loop, you'll know exactly what to build. And send that first user a hand-written thank-you note, the way Wufoo did.
+
+95
+00:15:16.723 --> 00:15:20.435
+<v Alice>Let's wrap up. What should listeners remember from this one?
+
+96
+00:15:20.735 --> 00:15:37.305
+<v Bob>One: founders make startups take off, so recruit your first users by hand. Two: delight them, because early on the experience matters more than the product. Three: do it by hand until it's painful, automate the bottlenecks, and don't hide the human behind the curtain.
+
+97
+00:15:37.605 --> 00:15:40.342
+<v Alice>And the one line to keep from the essay?
+
+98
+00:15:40.642 --> 00:15:47.505
+<v Bob>His own: if you have to work hard to delight users when you only have a handful of them, you'll keep doing it when you have a lot.
+
+99
+00:15:47.805 --> 00:15:51.738
+<v Alice>Open questions. What do the sources leave unsettled?
+
+100
+00:15:52.038 --> 00:16:02.008
+<v Bob>When exactly to switch from hand to machine. Graham says gradually, at the bottlenecks, and Chesky says when it gets painful, but neither gives a test you could run on your own startup.
+
+101
+00:16:02.308 --> 00:16:05.986
+<v Alice>And for AI products in particular, what's still open?
+
+102
+00:16:06.286 --> 00:16:17.359
+<v Bob>Whether the humans ever fully leave. Casado and Bornstein expect the need for human intervention to decline as models improve, but think it unlikely humans will be cut out of the loop entirely.
+
+103
+00:16:17.659 --> 00:16:23.670
+<v Alice>That's our episode. Our main source was Paul Graham's essay "Do Things that Don't Scale".
+
+104
+00:16:23.970 --> 00:16:40.040
+<v Bob>Thanks also to Reid Hoffman's Masters of Scale episode with Brian Chesky, and to Maria Rosala and Sara Paul at Nielsen Norman Group. Thanks to Joe Schmidt, Martin Casado and Matt Bornstein at Andreessen Horowitz, Olivia Solon at the Guardian, and to Lena, Theo and Sam.
+
+105
+00:16:40.340 --> 00:16:45.968
+<v Alice>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

@@ -24,8 +24,98 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-24T16:35:36Z",
+  "updated": "2026-12-24T23:02:55Z",
   "episodes": [
+    {
+      "id": "2026-12-24_do-things-that-don-t-scale",
+      "title": "Do Things That Don't Scale: Win Your First Users by Hand (Paul Graham)",
+      "summary": [
+        "Paul Graham's 2013 essay \"Do Things that Don't Scale\": startups take off because founders recruit and delight users by hand.",
+        "Stripe's \"Collison installation\", Airbnb's door-to-door start, narrow markets, consulting for one user, and why big launches fail.",
+        "Guests test it on AI: forward deployed engineers, human-in-the-loop margins and pseudo-AI, plus one unscalable thing to try this week."
+      ],
+      "category": "marketing",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-24T22:59:39Z",
+      "duration_s": 1012.568,
+      "size_bytes": 16202388,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-24_do-things-that-don-t-scale.mp3",
+      "audio_sha256": "c9d638f3e9f3fe5aa4a9cf7b20fc89364d661eed8a1321548dcb65bff8f1fb04",
+      "transcript": "episodes/2026-12-24_do-things-that-don-t-scale/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Do Things that Don't Scale",
+        "author": "Paul Graham",
+        "url": "https://paulgraham.com/ds.html",
+        "published": null,
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "Do Things that Don't Scale",
+          "author": "Paul Graham",
+          "url": "https://paulgraham.com/ds.html"
+        },
+        {
+          "title": "Do things that don’t scale",
+          "author": "Reid Hoffman",
+          "url": "https://mastersofscale.com/episode/brian-chesky"
+        },
+        {
+          "title": "The Wizard of Oz Method in UX",
+          "author": "Maria Rosala and Sara Paul",
+          "url": "https://www.nngroup.com/articles/wizard-of-oz/"
+        },
+        {
+          "title": "Trading Margin for Moat: Why the Forward Deployed Engineer Is the Hottest Job in Startups | Andreessen Horowitz",
+          "author": "Joe Schmidt, a16z",
+          "url": "https://a16z.com/services-led-growth/"
+        },
+        {
+          "title": "The rise of 'pseudo-AI': how tech firms quietly use humans to do bots' work",
+          "author": "Olivia Solon",
+          "url": "https://www.theguardian.com/technology/2018/jul/06/artificial-intelligence-ai-humans-bots-tech-companies"
+        },
+        {
+          "title": "The New Business of AI (and How It’s Different From Traditional Software) | Andreessen Horowitz",
+          "author": "Martin Casado, Matt Bornstein",
+          "url": "https://a16z.com/the-new-business-of-ai-and-how-its-different-from-traditional-software/"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Lena",
+          "presents": [
+            "Trading Margin for Moat: Why the Forward Deployed Engineer Is the Hottest Job in Startups | Andreessen Horowitz"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "The New Business of AI (and How It’s Different From Traditional Software) | Andreessen Horowitz"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "The rise of 'pseudo-AI': how tech firms quietly use humans to do bots' work"
+          ]
+        }
+      ],
+      "description": "Paul Graham, co-founder of Y Combinator, argues in his 2013 essay \"Do Things that Don't Scale\" that founders make startups take off. Bob and Alice unpack Stripe's \"Collison installation\" and Airbnb's door-to-door start, then test it on AI.\n\nIn this episode:\n- Recruit users by hand, then delight them\n- Narrow markets, one-user consulting, being the software\n- Forward deployed engineers, AI margins, pseudo-AI\n\nSources: Paul Graham; Reid Hoffman; Maria Rosala and Sara Paul; Joe Schmidt, a16z; Olivia Solon; Martin Casado, Matt Bornstein\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Do Things That Don't Scale Win Your First Users by Hand (Paul Graham) (2026-12-24).mp3",
+      "tags": [
+        "Paul Graham",
+        "Startups"
+      ]
+    },
     {
       "id": "2026-12-24_cyber-is-the-new-compute",
       "title": "AI Security: Permission to Act Is AI's Next Bottleneck (Jaya Gupta)",

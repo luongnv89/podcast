@@ -7,7 +7,7 @@
   <description>Growth and marketing ideas, made clear for the AI era. Each episode takes one source, an article, a study or a talk on marketing, distribution, content or sales, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Growth and marketing ideas, made clear for the AI era. Each episode takes one source, an article, a study or a talk on marketing, distribution, content or sales, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Sun, 20 Dec 2026 23:47:17 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 23:02:55 +0000</lastBuildDate>
   <itunes:author>Marketing in AI Era Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,33 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-24_do-things-that-don-t-scale</guid>
+    <title>Do Things That Don't Scale: Win Your First Users by Hand (Paul Graham)</title>
+    <link>https://luongnv.com/podcast/?tab=marketing#2026-12-24_do-things-that-don-t-scale</link>
+    <description>Paul Graham's 2013 essay "Do Things that Don't Scale": startups take off because founders recruit and delight users by hand.
+
+Stripe's "Collison installation", Airbnb's door-to-door start, narrow markets, consulting for one user, and why big launches fail.
+
+Guests test it on AI: forward deployed engineers, human-in-the-loop margins and pseudo-AI, plus one unscalable thing to try this week.
+
+Sources:
+- Do Things that Don't Scale, Paul Graham (https://paulgraham.com/ds.html)
+- Do things that don’t scale, Reid Hoffman (https://mastersofscale.com/episode/brian-chesky)
+- The Wizard of Oz Method in UX, Maria Rosala and Sara Paul (https://www.nngroup.com/articles/wizard-of-oz/)
+- Trading Margin for Moat: Why the Forward Deployed Engineer Is the Hottest Job in Startups | Andreessen Horowitz, Joe Schmidt, a16z (https://a16z.com/services-led-growth/)
+- The rise of 'pseudo-AI': how tech firms quietly use humans to do bots' work, Olivia Solon (https://www.theguardian.com/technology/2018/jul/06/artificial-intelligence-ai-humans-bots-tech-companies)
+- The New Business of AI (and How It’s Different From Traditional Software) | Andreessen Horowitz, Martin Casado, Matt Bornstein (https://a16z.com/the-new-business-of-ai-and-how-its-different-from-traditional-software/)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Paul Graham's 2013 essay "Do Things that Don't Scale": startups take off because founders recruit and delight users by hand.</p><p>Stripe's "Collison installation", Airbnb's door-to-door start, narrow markets, consulting for one user, and why big launches fail.</p><p>Guests test it on AI: forward deployed engineers, human-in-the-loop margins and pseudo-AI, plus one unscalable thing to try this week.</p><p>Sources:</p><ul><li>Do Things that Don't Scale, Paul Graham: <a href="https://paulgraham.com/ds.html">https://paulgraham.com/ds.html</a></li><li>Do things that don’t scale, Reid Hoffman: <a href="https://mastersofscale.com/episode/brian-chesky">https://mastersofscale.com/episode/brian-chesky</a></li><li>The Wizard of Oz Method in UX, Maria Rosala and Sara Paul: <a href="https://www.nngroup.com/articles/wizard-of-oz/">https://www.nngroup.com/articles/wizard-of-oz/</a></li><li>Trading Margin for Moat: Why the Forward Deployed Engineer Is the Hottest Job in Startups | Andreessen Horowitz, Joe Schmidt, a16z: <a href="https://a16z.com/services-led-growth/">https://a16z.com/services-led-growth/</a></li><li>The rise of 'pseudo-AI': how tech firms quietly use humans to do bots' work, Olivia Solon: <a href="https://www.theguardian.com/technology/2018/jul/06/artificial-intelligence-ai-humans-bots-tech-companies">https://www.theguardian.com/technology/2018/jul/06/artificial-intelligence-ai-humans-bots-tech-companies</a></li><li>The New Business of AI (and How It’s Different From Traditional Software) | Andreessen Horowitz, Martin Casado, Matt Bornstein: <a href="https://a16z.com/the-new-business-of-ai-and-how-its-different-from-traditional-software/">https://a16z.com/the-new-business-of-ai-and-how-its-different-from-traditional-software/</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Thu, 24 Dec 2026 22:59:39 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-24_do-things-that-don-t-scale.mp3?v=c9d638f3" length="16202388" type="audio/mpeg"/>
+    <itunes:duration>1013</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-24_do-things-that-don-t-scale/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-19_how-to-grow-on-x-when-nobody-knows-you-exist</guid>
     <title>Grow on X: Same Four Lines, 1,868 Then 176,602 Views (Max Levoshin)</title>
