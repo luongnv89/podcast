@@ -1,0 +1,465 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.593
+<v Alice>Why does the man who created Claude Code say he barely uses its command line anymore?
+
+2
+00:00:05.893 --> 00:00:15.480
+<v Bob>Boris Cherny created Claude Code in 2024. Now he does 95 percent of his work in Projects, and lets a second Claude decide which commands run.
+
+3
+00:00:15.780 --> 00:00:18.471
+<v Alice>So what does his setup look like today?
+
+4
+00:00:22.771 --> 00:00:33.716
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and today I'm asking the questions. Bob, what are we unpacking?
+
+5
+00:00:34.016 --> 00:00:44.369
+<v Bob>Hi everyone, I'm Bob. It's Boris Cherny's X thread, "This is how I use Claude Code today": twelve numbered tips, and he says the way he works now is different from a year ago.
+
+6
+00:00:44.669 --> 00:00:47.573
+<v Alice>And who is Boris, for anyone new to him?
+
+7
+00:00:47.873 --> 00:00:56.183
+<v Bob>He created Claude Code in 2024, as he says in the thread. So he's recommending the very product he builds, and we'll keep saying who claims what.
+
+8
+00:00:56.483 --> 00:00:59.731
+<v Alice>Fair enough. And who's helping us test his tips?
+
+9
+00:01:00.031 --> 00:01:09.409
+<v Bob>Three guests: Maya with the Stack Overflow developer survey, Sam with Simon Willison on agent security, and Lena with LeadDev on AI code review.
+
+10
+00:01:09.709 --> 00:01:14.617
+<v Alice>Quick primer first. What is Claude Code, for someone who's never used it?
+
+11
+00:01:14.917 --> 00:01:27.151
+<v Bob>It's a coding agent: you describe what you want, and Claude reads your code, runs commands and fixes its own errors. Simon Willison's definition fits: an agent is something that runs tools in a loop to achieve a goal.
+
+12
+00:01:27.451 --> 00:01:31.976
+<v Alice>Back to our teaser, then. Why doesn't he use the command line much anymore?
+
+13
+00:01:32.276 --> 00:01:51.028
+<v Bob>He used to run lots of terminal tabs, the text windows where you type commands, each with its own copy of the code. He cycled between them to keep his Claudes unblocked, and he says that fragments your attention. These days, when he's not in Projects, he uses Tag in Slack, though many colleagues still prefer the command line.
+
+14
+00:01:51.328 --> 00:01:54.100
+<v Alice>That sounds like my browser on a Monday morning.
+
+15
+00:01:54.400 --> 00:02:08.892
+<v Bob>Now 95 percent of his work happens in Projects, and 5 percent in Tag. He gives a Project a big task, like building a local egress proxy. Claude orchestrates subagents to do the work, and bubbles up to him only when it needs help.
+
+16
+00:02:09.192 --> 00:02:12.393
+<v Alice>Subagents. Can you make that concrete for me?
+
+17
+00:02:12.693 --> 00:02:29.309
+<v Bob>Picture a head chef who hands each dish to a line cook and only calls you over when something's off. The Project is the head chef, the subagents are helper Claudes. Anthropic's guide adds a caution: subagents give you parallelism or a fresh pair of eyes, but not a smarter answer.
+
+18
+00:02:29.609 --> 00:02:34.215
+<v Alice>Tip two moves everything to the cloud. Why leave the laptop?
+
+19
+00:02:34.515 --> 00:02:50.674
+<v Bob>Two years ago the magic was that Claude Code ran locally. Then came the pain: keeping the laptop open, cleaning up old git worktrees, which are extra working copies of a project. And his laptop crashed from too many parallel tsc's, the TypeScript checker.
+
+20
+00:02:50.974 --> 00:02:53.583
+<v Alice>So the laptop gave up before Claude did.
+
+21
+00:02:53.883 --> 00:03:06.039
+<v Bob>Pretty much. About six months ago he switched all his work to the cloud, and Claude could run for hours, days and weeks unattended. Local sessions are only for local jobs, like debugging slow wifi.
+
+22
+00:03:06.339 --> 00:03:09.761
+<v Alice>Is running somewhere else just easier, or also safer?
+
+23
+00:03:10.061 --> 00:03:25.964
+<v Bob>Think of it as cooking in a rented kitchen: if something burns, it's not your house. Simon Willison's favourite option is to use someone else's computer, so if your agent goes rogue, there's only so much damage it can do. And Anthropic's guide notes each hosted cloud session gets its own checkout.
+
+24
+00:03:26.264 --> 00:03:30.360
+<v Alice>Tip three is auto mode. What problem does it solve?
+
+25
+00:03:30.660 --> 00:03:42.847
+<v Bob>Clicking yes, yes, yes every time Claude asks whether it can run a command. Auto mode uses a second Claude to decide whether a tool call should be allowed, so Claude can run much longer without you babysitting it.
+
+26
+00:03:43.147 --> 00:03:51.457
+<v Alice>We met this in our Claude Code Writes Itself episode: the model decides whether an action is fine, or asks a human for help.
+
+27
+00:03:51.757 --> 00:04:06.794
+<v Bob>Same idea. Imagine a bouncer who knows the regulars: routine guests walk in, anyone suspicious gets stopped at the door. Here the bouncer is a classifier, a model that blocks actions that are irreversible, destructive or aimed outside your environment.
+
+28
+00:04:07.094 --> 00:04:08.754
+<v Alice>And what does it cost me?
+
+29
+00:04:09.054 --> 00:04:21.497
+<v Bob>Boris calls it free. Anthropic's linked article gives the detail: new sessions on Pro, Max and Team plans run in auto mode by default. It remains opt-in for now on Enterprise and the Claude API.
+
+30
+00:04:21.797 --> 00:04:26.449
+<v Alice>But a robot approving a robot? Isn't that riskier than me clicking yes?
+
+31
+00:04:26.749 --> 00:04:37.822
+<v Bob>Anthropic argues the opposite, and these are its own measurements of its own product. It says users approve 97 percent of permission prompts, which suggests many are clicking through on reflex.
+
+32
+00:04:38.122 --> 00:04:41.753
+<v Alice>Ninety-seven percent? So we're all just nodding along.
+
+33
+00:04:42.053 --> 00:04:56.253
+<v Bob>In a controlled study with 1,053 paid testers, a single permission prompt was swapped for a clearly dangerous command. Human review caught it just 13.6 percent of the time, and auto mode caught 89 percent.
+
+34
+00:04:56.553 --> 00:04:58.830
+<v Alice>And when it blocks something it shouldn't?
+
+35
+00:04:59.130 --> 00:05:11.237
+<v Bob>Boris says it gets smarter the more you use it: run the permissions command to allow it this time, or every time. And if Claude keeps getting blocked, three times in a row or twenty in a session, it falls back to asking you.
+
+36
+00:05:11.537 --> 00:05:16.781
+<v Alice>Tip four is the one he says is still as relevant as a year ago. What is it?
+
+37
+00:05:17.081 --> 00:05:32.757
+<v Bob>Give Claude a way to test its work end to end. That could be the iOS simulator in the desktop app, the Chrome extension to click around your website, or a Docker container running your service. Your results will be way better, he says, if Claude can verify its work.
+
+38
+00:05:33.057 --> 00:05:34.891
+<v Alice>Why does that matter so much?
+
+39
+00:05:35.191 --> 00:05:47.894
+<v Bob>It's like a cook who tastes the soup before it leaves the kitchen, instead of waiting for a customer to complain. Anthropic's guide puts it bluntly: Claude stops when the work looks done, and without a check, that makes you the test suite.
+
+40
+00:05:48.194 --> 00:05:50.339
+<v Alice>So how does Boris set that up?
+
+41
+00:05:50.639 --> 00:06:02.061
+<v Bob>With a skill called verify: a file of instructions, kept in the project's claude skills folder. You can have as many as you want, they can even nest, and Claude will know to reach for the right one.
+
+42
+00:06:02.361 --> 00:06:06.206
+<v Alice>Maya, do developers trust AI code without checking it?
+
+43
+00:06:06.506 --> 00:06:21.413
+<v Maya>Hi, I'm Maya, and this comes from Erin Yepis on the Stack Overflow blog, writing up the Developer Survey of more than 49,000 developers. Trust in the accuracy of AI fell from 40 percent in previous years to just 29 percent.
+
+44
+00:06:21.713 --> 00:06:25.520
+<v Alice>Twenty-nine percent. So what's bugging them?
+
+45
+00:06:25.820 --> 00:06:38.310
+<v Maya>The number-one frustration, cited by 45 percent, is AI solutions that are almost right, but not quite. And 66 percent say they're spending more time fixing that almost-right code.
+
+46
+00:06:38.610 --> 00:06:43.471
+<v Alice>Which is exactly what a verify step catches. Does tip ten build on it?
+
+47
+00:06:43.771 --> 00:06:57.410
+<v Bob>Yes. Boris finds Claude excellent at optimization, from speeding up CI, the automatic build and test run on every change, to reducing bundle sizes. He pairs it with tip four, so Claude can profile and test its work.
+
+48
+00:06:57.710 --> 00:07:00.962
+<v Alice>Why does optimization suit Claude so well?
+
+49
+00:07:01.262 --> 00:07:20.571
+<v Bob>Think of a coach with a stopwatch: a clear target, and a way to time every lap. One of Boris's prompts: make the page load in under 500 milliseconds, and keep iterating and testing till you hit that. Simon Willison names performance optimization as a classic agentic loop, with clear success criteria and lots of trial and error.
+
+50
+00:07:20.871 --> 00:07:24.265
+<v Alice>Tip five is routines. What are they?
+
+51
+00:07:24.565 --> 00:07:40.113
+<v Bob>Routines are a way for Claude to do work on a schedule, without you checking in. Every week, Boris has them delete dead code, fix flaky tests and keep docs up to date. Another one fuzzes the app, which means throwing random input at it to find crashes.
+
+52
+00:07:40.413 --> 00:07:42.995
+<v Alice>Wait, what makes a test flaky?
+
+53
+00:07:43.295 --> 00:07:56.256
+<v Bob>A flaky test passes one run and fails the next, like a smoke alarm that goes off at random. And a routine is like a cleaning crew that comes every week: Boris uses them for exactly these maintenance-style tasks.
+
+54
+00:07:56.556 --> 00:07:59.602
+<v Alice>And setting one up takes the perfect prompt?
+
+55
+00:07:59.902 --> 00:08:11.277
+<v Bob>No. He says just ask Claude or Tag, and Claude will get what you mean. Anthropic's guide adds the plumbing: a schedule command sets up a cloud task for anything that should happen while your laptop is closed.
+
+56
+00:08:11.577 --> 00:08:16.229
+<v Alice>Tip six says don't be too prescriptive. What does that mean?
+
+57
+00:08:16.529 --> 00:08:32.425
+<v Bob>With older models you had to spell out every step. Now he says give Claude a high level prompt, the way you would a coworker. His bad example: audit every unit test, run each one five times, start a new agent to check each result, then hand him a list to confirm.
+
+58
+00:08:32.725 --> 00:08:36.995
+<v Alice>Honestly, that sounds like my best work. What's his good one?
+
+59
+00:08:37.295 --> 00:08:49.227
+<v Bob>Four short orders: fix the root causes for all our flakies, use the data from CI to find flakes, be exhaustive, do it weekly. It's like telling a builder you want a dry basement, not which bucket to carry.
+
+60
+00:08:49.527 --> 00:08:53.112
+<v Alice>Doesn't Anthropic's own guide tell you to be specific, though?
+
+61
+00:08:53.412 --> 00:09:03.811
+<v Bob>It does, but about information, not steps: name the file, describe the symptom, say what fixed looks like. Boris's good prompt points Claude at the CI data.
+
+62
+00:09:04.111 --> 00:09:10.296
+<v Alice>Tip seven is tools and MCPs. Start from zero for me: what's an MCP?
+
+63
+00:09:10.596 --> 00:09:23.678
+<v Bob>MCP is the Model Context Protocol, a standard way to plug outside tools into an AI. Anthropic's guide says if a system has a command line tool, that's usually the easiest way in, and for systems without one, there's MCP.
+
+64
+00:09:23.978 --> 00:09:26.622
+<v Alice>And why does Boris care so much?
+
+65
+00:09:26.922 --> 00:09:44.606
+<v Bob>He says when Claude makes the wrong call, it often lacks context. So every session now has MCPs for GitHub, Datadog, Slack, BigQuery, Google Docs and a few others. Think of it as giving a new hire the same badge you have, so Claude sees the same context he does.
+
+66
+00:09:44.906 --> 00:09:49.988
+<v Alice>Same badge, same rooms. Sam, that sounds a little scary.
+
+67
+00:09:50.288 --> 00:10:06.788
+<v Sam>Hi, I'm Sam, and this comes from Simon Willison's post "The lethal trifecta for AI agents" on his weblog. He warns against combining three things: access to your private data, exposure to untrusted content, and the ability to externally communicate.
+
+68
+00:10:07.088 --> 00:10:09.880
+<v Alice>Why is that combination so dangerous?
+
+69
+00:10:10.180 --> 00:10:27.070
+<v Sam>Because, as he puts it, LLMs follow instructions in content. If your agent combines those three features, an attacker can easily trick it into sending your private data to the attacker. And he says MCP encourages users to mix and match tools from different sources.
+
+70
+00:10:27.370 --> 00:10:32.534
+<v Alice>So a stranger could borrow the badge. Bob, tip eight is principles in the code?
+
+71
+00:10:32.834 --> 00:10:46.559
+<v Bob>Right. Boris has started putting three documents in his repos: product principles, design principles and a security file. They share principles with Claude, so the model does things their way, not the way it assumes a product should work.
+
+72
+00:10:46.859 --> 00:10:49.375
+<v Alice>Why single out the security file?
+
+73
+00:10:49.675 --> 00:11:04.940
+<v Bob>Threat models, a written list of what you protect and from whom, are especially useful, he says: without them, Claude can assume the worst and be overly conservative. It's like house rules on the fridge for a babysitter: say what matters, and they stop guessing.
+
+74
+00:11:05.240 --> 00:11:09.550
+<v Alice>Wait, Claude can be too careful? That's a new complaint.
+
+75
+00:11:09.850 --> 00:11:24.822
+<v Bob>And Anthropic's guide has a tip on where such rules live: keep the main instructions file short, since every line takes a little of Claude's attention on every task. Team procedures go in skills, which Claude only reads in full when the task calls for it.
+
+76
+00:11:25.122 --> 00:11:28.672
+<v Alice>Tip nine sounds bold. Claude does his code review?
+
+77
+00:11:28.972 --> 00:11:45.042
+<v Bob>At Anthropic, he says, most code reviews, stewarding and PR approvals are done by Claude. A PR, or pull request, is a proposed change waiting to be merged, and stewarding means fixing tests and builds and resolving review comments so it can land.
+
+78
+00:11:45.342 --> 00:11:53.242
+<v Alice>That continues our AI Code Review episode, where about a third of Anthropic's changes went in with no human review at all.
+
+79
+00:11:53.542 --> 00:12:10.545
+<v Bob>Right, and Boris says that somewhat surprisingly, it improves reliability and quality, since Claude's reviews are more thorough than a person's. Picture a proofreader who never gets tired, even on the last page. He runs all his reviews in CI, with low effort for cheap and fast.
+
+80
+00:12:10.845 --> 00:12:15.161
+<v Alice>Lena, does an AI approval hold up when someone tries to trick it?
+
+81
+00:12:15.461 --> 00:12:32.823
+<v Lena>Hi, I'm Lena, and this comes from Michael Hill in LeadDev, on a benchmark called VeilPRBench. Researchers built pull requests that fix a real bug but quietly add a vulnerability. Across 16 open-source review workflows, the agents blocked only 25 percent of them.
+
+82
+00:12:33.123 --> 00:12:36.418
+<v Alice>Only a quarter. That's a leaky gate.
+
+83
+00:12:36.718 --> 00:12:50.565
+<v Lena>And it wasn't stable: re-runs on 70 attack pull requests flipped between 9 and 32 decisions. A generic security instruction in the review prompt raised blocking from 29.2 to 50.7 percent.
+
+84
+00:12:50.865 --> 00:12:54.926
+<v Alice>Tip eleven sounds lighter: videos and artifacts?
+
+85
+00:12:55.226 --> 00:13:10.820
+<v Bob>In a new codebase, Boris asks Claude for interactive artifacts and videos to get a high level understanding of the code. Think of it as a tour guide's map before you walk a new city. Claude can then explain tradeoffs and key decisions, and he shares them in code reviews.
+
+86
+00:13:11.120 --> 00:13:14.879
+<v Alice>And the final tip, the one he says people get wrong the most?
+
+87
+00:13:15.179 --> 00:13:25.625
+<v Bob>Ask Claude for things you think are too hard. He says many of us still use LLMs the way we did when we started. But Claude gets smarter every couple of months, each time a new model comes out.
+
+88
+00:13:25.925 --> 00:13:28.554
+<v Alice>So what does a bigger ask sound like?
+
+89
+00:13:28.854 --> 00:13:45.261
+<v Bob>Instead of fixing a test, have it fix all the tests and keep them fixed. Instead of fixing a bug, have it monitor your feedback queue and fix each one. It's like hiring a builder for the whole house, not one brick at a time, while you stay in the loop on key architectural decisions.
+
+90
+00:13:45.561 --> 00:13:49.018
+<v Alice>And if it can't do it yet? Asking for my to-do list.
+
+91
+00:13:49.318 --> 00:14:03.216
+<v Bob>Try again in a month or two, he says; you might be pleasantly surprised. Anthropic's guide spots the same habit: Claude tends to read a request conservatively and build the smallest thing that satisfies it, so when you want more, say be ambitious.
+
+92
+00:14:03.516 --> 00:14:09.578
+<v Alice>Time for counterpoints. Bob, those auto mode numbers come from Anthropic itself, right?
+
+93
+00:14:09.878 --> 00:14:25.101
+<v Bob>Yes, a vendor measuring its own product, and the testers worked in a test environment, not their own codebases. The article itself says auto mode doesn't eliminate risk. For high-stakes changes to production infrastructure, it still recommends reviewing Claude's actions yourself.
+
+94
+00:14:25.401 --> 00:14:29.543
+<v Alice>And running everything unattended in the cloud. Is that safe?
+
+95
+00:14:29.843 --> 00:14:45.575
+<v Bob>Simon Willison calls approve-everything setups YOLO mode: so dangerous, but key to the most productive results. His risks: bad shell commands deleting things you care about, attacks that steal your files, and attacks that use your machine as a proxy.
+
+96
+00:14:45.875 --> 00:14:49.557
+<v Alice>Maya, are most developers even working this way yet?
+
+97
+00:14:49.857 --> 00:15:04.354
+<v Maya>Not yet. While 52 percent say agents have affected how they work, the main benefit is personal productivity, with 69 percent seeing an increase. And nearly 72 percent said vibe coding isn't part of their professional work.
+
+98
+00:15:04.654 --> 00:15:07.043
+<v Alice>And who checks the checker, Lena?
+
+99
+00:15:07.343 --> 00:15:24.651
+<v Lena>In LeadDev's survey of 377 engineers and leaders, 47 percent said their teams use the same AI agents that wrote the code to review it. The article's advice: treat an AI approval as triage, not sign-off, and keep the reviewer separate from the author.
+
+100
+00:15:24.951 --> 00:15:28.361
+<v Alice>So even Boris's setup needs a human somewhere?
+
+101
+00:15:28.661 --> 00:15:43.826
+<v Bob>Anthropic's own guide asks it before any unattended run: where does the result go, and who signs off? Its answer is a person approving the merge, the deploy, or anything else you can't take back. And remember, these tips describe one man's setup.
+
+102
+00:15:44.126 --> 00:15:49.754
+<v Alice>Time for Builder's Corner. Bob, what's one thing a builder can try this week?
+
+103
+00:15:50.054 --> 00:16:05.230
+<v Bob>Put a skill named verify in your project's claude skills folder. It says how to test the work end to end: the test command, how to start the app, what to check. Anthropic's guide calls the command that runs your check the most useful line you can give Claude.
+
+104
+00:16:05.530 --> 00:16:07.884
+<v Alice>And how do I know it actually worked?
+
+105
+00:16:08.184 --> 00:16:17.005
+<v Bob>Ask Claude for evidence: the command it ran and its output, or the screenshot. As the guide says, all tests pass on its own tells you very little.
+
+106
+00:16:17.305 --> 00:16:20.762
+<v Alice>Let's wrap up. What should listeners remember?
+
+107
+00:16:21.062 --> 00:16:31.798
+<v Bob>One: hand Claude bigger jobs and let it come to you when it's stuck. Two: give it a way to check its work, plus your context. Three: keep a person on anything you can't take back.
+
+108
+00:16:32.098 --> 00:16:33.748
+<v Alice>And the one line to keep?
+
+109
+00:16:34.048 --> 00:16:38.607
+<v Bob>Boris's own: if Claude can't do it yet, just try again in a month or two.
+
+110
+00:16:38.907 --> 00:16:42.921
+<v Alice>Open questions. What do the sources leave unsettled?
+
+111
+00:16:43.221 --> 00:16:56.512
+<v Bob>Whether Anthropic's auto mode numbers hold up in everyday codebases, since its study ran in a test environment. And whether trust catches up with use: the survey Maya brought found trust in AI accuracy down to 29 percent.
+
+112
+00:16:56.812 --> 00:16:59.584
+<v Alice>And how far can the too-hard tip go?
+
+113
+00:16:59.884 --> 00:17:07.938
+<v Bob>Boris doesn't say where it stops. Claude is getting smarter every couple of months, he says, so only trying tells you where the line is today.
+
+114
+00:17:08.238 --> 00:17:18.080
+<v Alice>That's our episode. Our main source was Boris Cherny's X thread, "This is how I use Claude Code today", with Anthropic's article on auto mode.
+
+115
+00:17:18.380 --> 00:17:34.962
+<v Bob>Thanks also to Anthropic's guide, "Best practices for Claude Code", and to Simon Willison for "Designing agentic loops" and "The lethal trifecta for AI agents". Thanks to Erin Yepis of Stack Overflow and Michael Hill at LeadDev. And thank you, Maya, Sam and Lena.
+
+116
+00:17:35.262 --> 00:17:40.599
+<v Alice>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

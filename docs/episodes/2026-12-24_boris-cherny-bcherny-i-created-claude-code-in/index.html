@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code: Why Its Maker Barely Uses the Command Line (Boris Cherny) | Build Wiz AI Show</title>
+<meta name="description" content="Boris Cherny, who created Claude Code, shares 12 tips on how he uses it today, from Projects and cloud sessions to auto mode, routines and a verify skill. Why does he barely use the command line anymore?">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-24_boris-cherny-bcherny-i-created-claude-code-in/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-24_boris-cherny-bcherny-i-created-claude-code-in/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="Claude Code: Why Its Maker Barely Uses the Command Line (Boris Cherny)">
+<meta property="og:description" content="Boris Cherny, who created Claude Code, shares 12 tips on how he uses it today, from Projects and cloud sessions to auto mode, routines and a verify skill. Why does he barely use the command line anymore?">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-24_boris-cherny-bcherny-i-created-claude-code-in/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-24_boris-cherny-bcherny-i-created-claude-code-in.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Claude Code: Why Its Maker Barely Uses the Command Line (Boris Cherny)">
+<meta name="twitter:description" content="Boris Cherny, who created Claude Code, shares 12 tips on how he uses it today, from Projects and cloud sessions to auto mode, routines and a verify skill. Why does he barely use the command line anymore?">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "Claude Code: Why Its Maker Barely Uses the Command Line (Boris Cherny)",
+ "description": "Boris Cherny, who created Claude Code, shares 12 tips on how he uses it today, from Projects and cloud sessions to auto mode, routines and a verify skill. Why does he barely use the command line anymore?\n\nIn this episode:\n- Auto mode and Anthropic's own data on permission prompts\n- A way for Claude to check its work, plus MCPs and threat models\n- AI code review, prompt injection and what developers trust\n\nSources: Boris Cherny (@bcherny); Best practices for Claude Code - Claude Code Docs; Simon Willison; Erin Yepis; Michael Hill\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-24_boris-cherny-bcherny-i-created-claude-code-in/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-24_boris-cherny-bcherny-i-created-claude-code-in.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT17M47S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/ai/"
+ },
+ "datePublished": "2026-12-24T08:35:37Z",
+ "timeRequired": "PT17M47S",
+ "isBasedOn": "https://x.com/bcherny/status/2135821783450460597"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 16px; }
+  .tags a { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.86); text-decoration: none; }
+  .tags a:hover { border-color: var(--accent); color: var(--accent); }
+  .tags a:focus-visible { border-radius: 999px; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../ai/">Build Wiz AI Show</a>
+  <h1 id="title">Claude Code: Why Its Maker Barely Uses the Command Line (Boris Cherny)</h1>
+  <p class="meta"><span class="dur">18 min</span> · <time datetime="2026-12-24T08:35:37Z">2026-12-24</time> · English</p>
+  <ul class="tags" aria-label="Tags"><li><a href="../../ai/?tag=coding-agents">Coding Agents</a></li><li><a href="../../ai/?tag=anthropic">Anthropic</a></li><li><a href="../../ai/?tag=boris-cherny">Boris Cherny</a></li><li><a href="../../ai/?tag=automation">Automation</a></li></ul>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-24_boris-cherny-bcherny-i-created-claude-code-in.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Boris Cherny, who created Claude Code, shares 12 tips on how he uses it today, from Projects and cloud sessions to auto mode, routines and a verify skill. Why does he barely use the command line anymore?
+
+In this episode:
+- Auto mode and Anthropic&#x27;s own data on permission prompts
+- A way for Claude to check its work, plus MCPs and threat models
+- AI code review, prompt injection and what developers trust
+
+Sources: Boris Cherny (@bcherny); Best practices for Claude Code - Claude Code Docs; Simon Willison; Erin Yepis; Michael Hill
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../ai/#2026-12-24_boris-cherny-bcherny-i-created-claude-code-in">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-24_boris-cherny-bcherny-i-created-claude-code-in.mp3" download="Build Wiz AI Show - Claude Code Why Its Maker Barely Uses the Command Line (Boris Cherny) (2026-12-24).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="Claude Code: Why Its Maker Barely Uses the Command Line (Boris Cherny)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Boris Cherny, who created Claude Code, shares 12 tips on how he uses it today, from Projects and cloud sessions to auto mode, routines and a verify skill. Why does he barely use the command line anymore?
+
+In this episode:
+- Auto mode and Anthropic&#x27;s own data on permission prompts
+- A way for Claude to check its work, plus MCPs and threat models
+- AI code review, prompt injection and what developers trust
+
+Sources: Boris Cherny (@bcherny); Best practices for Claude Code - Claude Code Docs; Simon Willison; Erin Yepis; Michael Hill
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://x.com/bcherny/status/2135821783450460597" rel="noopener">Boris Cherny (@bcherny): I created Claude Code in 2024. Since then, the team has shipped…</a> by Boris Cherny (@bcherny)</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Alice:</strong> Why does the man who created Claude Code say he barely uses its command line anymore?</p>
+    <p><strong>Bob:</strong> Boris Cherny created Claude Code in 2024. Now he does 95 percent of his work in Projects, and lets a second Claude decide which commands run.</p>
+    <p><strong>Alice:</strong> So what does his setup look like today? Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and today I'm asking the questions. Bob, what are we unpacking?</p>
+    <p><strong>Bob:</strong> Hi everyone, I'm Bob. It's Boris Cherny's X thread, "This is how I use Claude Code today": twelve numbered tips, and he says the way he works now is different from a year ago.</p>
+    <p><strong>Alice:</strong> And who is Boris, for anyone new to him?</p>
+    <p><strong>Bob:</strong> He created Claude Code in 2024, as he says in the thread. So he's recommending the very product he builds, and we'll keep saying who claims what.</p>
+    <p><strong>Alice:</strong> Fair enough. And who's helping us test his tips?</p>
+    <p><strong>Bob:</strong> Three guests: Maya with the Stack Overflow developer survey, Sam with Simon Willison on agent security, and Lena with LeadDev on AI code review.</p>
+    <p><strong>Alice:</strong> Quick primer first. What is Claude Code, for someone who's never used it?</p>
+    <p><strong>Bob:</strong> It's a coding agent: you describe what you want, and Claude reads your code, runs commands and fixes its own errors. Simon Willison's definition fits: an agent is something that runs tools in a loop to achieve a goal.</p>
+    <p><strong>Alice:</strong> Back to our teaser, then. Why doesn't he use the command line much anymore?</p>
+    <p><strong>Bob:</strong> He used to run lots of terminal tabs, the text windows where you type commands, each with its own copy of the code. He cycled between them to keep his Claudes unblocked, and he says that fragments your attention. These days, when he's not in Projects, he uses Tag in Slack, though many colleagues still prefer the command line.</p>
+    <p><strong>Alice:</strong> That sounds like my browser on a Monday morning.</p>
+    <p><strong>Bob:</strong> Now 95 percent of his work happens in Projects, and 5 percent in Tag. He gives a Project a big task, like building a local egress proxy. Claude orchestrates subagents to do the work, and bubbles up to him only when it needs help.</p>
+    <p><strong>Alice:</strong> Subagents. Can you make that concrete for me?</p>
+    <p><strong>Bob:</strong> Picture a head chef who hands each dish to a line cook and only calls you over when something's off. The Project is the head chef, the subagents are helper Claudes. Anthropic's guide adds a caution: subagents give you parallelism or a fresh pair of eyes, but not a smarter answer.</p>
+    <p><strong>Alice:</strong> Tip two moves everything to the cloud. Why leave the laptop?</p>
+    <p><strong>Bob:</strong> Two years ago the magic was that Claude Code ran locally. Then came the pain: keeping the laptop open, cleaning up old git worktrees, which are extra working copies of a project. And his laptop crashed from too many parallel tsc's, the TypeScript checker.</p>
+    <p><strong>Alice:</strong> So the laptop gave up before Claude did.</p>
+    <p><strong>Bob:</strong> Pretty much. About six months ago he switched all his work to the cloud, and Claude could run for hours, days and weeks unattended. Local sessions are only for local jobs, like debugging slow wifi.</p>
+    <p><strong>Alice:</strong> Is running somewhere else just easier, or also safer?</p>
+    <p><strong>Bob:</strong> Think of it as cooking in a rented kitchen: if something burns, it's not your house. Simon Willison's favourite option is to use someone else's computer, so if your agent goes rogue, there's only so much damage it can do. And Anthropic's guide notes each hosted cloud session gets its own checkout.</p>
+    <p><strong>Alice:</strong> Tip three is auto mode. What problem does it solve?</p>
+    <p><strong>Bob:</strong> Clicking yes, yes, yes every time Claude asks whether it can run a command. Auto mode uses a second Claude to decide whether a tool call should be allowed, so Claude can run much longer without you babysitting it.</p>
+    <p><strong>Alice:</strong> We met this in our Claude Code Writes Itself episode: the model decides whether an action is fine, or asks a human for help.</p>
+    <p><strong>Bob:</strong> Same idea. Imagine a bouncer who knows the regulars: routine guests walk in, anyone suspicious gets stopped at the door. Here the bouncer is a classifier, a model that blocks actions that are irreversible, destructive or aimed outside your environment.</p>
+    <p><strong>Alice:</strong> And what does it cost me?</p>
+    <p><strong>Bob:</strong> Boris calls it free. Anthropic's linked article gives the detail: new sessions on Pro, Max and Team plans run in auto mode by default. It remains opt-in for now on Enterprise and the Claude API.</p>
+    <p><strong>Alice:</strong> But a robot approving a robot? Isn't that riskier than me clicking yes?</p>
+    <p><strong>Bob:</strong> Anthropic argues the opposite, and these are its own measurements of its own product. It says users approve 97 percent of permission prompts, which suggests many are clicking through on reflex.</p>
+    <p><strong>Alice:</strong> Ninety-seven percent? So we're all just nodding along.</p>
+    <p><strong>Bob:</strong> In a controlled study with 1,053 paid testers, a single permission prompt was swapped for a clearly dangerous command. Human review caught it just 13.6 percent of the time, and auto mode caught 89 percent.</p>
+    <p><strong>Alice:</strong> And when it blocks something it shouldn't?</p>
+    <p><strong>Bob:</strong> Boris says it gets smarter the more you use it: run the permissions command to allow it this time, or every time. And if Claude keeps getting blocked, three times in a row or twenty in a session, it falls back to asking you.</p>
+    <p><strong>Alice:</strong> Tip four is the one he says is still as relevant as a year ago. What is it?</p>
+    <p><strong>Bob:</strong> Give Claude a way to test its work end to end. That could be the iOS simulator in the desktop app, the Chrome extension to click around your website, or a Docker container running your service. Your results will be way better, he says, if Claude can verify its work.</p>
+    <p><strong>Alice:</strong> Why does that matter so much?</p>
+    <p><strong>Bob:</strong> It's like a cook who tastes the soup before it leaves the kitchen, instead of waiting for a customer to complain. Anthropic's guide puts it bluntly: Claude stops when the work looks done, and without a check, that makes you the test suite.</p>
+    <p><strong>Alice:</strong> So how does Boris set that up?</p>
+    <p><strong>Bob:</strong> With a skill called verify: a file of instructions, kept in the project's claude skills folder. You can have as many as you want, they can even nest, and Claude will know to reach for the right one.</p>
+    <p><strong>Alice:</strong> Maya, do developers trust AI code without checking it?</p>
+    <p><strong>Maya:</strong> Hi, I'm Maya, and this comes from Erin Yepis on the Stack Overflow blog, writing up the Developer Survey of more than 49,000 developers. Trust in the accuracy of AI fell from 40 percent in previous years to just 29 percent.</p>
+    <p><strong>Alice:</strong> Twenty-nine percent. So what's bugging them?</p>
+    <p><strong>Maya:</strong> The number-one frustration, cited by 45 percent, is AI solutions that are almost right, but not quite. And 66 percent say they're spending more time fixing that almost-right code.</p>
+    <p><strong>Alice:</strong> Which is exactly what a verify step catches. Does tip ten build on it?</p>
+    <p><strong>Bob:</strong> Yes. Boris finds Claude excellent at optimization, from speeding up CI, the automatic build and test run on every change, to reducing bundle sizes. He pairs it with tip four, so Claude can profile and test its work.</p>
+    <p><strong>Alice:</strong> Why does optimization suit Claude so well?</p>
+    <p><strong>Bob:</strong> Think of a coach with a stopwatch: a clear target, and a way to time every lap. One of Boris's prompts: make the page load in under 500 milliseconds, and keep iterating and testing till you hit that. Simon Willison names performance optimization as a classic agentic loop, with clear success criteria and lots of trial and error.</p>
+    <p><strong>Alice:</strong> Tip five is routines. What are they?</p>
+    <p><strong>Bob:</strong> Routines are a way for Claude to do work on a schedule, without you checking in. Every week, Boris has them delete dead code, fix flaky tests and keep docs up to date. Another one fuzzes the app, which means throwing random input at it to find crashes.</p>
+    <p><strong>Alice:</strong> Wait, what makes a test flaky?</p>
+    <p><strong>Bob:</strong> A flaky test passes one run and fails the next, like a smoke alarm that goes off at random. And a routine is like a cleaning crew that comes every week: Boris uses them for exactly these maintenance-style tasks.</p>
+    <p><strong>Alice:</strong> And setting one up takes the perfect prompt?</p>
+    <p><strong>Bob:</strong> No. He says just ask Claude or Tag, and Claude will get what you mean. Anthropic's guide adds the plumbing: a schedule command sets up a cloud task for anything that should happen while your laptop is closed.</p>
+    <p><strong>Alice:</strong> Tip six says don't be too prescriptive. What does that mean?</p>
+    <p><strong>Bob:</strong> With older models you had to spell out every step. Now he says give Claude a high level prompt, the way you would a coworker. His bad example: audit every unit test, run each one five times, start a new agent to check each result, then hand him a list to confirm.</p>
+    <p><strong>Alice:</strong> Honestly, that sounds like my best work. What's his good one?</p>
+    <p><strong>Bob:</strong> Four short orders: fix the root causes for all our flakies, use the data from CI to find flakes, be exhaustive, do it weekly. It's like telling a builder you want a dry basement, not which bucket to carry.</p>
+    <p><strong>Alice:</strong> Doesn't Anthropic's own guide tell you to be specific, though?</p>
+    <p><strong>Bob:</strong> It does, but about information, not steps: name the file, describe the symptom, say what fixed looks like. Boris's good prompt points Claude at the CI data.</p>
+    <p><strong>Alice:</strong> Tip seven is tools and MCPs. Start from zero for me: what's an MCP?</p>
+    <p><strong>Bob:</strong> MCP is the Model Context Protocol, a standard way to plug outside tools into an AI. Anthropic's guide says if a system has a command line tool, that's usually the easiest way in, and for systems without one, there's MCP.</p>
+    <p><strong>Alice:</strong> And why does Boris care so much?</p>
+    <p><strong>Bob:</strong> He says when Claude makes the wrong call, it often lacks context. So every session now has MCPs for GitHub, Datadog, Slack, BigQuery, Google Docs and a few others. Think of it as giving a new hire the same badge you have, so Claude sees the same context he does.</p>
+    <p><strong>Alice:</strong> Same badge, same rooms. Sam, that sounds a little scary.</p>
+    <p><strong>Sam:</strong> Hi, I'm Sam, and this comes from Simon Willison's post "The lethal trifecta for AI agents" on his weblog. He warns against combining three things: access to your private data, exposure to untrusted content, and the ability to externally communicate.</p>
+    <p><strong>Alice:</strong> Why is that combination so dangerous?</p>
+    <p><strong>Sam:</strong> Because, as he puts it, LLMs follow instructions in content. If your agent combines those three features, an attacker can easily trick it into sending your private data to the attacker. And he says MCP encourages users to mix and match tools from different sources.</p>
+    <p><strong>Alice:</strong> So a stranger could borrow the badge. Bob, tip eight is principles in the code?</p>
+    <p><strong>Bob:</strong> Right. Boris has started putting three documents in his repos: product principles, design principles and a security file. They share principles with Claude, so the model does things their way, not the way it assumes a product should work.</p>
+    <p><strong>Alice:</strong> Why single out the security file?</p>
+    <p><strong>Bob:</strong> Threat models, a written list of what you protect and from whom, are especially useful, he says: without them, Claude can assume the worst and be overly conservative. It's like house rules on the fridge for a babysitter: say what matters, and they stop guessing.</p>
+    <p><strong>Alice:</strong> Wait, Claude can be too careful? That's a new complaint.</p>
+    <p><strong>Bob:</strong> And Anthropic's guide has a tip on where such rules live: keep the main instructions file short, since every line takes a little of Claude's attention on every task. Team procedures go in skills, which Claude only reads in full when the task calls for it.</p>
+    <p><strong>Alice:</strong> Tip nine sounds bold. Claude does his code review?</p>
+    <p><strong>Bob:</strong> At Anthropic, he says, most code reviews, stewarding and PR approvals are done by Claude. A PR, or pull request, is a proposed change waiting to be merged, and stewarding means fixing tests and builds and resolving review comments so it can land.</p>
+    <p><strong>Alice:</strong> That continues our AI Code Review episode, where about a third of Anthropic's changes went in with no human review at all.</p>
+    <p><strong>Bob:</strong> Right, and Boris says that somewhat surprisingly, it improves reliability and quality, since Claude's reviews are more thorough than a person's. Picture a proofreader who never gets tired, even on the last page. He runs all his reviews in CI, with low effort for cheap and fast.</p>
+    <p><strong>Alice:</strong> Lena, does an AI approval hold up when someone tries to trick it?</p>
+    <p><strong>Lena:</strong> Hi, I'm Lena, and this comes from Michael Hill in LeadDev, on a benchmark called VeilPRBench. Researchers built pull requests that fix a real bug but quietly add a vulnerability. Across 16 open-source review workflows, the agents blocked only 25 percent of them.</p>
+    <p><strong>Alice:</strong> Only a quarter. That's a leaky gate.</p>
+    <p><strong>Lena:</strong> And it wasn't stable: re-runs on 70 attack pull requests flipped between 9 and 32 decisions. A generic security instruction in the review prompt raised blocking from 29.2 to 50.7 percent.</p>
+    <p><strong>Alice:</strong> Tip eleven sounds lighter: videos and artifacts?</p>
+    <p><strong>Bob:</strong> In a new codebase, Boris asks Claude for interactive artifacts and videos to get a high level understanding of the code. Think of it as a tour guide's map before you walk a new city. Claude can then explain tradeoffs and key decisions, and he shares them in code reviews.</p>
+    <p><strong>Alice:</strong> And the final tip, the one he says people get wrong the most?</p>
+    <p><strong>Bob:</strong> Ask Claude for things you think are too hard. He says many of us still use LLMs the way we did when we started. But Claude gets smarter every couple of months, each time a new model comes out.</p>
+    <p><strong>Alice:</strong> So what does a bigger ask sound like?</p>
+    <p><strong>Bob:</strong> Instead of fixing a test, have it fix all the tests and keep them fixed. Instead of fixing a bug, have it monitor your feedback queue and fix each one. It's like hiring a builder for the whole house, not one brick at a time, while you stay in the loop on key architectural decisions.</p>
+    <p><strong>Alice:</strong> And if it can't do it yet? Asking for my to-do list.</p>
+    <p><strong>Bob:</strong> Try again in a month or two, he says; you might be pleasantly surprised. Anthropic's guide spots the same habit: Claude tends to read a request conservatively and build the smallest thing that satisfies it, so when you want more, say be ambitious.</p>
+    <p><strong>Alice:</strong> Time for counterpoints. Bob, those auto mode numbers come from Anthropic itself, right?</p>
+    <p><strong>Bob:</strong> Yes, a vendor measuring its own product, and the testers worked in a test environment, not their own codebases. The article itself says auto mode doesn't eliminate risk. For high-stakes changes to production infrastructure, it still recommends reviewing Claude's actions yourself.</p>
+    <p><strong>Alice:</strong> And running everything unattended in the cloud. Is that safe?</p>
+    <p><strong>Bob:</strong> Simon Willison calls approve-everything setups YOLO mode: so dangerous, but key to the most productive results. His risks: bad shell commands deleting things you care about, attacks that steal your files, and attacks that use your machine as a proxy.</p>
+    <p><strong>Alice:</strong> Maya, are most developers even working this way yet?</p>
+    <p><strong>Maya:</strong> Not yet. While 52 percent say agents have affected how they work, the main benefit is personal productivity, with 69 percent seeing an increase. And nearly 72 percent said vibe coding isn't part of their professional work.</p>
+    <p><strong>Alice:</strong> And who checks the checker, Lena?</p>
+    <p><strong>Lena:</strong> In LeadDev's survey of 377 engineers and leaders, 47 percent said their teams use the same AI agents that wrote the code to review it. The article's advice: treat an AI approval as triage, not sign-off, and keep the reviewer separate from the author.</p>
+    <p><strong>Alice:</strong> So even Boris's setup needs a human somewhere?</p>
+    <p><strong>Bob:</strong> Anthropic's own guide asks it before any unattended run: where does the result go, and who signs off? Its answer is a person approving the merge, the deploy, or anything else you can't take back. And remember, these tips describe one man's setup.</p>
+    <p><strong>Alice:</strong> Time for Builder's Corner. Bob, what's one thing a builder can try this week?</p>
+    <p><strong>Bob:</strong> Put a skill named verify in your project's claude skills folder. It says how to test the work end to end: the test command, how to start the app, what to check. Anthropic's guide calls the command that runs your check the most useful line you can give Claude.</p>
+    <p><strong>Alice:</strong> And how do I know it actually worked?</p>
+    <p><strong>Bob:</strong> Ask Claude for evidence: the command it ran and its output, or the screenshot. As the guide says, all tests pass on its own tells you very little.</p>
+    <p><strong>Alice:</strong> Let's wrap up. What should listeners remember?</p>
+    <p><strong>Bob:</strong> One: hand Claude bigger jobs and let it come to you when it's stuck. Two: give it a way to check its work, plus your context. Three: keep a person on anything you can't take back.</p>
+    <p><strong>Alice:</strong> And the one line to keep?</p>
+    <p><strong>Bob:</strong> Boris's own: if Claude can't do it yet, just try again in a month or two.</p>
+    <p><strong>Alice:</strong> Open questions. What do the sources leave unsettled?</p>
+    <p><strong>Bob:</strong> Whether Anthropic's auto mode numbers hold up in everyday codebases, since its study ran in a test environment. And whether trust catches up with use: the survey Maya brought found trust in AI accuracy down to 29 percent.</p>
+    <p><strong>Alice:</strong> And how far can the too-hard tip go?</p>
+    <p><strong>Bob:</strong> Boris doesn't say where it stops. Claude is getting smarter every couple of months, he says, so only trying tells you where the line is today.</p>
+    <p><strong>Alice:</strong> That's our episode. Our main source was Boris Cherny's X thread, "This is how I use Claude Code today", with Anthropic's article on auto mode.</p>
+    <p><strong>Bob:</strong> Thanks also to Anthropic's guide, "Best practices for Claude Code", and to Simon Willison for "Designing agentic loops" and "The lethal trifecta for AI agents". Thanks to Erin Yepis of Stack Overflow and Michael Hill at LeadDev. And thank you, Maya, Sam and Lena.</p>
+    <p><strong>Alice:</strong> That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-24_boris-cherny-bcherny-i-created-claude-code-in/", "title": "Claude Code: Why Its Maker Barely Uses the Command Line (Boris Cherny)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-24_boris-cherny-bcherny-i-created-claude-code-in", "episode_title": "Claude Code: Why Its Maker Barely Uses the Command Line (Boris Cherny)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-12-24_boris-cherny-bcherny-i-created-claude-code-in", "title": "Claude Code: Why Its Maker Barely Uses the Command Line (Boris Cherny)", "summary": ["Boris Cherny, who created Claude Code, shares how he uses it today: Projects, cloud sessions, auto mode and a way for Claude to check its own work.", "Bob and Alice unpack his 12 tips, from routines, MCPs and threat models to automated code review, with Anthropic's own auto-mode data and guide.", "Guests weigh the Stack Overflow developer survey, Simon Willison's lethal trifecta and LeadDev's report on AI code review agents."], "description": "Boris Cherny, who created Claude Code, shares 12 tips on how he uses it today, from Projects and cloud sessions to auto mode, routines and a verify skill. Why does he barely use the command line anymore?\n\nIn this episode:\n- Auto mode and Anthropic's own data on permission prompts\n- A way for Claude to check its work, plus MCPs and threat models\n- AI code review, prompt injection and what developers trust\n\nSources: Boris Cherny (@bcherny); Best practices for Claude Code - Claude Code Docs; Simon Willison; Erin Yepis; Michael Hill\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "Boris Cherny (@bcherny): I created Claude Code in 2024. Since then, the team has shipped…", "author": "Boris Cherny (@bcherny)", "url": "https://x.com/bcherny/status/2135821783450460597", "kind": "x"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>

@@ -24,8 +24,100 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-24T05:11:50Z",
+  "updated": "2026-12-24T08:38:53Z",
   "episodes": [
+    {
+      "id": "2026-12-24_boris-cherny-bcherny-i-created-claude-code-in",
+      "title": "Claude Code: Why Its Maker Barely Uses the Command Line (Boris Cherny)",
+      "summary": [
+        "Boris Cherny, who created Claude Code, shares how he uses it today: Projects, cloud sessions, auto mode and a way for Claude to check its own work.",
+        "Bob and Alice unpack his 12 tips, from routines, MCPs and threat models to automated code review, with Anthropic's own auto-mode data and guide.",
+        "Guests weigh the Stack Overflow developer survey, Simon Willison's lethal trifecta and LeadDev's report on AI code review agents."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-24T08:35:37Z",
+      "duration_s": 1067.199,
+      "size_bytes": 17076341,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-24_boris-cherny-bcherny-i-created-claude-code-in.mp3",
+      "audio_sha256": "862eb5ee4769631606540f9895f630245a729f4ec4df6a1eb5e9b11996dca141",
+      "transcript": "episodes/2026-12-24_boris-cherny-bcherny-i-created-claude-code-in/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Boris Cherny (@bcherny): I created Claude Code in 2024. Since then, the team has shipped…",
+        "author": "Boris Cherny (@bcherny)",
+        "url": "https://x.com/bcherny/status/2135821783450460597",
+        "published": "2026-12-23T19:36:09Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "Boris Cherny (@bcherny): I created Claude Code in 2024. Since then, the team has shipped…",
+          "author": "Boris Cherny (@bcherny)",
+          "url": "https://x.com/bcherny/status/2135821783450460597"
+        },
+        {
+          "title": "Best practices for Claude Code - Claude Code Docs",
+          "author": "Anthropic",
+          "url": "https://www.anthropic.com/engineering/claude-code-best-practices"
+        },
+        {
+          "title": "Designing agentic loops",
+          "author": "Simon Willison",
+          "url": "https://simonwillison.net/2025/Sep/30/designing-agentic-loops/"
+        },
+        {
+          "title": "Developers remain willing but reluctant to use AI: The 2025 Developer Survey results are here",
+          "author": "Erin Yepis",
+          "url": "https://stackoverflow.blog/2025/12/29/developers-remain-willing-but-reluctant-to-use-ai-the-2025-developer-survey-results-are-here/"
+        },
+        {
+          "title": "The lethal trifecta for AI agents: private data, untrusted content, and external communication",
+          "author": "Simon Willison",
+          "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/"
+        },
+        {
+          "title": "AI code review misses 75% of hidden vulnerabilities",
+          "author": "Michael Hill",
+          "url": "https://leaddev.com/technical-direction/ai-code-review-misses-75-of-hidden-vulnerabilities"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Developers remain willing but reluctant to use AI: The 2025 Developer Survey results are here"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "The lethal trifecta for AI agents: private data, untrusted content, and external communication"
+          ]
+        },
+        {
+          "name": "Lena",
+          "presents": [
+            "AI code review misses 75% of hidden vulnerabilities"
+          ]
+        }
+      ],
+      "description": "Boris Cherny, who created Claude Code, shares 12 tips on how he uses it today, from Projects and cloud sessions to auto mode, routines and a verify skill. Why does he barely use the command line anymore?\n\nIn this episode:\n- Auto mode and Anthropic's own data on permission prompts\n- A way for Claude to check its work, plus MCPs and threat models\n- AI code review, prompt injection and what developers trust\n\nSources: Boris Cherny (@bcherny); Best practices for Claude Code - Claude Code Docs; Simon Willison; Erin Yepis; Michael Hill\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Claude Code Why Its Maker Barely Uses the Command Line (Boris Cherny) (2026-12-24).mp3",
+      "tags": [
+        "Coding Agents",
+        "Anthropic",
+        "Boris Cherny",
+        "Automation"
+      ]
+    },
     {
       "id": "2026-12-24_morning-edition-thursday-24-december-2026",
       "title": "Anthropic's 21,337 Fixes, Cloudflare's 3,000% Spike | AI Daily 24 Dec",

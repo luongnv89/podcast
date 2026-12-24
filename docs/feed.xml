@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Wed, 23 Dec 2026 07:15:26 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 08:38:53 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-24_boris-cherny-bcherny-i-created-claude-code-in</guid>
+    <title>Claude Code: Why Its Maker Barely Uses the Command Line (Boris Cherny)</title>
+    <link>https://luongnv.com/podcast/#2026-12-24_boris-cherny-bcherny-i-created-claude-code-in</link>
+    <description>Boris Cherny, who created Claude Code, shares how he uses it today: Projects, cloud sessions, auto mode and a way for Claude to check its own work.
+
+Bob and Alice unpack his 12 tips, from routines, MCPs and threat models to automated code review, with Anthropic's own auto-mode data and guide.
+
+Guests weigh the Stack Overflow developer survey, Simon Willison's lethal trifecta and LeadDev's report on AI code review agents.
+
+Sources:
+- Boris Cherny (@bcherny): I created Claude Code in 2024. Since then, the team has shipped…, Boris Cherny (@bcherny) (https://x.com/bcherny/status/2135821783450460597)
+- Best practices for Claude Code - Claude Code Docs, Anthropic (https://www.anthropic.com/engineering/claude-code-best-practices)
+- Designing agentic loops, Simon Willison (https://simonwillison.net/2025/Sep/30/designing-agentic-loops/)
+- Developers remain willing but reluctant to use AI: The 2025 Developer Survey results are here, Erin Yepis (https://stackoverflow.blog/2025/12/29/developers-remain-willing-but-reluctant-to-use-ai-the-2025-developer-survey-results-are-here/)
+- The lethal trifecta for AI agents: private data, untrusted content, and external communication, Simon Willison (https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/)
+- AI code review misses 75% of hidden vulnerabilities, Michael Hill (https://leaddev.com/technical-direction/ai-code-review-misses-75-of-hidden-vulnerabilities)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Boris Cherny, who created Claude Code, shares how he uses it today: Projects, cloud sessions, auto mode and a way for Claude to check its own work.</p><p>Bob and Alice unpack his 12 tips, from routines, MCPs and threat models to automated code review, with Anthropic's own auto-mode data and guide.</p><p>Guests weigh the Stack Overflow developer survey, Simon Willison's lethal trifecta and LeadDev's report on AI code review agents.</p><p>Sources:</p><ul><li>Boris Cherny (@bcherny): I created Claude Code in 2024. Since then, the team has shipped…, Boris Cherny (@bcherny): <a href="https://x.com/bcherny/status/2135821783450460597">https://x.com/bcherny/status/2135821783450460597</a></li><li>Best practices for Claude Code - Claude Code Docs, Anthropic: <a href="https://www.anthropic.com/engineering/claude-code-best-practices">https://www.anthropic.com/engineering/claude-code-best-practices</a></li><li>Designing agentic loops, Simon Willison: <a href="https://simonwillison.net/2025/Sep/30/designing-agentic-loops/">https://simonwillison.net/2025/Sep/30/designing-agentic-loops/</a></li><li>Developers remain willing but reluctant to use AI: The 2025 Developer Survey results are here, Erin Yepis: <a href="https://stackoverflow.blog/2025/12/29/developers-remain-willing-but-reluctant-to-use-ai-the-2025-developer-survey-results-are-here/">https://stackoverflow.blog/2025/12/29/developers-remain-willing-but-reluctant-to-use-ai-the-2025-developer-survey-results-are-here/</a></li><li>The lethal trifecta for AI agents: private data, untrusted content, and external communication, Simon Willison: <a href="https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/">https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/</a></li><li>AI code review misses 75% of hidden vulnerabilities, Michael Hill: <a href="https://leaddev.com/technical-direction/ai-code-review-misses-75-of-hidden-vulnerabilities">https://leaddev.com/technical-direction/ai-code-review-misses-75-of-hidden-vulnerabilities</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Thu, 24 Dec 2026 08:35:37 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-24_boris-cherny-bcherny-i-created-claude-code-in.mp3?v=862eb5ee" length="17076341" type="audio/mpeg"/>
+    <itunes:duration>1067</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-24_boris-cherny-bcherny-i-created-claude-code-in/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-23_we-are-entering-the-software-singularity</guid>
     <title>Software Singularity: When Code Gets Faster Than Plans (Boris Cherny)</title>
