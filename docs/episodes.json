@@ -24,8 +24,61 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-23T07:15:26Z",
+  "updated": "2026-12-24T05:11:50Z",
   "episodes": [
+    {
+      "id": "2026-12-24_morning-edition-thursday-24-december-2026",
+      "title": "Anthropic's 21,337 Fixes, Cloudflare's 3,000% Spike | AI Daily 24 Dec",
+      "summary": [
+        "Anthropic's OSS Scanner got 21,337 open-source flaws patched, while Cloudflare saw incident calls jump 3,000%.",
+        "Claude 5.6 no longer guarantees schema-matching JSON, and OpenAI cleared its poetry-writing EIM-1 agents.",
+        "Plus a Claude-written maths library, the US-China truce, and Sam Altman's call for a federal AI agency."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-24T05:08:38Z",
+      "duration_s": 487.341,
+      "size_bytes": 7798900,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-24_morning-edition-thursday-24-december-2026.mp3",
+      "audio_sha256": "1b5fa47dae94049a39af7c6833ac5e89239da32157a0d01a24f74b31a41287b5",
+      "transcript": "episodes/2026-12-24_morning-edition-thursday-24-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Thursday 24 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-24-morning.html",
+        "published": "2026-12-22",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, morning edition, Thursday 24 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-24-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Wednesday 23 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-23-afternoon.html"
+        }
+      ],
+      "description": "Anthropic says maintainers patched 21,337 issues its OSS Scanner reported, as Cloudflare warns attackers aim AI agent frameworks at staging and test sites. Claude 5.6 drops its JSON schema guarantee. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Anthropic's OSS Scanner and Cloudflare's 3,000% spike\n- Claude 5.6 structured outputs and OpenAI's EIM-1 verdict\n- A Claude-written Lean library of quantum topology\n- The US-China truce and Sam Altman's AI agency\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Anthropic's 21,337 Fixes, Cloudflare's 3,000% Spike AI Daily 24 Dec (2026-12-24).mp3",
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "AI Agents",
+        "Sam Altman",
+        "Open Source"
+      ]
+    },
     {
       "id": "2026-12-23_we-are-entering-the-software-singularity",
       "title": "Software Singularity: When Code Gets Faster Than Plans (Boris Cherny)",
