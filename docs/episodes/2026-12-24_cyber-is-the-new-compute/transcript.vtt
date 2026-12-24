@@ -1,0 +1,425 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.126
+<v Bob>Why would a payments giant pay a reported 7.5 billion dollars for a company that routes prompts between AI models?
+
+2
+00:00:07.426 --> 00:00:14.458
+<v Alice>Jaya Gupta has an answer, and it isn't really about payments: permission to act is the next bottleneck in AI.
+
+3
+00:00:14.758 --> 00:00:17.368
+<v Bob>So is cyber really the new compute?
+
+4
+00:00:21.668 --> 00:00:30.964
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm asking the questions. Alice, what are we unpacking?
+
+5
+00:00:31.264 --> 00:00:46.087
+<v Alice>Hi everyone, I'm Alice. It's Jaya Gupta's X article, "Cyber Is the New Compute". Her claim: compute set the supply of intelligence in AI's first act, and cybersecurity decides how much of it we can actually deploy in the second.
+
+6
+00:00:46.387 --> 00:00:49.252
+<v Bob>And is that a proven fact, or is it her bet?
+
+7
+00:00:49.552 --> 00:00:56.678
+<v Alice>It's an argument with forecasts, and she calls her biggest number a bet outright. So we'll keep saying who claims what.
+
+8
+00:00:56.978 --> 00:01:02.315
+<v Bob>Quick primer first. What does she mean by cybersecurity here, and who's the CISO?
+
+9
+00:01:02.615 --> 00:01:23.527
+<v Alice>The CISO is the company's security chief, the one with the security budget. Think of the usual job as guarding a building: locks, guards and cameras. Jaya says the consensus story stops there: AI makes exploits cheaper, agents widen the attack surface, and CISOs need defensive swarms and runtime guardrails.
+
+10
+00:01:23.827 --> 00:01:28.224
+<v Bob>Attack surface? Runtime guardrails? Slow down for me, please.
+
+11
+00:01:28.524 --> 00:01:45.779
+<v Alice>Picture a house: the attack surface is every door and window a burglar could try, and every new agent adds windows. Runtime guardrails are checks that run while the software acts, like a rail on a mountain road. She grants all of this, and says it still understates what's happening.
+
+12
+00:01:46.079 --> 00:01:52.856
+<v Bob>Back to our teaser, then. Stripe bought OpenRouter, Palo Alto bought Applied Compute. Why put those side by side?
+
+13
+00:01:53.156 --> 00:02:05.348
+<v Alice>A payments giant bought an AI model router, and a cybersecurity giant bought an AI training and inference company. Those two deals only look unrelated, she says, if you're still reading the consensus script.
+
+14
+00:02:05.648 --> 00:02:08.594
+<v Bob>And what were the price tags on those two deals?
+
+15
+00:02:08.894 --> 00:02:21.883
+<v Alice>Stripe reportedly paid 7.5 billion dollars: TechCrunch's Julie Bort writes that sources told the New York Times that figure. Palo Alto agreed to pay 4.5 billion dollars for Applied Compute.
+
+16
+00:02:22.183 --> 00:02:25.477
+<v Bob>Lena, what did Palo Alto actually buy?
+
+17
+00:02:25.777 --> 00:02:41.561
+<v Lena>Hi, I'm Lena, and this comes from Gyana Swain in CSO Online. It's an all-stock deal valued at 4.5 billion dollars, and Palo Alto says it lets the company train, deploy and secure open-weight AI models for enterprises.
+
+18
+00:02:41.861 --> 00:02:45.190
+<v Bob>So what's Jaya's big claim, in one line?
+
+19
+00:02:45.490 --> 00:02:56.528
+<v Alice>As intelligence becomes abundant, the bottleneck shifts from producing intelligence to enforcing the integrity of execution. In her words: cyber is the new compute.
+
+20
+00:02:56.828 --> 00:03:00.378
+<v Bob>Why compute, though? What made compute the bottleneck?
+
+21
+00:03:00.678 --> 00:03:15.761
+<v Alice>She gives three reasons: it was the scarce input that scaled output, every model and app ran through it, and value went to the bottleneck. Think of it as the oven in a bakery: however many recipes you write, the oven decides how many loaves come out.
+
+22
+00:03:16.061 --> 00:03:19.007
+<v Bob>Okay, so what's the new oven in her story?
+
+23
+00:03:19.307 --> 00:03:32.516
+<v Alice>The layer that verifies, authorizes and underwrites every consequential machine action, whichever model wins. It's like a bank: the teller checks your ID, the manager signs off, and the bank stands behind the payment.
+
+24
+00:03:32.816 --> 00:03:38.363
+<v Bob>First way cyber acts like compute: the scaling laws of autonomy. Meaning what?
+
+25
+00:03:38.663 --> 00:04:01.200
+<v Alice>If every extra agent needs a human watching it, intelligence scales exponentially while useful output scales linearly. Imagine one teacher who must grade every student's homework by hand: add students, and the teacher becomes the limit. Programmatic policy, she says, spreads one unit of human judgment across millions of machine actions.
+
+26
+00:04:01.500 --> 00:04:08.788
+<v Bob>That rings a bell from our AI Code Review episode, where about a third of Anthropic's changes went in with no human review at all.
+
+27
+00:04:09.088 --> 00:04:23.400
+<v Alice>Same spirit. Harold Booth's design tenets for agent identity, on the NIST blog, warn about the opposite trap. It's called consent fatigue: human escalation gets so frequent that agent actions are approved out of habit.
+
+28
+00:04:23.700 --> 00:04:28.516
+<v Bob>But isn't security just a cost? Nobody gets excited about the firewall bill.
+
+29
+00:04:28.816 --> 00:04:47.480
+<v Alice>Security was a fear sale, she says, and doubling your firewall spend never helped you ship more product. With autonomous AI, output is capped by the lesser of what a machine can do and what you can safely authorize. So security becomes a factor of production, like compute, capital or energy.
+
+30
+00:04:47.780 --> 00:04:50.006
+<v Bob>Give me an example I can actually picture.
+
+31
+00:04:50.306 --> 00:05:09.047
+<v Alice>Picture an AI employee that can run procurement, from sourcing suppliers to paying them, but the CFO won't let it commit funds without human approval. Making it 10 percent smarter is worth almost nothing, she says. Safely authorizing it to run 100 million dollars of procurement on its own changes the business.
+
+32
+00:05:09.347 --> 00:05:13.907
+<v Bob>Ten percent smarter, worth almost nothing. Ouch, model makers.
+
+33
+00:05:14.207 --> 00:05:26.313
+<v Alice>At the small end, she does the math. An action creates five dollars of value, costs a cent for an AI to do, and eight dollars for a human to check. You lose three dollars and a cent every time.
+
+34
+00:05:26.613 --> 00:05:29.350
+<v Bob>And what happens if the checking gets cheap?
+
+35
+00:05:29.650 --> 00:05:40.723
+<v Alice>Drop verification to two cents, and a whole category of previously uneconomic work becomes profitable. And you don't get there, she adds, by paging an analyst after something goes wrong.
+
+36
+00:05:41.023 --> 00:05:45.218
+<v Bob>Second way: more out of the compute we already have. How?
+
+37
+00:05:45.518 --> 00:06:05.118
+<v Alice>She says capability is already sitting stranded behind permission walls. It's like a brilliant new hire stuck at the front desk because nobody gave them a badge. Better containment or authorization unlocks it without a better model or a single extra GPU, so the same model can act in your shell, browser and bank account.
+
+38
+00:06:05.418 --> 00:06:08.585
+<v Bob>Has anything like this happened before, outside AI?
+
+39
+00:06:08.885 --> 00:06:26.522
+<v Alice>In finance, yes. In 2012, an authorized but broken algorithm at Knight Capital lost roughly 460 million dollars in 45 minutes. The SEC charged the firm under a rule that mandates automated risk checks before an order reaches the market.
+
+40
+00:06:26.822 --> 00:06:30.790
+<v Bob>That's a very expensive hour. So what's the agent version?
+
+41
+00:06:31.090 --> 00:06:41.873
+<v Alice>Checking a wire threshold or a refund cap before money can leave the account. Think of it as the daily limit on your debit card: the bank checks it before the cash comes out, not after.
+
+42
+00:06:42.173 --> 00:06:44.991
+<v Bob>And how do agents get their permissions today?
+
+43
+00:06:45.291 --> 00:07:04.368
+<v Alice>Today, she says, agents run in static harnesses with standing permissions granted up front, so companies accept a big blast radius or lock autonomy down. NIST's tenets name the danger: with long-lived tokens, attackers who steal credentials can keep persistent, unauthorized access.
+
+44
+00:07:04.668 --> 00:07:07.041
+<v Bob>So what does the better version look like?
+
+45
+00:07:07.341 --> 00:07:26.976
+<v Alice>Just-in-time harnesses, she says: only the authority one action needs, revoked the second it completes. It's like a hotel key card that opens one room for one night, not a master key you carry for years. NIST's tenets agree: zero standing privilege, and every access grant just in time.
+
+46
+00:07:27.276 --> 00:07:30.140
+<v Bob>Doesn't all that control slow the agents down?
+
+47
+00:07:30.440 --> 00:07:41.130
+<v Alice>Jaya says the opposite. At Anthropic, restricting Claude Code's access to files and network resources cut internal permission prompts by 84 percent.
+
+48
+00:07:41.430 --> 00:07:47.488
+<v Bob>Fewer pop-ups and more safety? I'll take it. Third way: AI and security become complements?
+
+49
+00:07:47.788 --> 00:08:03.986
+<v Alice>Each makes the other more valuable: more capable models raise the value of better security, and better security raises the value of more capable models. Imagine a faster car: speed is only worth it with good brakes, and good brakes are worth more on a faster car.
+
+50
+00:08:04.286 --> 00:08:09.879
+<v Bob>Speed plus brakes, even I can follow that. So why didn't old software need any of this?
+
+51
+00:08:10.179 --> 00:08:28.037
+<v Alice>Because traditional software coupled capability and authority: a developer wrote the procedure, so restricting the code restricted the risk. General intelligence breaks that coupling, she says. A capable agent knows how to take thousands of actions it should never take in a given context.
+
+52
+00:08:28.337 --> 00:08:31.283
+<v Bob>So who decides what the agent may do?
+
+53
+00:08:31.583 --> 00:08:49.174
+<v Alice>A separate system. NIST's tenets call it separating policy from reasoning, so hidden instructions in the data an agent reads can't expand its permissions. Jaya puts it this way: one system searches for a path to a goal, and the other decides whether that path is permissible.
+
+54
+00:08:49.474 --> 00:08:52.420
+<v Bob>Is every check equally easy to automate?
+
+55
+00:08:52.720 --> 00:09:09.638
+<v Alice>No, and this is her key economics. Checking that a payment matches a purchase order is cheap; checking whether a negotiated contract hides a disastrous obligation takes real intelligence. Wherever that gap between doing and checking is large, autonomy scales.
+
+56
+00:09:09.938 --> 00:09:12.601
+<v Bob>And when the check costs as much as the work?
+
+57
+00:09:12.901 --> 00:09:30.841
+<v Alice>Then the economics collapse, she says. At the point of action, a prompt-injected wire of 500,000 dollars and a hallucinated one look identical, and the same runtime check stops both. NIST's tenets likewise keep deterministic checks as the primary way to decide access.
+
+58
+00:09:31.141 --> 00:09:34.179
+<v Bob>Where can we already watch this collision in public?
+
+59
+00:09:34.479 --> 00:09:54.166
+<v Alice>In AI gateways: Ramp, Databricks, Glean, Cloudflare, Palo Alto Networks and Vercel have all built or bought one, racing for the same agent traffic. TechCrunch's Julie Bort lists the same crowd entering token expense management: Databricks developed its own gateway, and Ramp just launched one.
+
+60
+00:09:54.466 --> 00:09:57.795
+<v Bob>What's a gateway, or a model router, for a beginner?
+
+61
+00:09:58.095 --> 00:10:16.115
+<v Alice>Picture a travel booking site: you say where you're going, and it picks the airline, books the seat and keeps the receipt. A gateway sits in front of every request between a company's apps and the models, routing the work and metering the cost. She says Palo Alto now enforces dollar spend caps in its gateway.
+
+62
+00:10:16.415 --> 00:10:27.198
+<v Bob>We met routers in our AI Cost episode: decision engines send difficult work and edge cases to frontier models, and routine work to smaller ones. But why would Stripe want one?
+
+63
+00:10:27.498 --> 00:10:44.758
+<v Alice>TechCrunch's Julie Bort points to expense management, beginning with AI expenses, the other side of the ledger from collecting cash. She quotes PitchBook analyst Franco Granda, who calls the deal Stripe's deliberate attempt to embed itself into the middle of capital flows in the AI era.
+
+64
+00:10:45.058 --> 00:10:47.412
+<v Bob>And what's Jaya's reading of all that?
+
+65
+00:10:47.712 --> 00:11:05.941
+<v Alice>That at machine speed, money, data, context and security are the same decision. When one agent pulls internal files, burns inference budget and calls a production tool in one session, you can't govern each in a separate system. So they collapse into one runtime control plane.
+
+66
+00:11:06.241 --> 00:11:12.044
+<v Bob>Won't OpenAI, Anthropic, Microsoft or AWS just bundle all this for free?
+
+67
+00:11:12.344 --> 00:11:31.734
+<v Alice>That's the obvious pushback, she says, and bundling is how hyperscalers have killed standalone software categories for a decade. But ask a CFO whether the vendor generating the action should also grade its own homework. It's like letting a student mark their own exam: capitalism, she argues, runs on the separation of powers.
+
+68
+00:11:32.034 --> 00:11:39.543
+<v Bob>I graded my own homework once. Straight A's, every time. Lena, didn't your CSO Online piece raise the same worry?
+
+69
+00:11:39.843 --> 00:11:54.074
+<v Lena>It did. Analyst Sanchit Vir Gogia of Greyhound Research put it this way: "A supervisor trained by the same hands as the system it supervises is a colleague, not a check". He wants someone other than the trainer to test the result.
+
+70
+00:11:54.374 --> 00:11:57.749
+<v Bob>So how does that separation turn into a business?
+
+71
+00:11:58.049 --> 00:12:15.606
+<v Alice>Through underwriting, meaning taking on a risk and pricing it, as insurers do. Insurers largely price risk after observing it, she says, while a company in the execution path can step in before a loss. Imagine an insurer in the passenger seat who can grab the wheel before the crash.
+
+72
+00:12:15.906 --> 00:12:19.792
+<v Bob>Theo, is anyone actually insuring AI agents yet?
+
+73
+00:12:20.092 --> 00:12:36.070
+<v Theo>Hi, I'm Theo, and this comes from Sharon Goldman in Fortune, on the Artificial Intelligence Underwriting Company, or AIUC. It emerged from stealth with a 15 million dollar seed round, to build insurance, audit and certification for bringing AI agents into the enterprise.
+
+74
+00:12:36.370 --> 00:12:40.430
+<v Bob>Why would insurance make agents safer, instead of just paying out?
+
+75
+00:12:40.730 --> 00:12:56.627
+<v Theo>CEO Rune Kvist told Fortune that insurance creates financial incentives to reduce the risk. His comparison: "It's not Toyota that does the car crash testing, it's independent bodies". And he predicts a 500 billion dollar market by 2030, a forecast, not a fact.
+
+76
+00:12:56.927 --> 00:13:00.128
+<v Bob>Now the money. How big does she think this gets?
+
+77
+00:13:00.428 --> 00:13:18.593
+<v Alice>She starts with today: cybersecurity has been roughly a 4 percent tax on global IT spending. Even bullish Wall Street forecasts model AI security as a 2.5 to 4 percent tax on enterprise AI spend. Her point is that they're applying it to the wrong denominator.
+
+78
+00:13:18.893 --> 00:13:22.269
+<v Bob>Wrong denominator? Translate that into English for me.
+
+79
+00:13:22.569 --> 00:13:45.315
+<v Alice>For fifty years, she says, humans did much of the security work: catching anomalies, reconciling policies, using common sense before clicking approve, all booked under salaries and operations. Picture the clerk who notices an invoice looks odd: that check never showed up in a security budget. So the old market looked small because people did the work outside it.
+
+80
+00:13:45.615 --> 00:13:50.778
+<v Bob>So the clerk was the firewall all along. Is anything already breaking that ceiling?
+
+81
+00:13:51.078 --> 00:14:15.153
+<v Alice>She points to Bank of America spending 200 million dollars more per quarter on cybersecurity than two quarters ago. The biggest security deals of 2025 were bets on who can do what: Google's roughly 32 billion dollars for Wiz, and Palo Alto's roughly 25 billion for CyberArk. Lena's piece adds that CyberArk brought identity security to Palo Alto.
+
+82
+00:14:15.453 --> 00:14:18.190
+<v Bob>So where does her biggest number come from?
+
+83
+00:14:18.490 --> 00:14:44.592
+<v Alice>Three pools: the existing bill for protecting technology, the much larger cost of trust across the economy, and new activity that becomes viable when safely delegating work gets cheap. Her bet is that verifying, authorizing and underwriting machine activity eventually crosses 1 trillion dollars in annual revenue. That five-dollar task, she says, never showed up in anyone's budget, because nobody did it.
+
+84
+00:14:44.892 --> 00:14:51.158
+<v Bob>Time for counterpoints. Sam, is AI security really becoming one giant category?
+
+85
+00:14:51.458 --> 00:15:07.492
+<v Sam>Hi, I'm Sam, and this comes from Matthew Gardiner at KuppingerCole Analysts. He argues securing AI won't become one giant market category. It needs a fabric that combines several kinds of controls, because the problem is too broad for any one provider.
+
+86
+00:15:07.792 --> 00:15:10.959
+<v Bob>So do today's security tools just fade away?
+
+87
+00:15:11.259 --> 00:15:28.211
+<v Sam>No. He says existing categories won't disappear, but vendors must treat AI agents as first-class actors, while some AI risks need new controls built close to the AI itself. And he wants governance and enforcement kept operationally distinct.
+
+88
+00:15:28.511 --> 00:15:31.841
+<v Bob>Lena, any doubts in your piece about the deal itself?
+
+89
+00:15:32.141 --> 00:15:48.257
+<v Lena>Gogia said, "Palo Alto is asking enterprises to let the guard build the vault it guards". And CSO Online notes Arora's claim that open-weight models grew from under 5 percent of token traffic to more than 60 came without saying where the figure came from.
+
+90
+00:15:48.557 --> 00:15:52.490
+<v Bob>And compute itself? Is it really yesterday's bottleneck?
+
+91
+00:15:52.790 --> 00:16:10.138
+<v Alice>Even in Lena's piece, the security giant is buying compute: Palo Alto plans to build its own capacity, with the spending mostly on GPUs and servers. And remember, Jaya's market size and her list of what breaks next are forecasts, her bets, not results.
+
+92
+00:16:10.438 --> 00:16:16.158
+<v Bob>Time for Builder's Corner. Alice, what's one thing a builder shipping agents can do this week?
+
+93
+00:16:16.458 --> 00:16:34.196
+<v Alice>Pick one agent, list every credential it holds, and cut it toward zero standing privilege: access granted just in time for one task, then revoked. And put a hard limit in front of anything that moves money, like the refund cap Jaya describes, checked before the action fires.
+
+94
+00:16:34.496 --> 00:16:38.638
+<v Bob>And how do I know what it actually did? Asking for my own agents.
+
+95
+00:16:38.938 --> 00:16:53.471
+<v Alice>Log it somewhere the agent can't touch. NIST's tenets call for append-only evidence of the agent's identity, its delegated intent and its actions, kept independent of the agent, so a compromised agent can't edit its own history.
+
+96
+00:16:53.771 --> 00:16:57.146
+<v Bob>Let's wrap up. What should listeners remember from this one?
+
+97
+00:16:57.446 --> 00:17:14.241
+<v Alice>One: Jaya argues that as intelligence gets abundant, permission to act becomes the bottleneck. Two: cheap, programmatic verification is what lets autonomy scale. Three: keep the checker apart from the doer, and keep every grant small and short-lived.
+
+98
+00:17:14.541 --> 00:17:16.176
+<v Bob>And the one line to keep?
+
+99
+00:17:16.476 --> 00:17:23.354
+<v Alice>Hers: AI makes intelligence abundant, and cyber determines how much of it we can put to work.
+
+100
+00:17:23.654 --> 00:17:27.494
+<v Bob>Open questions. What do the sources leave unsettled?
+
+101
+00:17:27.794 --> 00:17:43.220
+<v Alice>Whether the winner is one new kind of company, part payments network, part cloud control plane, part insurer, as Jaya expects. Or a fabric of many controls, as Sam's analyst argues. And who gets trusted to underwrite agents.
+
+102
+00:17:43.520 --> 00:17:46.420
+<v Bob>And how fast could any of this actually arrive?
+
+103
+00:17:46.720 --> 00:18:00.777
+<v Alice>She expects autonomy to scale first where failures are bounded, reversible and cheap to verify, and to stall in healthcare, legal and open-ended finance. How long that stall lasts, none of our sources says.
+
+104
+00:18:01.077 --> 00:18:06.879
+<v Bob>That's our episode. Our main source was Jaya Gupta's X article, "Cyber Is the New Compute".
+
+105
+00:18:07.179 --> 00:18:24.398
+<v Alice>Thanks also to Harold Booth at NIST for the design tenets for agent identity, and to Julie Bort at TechCrunch and Gyana Swain at CSO Online. Thanks to Sharon Goldman at Fortune and Matthew Gardiner at KuppingerCole Analysts, and thank you, Lena, Theo and Sam.
+
+106
+00:18:24.698 --> 00:18:29.177
+<v Bob>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

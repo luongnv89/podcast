@@ -24,8 +24,100 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-24T08:38:53Z",
+  "updated": "2026-12-24T16:35:36Z",
   "episodes": [
+    {
+      "id": "2026-12-24_cyber-is-the-new-compute",
+      "title": "AI Security: Permission to Act Is AI's Next Bottleneck (Jaya Gupta)",
+      "summary": [
+        "Jaya Gupta's X article \"Cyber Is the New Compute\" argues that permission to act, not compute, is the next bottleneck in AI.",
+        "Bob and Alice unpack the Stripe and Palo Alto deals, the scaling laws of autonomy, just-in-time permissions for agents, AI gateways and underwriting.",
+        "Guests weigh CSO Online on Palo Alto's deal, Fortune on insuring AI agents and KuppingerCole's case that AI security is a fabric, not one category."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-24T16:32:19Z",
+      "duration_s": 1115.777,
+      "size_bytes": 17853742,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-24_cyber-is-the-new-compute.mp3",
+      "audio_sha256": "b0363239b01144c6817e58f264538bd7d70208c298ad634e31949df8e733b351",
+      "transcript": "episodes/2026-12-24_cyber-is-the-new-compute/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "Cyber is the new Compute",
+        "author": "Jaya Gupta (@JayaGup10)",
+        "url": "https://x.com/JayaGup10/status/2135850590294970526",
+        "published": "2026-12-23T21:30:37Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "Cyber is the new Compute",
+          "author": "Jaya Gupta (@JayaGup10)",
+          "url": "https://x.com/JayaGup10/status/2135850590294970526"
+        },
+        {
+          "title": "Design Tenets for Agent Identity Management Systems",
+          "author": "Harold Booth",
+          "url": "https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems"
+        },
+        {
+          "title": "Stripe didn't really buy OpenRouter because of the 'singularity' | TechCrunch",
+          "author": "Julie Bort",
+          "url": "https://techcrunch.com/2026/08/19/stripe-didnt-really-buy-openrouter-because-of-the-singularity/"
+        },
+        {
+          "title": "Palo Alto Networks bets $4.5B on enterprise AI with Applied Compute acquisition",
+          "author": "Gyana Swain",
+          "url": "https://www.csoonline.com/article/4250669/palo-alto-networks-bets-4-5b-on-enterprise-ai-with-applied-compute-acquisition.html"
+        },
+        {
+          "title": "Exclusive: Who covers the damage when an AI agent goes rogue? This startup has an insurance policy for that | Fortune",
+          "author": "Sharon Goldman",
+          "url": "https://fortune.com/2025/07/23/ai-agent-insurance-startup-aiuc-stealth-15-million-seed-nat-friedman/"
+        },
+        {
+          "title": "Securing and Governing AI: Why AI Security Requires a Fabric, not a Category",
+          "author": "Matthew Gardiner",
+          "url": "https://www.kuppingercole.com/blog/gardiner/securing-and-governing-ai"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Lena",
+          "presents": [
+            "Palo Alto Networks bets $4.5B on enterprise AI with Applied Compute acquisition"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "Exclusive: Who covers the damage when an AI agent goes rogue? This startup has an insurance policy for that | Fortune"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "Securing and Governing AI: Why AI Security Requires a Fabric, not a Category"
+          ]
+        }
+      ],
+      "description": "Jaya Gupta argues that cybersecurity, meaning verifying, authorizing and underwriting what AI agents do, is becoming the bottleneck that compute once was. So why would a payments giant buy an AI model router?\n\nIn this episode:\n- Stripe's OpenRouter deal and Palo Alto's Applied Compute deal\n- The scaling laws of autonomy and just-in-time permissions for agents\n- Insuring AI agents, and whether AI security is one category\n\nSources: Jaya Gupta (@JayaGup10); Harold Booth; Julie Bort; Gyana Swain; Sharon Goldman; Matthew Gardiner\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI Security Permission to Act Is AI's Next Bottleneck (Jaya Gupta) (2026-12-24).mp3",
+      "tags": [
+        "Jaya Gupta",
+        "Security",
+        "Compute",
+        "AI Agents"
+      ]
+    },
     {
       "id": "2026-12-24_boris-cherny-bcherny-i-created-claude-code-in",
       "title": "Claude Code: Why Its Maker Barely Uses the Command Line (Boris Cherny)",

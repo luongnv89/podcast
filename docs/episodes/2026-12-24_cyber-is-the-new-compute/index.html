@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Security: Permission to Act Is AI&#x27;s Next Bottleneck (Jaya Gupta) | Build Wiz AI Show</title>
+<meta name="description" content="Jaya Gupta argues that cybersecurity, meaning verifying, authorizing and underwriting what AI agents do, is becoming the bottleneck that compute once was. So why would a payments giant buy an AI model router?">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-24_cyber-is-the-new-compute/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-24_cyber-is-the-new-compute/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="AI Security: Permission to Act Is AI&#x27;s Next Bottleneck (Jaya Gupta)">
+<meta property="og:description" content="Jaya Gupta argues that cybersecurity, meaning verifying, authorizing and underwriting what AI agents do, is becoming the bottleneck that compute once was. So why would a payments giant buy an AI model router?">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-24_cyber-is-the-new-compute/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-24_cyber-is-the-new-compute.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Security: Permission to Act Is AI&#x27;s Next Bottleneck (Jaya Gupta)">
+<meta name="twitter:description" content="Jaya Gupta argues that cybersecurity, meaning verifying, authorizing and underwriting what AI agents do, is becoming the bottleneck that compute once was. So why would a payments giant buy an AI model router?">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "AI Security: Permission to Act Is AI's Next Bottleneck (Jaya Gupta)",
+ "description": "Jaya Gupta argues that cybersecurity, meaning verifying, authorizing and underwriting what AI agents do, is becoming the bottleneck that compute once was. So why would a payments giant buy an AI model router?\n\nIn this episode:\n- Stripe's OpenRouter deal and Palo Alto's Applied Compute deal\n- The scaling laws of autonomy and just-in-time permissions for agents\n- Insuring AI agents, and whether AI security is one category\n\nSources: Jaya Gupta (@JayaGup10); Harold Booth; Julie Bort; Gyana Swain; Sharon Goldman; Matthew Gardiner\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-24_cyber-is-the-new-compute/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-24_cyber-is-the-new-compute.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT18M36S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/ai/"
+ },
+ "datePublished": "2026-12-24T16:32:19Z",
+ "timeRequired": "PT18M36S",
+ "isBasedOn": "https://x.com/JayaGup10/status/2135850590294970526"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 16px; }
+  .tags a { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.86); text-decoration: none; }
+  .tags a:hover { border-color: var(--accent); color: var(--accent); }
+  .tags a:focus-visible { border-radius: 999px; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../ai/">Build Wiz AI Show</a>
+  <h1 id="title">AI Security: Permission to Act Is AI&#x27;s Next Bottleneck (Jaya Gupta)</h1>
+  <p class="meta"><span class="dur">19 min</span> · <time datetime="2026-12-24T16:32:19Z">2026-12-24</time> · English</p>
+  <ul class="tags" aria-label="Tags"><li><a href="../../ai/?tag=jaya-gupta">Jaya Gupta</a></li><li><a href="../../ai/?tag=security">Security</a></li><li><a href="../../ai/?tag=compute">Compute</a></li><li><a href="../../ai/?tag=ai-agents">AI Agents</a></li></ul>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-24_cyber-is-the-new-compute.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Jaya Gupta argues that cybersecurity, meaning verifying, authorizing and underwriting what AI agents do, is becoming the bottleneck that compute once was. So why would a payments giant buy an AI model router?
+
+In this episode:
+- Stripe&#x27;s OpenRouter deal and Palo Alto&#x27;s Applied Compute deal
+- The scaling laws of autonomy and just-in-time permissions for agents
+- Insuring AI agents, and whether AI security is one category
+
+Sources: Jaya Gupta (@JayaGup10); Harold Booth; Julie Bort; Gyana Swain; Sharon Goldman; Matthew Gardiner
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../ai/#2026-12-24_cyber-is-the-new-compute">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-24_cyber-is-the-new-compute.mp3" download="Build Wiz AI Show - AI Security Permission to Act Is AI&#x27;s Next Bottleneck (Jaya Gupta) (2026-12-24).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="AI Security: Permission to Act Is AI&#x27;s Next Bottleneck (Jaya Gupta)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Jaya Gupta argues that cybersecurity, meaning verifying, authorizing and underwriting what AI agents do, is becoming the bottleneck that compute once was. So why would a payments giant buy an AI model router?
+
+In this episode:
+- Stripe&#x27;s OpenRouter deal and Palo Alto&#x27;s Applied Compute deal
+- The scaling laws of autonomy and just-in-time permissions for agents
+- Insuring AI agents, and whether AI security is one category
+
+Sources: Jaya Gupta (@JayaGup10); Harold Booth; Julie Bort; Gyana Swain; Sharon Goldman; Matthew Gardiner
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://x.com/JayaGup10/status/2135850590294970526" rel="noopener">Cyber is the new Compute</a> by Jaya Gupta (@JayaGup10)</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Bob:</strong> Why would a payments giant pay a reported 7.5 billion dollars for a company that routes prompts between AI models?</p>
+    <p><strong>Alice:</strong> Jaya Gupta has an answer, and it isn't really about payments: permission to act is the next bottleneck in AI.</p>
+    <p><strong>Bob:</strong> So is cyber really the new compute? Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm asking the questions. Alice, what are we unpacking?</p>
+    <p><strong>Alice:</strong> Hi everyone, I'm Alice. It's Jaya Gupta's X article, "Cyber Is the New Compute". Her claim: compute set the supply of intelligence in AI's first act, and cybersecurity decides how much of it we can actually deploy in the second.</p>
+    <p><strong>Bob:</strong> And is that a proven fact, or is it her bet?</p>
+    <p><strong>Alice:</strong> It's an argument with forecasts, and she calls her biggest number a bet outright. So we'll keep saying who claims what.</p>
+    <p><strong>Bob:</strong> Quick primer first. What does she mean by cybersecurity here, and who's the CISO?</p>
+    <p><strong>Alice:</strong> The CISO is the company's security chief, the one with the security budget. Think of the usual job as guarding a building: locks, guards and cameras. Jaya says the consensus story stops there: AI makes exploits cheaper, agents widen the attack surface, and CISOs need defensive swarms and runtime guardrails.</p>
+    <p><strong>Bob:</strong> Attack surface? Runtime guardrails? Slow down for me, please.</p>
+    <p><strong>Alice:</strong> Picture a house: the attack surface is every door and window a burglar could try, and every new agent adds windows. Runtime guardrails are checks that run while the software acts, like a rail on a mountain road. She grants all of this, and says it still understates what's happening.</p>
+    <p><strong>Bob:</strong> Back to our teaser, then. Stripe bought OpenRouter, Palo Alto bought Applied Compute. Why put those side by side?</p>
+    <p><strong>Alice:</strong> A payments giant bought an AI model router, and a cybersecurity giant bought an AI training and inference company. Those two deals only look unrelated, she says, if you're still reading the consensus script.</p>
+    <p><strong>Bob:</strong> And what were the price tags on those two deals?</p>
+    <p><strong>Alice:</strong> Stripe reportedly paid 7.5 billion dollars: TechCrunch's Julie Bort writes that sources told the New York Times that figure. Palo Alto agreed to pay 4.5 billion dollars for Applied Compute.</p>
+    <p><strong>Bob:</strong> Lena, what did Palo Alto actually buy?</p>
+    <p><strong>Lena:</strong> Hi, I'm Lena, and this comes from Gyana Swain in CSO Online. It's an all-stock deal valued at 4.5 billion dollars, and Palo Alto says it lets the company train, deploy and secure open-weight AI models for enterprises.</p>
+    <p><strong>Bob:</strong> So what's Jaya's big claim, in one line?</p>
+    <p><strong>Alice:</strong> As intelligence becomes abundant, the bottleneck shifts from producing intelligence to enforcing the integrity of execution. In her words: cyber is the new compute.</p>
+    <p><strong>Bob:</strong> Why compute, though? What made compute the bottleneck?</p>
+    <p><strong>Alice:</strong> She gives three reasons: it was the scarce input that scaled output, every model and app ran through it, and value went to the bottleneck. Think of it as the oven in a bakery: however many recipes you write, the oven decides how many loaves come out.</p>
+    <p><strong>Bob:</strong> Okay, so what's the new oven in her story?</p>
+    <p><strong>Alice:</strong> The layer that verifies, authorizes and underwrites every consequential machine action, whichever model wins. It's like a bank: the teller checks your ID, the manager signs off, and the bank stands behind the payment.</p>
+    <p><strong>Bob:</strong> First way cyber acts like compute: the scaling laws of autonomy. Meaning what?</p>
+    <p><strong>Alice:</strong> If every extra agent needs a human watching it, intelligence scales exponentially while useful output scales linearly. Imagine one teacher who must grade every student's homework by hand: add students, and the teacher becomes the limit. Programmatic policy, she says, spreads one unit of human judgment across millions of machine actions.</p>
+    <p><strong>Bob:</strong> That rings a bell from our AI Code Review episode, where about a third of Anthropic's changes went in with no human review at all.</p>
+    <p><strong>Alice:</strong> Same spirit. Harold Booth's design tenets for agent identity, on the NIST blog, warn about the opposite trap. It's called consent fatigue: human escalation gets so frequent that agent actions are approved out of habit.</p>
+    <p><strong>Bob:</strong> But isn't security just a cost? Nobody gets excited about the firewall bill.</p>
+    <p><strong>Alice:</strong> Security was a fear sale, she says, and doubling your firewall spend never helped you ship more product. With autonomous AI, output is capped by the lesser of what a machine can do and what you can safely authorize. So security becomes a factor of production, like compute, capital or energy.</p>
+    <p><strong>Bob:</strong> Give me an example I can actually picture.</p>
+    <p><strong>Alice:</strong> Picture an AI employee that can run procurement, from sourcing suppliers to paying them, but the CFO won't let it commit funds without human approval. Making it 10 percent smarter is worth almost nothing, she says. Safely authorizing it to run 100 million dollars of procurement on its own changes the business.</p>
+    <p><strong>Bob:</strong> Ten percent smarter, worth almost nothing. Ouch, model makers.</p>
+    <p><strong>Alice:</strong> At the small end, she does the math. An action creates five dollars of value, costs a cent for an AI to do, and eight dollars for a human to check. You lose three dollars and a cent every time.</p>
+    <p><strong>Bob:</strong> And what happens if the checking gets cheap?</p>
+    <p><strong>Alice:</strong> Drop verification to two cents, and a whole category of previously uneconomic work becomes profitable. And you don't get there, she adds, by paging an analyst after something goes wrong.</p>
+    <p><strong>Bob:</strong> Second way: more out of the compute we already have. How?</p>
+    <p><strong>Alice:</strong> She says capability is already sitting stranded behind permission walls. It's like a brilliant new hire stuck at the front desk because nobody gave them a badge. Better containment or authorization unlocks it without a better model or a single extra GPU, so the same model can act in your shell, browser and bank account.</p>
+    <p><strong>Bob:</strong> Has anything like this happened before, outside AI?</p>
+    <p><strong>Alice:</strong> In finance, yes. In 2012, an authorized but broken algorithm at Knight Capital lost roughly 460 million dollars in 45 minutes. The SEC charged the firm under a rule that mandates automated risk checks before an order reaches the market.</p>
+    <p><strong>Bob:</strong> That's a very expensive hour. So what's the agent version?</p>
+    <p><strong>Alice:</strong> Checking a wire threshold or a refund cap before money can leave the account. Think of it as the daily limit on your debit card: the bank checks it before the cash comes out, not after.</p>
+    <p><strong>Bob:</strong> And how do agents get their permissions today?</p>
+    <p><strong>Alice:</strong> Today, she says, agents run in static harnesses with standing permissions granted up front, so companies accept a big blast radius or lock autonomy down. NIST's tenets name the danger: with long-lived tokens, attackers who steal credentials can keep persistent, unauthorized access.</p>
+    <p><strong>Bob:</strong> So what does the better version look like?</p>
+    <p><strong>Alice:</strong> Just-in-time harnesses, she says: only the authority one action needs, revoked the second it completes. It's like a hotel key card that opens one room for one night, not a master key you carry for years. NIST's tenets agree: zero standing privilege, and every access grant just in time.</p>
+    <p><strong>Bob:</strong> Doesn't all that control slow the agents down?</p>
+    <p><strong>Alice:</strong> Jaya says the opposite. At Anthropic, restricting Claude Code's access to files and network resources cut internal permission prompts by 84 percent.</p>
+    <p><strong>Bob:</strong> Fewer pop-ups and more safety? I'll take it. Third way: AI and security become complements?</p>
+    <p><strong>Alice:</strong> Each makes the other more valuable: more capable models raise the value of better security, and better security raises the value of more capable models. Imagine a faster car: speed is only worth it with good brakes, and good brakes are worth more on a faster car.</p>
+    <p><strong>Bob:</strong> Speed plus brakes, even I can follow that. So why didn't old software need any of this?</p>
+    <p><strong>Alice:</strong> Because traditional software coupled capability and authority: a developer wrote the procedure, so restricting the code restricted the risk. General intelligence breaks that coupling, she says. A capable agent knows how to take thousands of actions it should never take in a given context.</p>
+    <p><strong>Bob:</strong> So who decides what the agent may do?</p>
+    <p><strong>Alice:</strong> A separate system. NIST's tenets call it separating policy from reasoning, so hidden instructions in the data an agent reads can't expand its permissions. Jaya puts it this way: one system searches for a path to a goal, and the other decides whether that path is permissible.</p>
+    <p><strong>Bob:</strong> Is every check equally easy to automate?</p>
+    <p><strong>Alice:</strong> No, and this is her key economics. Checking that a payment matches a purchase order is cheap; checking whether a negotiated contract hides a disastrous obligation takes real intelligence. Wherever that gap between doing and checking is large, autonomy scales.</p>
+    <p><strong>Bob:</strong> And when the check costs as much as the work?</p>
+    <p><strong>Alice:</strong> Then the economics collapse, she says. At the point of action, a prompt-injected wire of 500,000 dollars and a hallucinated one look identical, and the same runtime check stops both. NIST's tenets likewise keep deterministic checks as the primary way to decide access.</p>
+    <p><strong>Bob:</strong> Where can we already watch this collision in public?</p>
+    <p><strong>Alice:</strong> In AI gateways: Ramp, Databricks, Glean, Cloudflare, Palo Alto Networks and Vercel have all built or bought one, racing for the same agent traffic. TechCrunch's Julie Bort lists the same crowd entering token expense management: Databricks developed its own gateway, and Ramp just launched one.</p>
+    <p><strong>Bob:</strong> What's a gateway, or a model router, for a beginner?</p>
+    <p><strong>Alice:</strong> Picture a travel booking site: you say where you're going, and it picks the airline, books the seat and keeps the receipt. A gateway sits in front of every request between a company's apps and the models, routing the work and metering the cost. She says Palo Alto now enforces dollar spend caps in its gateway.</p>
+    <p><strong>Bob:</strong> We met routers in our AI Cost episode: decision engines send difficult work and edge cases to frontier models, and routine work to smaller ones. But why would Stripe want one?</p>
+    <p><strong>Alice:</strong> TechCrunch's Julie Bort points to expense management, beginning with AI expenses, the other side of the ledger from collecting cash. She quotes PitchBook analyst Franco Granda, who calls the deal Stripe's deliberate attempt to embed itself into the middle of capital flows in the AI era.</p>
+    <p><strong>Bob:</strong> And what's Jaya's reading of all that?</p>
+    <p><strong>Alice:</strong> That at machine speed, money, data, context and security are the same decision. When one agent pulls internal files, burns inference budget and calls a production tool in one session, you can't govern each in a separate system. So they collapse into one runtime control plane.</p>
+    <p><strong>Bob:</strong> Won't OpenAI, Anthropic, Microsoft or AWS just bundle all this for free?</p>
+    <p><strong>Alice:</strong> That's the obvious pushback, she says, and bundling is how hyperscalers have killed standalone software categories for a decade. But ask a CFO whether the vendor generating the action should also grade its own homework. It's like letting a student mark their own exam: capitalism, she argues, runs on the separation of powers.</p>
+    <p><strong>Bob:</strong> I graded my own homework once. Straight A's, every time. Lena, didn't your CSO Online piece raise the same worry?</p>
+    <p><strong>Lena:</strong> It did. Analyst Sanchit Vir Gogia of Greyhound Research put it this way: "A supervisor trained by the same hands as the system it supervises is a colleague, not a check". He wants someone other than the trainer to test the result.</p>
+    <p><strong>Bob:</strong> So how does that separation turn into a business?</p>
+    <p><strong>Alice:</strong> Through underwriting, meaning taking on a risk and pricing it, as insurers do. Insurers largely price risk after observing it, she says, while a company in the execution path can step in before a loss. Imagine an insurer in the passenger seat who can grab the wheel before the crash.</p>
+    <p><strong>Bob:</strong> Theo, is anyone actually insuring AI agents yet?</p>
+    <p><strong>Theo:</strong> Hi, I'm Theo, and this comes from Sharon Goldman in Fortune, on the Artificial Intelligence Underwriting Company, or AIUC. It emerged from stealth with a 15 million dollar seed round, to build insurance, audit and certification for bringing AI agents into the enterprise.</p>
+    <p><strong>Bob:</strong> Why would insurance make agents safer, instead of just paying out?</p>
+    <p><strong>Theo:</strong> CEO Rune Kvist told Fortune that insurance creates financial incentives to reduce the risk. His comparison: "It's not Toyota that does the car crash testing, it's independent bodies". And he predicts a 500 billion dollar market by 2030, a forecast, not a fact.</p>
+    <p><strong>Bob:</strong> Now the money. How big does she think this gets?</p>
+    <p><strong>Alice:</strong> She starts with today: cybersecurity has been roughly a 4 percent tax on global IT spending. Even bullish Wall Street forecasts model AI security as a 2.5 to 4 percent tax on enterprise AI spend. Her point is that they're applying it to the wrong denominator.</p>
+    <p><strong>Bob:</strong> Wrong denominator? Translate that into English for me.</p>
+    <p><strong>Alice:</strong> For fifty years, she says, humans did much of the security work: catching anomalies, reconciling policies, using common sense before clicking approve, all booked under salaries and operations. Picture the clerk who notices an invoice looks odd: that check never showed up in a security budget. So the old market looked small because people did the work outside it.</p>
+    <p><strong>Bob:</strong> So the clerk was the firewall all along. Is anything already breaking that ceiling?</p>
+    <p><strong>Alice:</strong> She points to Bank of America spending 200 million dollars more per quarter on cybersecurity than two quarters ago. The biggest security deals of 2025 were bets on who can do what: Google's roughly 32 billion dollars for Wiz, and Palo Alto's roughly 25 billion for CyberArk. Lena's piece adds that CyberArk brought identity security to Palo Alto.</p>
+    <p><strong>Bob:</strong> So where does her biggest number come from?</p>
+    <p><strong>Alice:</strong> Three pools: the existing bill for protecting technology, the much larger cost of trust across the economy, and new activity that becomes viable when safely delegating work gets cheap. Her bet is that verifying, authorizing and underwriting machine activity eventually crosses 1 trillion dollars in annual revenue. That five-dollar task, she says, never showed up in anyone's budget, because nobody did it.</p>
+    <p><strong>Bob:</strong> Time for counterpoints. Sam, is AI security really becoming one giant category?</p>
+    <p><strong>Sam:</strong> Hi, I'm Sam, and this comes from Matthew Gardiner at KuppingerCole Analysts. He argues securing AI won't become one giant market category. It needs a fabric that combines several kinds of controls, because the problem is too broad for any one provider.</p>
+    <p><strong>Bob:</strong> So do today's security tools just fade away?</p>
+    <p><strong>Sam:</strong> No. He says existing categories won't disappear, but vendors must treat AI agents as first-class actors, while some AI risks need new controls built close to the AI itself. And he wants governance and enforcement kept operationally distinct.</p>
+    <p><strong>Bob:</strong> Lena, any doubts in your piece about the deal itself?</p>
+    <p><strong>Lena:</strong> Gogia said, "Palo Alto is asking enterprises to let the guard build the vault it guards". And CSO Online notes Arora's claim that open-weight models grew from under 5 percent of token traffic to more than 60 came without saying where the figure came from.</p>
+    <p><strong>Bob:</strong> And compute itself? Is it really yesterday's bottleneck?</p>
+    <p><strong>Alice:</strong> Even in Lena's piece, the security giant is buying compute: Palo Alto plans to build its own capacity, with the spending mostly on GPUs and servers. And remember, Jaya's market size and her list of what breaks next are forecasts, her bets, not results.</p>
+    <p><strong>Bob:</strong> Time for Builder's Corner. Alice, what's one thing a builder shipping agents can do this week?</p>
+    <p><strong>Alice:</strong> Pick one agent, list every credential it holds, and cut it toward zero standing privilege: access granted just in time for one task, then revoked. And put a hard limit in front of anything that moves money, like the refund cap Jaya describes, checked before the action fires.</p>
+    <p><strong>Bob:</strong> And how do I know what it actually did? Asking for my own agents.</p>
+    <p><strong>Alice:</strong> Log it somewhere the agent can't touch. NIST's tenets call for append-only evidence of the agent's identity, its delegated intent and its actions, kept independent of the agent, so a compromised agent can't edit its own history.</p>
+    <p><strong>Bob:</strong> Let's wrap up. What should listeners remember from this one?</p>
+    <p><strong>Alice:</strong> One: Jaya argues that as intelligence gets abundant, permission to act becomes the bottleneck. Two: cheap, programmatic verification is what lets autonomy scale. Three: keep the checker apart from the doer, and keep every grant small and short-lived.</p>
+    <p><strong>Bob:</strong> And the one line to keep?</p>
+    <p><strong>Alice:</strong> Hers: AI makes intelligence abundant, and cyber determines how much of it we can put to work.</p>
+    <p><strong>Bob:</strong> Open questions. What do the sources leave unsettled?</p>
+    <p><strong>Alice:</strong> Whether the winner is one new kind of company, part payments network, part cloud control plane, part insurer, as Jaya expects. Or a fabric of many controls, as Sam's analyst argues. And who gets trusted to underwrite agents.</p>
+    <p><strong>Bob:</strong> And how fast could any of this actually arrive?</p>
+    <p><strong>Alice:</strong> She expects autonomy to scale first where failures are bounded, reversible and cheap to verify, and to stall in healthcare, legal and open-ended finance. How long that stall lasts, none of our sources says.</p>
+    <p><strong>Bob:</strong> That's our episode. Our main source was Jaya Gupta's X article, "Cyber Is the New Compute".</p>
+    <p><strong>Alice:</strong> Thanks also to Harold Booth at NIST for the design tenets for agent identity, and to Julie Bort at TechCrunch and Gyana Swain at CSO Online. Thanks to Sharon Goldman at Fortune and Matthew Gardiner at KuppingerCole Analysts, and thank you, Lena, Theo and Sam.</p>
+    <p><strong>Bob:</strong> That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-24_cyber-is-the-new-compute/", "title": "AI Security: Permission to Act Is AI's Next Bottleneck (Jaya Gupta)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-24_cyber-is-the-new-compute", "episode_title": "AI Security: Permission to Act Is AI's Next Bottleneck (Jaya Gupta)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-12-24_cyber-is-the-new-compute", "title": "AI Security: Permission to Act Is AI's Next Bottleneck (Jaya Gupta)", "summary": ["Jaya Gupta's X article \"Cyber Is the New Compute\" argues that permission to act, not compute, is the next bottleneck in AI.", "Bob and Alice unpack the Stripe and Palo Alto deals, the scaling laws of autonomy, just-in-time permissions for agents, AI gateways and underwriting.", "Guests weigh CSO Online on Palo Alto's deal, Fortune on insuring AI agents and KuppingerCole's case that AI security is a fabric, not one category."], "description": "Jaya Gupta argues that cybersecurity, meaning verifying, authorizing and underwriting what AI agents do, is becoming the bottleneck that compute once was. So why would a payments giant buy an AI model router?\n\nIn this episode:\n- Stripe's OpenRouter deal and Palo Alto's Applied Compute deal\n- The scaling laws of autonomy and just-in-time permissions for agents\n- Insuring AI agents, and whether AI security is one category\n\nSources: Jaya Gupta (@JayaGup10); Harold Booth; Julie Bort; Gyana Swain; Sharon Goldman; Matthew Gardiner\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "Cyber is the new Compute", "author": "Jaya Gupta (@JayaGup10)", "url": "https://x.com/JayaGup10/status/2135850590294970526", "kind": "x"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>
