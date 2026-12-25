@@ -7,7 +7,7 @@
   <description>Những câu chuyện nhẹ nhàng trước giờ ngủ cho bé, được kể chậm rãi bằng một giọng kể ấm áp. Mỗi tập kể lại một truyện cổ kinh điển thuộc phạm vi công cộng (Cô bé Lọ Lem, Hansel và Gretel, Vua Midas và nhiều truyện khác) bằng lời lẽ đơn giản, có nhạc nhẹ giữa các cảnh và lời chúc ngủ ngon êm dịu ở cuối. Truyện được kể lại cho hợp với giờ đi ngủ, không có gì quá đáng sợ. Lời kể và giọng đọc được tạo bằng AI, và mỗi tập đều ghi rõ nguồn truyện và nhạc. Có cả bản tiếng Anh và tiếng Pháp.</description>
   <itunes:summary>Những câu chuyện nhẹ nhàng trước giờ ngủ cho bé, được kể chậm rãi bằng một giọng kể ấm áp. Mỗi tập kể lại một truyện cổ kinh điển thuộc phạm vi công cộng (Cô bé Lọ Lem, Hansel và Gretel, Vua Midas và nhiều truyện khác) bằng lời lẽ đơn giản, có nhạc nhẹ giữa các cảnh và lời chúc ngủ ngon êm dịu ở cuối. Truyện được kể lại cho hợp với giờ đi ngủ, không có gì quá đáng sợ. Lời kể và giọng đọc được tạo bằng AI, và mỗi tập đều ghi rõ nguồn truyện và nhạc. Có cả bản tiếng Anh và tiếng Pháp.</itunes:summary>
   <language>vi</language>
-  <lastBuildDate>Tue, 22 Dec 2026 17:11:54 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 16:58:25 +0000</lastBuildDate>
   <itunes:author>Once Upon a Time Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,30 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-25_surlalune-fairy-tales-household-tales-by-jacob-vi</guid>
+    <title>Rapunzel tóc dài: truyện kể trước giờ ngủ cho bé, bản kể lại (theo anh em Grimm)</title>
+    <link>https://luongnv.com/podcast/stories/#2026-12-25_surlalune-fairy-tales-household-tales-by-jacob-vi</link>
+    <description>Rapunzel tóc dài kể lại bằng lời của chúng tôi cho giờ đi ngủ, theo Truyện cổ anh em Grimm, bản dịch tiếng Anh năm 1884 của Margaret Hunt.
+
+Cô gái tóc vàng sống trong ngọn tháp không có cửa, cho đến khi một hoàng tử nghe tiếng hát và leo lên theo bím tóc dài.
+
+Bà Gothel cắt bím tóc và đưa cô đi thật xa, nhưng hai giọt nước mắt ấm áp đưa hoàng tử về bên cô và làm mọi chuyện tốt đẹp.
+
+Nguồn: Rapunzel, Jacob and Wilhelm Grimm (https://surlalunefairytales.com/oldsite/authors/grimms/12rapunzel.html)
+
+Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Dreamy Flashback", "Carefree", "Marty Gots a Plan", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)
+
+Viết và đọc bằng AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Rapunzel tóc dài kể lại bằng lời của chúng tôi cho giờ đi ngủ, theo Truyện cổ anh em Grimm, bản dịch tiếng Anh năm 1884 của Margaret Hunt.</p><p>Cô gái tóc vàng sống trong ngọn tháp không có cửa, cho đến khi một hoàng tử nghe tiếng hát và leo lên theo bím tóc dài.</p><p>Bà Gothel cắt bím tóc và đưa cô đi thật xa, nhưng hai giọt nước mắt ấm áp đưa hoàng tử về bên cô và làm mọi chuyện tốt đẹp.</p><p>Nguồn: Rapunzel, Jacob and Wilhelm Grimm: <a href="https://surlalunefairytales.com/oldsite/authors/grimms/12rapunzel.html">https://surlalunefairytales.com/oldsite/authors/grimms/12rapunzel.html</a></p><p>Music by Kevin MacLeod (incompetech.com): "Music Box Theme", "Dreamy Flashback", "Carefree", "Marty Gots a Plan", "Sleep and Then". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)</p><p>Viết và đọc bằng AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Fri, 25 Dec 2026 16:51:48 +0000</pubDate>
+    <enclosure url="https://luongnv.com/once-upon-a-time-vi-media/2026-12-25_surlalune-fairy-tales-household-tales-by-jacob-vi.mp3?v=8453645b" length="6215139" type="audio/mpeg"/>
+    <itunes:duration>388</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://luongnv.com/podcast/art/2026-12-25_surlalune-fairy-tales-household-tales-by-jacob/square.jpg"/>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-25_surlalune-fairy-tales-household-tales-by-jacob-vi/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-22_surlalune-fairy-tales-household-tales-by-jacob-vi</guid>
     <title>Bạch Tuyết: truyện kể trước giờ ngủ cho bé, bản kể lại (theo anh em Grimm)</title>
