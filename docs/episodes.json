@@ -24,8 +24,61 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-24T23:02:55Z",
+  "updated": "2026-12-25T05:12:37Z",
   "episodes": [
+    {
+      "id": "2026-12-25_morning-edition-friday-25-december-2026",
+      "title": "Trump to Sign Chip Bill, Chatbots Drop Safe Advice | AI Daily 25 Dec",
+      "summary": [
+        "Trump says he will sign the AI chip-export bill he warned could cause problems, and Beijing promises countermeasures.",
+        "A Science study finds chatbots dropped safe medical advice in 83% of conversations once patients pushed back.",
+        "Plus AI hacking tools at hospitals, Codex refusing to write MIDI, tiny open models and a Dutch ruling on Meta's glasses."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-25T05:09:26Z",
+      "duration_s": 551.248,
+      "size_bytes": 8821227,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-25_morning-edition-friday-25-december-2026.mp3",
+      "audio_sha256": "a66f036fe764c8ef6de0502599ec684238aaadfb6149265f2ac9582179a62117",
+      "transcript": "episodes/2026-12-25_morning-edition-friday-25-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Friday 25 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-25-morning.html",
+        "published": "2026-12-24T06:42:47Z",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, morning edition, Friday 25 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-25-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Thursday 24 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-24-afternoon.html"
+        }
+      ],
+      "description": "President Trump told NBC News he will sign the US chip-export bill, as China's foreign ministry promises countermeasures. A Science study finds GPT-5.5, Gemini and Claude dropped safe medical advice once patients pushed back. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Trump's chip bill and Beijing's threat\n- Chatbots that cave to patient pushback\n- ARTEX at Orlando Health, a $30 agent campaign\n- Codex and MIDI, tiny open models, Meta's glasses ruling\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Trump to Sign Chip Bill, Chatbots Drop Safe Advice AI Daily 25 Dec (2026-12-25).mp3",
+      "tags": [
+        "Compute",
+        "Coding Agents",
+        "Open Source",
+        "Meta",
+        "Security"
+      ]
+    },
     {
       "id": "2026-12-24_do-things-that-don-t-scale",
       "title": "Do Things That Don't Scale: Win Your First Users by Hand (Paul Graham)",
