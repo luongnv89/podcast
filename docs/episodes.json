@@ -24,8 +24,51 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-25T16:58:25Z",
+  "updated": "2026-12-25T17:03:37Z",
   "episodes": [
+    {
+      "id": "2026-12-25_surlalune-fairy-tales-household-tales-by-jacob-fr",
+      "title": "Raiponce : histoire du soir pour enfants, notre version (d'après les frères Grimm)",
+      "summary": [
+        "Raiponce, le conte des frères Grimm, notre version pour le soir, d'après la traduction anglaise de Margaret Hunt (1884).",
+        "Une fille aux cheveux d'or vit dans une tour sans porte, jusqu'au jour où un prince entend sa chanson et grimpe le long de ses tresses.",
+        "Dame Gothel coupe les tresses et l'envoie très loin, mais deux larmes tièdes ramènent le prince auprès d'elle et arrangent tout."
+      ],
+      "category": "bedtime",
+      "show": "Once Upon a Time Show",
+      "hosts": [],
+      "language": "fr",
+      "format": "bedtime-story",
+      "published": "2026-12-25T16:56:13Z",
+      "duration_s": 489.128,
+      "size_bytes": 7828015,
+      "audio": "https://luongnv.com/once-upon-a-time-fr-media/2026-12-25_surlalune-fairy-tales-household-tales-by-jacob-fr.mp3",
+      "audio_sha256": "488c8a95250059097305e9d052508ad92ddd84e6e14437e340ae56f7968e07c5",
+      "transcript": "episodes/2026-12-25_surlalune-fairy-tales-household-tales-by-jacob-fr/transcript.vtt",
+      "voices": "OpenRouter · microsoft/mai-voice-2.1-flash",
+      "source": {
+        "title": "Rapunzel",
+        "author": "Jacob and Wilhelm Grimm",
+        "url": "https://surlalunefairytales.com/oldsite/authors/grimms/12rapunzel.html",
+        "published": null,
+        "kind": "article"
+      },
+      "music_credit": "Music by Kevin MacLeod (incompetech.com): \"Music Box Theme\", \"Dreamy Flashback\", \"Carefree\", \"Marty Gots a Plan\", \"Sleep and Then\". Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (excerpts, edited: trimmed, resampled, faded; the mood clips also loudness-normalised)",
+      "story_group": "2026-12-25_surlalune-fairy-tales-household-tales-by-jacob",
+      "image": {
+        "square": "art/2026-12-25_surlalune-fairy-tales-household-tales-by-jacob/square.jpg",
+        "wide": "art/2026-12-25_surlalune-fairy-tales-household-tales-by-jacob/wide.jpg",
+        "thumb": "art/2026-12-25_surlalune-fairy-tales-household-tales-by-jacob/thumb.jpg",
+        "alt": "Pencil drawing of Rapunzel smiling from the window of her tall stone tower, her long golden braid falling to the grass where a young prince with a little crown waves up at her"
+      },
+      "description": "Raiponce, le conte des frères Grimm, notre version pour le coucher : une fille aux cheveux d'or dans une tour sans porte, et un prince qui suit sa chanson. D'après la traduction de Margaret Hunt.\n\nDans cet épisode :\n- Un jardin derrière le mur et une promesse\n- Raiponce, Raiponce, descends-moi tes cheveux\n- Un coup de ciseaux et deux larmes de joie\n\nSources : Rapunzel, Jacob et Wilhelm Grimm, trad. Margaret Hunt\nMusique : Kevin MacLeod (incompetech.com), CC BY 4.0\nDe douces histoires pour le soir et l'heure du conte, racontées lentement par une voix chaleureuse. luongnv.com/podcast/stories",
+      "description_source": "description.txt",
+      "file_name": "Once Upon a Time Show - Raiponce histoire du soir pour enfants, notre version (d'après les frères Grimm) (2026-12-25).mp3",
+      "tags": [
+        "Brothers Grimm",
+        "Fairy Tale"
+      ]
+    },
     {
       "id": "2026-12-25_surlalune-fairy-tales-household-tales-by-jacob-vi",
       "title": "Rapunzel tóc dài: truyện kể trước giờ ngủ cho bé, bản kể lại (theo anh em Grimm)",
