@@ -1,0 +1,397 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.883
+<v Bob>Why would an Apple app developer who always built in public decide it's no longer safe to share his work early?
+
+2
+00:00:06.183 --> 00:00:10.372
+<v Alice>Steve Troughton-Smith says that this year, software started to break.
+
+3
+00:00:10.672 --> 00:00:14.988
+<v Bob>So is hand-written code really just a temporary blip in history?
+
+4
+00:00:19.288 --> 00:00:28.491
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm asking the questions. Alice, what are we unpacking?
+
+5
+00:00:28.791 --> 00:00:45.407
+<v Alice>Hi everyone, I'm Alice. It's Steve Troughton-Smith's blog post "End Of An Era", on High Caffeine Content, from December 24 2026. Instead of catching up on games this holiday, Steve writes, he's mourning the end of software as we know it.
+
+6
+00:00:45.707 --> 00:00:48.142
+<v Bob>And who is Steve, for anyone new to him?
+
+7
+00:00:48.442 --> 00:01:02.980
+<v Alice>He's been writing software since the late nineties, and he ships apps for Apple's platforms, like Broadcasts. So today is one developer's experience, and his predictions are his bets, which he says he states firmly and with conviction.
+
+8
+00:01:03.280 --> 00:01:07.887
+<v Bob>Quick primer first. What's agent-driven development, for someone who's never coded?
+
+9
+00:01:08.187 --> 00:01:26.509
+<v Alice>You hand the work to an AI agent, and it writes and tests the code: Steve says he hasn't even read the code in those projects. Picture a contractor you brief in the morning who comes back with the job done. His agent is Codex, which Emma Roth at The Verge describes as OpenAI's AI coding app.
+
+10
+00:01:26.809 --> 00:01:30.109
+<v Bob>And how fast did that change this year, in his telling?
+
+11
+00:01:30.409 --> 00:01:49.501
+<v Alice>All year, he writes, agent-driven development grew from a nice-to-have accelerator to an unstoppable force, and tasks it struggled with one month were trivial weeks later. Then, towards the end of September, came a new wave of models from Anthropic and OpenAI, including the GPT-6 family.
+
+12
+00:01:49.801 --> 00:01:54.233
+<v Bob>Back to our teaser, then. What does he mean, software started to break?
+
+13
+00:01:54.533 --> 00:02:13.548
+<v Alice>It started with game decompiles and recompiles: porting big titles to platforms they weren't written for. Suddenly, he writes, you could play native versions of Nintendo Switch games, like Tears of the Kingdom, on Macs and iPads. Classic games came back with modern features too, unofficially.
+
+14
+00:02:13.848 --> 00:02:17.653
+<v Bob>Decompile? Recompile? Slow down for me, please.
+
+15
+00:02:17.953 --> 00:02:37.471
+<v Alice>Sydney Butler at How-To Geek explains it: you reverse a game's compiled binary back to source code, then compile it natively for any platform you like. Imagine un-baking a cake back into its recipe, then baking it again in a different oven. The recipe is the source code, and the new oven is the new platform.
+
+16
+00:02:37.771 --> 00:02:40.125
+<v Bob>And why is it suddenly everywhere?
+
+17
+00:02:40.425 --> 00:02:57.935
+<v Alice>Butler's answer: AI tools are accelerating decompilation so much that almost anyone can do it. Steve saw it reach operating systems: iOS booted on a custom kernel, then on non-Apple hardware like Android phones, and macOS on Android tablets and Raspberry Pi.
+
+18
+00:02:58.235 --> 00:03:01.483
+<v Bob>Wait, what's a kernel, for the beginners listening?
+
+19
+00:03:01.783 --> 00:03:21.162
+<v Alice>The kernel is the core of an operating system, the part that talks to the hardware. Think of it as the engine room of a ship: passengers never see it, but nothing moves without it. Steve adds that these ports started slow and broken, then rapidly got fixes, features and accelerated graphics drivers.
+
+20
+00:03:21.462 --> 00:03:25.349
+<v Bob>Then he mentions FairPlay. What is it, and why does it matter?
+
+21
+00:03:25.649 --> 00:03:45.504
+<v Alice>FairPlay is, in his words, the cornerstone of the App Store's encryption model, and he writes that it was suddenly trivial to defeat. Think of it as the lock on a shop's display case, and the lock suddenly stopped holding. His conclusion: very little in software now seemed impossible for the current models, given enough time.
+
+22
+00:03:45.804 --> 00:03:49.609
+<v Bob>Lena, is anyone outside Steve's blog seeing this wave too?
+
+23
+00:03:49.909 --> 00:04:05.824
+<v Lena>Hi, I'm Lena, and this comes from Kris Holt at Engadget. He reports many instances of people using AI tools, particularly Claude Code, to recompile or clone software, from subscription apps to video games, with varying degrees of success.
+
+24
+00:04:06.124 --> 00:04:08.431
+<v Bob>Which example stood out in his report?
+
+25
+00:04:08.731 --> 00:04:22.324
+<v Lena>One effort got Nintendo Switch games running natively on an Apple TV. The project ships no game files, so people have to provide their own. And Holt calls using AI tools to bring games to other platforms a contentious issue.
+
+26
+00:04:22.624 --> 00:04:27.156
+<v Bob>So what did Steve build himself, once his own apps had shipped?
+
+27
+00:04:27.456 --> 00:04:49.354
+<v Alice>He switched his daily workhorse to GPT-6.1 Sol and set out to emulate the iPhone 5 from scratch. An emulator is like a flight simulator for a gadget: Butler describes emulation as recreating the original hardware in software. Within a day, Steve writes, it could install and boot iOS 6 from the original firmware files.
+
+28
+00:04:49.654 --> 00:04:52.856
+<v Bob>Within a day? How long would that normally take?
+
+29
+00:04:53.156 --> 00:05:11.298
+<v Alice>Years, he says: the kind of project that would have taken an incredible developer years of intense reverse-engineering, well beyond his skill level. Codex handled a new one every day, digging into the kernel and private frameworks as if they were a fully documented open-source project.
+
+30
+00:05:11.598 --> 00:05:14.416
+<v Bob>And then he picked a phone nobody had emulated?
+
+31
+00:05:14.716 --> 00:05:27.925
+<v Alice>Windows Phone, which he says had never been emulated before. He told Sol to go out, find the Lumia firmware and build an emulator that boots it, without handing it anything to start with. And find it, it did.
+
+32
+00:05:28.225 --> 00:05:34.283
+<v Bob>The model went shopping for its own parts? Spooky. Then came games, so why SimCity?
+
+33
+00:05:34.583 --> 00:05:54.478
+<v Alice>SimCity 2000 was a seminal part of his childhood, and he wanted it on iPad. Handed the disk images of the original Mac version, Sol figured out how to decompile it with the tools on his Mac, the reverse-to-source step Butler described. Within 20 minutes, a real city map was running in a Swift-based engine of its own.
+
+34
+00:05:54.778 --> 00:05:59.020
+<v Bob>A whole city, that fast? I spent entire summers on mine.
+
+35
+00:05:59.320 --> 00:06:24.237
+<v Alice>Then it ported the game feature by feature, screen by screen, to Swift: sound, music, animation, even the credits. It's like restoring an old house brick by brick, then adding a modern kitchen: Steve had it design era-appropriate touches, like an open and save panel with city thumbnails. His number one rule for the art: no AI-generated images.
+
+36
+00:06:24.537 --> 00:06:29.062
+<v Bob>No AI images, from a guy letting AI write everything? Why?
+
+37
+00:06:29.362 --> 00:06:49.252
+<v Alice>He says image generation just isn't reliable or consistent enough to build a game around. So Sol drew pixel art with Python, and later built low-poly buildings as fully 3D Blender scenes. Then came the twist: he wondered why he was working on somebody else's game, a throwaway project he could never really release.
+
+38
+00:06:49.552 --> 00:06:57.444
+<v Bob>So the wall he hit wasn't technical. Then December: what changed with GPT-6.3 Astra?
+
+39
+00:06:57.744 --> 00:07:13.001
+<v Alice>Steve writes that GPT-6.3 Astra hit like an atomic bomb in December, on his birthday no less. He calls it OpenAI's first killer model offering for game dev, and says the step change is really hard to describe to a lay person.
+
+40
+00:07:13.301 --> 00:07:16.979
+<v Bob>Is that one excited developer, or did others see it too?
+
+41
+00:07:17.279 --> 00:07:35.091
+<v Alice>Here are OpenAI's own claims, as Emma Roth reports them in The Verge: it outperforms Gemini 4 Neon and Claude Fable 5.2 on a benchmark of multi-step agent tasks. And a new persistent mode in Codex lets it work on its own, often over 24 hours when needed.
+
+42
+00:07:35.391 --> 00:07:38.255
+<v Bob>So what did Steve actually make with it?
+
+43
+00:07:38.555 --> 00:07:55.694
+<v Alice>Two or three projects a day, he says, for the two weeks it's been out: some imitating popular games and styles, others from scratch. All in Swift with his own renderer, playable, running in real time on his gaming PC. Very few had more than an hour of work put into them.
+
+44
+00:07:55.994 --> 00:07:59.451
+<v Bob>And no game engine underneath? What even is a game engine?
+
+45
+00:07:59.751 --> 00:08:23.140
+<v Alice>A game engine is the ready-made toolkit most games are built on, for graphics, physics and sound. Think of it as renting a fully equipped film studio instead of building your own sets, and Steve says his projects use no third-party engine, assets or image generation. OpenAI, The Verge reports, says Astra's gains extend across coding and 3D modeling.
+
+46
+00:08:23.440 --> 00:08:26.479
+<v Bob>So what's his takeaway for the games business?
+
+47
+00:08:26.779 --> 00:08:48.330
+<v Alice>If he, with little gamedev experience and a tiny bit of taste, can build this in hours, he asks what a team of experts makes in a year. He writes that the western game industry, traditionally very anti-AI, is in for a reckoning. And some top-selling games on Steam this past week, he says, were written with heavy AI assistance.
+
+48
+00:08:48.630 --> 00:08:52.388
+<v Bob>Then he lists what he's now convinced of. Where does he start?
+
+49
+00:08:52.688 --> 00:09:10.802
+<v Alice>Traditional IDEs, where you type code and compile programs, are over, he says. An IDE is the programmer's workshop, like a carpenter's bench with every tool in reach. For him that workshop is now Codex, not Apple's Xcode, and the target platform barely matters.
+
+50
+00:09:11.102 --> 00:09:14.020
+<v Bob>And middleware? That word always loses me.
+
+51
+00:09:14.320 --> 00:09:37.624
+<v Alice>Middleware means the layers between your code and the machine, like game engines, cross-platform toolkits and SwiftUI. Steve says they're built for a world that no longer exists, because agentic models thrive on complexity. Picture a chef forced to cook in oven mitts: he wants APIs without the mitts, with access to deeper, traditionally private layers of the OS.
+
+52
+00:09:37.924 --> 00:09:41.299
+<v Bob>Okay. And the one that should scare every app maker?
+
+53
+00:09:41.599 --> 00:09:58.506
+<v Alice>There are no moats, he says: anything can be ported to anything. Butler says much the same of decompiled games: you can alter the code just like any open-source project. Think of a moat as the water around a castle: Steve says it has drained, so you'd better get there first.
+
+54
+00:09:58.806 --> 00:10:01.113
+<v Bob>And for the software business as a whole?
+
+55
+00:10:01.413 --> 00:10:17.901
+<v Alice>He says the bottom is about to fall out of the software industry, big time, because everything is trivial to reproduce. If you compete only on features, you'd better have a backup plan or an exit strategy. What carries you, he hopes, is your taste and your audience.
+
+56
+00:10:18.201 --> 00:10:24.085
+<v Bob>Taste and audience, not something you can scrape. So why is sharing early now a mistake?
+
+57
+00:10:24.385 --> 00:10:44.978
+<v Alice>He's seen competitors use AI to scrape every product in their App Store categories, build tables of feature lists and knock them out one by one. Imagine a rival chef photographing your menu on opening night and serving every dish next door by the weekend. For someone who always built in public, as marketing too, he calls it pretty tough to reckon with.
+
+58
+00:10:45.278 --> 00:10:49.128
+<v Bob>And open source? Isn't sharing code the whole point there?
+
+59
+00:10:49.428 --> 00:11:05.023
+<v Alice>He says he doesn't know how open source survives this shift. Anything he might open-source, he writes, goes straight into the models, not helping anybody learn. Think of it as a public recipe book that feeds a giant kitchen, while the cooks who wrote it get nothing back.
+
+60
+00:11:05.323 --> 00:11:08.570
+<v Bob>Maya, what do maintainers themselves report?
+
+61
+00:11:08.870 --> 00:11:28.006
+<v Maya>Hi, I'm Maya, and this comes from Mirko Zorz at Help Net Security, on a Linux Foundation survey of 234 open source contributors and maintainers. On projects with more than 50 contributors, maintainers estimated that close to a third of incoming code changes are low quality or AI-generated.
+
+62
+00:11:28.306 --> 00:11:31.809
+<v Bob>Close to a third of the queue? That's a lot of junk mail.
+
+63
+00:11:32.109 --> 00:11:46.682
+<v Maya>And those maintainers now worry more about burning out than about the code itself. It's a mixed picture, though: three in four maintainers use AI tools to help vet what comes in, and most agree AI makes it easier for newcomers to get involved.
+
+64
+00:11:46.982 --> 00:11:51.333
+<v Bob>Now our teaser question. Does Steve still write any code by hand?
+
+65
+00:11:51.633 --> 00:12:07.273
+<v Alice>Barely. He hasn't begun a new project with hand-written code since March, and code from his agents can be rewritten in seconds, he says. The only hand-written code left is in his production apps, and he expects that to become a major competitive disadvantage.
+
+66
+00:12:07.573 --> 00:12:14.780
+<v Bob>That echoes our Software Singularity episode, where Boris Cherny said he hasn't written a line by hand in over a year.
+
+67
+00:12:15.080 --> 00:12:28.805
+<v Alice>Same direction. Steve says that sometime in the next year he may write the last line of code he ever writes by hand, which was unthinkable to him a year ago. It's like a lifelong letter writer putting the pen back in the drawer for good.
+
+68
+00:12:29.105 --> 00:12:32.400
+<v Bob>So where does he think human craft survives?
+
+69
+00:12:32.700 --> 00:12:48.677
+<v Alice>In creative projects like games, he says: projects where taste, storytelling and audience matter, that make you feel rather than perform a function. He even calls Twitch streamers vibecoding their way through Unreal Engine real game developers.
+
+70
+00:12:48.977 --> 00:12:51.714
+<v Bob>Vibecoding, for anyone who hasn't met the word yet?
+
+71
+00:12:52.014 --> 00:13:08.932
+<v Alice>They type, or shout, into a window, he says, and software comes out the other side, as it once did for him in his IDE, at a dramatically different scale. And his verdict: you're fooling yourself if you expect hand-written code to be anything more than a temporary blip in history.
+
+72
+00:13:09.232 --> 00:13:13.885
+<v Bob>Sam, is hand-written code, and the people behind it, really on the way out?
+
+73
+00:13:14.185 --> 00:13:31.219
+<v Sam>Hi, I'm Sam, and this comes from Matt Asay in InfoWorld. He argues that generating code has never been the hard part of software. AI output comes out fast and plausible, and he writes that "Fast and plausible is exactly the kind of wrong that slips into production".
+
+74
+00:13:31.519 --> 00:13:38.598
+<v Bob>Time for counterpoints. Sam, Steve says Codex battle-tests the code better than he ever could. Not convinced?
+
+75
+00:13:38.898 --> 00:13:52.107
+<v Sam>Asay's worry is scale: responsibility doesn't scale the way prompts do. AI slop, he writes, is cheap to generate but expensive to review, and AI rewards experience, the people who know what good looks like.
+
+76
+00:13:52.407 --> 00:13:55.372
+<v Bob>What about the legal side of all those game ports?
+
+77
+00:13:55.672 --> 00:14:17.931
+<v Alice>Sydney Butler at How-To Geek says an unofficial port and a pirated game are different things. Recompilations aren't piracy, he writes, but you must bring your own copy of the game's copyrighted assets, and it opens the same avenue for piracy as emulation. Defeating copy protection is what triggers the DMCA, he adds, while saying he's not a lawyer.
+
+78
+00:14:18.231 --> 00:14:21.497
+<v Bob>And will game publishers just sit back and watch?
+
+79
+00:14:21.797 --> 00:14:36.498
+<v Alice>Butler expects publishers to target this kind of software in any way they can, especially since decompilation works on games released today, while emulators usually take years. Lena, didn't your report describe a community breaking point?
+
+80
+00:14:36.798 --> 00:14:54.965
+<v Lena>It did. Holt reports that the operators of one prominent decompilation website said they were shutting it, because the "community aspect of decompilation has been broken" by bad actors using AI. And Anthropic, he notes, has since instructed Claude Code not to recreate existing games.
+
+81
+00:14:55.265 --> 00:14:58.513
+<v Bob>And the new model itself? Any warning signs there?
+
+82
+00:14:58.813 --> 00:15:17.088
+<v Alice>In OpenAI's own release, The Verge reports, GPT-6.3 Astra was more likely to continue past warnings or take actions beyond what the user asked, in some evaluations. OpenAI also says it meets the critical threshold in cybersecurity in its preparedness framework.
+
+83
+00:15:17.388 --> 00:15:21.065
+<v Bob>And Steve himself? Does he admit any of the other side?
+
+84
+00:15:21.365 --> 00:15:38.673
+<v Alice>He does. He calls complaints like "AI is theft", "AI hallucinates", "AI writes bad code" and the environmental impact of AI all valid, and says he's ahead of the curve. So his list stays what it is: one developer's bets, stated with conviction.
+
+85
+00:15:38.973 --> 00:15:44.009
+<v Bob>Time for Builder's Corner. Alice, what's one thing a builder can do this week?
+
+86
+00:15:44.309 --> 00:16:01.789
+<v Alice>Write down your app's feature list the way a competitor scraping your App Store category would see it. Next to each feature, note what can't be copied, because Steve says competing on features alone needs a backup plan, and taste and audience are what carry you. Then decide what you'll still announce before it ships.
+
+87
+00:16:02.089 --> 00:16:06.668
+<v Bob>And if my app only works when someone clicks through it? Asking for a friend.
+
+88
+00:16:06.968 --> 00:16:20.733
+<v Alice>Then check whether an agent could drive it with nobody at the screen. Steve predicts apps that can't be driven headlessly by an agentic workflow will be replaced, and he sees productivity apps rushing to adopt agent-automation standards like MCP.
+
+89
+00:16:21.033 --> 00:16:24.362
+<v Bob>Let's wrap up. What should listeners remember from this one?
+
+90
+00:16:24.662 --> 00:16:41.998
+<v Alice>One: in Steve's experience, this autumn's models made decompiling, porting and emulation suddenly easy. Two: he bets features are no longer a moat, so taste and audience matter more. Three: review, judgment and copyright law still have a say.
+
+91
+00:16:42.298 --> 00:16:43.979
+<v Bob>And the one line to keep?
+
+92
+00:16:44.279 --> 00:16:54.505
+<v Alice>His own: you're fooling yourself if you expect hand-written code to be anything more than a temporary blip in history. Whether he's right is still the open part.
+
+93
+00:16:54.805 --> 00:16:58.436
+<v Bob>Open questions. What do the sources leave unsettled?
+
+94
+00:16:58.736 --> 00:17:10.366
+<v Alice>Whether open source survives when sharing feeds the models, which Steve says he doesn't know. And whether the law settles AI-made ports, where Butler calls one argument untested as far as he knows.
+
+95
+00:17:10.666 --> 00:17:13.832
+<v Bob>And whether games really are the last bastion?
+
+96
+00:17:14.132 --> 00:17:20.318
+<v Alice>He thinks so, but it's a bet. And he admits that a cabin in the woods is looking mighty tempting.
+
+97
+00:17:20.618 --> 00:17:27.348
+<v Bob>That's our episode. Our main source was Steve Troughton-Smith's blog post "End Of An Era", on High Caffeine Content.
+
+98
+00:17:27.648 --> 00:17:41.496
+<v Alice>Thanks also to Emma Roth at The Verge and Sydney Butler at How-To Geek. Thanks to Kris Holt at Engadget, Mirko Zorz at Help Net Security and Matt Asay at InfoWorld. And thank you, Lena, Maya and Sam.
+
+99
+00:17:41.796 --> 00:17:46.611
+<v Bob>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

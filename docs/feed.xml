@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Thu, 24 Dec 2026 16:35:36 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 11:34:35 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-26_end-of-an-era</guid>
+    <title>AI Coding: The Year Software Broke (Steve Troughton-Smith)</title>
+    <link>https://luongnv.com/podcast/#2026-12-26_end-of-an-era</link>
+    <description>Steve Troughton-Smith says software started to break in 2026, as AI agents ported games, emulated old phones and rebuilt SimCity for iPad.
+
+Bob and Alice unpack his bets: no moats, no middleware, open source under strain, and hand-written code as a temporary blip.
+
+Guests weigh Engadget on AI game ports, Help Net Security on open source and InfoWorld's case for engineers; The Verge and How-To Geek fill in.
+
+Sources:
+- End Of An Era, Steve Troughton-Smith (https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
+- OpenAI says GPT-6.3 Astra now natively understands video and audio, Emma Roth (https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)
+- AI is a game piracy renaissance, and it puts emulation as a whole in an awkward position, Sydney Butler (https://howtogeek.com/ai-is-a-game-piracy-renaissance-and-it-puts-emulation-as-a-whole-in-an-awkward-position)
+- Redditor uses AI to get Switch games running natively on Apple TV - Engadget, Kris Holt (https://www.engadget.com/2306727/redditor-uses-ai-to-get-switch-games-running-natively-on-apple-tv/)
+- AI slop is piling up highest on the biggest open-source projects - Help Net Security, Mirko Zorz (https://helpnetsecurity.com/2026/10/26/linux-foundation-open-source-ai-slop)
+- AI coding agents need good software engineers, Matt Asay (https://www.infoworld.com/article/4176534/ai-coding-agents-need-good-software-engineers.html)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Steve Troughton-Smith says software started to break in 2026, as AI agents ported games, emulated old phones and rebuilt SimCity for iPad.</p><p>Bob and Alice unpack his bets: no moats, no middleware, open source under strain, and hand-written code as a temporary blip.</p><p>Guests weigh Engadget on AI game ports, Help Net Security on open source and InfoWorld's case for engineers; The Verge and How-To Geek fill in.</p><p>Sources:</p><ul><li>End Of An Era, Steve Troughton-Smith: <a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era">https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era</a></li><li>OpenAI says GPT-6.3 Astra now natively understands video and audio, Emma Roth: <a href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra">https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra</a></li><li>AI is a game piracy renaissance, and it puts emulation as a whole in an awkward position, Sydney Butler: <a href="https://howtogeek.com/ai-is-a-game-piracy-renaissance-and-it-puts-emulation-as-a-whole-in-an-awkward-position">https://howtogeek.com/ai-is-a-game-piracy-renaissance-and-it-puts-emulation-as-a-whole-in-an-awkward-position</a></li><li>Redditor uses AI to get Switch games running natively on Apple TV - Engadget, Kris Holt: <a href="https://www.engadget.com/2306727/redditor-uses-ai-to-get-switch-games-running-natively-on-apple-tv/">https://www.engadget.com/2306727/redditor-uses-ai-to-get-switch-games-running-natively-on-apple-tv/</a></li><li>AI slop is piling up highest on the biggest open-source projects - Help Net Security, Mirko Zorz: <a href="https://helpnetsecurity.com/2026/10/26/linux-foundation-open-source-ai-slop">https://helpnetsecurity.com/2026/10/26/linux-foundation-open-source-ai-slop</a></li><li>AI coding agents need good software engineers, Matt Asay: <a href="https://www.infoworld.com/article/4176534/ai-coding-agents-need-good-software-engineers.html">https://www.infoworld.com/article/4176534/ai-coding-agents-need-good-software-engineers.html</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Sat, 26 Dec 2026 11:31:19 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-26_end-of-an-era.mp3?v=115c9370" length="17172460" type="audio/mpeg"/>
+    <itunes:duration>1073</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-26_end-of-an-era/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-24_cyber-is-the-new-compute</guid>
     <title>AI Security: Permission to Act Is AI's Next Bottleneck (Jaya Gupta)</title>

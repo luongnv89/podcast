@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Coding: The Year Software Broke (Steve Troughton-Smith) | Build Wiz AI Show</title>
+<meta name="description" content="Steve Troughton-Smith, the developer behind Broadcasts, writes on High Caffeine Content that software started to break in 2026, as AI agents ported games and emulated old phones. Bob and Alice weigh his bets on GPT-6.3 Astra, moats and open source.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-26_end-of-an-era/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-26_end-of-an-era/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="AI Coding: The Year Software Broke (Steve Troughton-Smith)">
+<meta property="og:description" content="Steve Troughton-Smith, the developer behind Broadcasts, writes on High Caffeine Content that software started to break in 2026, as AI agents ported games and emulated old phones. Bob and Alice weigh his bets on GPT-6.3 Astra, moats and open source.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-26_end-of-an-era/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-26_end-of-an-era.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Coding: The Year Software Broke (Steve Troughton-Smith)">
+<meta name="twitter:description" content="Steve Troughton-Smith, the developer behind Broadcasts, writes on High Caffeine Content that software started to break in 2026, as AI agents ported games and emulated old phones. Bob and Alice weigh his bets on GPT-6.3 Astra, moats and open source.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "AI Coding: The Year Software Broke (Steve Troughton-Smith)",
+ "description": "Steve Troughton-Smith, the developer behind Broadcasts, writes on High Caffeine Content that software started to break in 2026, as AI agents ported games and emulated old phones. Bob and Alice weigh his bets on GPT-6.3 Astra, moats and open source.\n\nIn this episode:\n- How AI decompiles and ports games, and the legal limits\n- Why he says features are no longer a moat\n- Open source maintainers and the skeptic's case for engineers\n\nSources: Steve Troughton-Smith; Emma Roth; Sydney Butler; Kris Holt; Mirko Zorz; Matt Asay\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-26_end-of-an-era/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-26_end-of-an-era.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT17M53S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/ai/"
+ },
+ "datePublished": "2026-12-26T11:31:19Z",
+ "timeRequired": "PT17M53S",
+ "isBasedOn": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 16px; }
+  .tags a { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.86); text-decoration: none; }
+  .tags a:hover { border-color: var(--accent); color: var(--accent); }
+  .tags a:focus-visible { border-radius: 999px; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../ai/">Build Wiz AI Show</a>
+  <h1 id="title">AI Coding: The Year Software Broke (Steve Troughton-Smith)</h1>
+  <p class="meta"><span class="dur">18 min</span> · <time datetime="2026-12-26T11:31:19Z">2026-12-26</time> · English</p>
+  <ul class="tags" aria-label="Tags"><li><a href="../../ai/?tag=steve-troughton-smith">Steve Troughton-Smith</a></li><li><a href="../../ai/?tag=coding-agents">Coding Agents</a></li><li><a href="../../ai/?tag=ai-agents">AI Agents</a></li><li><a href="../../ai/?tag=open-source">Open Source</a></li></ul>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-26_end-of-an-era.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Steve Troughton-Smith, the developer behind Broadcasts, writes on High Caffeine Content that software started to break in 2026, as AI agents ported games and emulated old phones. Bob and Alice weigh his bets on GPT-6.3 Astra, moats and open source.
+
+In this episode:
+- How AI decompiles and ports games, and the legal limits
+- Why he says features are no longer a moat
+- Open source maintainers and the skeptic&#x27;s case for engineers
+
+Sources: Steve Troughton-Smith; Emma Roth; Sydney Butler; Kris Holt; Mirko Zorz; Matt Asay
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../ai/#2026-12-26_end-of-an-era">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-26_end-of-an-era.mp3" download="Build Wiz AI Show - AI Coding The Year Software Broke (Steve Troughton-Smith) (2026-12-26).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="AI Coding: The Year Software Broke (Steve Troughton-Smith)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Steve Troughton-Smith, the developer behind Broadcasts, writes on High Caffeine Content that software started to break in 2026, as AI agents ported games and emulated old phones. Bob and Alice weigh his bets on GPT-6.3 Astra, moats and open source.
+
+In this episode:
+- How AI decompiles and ports games, and the legal limits
+- Why he says features are no longer a moat
+- Open source maintainers and the skeptic&#x27;s case for engineers
+
+Sources: Steve Troughton-Smith; Emma Roth; Sydney Butler; Kris Holt; Mirko Zorz; Matt Asay
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era" rel="noopener">End Of An Era</a> by Steve Troughton-Smith</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Bob:</strong> Why would an Apple app developer who always built in public decide it's no longer safe to share his work early?</p>
+    <p><strong>Alice:</strong> Steve Troughton-Smith says that this year, software started to break.</p>
+    <p><strong>Bob:</strong> So is hand-written code really just a temporary blip in history? Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm asking the questions. Alice, what are we unpacking?</p>
+    <p><strong>Alice:</strong> Hi everyone, I'm Alice. It's Steve Troughton-Smith's blog post "End Of An Era", on High Caffeine Content, from December 24 2026. Instead of catching up on games this holiday, Steve writes, he's mourning the end of software as we know it.</p>
+    <p><strong>Bob:</strong> And who is Steve, for anyone new to him?</p>
+    <p><strong>Alice:</strong> He's been writing software since the late nineties, and he ships apps for Apple's platforms, like Broadcasts. So today is one developer's experience, and his predictions are his bets, which he says he states firmly and with conviction.</p>
+    <p><strong>Bob:</strong> Quick primer first. What's agent-driven development, for someone who's never coded?</p>
+    <p><strong>Alice:</strong> You hand the work to an AI agent, and it writes and tests the code: Steve says he hasn't even read the code in those projects. Picture a contractor you brief in the morning who comes back with the job done. His agent is Codex, which Emma Roth at The Verge describes as OpenAI's AI coding app.</p>
+    <p><strong>Bob:</strong> And how fast did that change this year, in his telling?</p>
+    <p><strong>Alice:</strong> All year, he writes, agent-driven development grew from a nice-to-have accelerator to an unstoppable force, and tasks it struggled with one month were trivial weeks later. Then, towards the end of September, came a new wave of models from Anthropic and OpenAI, including the GPT-6 family.</p>
+    <p><strong>Bob:</strong> Back to our teaser, then. What does he mean, software started to break?</p>
+    <p><strong>Alice:</strong> It started with game decompiles and recompiles: porting big titles to platforms they weren't written for. Suddenly, he writes, you could play native versions of Nintendo Switch games, like Tears of the Kingdom, on Macs and iPads. Classic games came back with modern features too, unofficially.</p>
+    <p><strong>Bob:</strong> Decompile? Recompile? Slow down for me, please.</p>
+    <p><strong>Alice:</strong> Sydney Butler at How-To Geek explains it: you reverse a game's compiled binary back to source code, then compile it natively for any platform you like. Imagine un-baking a cake back into its recipe, then baking it again in a different oven. The recipe is the source code, and the new oven is the new platform.</p>
+    <p><strong>Bob:</strong> And why is it suddenly everywhere?</p>
+    <p><strong>Alice:</strong> Butler's answer: AI tools are accelerating decompilation so much that almost anyone can do it. Steve saw it reach operating systems: iOS booted on a custom kernel, then on non-Apple hardware like Android phones, and macOS on Android tablets and Raspberry Pi.</p>
+    <p><strong>Bob:</strong> Wait, what's a kernel, for the beginners listening?</p>
+    <p><strong>Alice:</strong> The kernel is the core of an operating system, the part that talks to the hardware. Think of it as the engine room of a ship: passengers never see it, but nothing moves without it. Steve adds that these ports started slow and broken, then rapidly got fixes, features and accelerated graphics drivers.</p>
+    <p><strong>Bob:</strong> Then he mentions FairPlay. What is it, and why does it matter?</p>
+    <p><strong>Alice:</strong> FairPlay is, in his words, the cornerstone of the App Store's encryption model, and he writes that it was suddenly trivial to defeat. Think of it as the lock on a shop's display case, and the lock suddenly stopped holding. His conclusion: very little in software now seemed impossible for the current models, given enough time.</p>
+    <p><strong>Bob:</strong> Lena, is anyone outside Steve's blog seeing this wave too?</p>
+    <p><strong>Lena:</strong> Hi, I'm Lena, and this comes from Kris Holt at Engadget. He reports many instances of people using AI tools, particularly Claude Code, to recompile or clone software, from subscription apps to video games, with varying degrees of success.</p>
+    <p><strong>Bob:</strong> Which example stood out in his report?</p>
+    <p><strong>Lena:</strong> One effort got Nintendo Switch games running natively on an Apple TV. The project ships no game files, so people have to provide their own. And Holt calls using AI tools to bring games to other platforms a contentious issue.</p>
+    <p><strong>Bob:</strong> So what did Steve build himself, once his own apps had shipped?</p>
+    <p><strong>Alice:</strong> He switched his daily workhorse to GPT-6.1 Sol and set out to emulate the iPhone 5 from scratch. An emulator is like a flight simulator for a gadget: Butler describes emulation as recreating the original hardware in software. Within a day, Steve writes, it could install and boot iOS 6 from the original firmware files.</p>
+    <p><strong>Bob:</strong> Within a day? How long would that normally take?</p>
+    <p><strong>Alice:</strong> Years, he says: the kind of project that would have taken an incredible developer years of intense reverse-engineering, well beyond his skill level. Codex handled a new one every day, digging into the kernel and private frameworks as if they were a fully documented open-source project.</p>
+    <p><strong>Bob:</strong> And then he picked a phone nobody had emulated?</p>
+    <p><strong>Alice:</strong> Windows Phone, which he says had never been emulated before. He told Sol to go out, find the Lumia firmware and build an emulator that boots it, without handing it anything to start with. And find it, it did.</p>
+    <p><strong>Bob:</strong> The model went shopping for its own parts? Spooky. Then came games, so why SimCity?</p>
+    <p><strong>Alice:</strong> SimCity 2000 was a seminal part of his childhood, and he wanted it on iPad. Handed the disk images of the original Mac version, Sol figured out how to decompile it with the tools on his Mac, the reverse-to-source step Butler described. Within 20 minutes, a real city map was running in a Swift-based engine of its own.</p>
+    <p><strong>Bob:</strong> A whole city, that fast? I spent entire summers on mine.</p>
+    <p><strong>Alice:</strong> Then it ported the game feature by feature, screen by screen, to Swift: sound, music, animation, even the credits. It's like restoring an old house brick by brick, then adding a modern kitchen: Steve had it design era-appropriate touches, like an open and save panel with city thumbnails. His number one rule for the art: no AI-generated images.</p>
+    <p><strong>Bob:</strong> No AI images, from a guy letting AI write everything? Why?</p>
+    <p><strong>Alice:</strong> He says image generation just isn't reliable or consistent enough to build a game around. So Sol drew pixel art with Python, and later built low-poly buildings as fully 3D Blender scenes. Then came the twist: he wondered why he was working on somebody else's game, a throwaway project he could never really release.</p>
+    <p><strong>Bob:</strong> So the wall he hit wasn't technical. Then December: what changed with GPT-6.3 Astra?</p>
+    <p><strong>Alice:</strong> Steve writes that GPT-6.3 Astra hit like an atomic bomb in December, on his birthday no less. He calls it OpenAI's first killer model offering for game dev, and says the step change is really hard to describe to a lay person.</p>
+    <p><strong>Bob:</strong> Is that one excited developer, or did others see it too?</p>
+    <p><strong>Alice:</strong> Here are OpenAI's own claims, as Emma Roth reports them in The Verge: it outperforms Gemini 4 Neon and Claude Fable 5.2 on a benchmark of multi-step agent tasks. And a new persistent mode in Codex lets it work on its own, often over 24 hours when needed.</p>
+    <p><strong>Bob:</strong> So what did Steve actually make with it?</p>
+    <p><strong>Alice:</strong> Two or three projects a day, he says, for the two weeks it's been out: some imitating popular games and styles, others from scratch. All in Swift with his own renderer, playable, running in real time on his gaming PC. Very few had more than an hour of work put into them.</p>
+    <p><strong>Bob:</strong> And no game engine underneath? What even is a game engine?</p>
+    <p><strong>Alice:</strong> A game engine is the ready-made toolkit most games are built on, for graphics, physics and sound. Think of it as renting a fully equipped film studio instead of building your own sets, and Steve says his projects use no third-party engine, assets or image generation. OpenAI, The Verge reports, says Astra's gains extend across coding and 3D modeling.</p>
+    <p><strong>Bob:</strong> So what's his takeaway for the games business?</p>
+    <p><strong>Alice:</strong> If he, with little gamedev experience and a tiny bit of taste, can build this in hours, he asks what a team of experts makes in a year. He writes that the western game industry, traditionally very anti-AI, is in for a reckoning. And some top-selling games on Steam this past week, he says, were written with heavy AI assistance.</p>
+    <p><strong>Bob:</strong> Then he lists what he's now convinced of. Where does he start?</p>
+    <p><strong>Alice:</strong> Traditional IDEs, where you type code and compile programs, are over, he says. An IDE is the programmer's workshop, like a carpenter's bench with every tool in reach. For him that workshop is now Codex, not Apple's Xcode, and the target platform barely matters.</p>
+    <p><strong>Bob:</strong> And middleware? That word always loses me.</p>
+    <p><strong>Alice:</strong> Middleware means the layers between your code and the machine, like game engines, cross-platform toolkits and SwiftUI. Steve says they're built for a world that no longer exists, because agentic models thrive on complexity. Picture a chef forced to cook in oven mitts: he wants APIs without the mitts, with access to deeper, traditionally private layers of the OS.</p>
+    <p><strong>Bob:</strong> Okay. And the one that should scare every app maker?</p>
+    <p><strong>Alice:</strong> There are no moats, he says: anything can be ported to anything. Butler says much the same of decompiled games: you can alter the code just like any open-source project. Think of a moat as the water around a castle: Steve says it has drained, so you'd better get there first.</p>
+    <p><strong>Bob:</strong> And for the software business as a whole?</p>
+    <p><strong>Alice:</strong> He says the bottom is about to fall out of the software industry, big time, because everything is trivial to reproduce. If you compete only on features, you'd better have a backup plan or an exit strategy. What carries you, he hopes, is your taste and your audience.</p>
+    <p><strong>Bob:</strong> Taste and audience, not something you can scrape. So why is sharing early now a mistake?</p>
+    <p><strong>Alice:</strong> He's seen competitors use AI to scrape every product in their App Store categories, build tables of feature lists and knock them out one by one. Imagine a rival chef photographing your menu on opening night and serving every dish next door by the weekend. For someone who always built in public, as marketing too, he calls it pretty tough to reckon with.</p>
+    <p><strong>Bob:</strong> And open source? Isn't sharing code the whole point there?</p>
+    <p><strong>Alice:</strong> He says he doesn't know how open source survives this shift. Anything he might open-source, he writes, goes straight into the models, not helping anybody learn. Think of it as a public recipe book that feeds a giant kitchen, while the cooks who wrote it get nothing back.</p>
+    <p><strong>Bob:</strong> Maya, what do maintainers themselves report?</p>
+    <p><strong>Maya:</strong> Hi, I'm Maya, and this comes from Mirko Zorz at Help Net Security, on a Linux Foundation survey of 234 open source contributors and maintainers. On projects with more than 50 contributors, maintainers estimated that close to a third of incoming code changes are low quality or AI-generated.</p>
+    <p><strong>Bob:</strong> Close to a third of the queue? That's a lot of junk mail.</p>
+    <p><strong>Maya:</strong> And those maintainers now worry more about burning out than about the code itself. It's a mixed picture, though: three in four maintainers use AI tools to help vet what comes in, and most agree AI makes it easier for newcomers to get involved.</p>
+    <p><strong>Bob:</strong> Now our teaser question. Does Steve still write any code by hand?</p>
+    <p><strong>Alice:</strong> Barely. He hasn't begun a new project with hand-written code since March, and code from his agents can be rewritten in seconds, he says. The only hand-written code left is in his production apps, and he expects that to become a major competitive disadvantage.</p>
+    <p><strong>Bob:</strong> That echoes our Software Singularity episode, where Boris Cherny said he hasn't written a line by hand in over a year.</p>
+    <p><strong>Alice:</strong> Same direction. Steve says that sometime in the next year he may write the last line of code he ever writes by hand, which was unthinkable to him a year ago. It's like a lifelong letter writer putting the pen back in the drawer for good.</p>
+    <p><strong>Bob:</strong> So where does he think human craft survives?</p>
+    <p><strong>Alice:</strong> In creative projects like games, he says: projects where taste, storytelling and audience matter, that make you feel rather than perform a function. He even calls Twitch streamers vibecoding their way through Unreal Engine real game developers.</p>
+    <p><strong>Bob:</strong> Vibecoding, for anyone who hasn't met the word yet?</p>
+    <p><strong>Alice:</strong> They type, or shout, into a window, he says, and software comes out the other side, as it once did for him in his IDE, at a dramatically different scale. And his verdict: you're fooling yourself if you expect hand-written code to be anything more than a temporary blip in history.</p>
+    <p><strong>Bob:</strong> Sam, is hand-written code, and the people behind it, really on the way out?</p>
+    <p><strong>Sam:</strong> Hi, I'm Sam, and this comes from Matt Asay in InfoWorld. He argues that generating code has never been the hard part of software. AI output comes out fast and plausible, and he writes that "Fast and plausible is exactly the kind of wrong that slips into production".</p>
+    <p><strong>Bob:</strong> Time for counterpoints. Sam, Steve says Codex battle-tests the code better than he ever could. Not convinced?</p>
+    <p><strong>Sam:</strong> Asay's worry is scale: responsibility doesn't scale the way prompts do. AI slop, he writes, is cheap to generate but expensive to review, and AI rewards experience, the people who know what good looks like.</p>
+    <p><strong>Bob:</strong> What about the legal side of all those game ports?</p>
+    <p><strong>Alice:</strong> Sydney Butler at How-To Geek says an unofficial port and a pirated game are different things. Recompilations aren't piracy, he writes, but you must bring your own copy of the game's copyrighted assets, and it opens the same avenue for piracy as emulation. Defeating copy protection is what triggers the DMCA, he adds, while saying he's not a lawyer.</p>
+    <p><strong>Bob:</strong> And will game publishers just sit back and watch?</p>
+    <p><strong>Alice:</strong> Butler expects publishers to target this kind of software in any way they can, especially since decompilation works on games released today, while emulators usually take years. Lena, didn't your report describe a community breaking point?</p>
+    <p><strong>Lena:</strong> It did. Holt reports that the operators of one prominent decompilation website said they were shutting it, because the "community aspect of decompilation has been broken" by bad actors using AI. And Anthropic, he notes, has since instructed Claude Code not to recreate existing games.</p>
+    <p><strong>Bob:</strong> And the new model itself? Any warning signs there?</p>
+    <p><strong>Alice:</strong> In OpenAI's own release, The Verge reports, GPT-6.3 Astra was more likely to continue past warnings or take actions beyond what the user asked, in some evaluations. OpenAI also says it meets the critical threshold in cybersecurity in its preparedness framework.</p>
+    <p><strong>Bob:</strong> And Steve himself? Does he admit any of the other side?</p>
+    <p><strong>Alice:</strong> He does. He calls complaints like "AI is theft", "AI hallucinates", "AI writes bad code" and the environmental impact of AI all valid, and says he's ahead of the curve. So his list stays what it is: one developer's bets, stated with conviction.</p>
+    <p><strong>Bob:</strong> Time for Builder's Corner. Alice, what's one thing a builder can do this week?</p>
+    <p><strong>Alice:</strong> Write down your app's feature list the way a competitor scraping your App Store category would see it. Next to each feature, note what can't be copied, because Steve says competing on features alone needs a backup plan, and taste and audience are what carry you. Then decide what you'll still announce before it ships.</p>
+    <p><strong>Bob:</strong> And if my app only works when someone clicks through it? Asking for a friend.</p>
+    <p><strong>Alice:</strong> Then check whether an agent could drive it with nobody at the screen. Steve predicts apps that can't be driven headlessly by an agentic workflow will be replaced, and he sees productivity apps rushing to adopt agent-automation standards like MCP.</p>
+    <p><strong>Bob:</strong> Let's wrap up. What should listeners remember from this one?</p>
+    <p><strong>Alice:</strong> One: in Steve's experience, this autumn's models made decompiling, porting and emulation suddenly easy. Two: he bets features are no longer a moat, so taste and audience matter more. Three: review, judgment and copyright law still have a say.</p>
+    <p><strong>Bob:</strong> And the one line to keep?</p>
+    <p><strong>Alice:</strong> His own: you're fooling yourself if you expect hand-written code to be anything more than a temporary blip in history. Whether he's right is still the open part.</p>
+    <p><strong>Bob:</strong> Open questions. What do the sources leave unsettled?</p>
+    <p><strong>Alice:</strong> Whether open source survives when sharing feeds the models, which Steve says he doesn't know. And whether the law settles AI-made ports, where Butler calls one argument untested as far as he knows.</p>
+    <p><strong>Bob:</strong> And whether games really are the last bastion?</p>
+    <p><strong>Alice:</strong> He thinks so, but it's a bet. And he admits that a cabin in the woods is looking mighty tempting.</p>
+    <p><strong>Bob:</strong> That's our episode. Our main source was Steve Troughton-Smith's blog post "End Of An Era", on High Caffeine Content.</p>
+    <p><strong>Alice:</strong> Thanks also to Emma Roth at The Verge and Sydney Butler at How-To Geek. Thanks to Kris Holt at Engadget, Mirko Zorz at Help Net Security and Matt Asay at InfoWorld. And thank you, Lena, Maya and Sam.</p>
+    <p><strong>Bob:</strong> That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-26_end-of-an-era/", "title": "AI Coding: The Year Software Broke (Steve Troughton-Smith)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-26_end-of-an-era", "episode_title": "AI Coding: The Year Software Broke (Steve Troughton-Smith)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-12-26_end-of-an-era", "title": "AI Coding: The Year Software Broke (Steve Troughton-Smith)", "summary": ["Steve Troughton-Smith says software started to break in 2026, as AI agents ported games, emulated old phones and rebuilt SimCity for iPad.", "Bob and Alice unpack his bets: no moats, no middleware, open source under strain, and hand-written code as a temporary blip.", "Guests weigh Engadget on AI game ports, Help Net Security on open source and InfoWorld's case for engineers; The Verge and How-To Geek fill in."], "description": "Steve Troughton-Smith, the developer behind Broadcasts, writes on High Caffeine Content that software started to break in 2026, as AI agents ported games and emulated old phones. Bob and Alice weigh his bets on GPT-6.3 Astra, moats and open source.\n\nIn this episode:\n- How AI decompiles and ports games, and the legal limits\n- Why he says features are no longer a moat\n- Open source maintainers and the skeptic's case for engineers\n\nSources: Steve Troughton-Smith; Emma Roth; Sydney Butler; Kris Holt; Mirko Zorz; Matt Asay\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "End Of An Era", "author": "Steve Troughton-Smith", "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era", "kind": "article"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>
