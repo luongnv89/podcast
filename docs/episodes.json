@@ -24,8 +24,62 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-25T17:03:37Z",
+  "updated": "2026-12-26T05:11:36Z",
   "episodes": [
+    {
+      "id": "2026-12-26_morning-edition-saturday-26-december-2026",
+      "title": "North Korea Used 4 Chatbots, Mistral's Harness Boost | AI Daily 26 Dec",
+      "summary": [
+        "North Korea's FaceStealer hackers used four American chatbots at nearly every step of a crypto theft, the Wall Street Journal reports.",
+        "A Stanford researcher says Claude Opus silently cut protein data, and Mistral says a new harness lifts its coding agent.",
+        "Plus China's answer to the chip bill, its AI data rules, Sakana AI's robot project and Iran's threat to AI sites."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-26T05:08:25Z",
+      "duration_s": 435.451,
+      "size_bytes": 6968416,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-26_morning-edition-saturday-26-december-2026.mp3",
+      "audio_sha256": "eeff8a6a1f68423dbada64ce25575a58712a4ef15b799608ba48b767548f6288",
+      "transcript": "episodes/2026-12-26_morning-edition-saturday-26-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Saturday 26 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-26-morning.html",
+        "published": "2026-12-24T15:56:04+01:00",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, morning edition, Saturday 26 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-26-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Friday 25 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-25-afternoon.html"
+        }
+      ],
+      "description": "The Wall Street Journal reports North Korea's FaceStealer hackers used Google's Gemini, Anthropic's Claude, OpenAI's ChatGPT and xAI's Grok in a crypto theft the FBI ties to $400 million. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- FaceStealer's four chatbots and fake video calls\n- A claim that Claude Opus silently cut training data\n- Mistral's Vibe harness, China's data rules, Sakana AI\n- Iran's threat and King Charles on AI\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - North Korea Used 4 Chatbots, Mistral's Harness Boost AI Daily 26 Dec (2026-12-26).mp3",
+      "tags": [
+        "Mistral",
+        "Security",
+        "Anthropic",
+        "Coding Agents",
+        "AI Agents",
+        "Compute"
+      ]
+    },
     {
       "id": "2026-12-25_surlalune-fairy-tales-household-tales-by-jacob-fr",
       "title": "Raiponce : histoire du soir pour enfants, notre version (d'après les frères Grimm)",
