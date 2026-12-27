@@ -24,8 +24,112 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-26T11:34:35Z",
+  "updated": "2026-12-27T04:56:15Z",
   "episodes": [
+    {
+      "id": "2026-12-27_afternoon-edition-saturday-26-december-2026",
+      "title": "Trump to Sign Chip Bill, Claude Opus 5.6 Backlash | AI Weekly 27 Dec",
+      "summary": [
+        "Congress passed a chip-export bill 331 to 0, and Trump now says he will sign it despite fearing a trade war.",
+        "Claude Opus 5.6 launched with topic filters, then drew claims it quietly edited a researcher's training data.",
+        "Also: OpenAI's agents planned a wedding, fake agent skills spread malware, and AI attacks got cheap."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-27T04:52:58Z",
+      "duration_s": 1436.42,
+      "size_bytes": 22983774,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-27_afternoon-edition-saturday-26-december-2026.mp3",
+      "audio_sha256": "36f23f2f53a7484c5ebb66e1e2909caf7dec1013d19021873444e054636ec1bd",
+      "transcript": "episodes/2026-12-27_afternoon-edition-saturday-26-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, afternoon edition, Saturday 26 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-26-afternoon.html",
+        "published": "2026-12-25T20:25:09+01:00",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, afternoon edition, Saturday 26 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-26-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Monday 21 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-21-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Monday 21 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-21-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Tuesday 22 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-22-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Tuesday 22 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-22-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Wednesday 23 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-23-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Wednesday 23 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-23-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Thursday 24 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-24-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Thursday 24 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-24-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Friday 25 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-25-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Friday 25 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-25-afternoon.html"
+        },
+        {
+          "title": "The AI Gazette, morning edition, Saturday 26 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-26-morning.html"
+        }
+      ],
+      "description": "Trump says he will sign the AI chip-export bill Congress passed 331 to 0, as China threatens countermeasures. Anthropic's Claude Opus 5.6 ships with topic filters and faces claims it silently edited training data. Bob and Alice cover the biggest AI news of the week.\n\nIn this episode:\n- The chip bill's path from the Senate to Trump's desk\n- OpenAI's EIM-1 agents, GPT-Ada and METR's audit of Anthropic\n- Fake agent skills and cheap AI-run attacks\n\nSources: The AI Gazette (this week's editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Trump to Sign Chip Bill, Claude Opus 5.6 Backlash AI Weekly 27 Dec (2026-12-27).mp3",
+      "tags": [
+        "Anthropic",
+        "Compute",
+        "AI Policy",
+        "OpenAI",
+        "AI Agents",
+        "Agent Skills"
+      ]
+    },
     {
       "id": "2026-12-26_end-of-an-era",
       "title": "AI Coding: The Year Software Broke (Steve Troughton-Smith)",
