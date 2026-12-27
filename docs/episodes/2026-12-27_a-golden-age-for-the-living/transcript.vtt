@@ -1,0 +1,393 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.606
+<v Bob>Why did Gutenberg, the man who pioneered printing in Europe, go broke?
+
+2
+00:00:04.906 --> 00:00:11.010
+<v Alice>Satya Nadella sees a lesson in that for AI: shorten the lag from invention to impact.
+
+3
+00:00:11.310 --> 00:00:15.661
+<v Bob>So will the people living through AI's golden age actually be better off?
+
+4
+00:00:19.961 --> 00:00:30.024
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm asking the questions. Alice, what are we unpacking?
+
+5
+00:00:30.324 --> 00:00:48.124
+<v Alice>I'm Alice, and it's Satya Nadella's X article, "A Golden Age for the Living". He's been reading Ada Palmer's book, "Inventing the Renaissance: The Myth of a Golden Age". It has him reflecting on how the age of AI will be remembered and, "more importantly, how it is being lived".
+
+6
+00:00:48.424 --> 00:00:53.465
+<v Bob>History lessons as an AI playbook. So whose claims are whose today?
+
+7
+00:00:53.765 --> 00:01:07.276
+<v Alice>The history is Palmer's, as Satya relays it: he says he's drawn extensively on her book for the historical examples. The lessons are his own views. And he admits his own account of this AI moment changes by the day.
+
+8
+00:01:07.576 --> 00:01:12.565
+<v Bob>Quick primer first. What was the Renaissance, for anyone who skipped history class?
+
+9
+00:01:12.865 --> 00:01:31.014
+<v Alice>Renaissance literally means rebirth, as Kay Daly notes in her review of Palmer's book for the Chicago Review of Books. Palmer's book paints Europe between the fourteenth and seventeenth centuries. And the popular picture, Daly writes, is a bolt of lightning flashing across Europe after the so-called Dark Ages.
+
+10
+00:01:31.314 --> 00:01:34.353
+<v Bob>And Palmer thinks that lightning bolt picture is wrong?
+
+11
+00:01:34.653 --> 00:01:54.206
+<v Alice>Daly says Palmer asks what the Renaissance X-Factor was, the one thing that set it apart, and there isn't one: there are as many X-Factors as people looking for one. Palmer writes, "No matter how mythical golden ages are, they're incredibly useful to later regimes and people who want to make glorifying claims about themselves".
+
+12
+00:01:54.506 --> 00:01:57.545
+<v Bob>So where does Satya start? With a letter, right?
+
+13
+00:01:57.845 --> 00:02:10.833
+<v Alice>Yes. Palmer recounts how, in 1506, a friend wrote to Machiavelli, urging him to keep writing his history of the decade they had just lived through. The point was that those who came after would know how bad it had been.
+
+14
+00:02:11.133 --> 00:02:14.892
+<v Bob>Machiavelli, for anyone who only knows the name as an insult?
+
+15
+00:02:15.192 --> 00:02:35.900
+<v Alice>Daly's review sums up the debate: was he a godless monster, or the first modern political thinker? Palmer asks us to consider the man first, enduring decades of constant war and plague. And here's the twist Satya points out: that awful decade was the decade of Michelangelo's David and Leonardo's Mona Lisa.
+
+16
+00:02:36.200 --> 00:02:40.469
+<v Bob>Wait, the Mona Lisa decade was a bad time to be alive?
+
+17
+00:02:40.769 --> 00:02:59.984
+<v Alice>Plague kept returning, and wars kept getting bloodier. In Palmer's words, "a time that left us golden treasures was not necessarily a golden time to be alive". Think of it as a holiday photo album: every picture looks golden because nobody photographs the rain, and the masterpieces are those pictures.
+
+18
+00:03:00.284 --> 00:03:04.124
+<v Bob>And Petrarch? He's the one who supposedly got all this started.
+
+19
+00:03:04.424 --> 00:03:24.099
+<v Alice>Petrarch was the fourteenth-century poet who helped set the Renaissance movement in motion, and Daly calls him the virtual godfather of the Renaissance. Yet he wrote of his own age, "My fate is to live amid varied and confusing storms". He hoped for a better age, once "the darkness has been dispersed".
+
+20
+00:03:24.399 --> 00:03:28.432
+<v Bob>So the man credited with starting the Renaissance thought he lived in the dark?
+
+21
+00:03:28.732 --> 00:03:47.059
+<v Alice>Exactly, and Satya draws the line to today. Palmer writes that whether it looked like a golden age very much depended on whose account you read. Satya says the scaling laws often feel like they're handing us superpowers, yet he sometimes catches himself wondering whether any of this will actually leave people better off.
+
+22
+00:03:47.359 --> 00:03:52.175
+<v Bob>So what good is an AI Mona Lisa, if people still write letters like that one?
+
+23
+00:03:52.475 --> 00:04:04.871
+<v Alice>That's his question, almost word for word. His answer: our ambition should be not simply to create things that future generations marvel at, but to improve the lives of the people who are here now.
+
+24
+00:04:05.171 --> 00:04:09.603
+<v Bob>Lesson one, and back to our teaser. Why did Gutenberg go broke?
+
+25
+00:04:09.903 --> 00:04:28.837
+<v Alice>Gutenberg pioneered printing with movable metal type in Europe. Think of it as a stamp set instead of a pen: once the letters are set, copies come cheap. In her conversation with Dwarkesh Patel, which Satya recommends, Palmer says he figured out how to produce 300 copies of a book for the cost of one.
+
+26
+00:04:29.137 --> 00:04:33.325
+<v Bob>Cheap copies sound like a gold mine. So what went wrong?
+
+27
+00:04:33.625 --> 00:04:51.692
+<v Alice>Palmer says printed books were a mass-produced commodity in a world without distribution networks for them. You print 300 Bibles and sell seven in your small landlocked German town, where only priests were allowed to read the Bible. So Gutenberg goes bankrupt, and so does the bank that seized his press.
+
+28
+00:04:51.992 --> 00:04:56.726
+<v Bob>So 300 Bibles and seven buyers. That's a storage problem!
+
+29
+00:04:57.026 --> 00:05:17.513
+<v Alice>Then his apprentices fled to Venice, which Palmer calls the airport hub of the Mediterranean. Printers there could give ten Bibles to each of thirty ships' captains going to thirty different cities, and later came book fairs like Frankfurt's. It's like baking a mountain of bread in a tiny village: the oven was never the problem, the delivery van was.
+
+30
+00:05:17.813 --> 00:05:21.148
+<v Bob>And how long did that fix take, in Satya's telling?
+
+31
+00:05:21.448 --> 00:05:35.853
+<v Alice>As Palmer explains, he writes, the economics of printing only began to work decades later, once printers found ways to reach readers scattered across Europe. That's the lag he wants to shorten: from invention to impact.
+
+32
+00:05:36.153 --> 00:05:39.784
+<v Bob>Maya, does the data show printing paying off once it spread?
+
+33
+00:05:40.084 --> 00:06:01.249
+<v Maya>Hi, I'm Maya, and this comes from Jeremiah Dittmar, in a column for CEPR on the impact of the printing press. He notes that economists have struggled to find the printing revolution in aggregate productivity, a puzzle like the famous Solow paradox for computers. But cities that got presses early grew far faster than similar cities without them.
+
+34
+00:06:01.549 --> 00:06:05.052
+<v Bob>Hold on. Why didn't every city just get a press?
+
+35
+00:06:05.352 --> 00:06:25.815
+<v Maya>The key know-how, the metal alloys and how to cast the type, was a trade secret, and the first known blueprint manual was only printed in 1540. Most early printers had trained with Gutenberg and his partners in Mainz, or with their apprentices. Imagine a family recipe passed only from cook to cook: it travels exactly as far as the cooks do.
+
+36
+00:06:26.115 --> 00:06:30.015
+<v Bob>Theo, did a newer invention hit the same kind of lag?
+
+37
+00:06:30.315 --> 00:06:48.939
+<v Theo>Hi, I'm Theo, and this is from Tim Harford at BBC News, on why electricity didn't immediately change manufacturing. Edison built generating stations in 1881, yet by 1900 less than 5 percent of mechanical drive power in American factories came from electric motors. The age of steam lingered.
+
+38
+00:06:49.239 --> 00:06:52.917
+<v Bob>Why would anyone cling to steam? Nostalgia for the soot?
+
+39
+00:06:53.217 --> 00:07:15.770
+<v Theo>Because, Harford writes, you couldn't just rip out the steam engine and drop in a motor: you needed to change everything, the architecture and the production process. It's like buying a dishwasher and still washing every plate by hand next to it. Come the 1920s, productivity soared, and economic historian Paul David credits manufacturers finally figuring out a technology nearly 50 years old.
+
+40
+00:07:16.070 --> 00:07:20.294
+<v Bob>So, Alice, where does Satya think AI stands on that lag?
+
+41
+00:07:20.594 --> 00:07:36.525
+<v Alice>He thinks we have an opportunity to compress it. Unlike Gutenberg, he writes, we inherit the distribution: the cloud, the PC, the phone. What we have to rethink is how work gets done, much like Harford's factories had to do things differently.
+
+42
+00:07:36.825 --> 00:07:40.119
+<v Bob>So what are AI's shipping routes and book fairs, then?
+
+43
+00:07:40.419 --> 00:08:04.477
+<v Alice>The skills to use AI well, he says, and products that give us agency to change work artifacts and workflows and reorganize our firms and economy. He calls it two frontiers: building intelligence, and building with intelligence. Think of a power plant and the wiring in every home: how quickly we advance the second, he writes, will determine how widely the benefits of the first are felt.
+
+44
+00:08:04.777 --> 00:08:09.720
+<v Bob>Lesson two is outcomes over benchmarks. Where's the Renaissance in that?
+
+45
+00:08:10.020 --> 00:08:28.215
+<v Alice>Petrarch and his friends believed the classical education that had shaped Cicero, whose works and letters Petrarch read, could produce rulers who put the public good first. Palmer calls that hope becoming "virtuous by osmosis". So Europe invested in manuscripts, libraries and tutors.
+
+46
+00:08:28.515 --> 00:08:32.002
+<v Bob>Osmosis? Like sleeping with a textbook under your pillow?
+
+47
+00:08:32.302 --> 00:08:47.887
+<v Alice>Pretty much! Imagine leaving cookbooks all over the house and expecting your kids to turn into kind chefs. Among that education's beneficiaries was Cesare Borgia, who grew up reading Cicero and Plato but became one of the most ruthless figures of the Renaissance.
+
+48
+00:08:48.187 --> 00:08:52.027
+<v Bob>And today's version of osmosis is what, exactly?
+
+49
+00:08:52.327 --> 00:09:10.348
+<v Alice>The belief, Satya writes, that pouring fortunes into more capable models alone will produce better societies. His verdict: "It won't!" So he wants progress measured not just against model benchmarks of intelligence, but against the real challenges facing people and planet.
+
+50
+00:09:10.648 --> 00:09:13.594
+<v Bob>And benchmarks, for the non-engineers listening?
+
+51
+00:09:13.894 --> 00:09:26.464
+<v Alice>Here's an image, not a definition: it's like judging a doctor only by exam grades instead of by whether patients get well. The exam is the benchmark; the patient getting well is the outcome Satya cares about.
+
+52
+00:09:26.764 --> 00:09:31.162
+<v Bob>Sam, does anyone check whether AI actually reaches ordinary workers?
+
+53
+00:09:31.462 --> 00:09:54.689
+<v Sam>Hi, I'm Sam, and this comes from Peter Dizikes in MIT Technology Review, on Nobel laureate Daron Acemoglu. Acemoglu says "we currently have the wrong direction for AI", using it too much for automation and not enough for giving workers expertise and information. And whether the advances benefit workers themselves, Dizikes writes, is far from guaranteed.
+
+54
+00:09:54.989 --> 00:09:59.386
+<v Bob>Lesson three: keep authority with people. Who were the condottieri?
+
+55
+00:09:59.686 --> 00:10:19.568
+<v Alice>Mercenary captains, Satya writes, whom Renaissance city-states hired to sell their skill by contract. Machiavelli warned such forces were dangerous because their loyalty was never guaranteed, and Francesco Sforza was hired to defend Milan and ended up ruling it. Picture a bodyguard you hire for the house who ends up owning it.
+
+56
+00:10:19.868 --> 00:10:23.116
+<v Bob>So the hired help takes over. What's the AI version?
+
+57
+00:10:23.416 --> 00:10:39.526
+<v Alice>Treat models and agents as insider risks, he says, because any sufficiently capable actor with access to important systems can make mistakes or be compromised. So separate the supply of intelligence from the authority over it, with controls that sit outside the model.
+
+58
+00:10:39.826 --> 00:10:43.202
+<v Bob>Okay, but what does that look like on a Monday morning?
+
+59
+00:10:43.502 --> 00:11:07.095
+<v Alice>Every agent gets its own identity, access limited to what the task requires, a human-readable record of what it did, and an emergency brake anyone authorized can pull. Think of it as a house-sitter: a key to the front door but not the safe, a logbook, and the key comes back whenever you ask. As Satya puts it, we can't outsource responsibility for what intelligence does on our behalf.
+
+60
+00:11:07.395 --> 00:11:12.303
+<v Bob>Lesson four: institutions that learn. What does print teach us there?
+
+61
+00:11:12.603 --> 00:11:38.042
+<v Alice>Satya calls print the general-purpose technology of its time, and it brought its own anxieties, many of them justified. Palmer tells Dwarkesh Patel something similar about today: the personal computer, the internet, the cell phone and generative AI are all deeper penetration of one tech revolution, the computer. One response to print was to restrict knowledge, as the Church did with its Index of Prohibited Books.
+
+62
+00:11:38.342 --> 00:11:40.057
+<v Bob>And what was the other response?
+
+63
+00:11:40.357 --> 00:12:03.921
+<v Alice>Francis Bacon encouraged people to test ideas and share what they found so others could build on them. Palmer describes how his ideas helped inspire the founding of the Royal Society in London in 1660, whose members conducted experiments, debated the results and shared their findings. A few years later it adopted the motto "Nullius in verba": "Take nobody's word for it".
+
+64
+00:12:04.221 --> 00:12:08.235
+<v Bob>Take nobody's word for it. A fact-checker after my own heart!
+
+65
+00:12:08.535 --> 00:12:31.316
+<v Alice>Satya says we can't govern by prophecy or panic, and points to five steps laid out earlier this month, including one on applying the lessons from AI incidents. It's like a team watching the match replay together: not to blame anyone, but to fix the next play. We need institutions, he writes, whose capacity to learn grows alongside the capabilities of the technology.
+
+66
+00:12:31.616 --> 00:12:34.655
+<v Bob>Does Palmer have her own image for that kind of preparing?
+
+67
+00:12:34.955 --> 00:12:57.875
+<v Alice>Daly's review describes Palmer's metaphor of the flood: war, economic collapse and plague will come, and no single person can defeat them. But the wise leader, state and society know the flood is inevitable, so they dig channels to divert and direct its force. Picture a town digging those channels before the rain: that's the institution that learns.
+
+68
+00:12:58.175 --> 00:13:01.980
+<v Bob>Lesson five crosses borders. What happened in Naples?
+
+69
+00:13:02.280 --> 00:13:22.732
+<v Alice>In 1479, Lorenzo de' Medici traveled to Naples to negotiate with the very king who had been waging war against Florence. The king's daughter-in-law, Ippolita Maria Sforza, Francesco's daughter, helped make those negotiations possible. Palmer credits her with helping preserve a fragile peace among the Italian states.
+
+70
+00:13:23.032 --> 00:13:26.810
+<v Bob>So a peace deal nobody remembers, because nothing happened?
+
+71
+00:13:27.110 --> 00:13:47.348
+<v Alice>Exactly: Satya writes that the value of diplomacy is often measured in what never happens. It's like brushing your teeth: success is the toothache you never get. Even as nations compete on AI, he says, we need to keep talking about cross-border risks before a crisis forces us to, as with aviation and incident data.
+
+72
+00:13:47.648 --> 00:13:51.151
+<v Bob>And he closes on a carnival song? My kind of history lesson.
+
+73
+00:13:51.451 --> 00:14:09.728
+<v Alice>Around 1490, Medici wrote a carnival song still quoted today: "Whoever would be happy, be happy now. Of tomorrow there is no certainty". Medici's answer to an uncertain tomorrow, Satya writes, was to seize today, and ours should be to give people more say over their tomorrows.
+
+74
+00:14:10.028 --> 00:14:16.004
+<v Bob>Time for counterpoints. Sam, Satya wants to compress the lag. Would Acemoglu agree?
+
+75
+00:14:16.304 --> 00:14:34.126
+<v Sam>Not quite. Acemoglu expects AI to increase GDP by 1.1 to 1.6 percent over the next 10 years, mostly through office jobs that he puts at about 5 percent of the economy. He and his colleagues think it may be best to adopt AI more slowly than market fundamentalists might like.
+
+76
+00:14:34.426 --> 00:14:37.929
+<v Bob>Slower? That's the opposite of Satya's first lesson.
+
+77
+00:14:38.229 --> 00:14:52.802
+<v Sam>He blames the hype: "I think that hype is making us invest badly in terms of the technology". And his warning image is a car: "It's very difficult, if you're driving 200 miles an hour, to make a 180-degree turn".
+
+78
+00:14:53.102 --> 00:14:56.988
+<v Bob>Theo, does Harford's history back Satya's optimism or not?
+
+79
+00:14:57.288 --> 00:15:13.851
+<v Theo>Partly both. Harford writes that many companies invested in computers for little or no reward, and the difference was whether they had been willing to reorganise. And he ends on this: changing everything takes time and imagination and courage, and sometimes just a lot of hard work.
+
+80
+00:15:14.151 --> 00:15:18.212
+<v Bob>So inheriting the cloud and the phone doesn't make the hard part go away?
+
+81
+00:15:18.512 --> 00:15:31.177
+<v Alice>Right, and Satya says as much: the distribution is inherited, but how work gets done still has to be rethought. In Harford's story, that rethinking is exactly where factory owners hesitated.
+
+82
+00:15:31.477 --> 00:15:35.061
+<v Bob>And Palmer herself? Would she sign up for lessons from history?
+
+83
+00:15:35.361 --> 00:15:54.343
+<v Alice>Daly's review is a useful caution: there are as many Renaissance X-Factors as people looking for one, so a lesson says something about who draws it. Dwarkesh Patel takes a similar lesson from their talk: it's just really hard to shape history in the specific way you want. And Satya admits we won't get everything right the first time.
+
+84
+00:15:54.643 --> 00:15:59.760
+<v Bob>Time for Builder's Corner. Alice, what's one thing a builder can do this week?
+
+85
+00:16:00.060 --> 00:16:21.952
+<v Alice>Pick one workflow your users do today, and instead of bolting AI onto it, sketch how the work artifact itself would change. That's Satya's point about products that give people agency to change work artifacts and workflows, and Harford's factories had to rebuild rather than just swap the motor. Then judge it by an outcome for a real person, not a benchmark score.
+
+86
+00:16:22.252 --> 00:16:26.092
+<v Bob>And if that new workflow runs on an agent? Asking for my inbox.
+
+87
+00:16:26.392 --> 00:16:37.966
+<v Alice>Then give it its own identity, only the access the task requires, a human-readable record of what it did, and an emergency brake anyone authorized can pull. That's straight from Satya's list.
+
+88
+00:16:38.266 --> 00:16:41.688
+<v Bob>Let's wrap up. What should listeners remember from this one?
+
+89
+00:16:41.988 --> 00:17:04.994
+<v Alice>One: in Palmer's history, as Satya relays it, golden treasures don't mean a golden time to be alive. Two: Gutenberg's press needed distribution before it paid off, and Satya argues AI inherits that distribution but must still change how work gets done. Three: measure outcomes, keep authority with people, and build institutions that learn.
+
+90
+00:17:05.294 --> 00:17:08.113
+<v Bob>And the one line to keep, for the fridge door?
+
+91
+00:17:08.413 --> 00:17:14.168
+<v Alice>His closing one: golden ages feel golden to the people who have agency in them.
+
+92
+00:17:14.468 --> 00:17:17.971
+<v Bob>Open questions. What do the sources leave unsettled?
+
+93
+00:17:18.271 --> 00:17:31.179
+<v Alice>Whether the lag can really be compressed, when Harford's factories took until the 1920s to make a technology nearly 50 years old pay off. And whether the benefits reach workers at all, the doubt Sam raised.
+
+94
+00:17:31.479 --> 00:17:34.189
+<v Bob>And Satya's own question from the very start?
+
+95
+00:17:34.489 --> 00:17:42.671
+<v Alice>Whether any of this will actually leave people better off. He says he sometimes catches himself wondering, and that's an honest place to leave it.
+
+96
+00:17:42.971 --> 00:17:52.047
+<v Bob>That's our episode. Our main source was Satya Nadella's X article, "A Golden Age for the Living", which draws on Ada Palmer's book "Inventing the Renaissance".
+
+97
+00:17:52.347 --> 00:18:10.148
+<v Alice>Thanks also to Dwarkesh Patel for his conversation with Ada Palmer, and to Kay Daly at the Chicago Review of Books. Thanks to Jeremiah Dittmar at CEPR, Tim Harford at BBC News and Peter Dizikes at MIT Technology Review. And thank you, Maya, Theo and Sam.
+
+98
+00:18:10.448 --> 00:18:15.100
+<v Bob>That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

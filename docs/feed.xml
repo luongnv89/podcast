@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Sat, 26 Dec 2026 11:34:35 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 20:05:30 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,33 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-27_a-golden-age-for-the-living</guid>
+    <title>AI and the Renaissance: Shortening Invention to Impact (Satya Nadella)</title>
+    <link>https://luongnv.com/podcast/#2026-12-27_a-golden-age-for-the-living</link>
+    <description>Why Gutenberg went broke, and Satya Nadella's lesson for AI.
+
+Palmer's Renaissance history, as he relays it: shorten invention to impact.
+
+Plus Harford on electricity and Acemoglu on going slower.
+
+Sources:
+- A Golden Age for the Living, Satya Nadella (@satyanadella) (https://x.com/satyanadella/status/2137211713187713495)
+- Ada Palmer – Why Leonardo was a saboteur, Gutenberg went broke, and Florence was weird, Dwarkesh Patel (https://www.dwarkesh.com/p/ada-palmer)
+- Diverting the Flood of History: Ada Palmer’s “Inventing the Renaissance” - Chicago Review of Books, Kay Daly (https://chireviewofbooks.com/2025/03/25/inventing-the-renaissance/)
+- Information technology and economic change: The impact of the printing press, Jeremiah Dittmar (https://cepr.org/voxeu/columns/information-technology-and-economic-change-impact-printing-press)
+- Why didn't electricity immediately change manufacturing?, Tim Harford (https://bbc.co.uk/news/business-40673694)
+- A Nobel laureate on the economics of artificial intelligence, Peter Dizikes (https://www.technologyreview.com/2025/02/25/1111207/a-nobel-laureate-on-the-economics-of-artificial-intelligence/)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Why Gutenberg went broke, and Satya Nadella's lesson for AI.</p><p>Palmer's Renaissance history, as he relays it: shorten invention to impact.</p><p>Plus Harford on electricity and Acemoglu on going slower.</p><p>Sources:</p><ul><li>A Golden Age for the Living, Satya Nadella (@satyanadella): <a href="https://x.com/satyanadella/status/2137211713187713495">https://x.com/satyanadella/status/2137211713187713495</a></li><li>Ada Palmer – Why Leonardo was a saboteur, Gutenberg went broke, and Florence was weird, Dwarkesh Patel: <a href="https://www.dwarkesh.com/p/ada-palmer">https://www.dwarkesh.com/p/ada-palmer</a></li><li>Diverting the Flood of History: Ada Palmer’s “Inventing the Renaissance” - Chicago Review of Books, Kay Daly: <a href="https://chireviewofbooks.com/2025/03/25/inventing-the-renaissance/">https://chireviewofbooks.com/2025/03/25/inventing-the-renaissance/</a></li><li>Information technology and economic change: The impact of the printing press, Jeremiah Dittmar: <a href="https://cepr.org/voxeu/columns/information-technology-and-economic-change-impact-printing-press">https://cepr.org/voxeu/columns/information-technology-and-economic-change-impact-printing-press</a></li><li>Why didn't electricity immediately change manufacturing?, Tim Harford: <a href="https://bbc.co.uk/news/business-40673694">https://bbc.co.uk/news/business-40673694</a></li><li>A Nobel laureate on the economics of artificial intelligence, Peter Dizikes: <a href="https://www.technologyreview.com/2025/02/25/1111207/a-nobel-laureate-on-the-economics-of-artificial-intelligence/">https://www.technologyreview.com/2025/02/25/1111207/a-nobel-laureate-on-the-economics-of-artificial-intelligence/</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Sun, 27 Dec 2026 20:02:14 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-27_a-golden-age-for-the-living.mp3?v=1eb02b06" length="17628465" type="audio/mpeg"/>
+    <itunes:duration>1102</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-27_a-golden-age-for-the-living/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-26_end-of-an-era</guid>
     <title>AI Coding: The Year Software Broke (Steve Troughton-Smith)</title>

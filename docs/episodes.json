@@ -24,8 +24,98 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-27T04:56:15Z",
+  "updated": "2026-12-27T20:05:30Z",
   "episodes": [
+    {
+      "id": "2026-12-27_a-golden-age-for-the-living",
+      "title": "AI and the Renaissance: Shortening Invention to Impact (Satya Nadella)",
+      "summary": [
+        "Why Gutenberg went broke, and Satya Nadella's lesson for AI.",
+        "Palmer's Renaissance history, as he relays it: shorten invention to impact.",
+        "Plus Harford on electricity and Acemoglu on going slower."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-27T20:02:14Z",
+      "duration_s": 1101.7,
+      "size_bytes": 17628465,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-27_a-golden-age-for-the-living.mp3",
+      "audio_sha256": "1eb02b06790b09340a17f94be1cbb149874f8b45646d4afe18d96f7fd21c9b2f",
+      "transcript": "episodes/2026-12-27_a-golden-age-for-the-living/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "A Golden Age for the Living",
+        "author": "Satya Nadella (@satyanadella)",
+        "url": "https://x.com/satyanadella/status/2137211713187713495",
+        "published": "2026-12-27T15:39:14Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "A Golden Age for the Living",
+          "author": "Satya Nadella (@satyanadella)",
+          "url": "https://x.com/satyanadella/status/2137211713187713495"
+        },
+        {
+          "title": "Ada Palmer – Why Leonardo was a saboteur, Gutenberg went broke, and Florence was weird",
+          "author": "Dwarkesh Patel",
+          "url": "https://www.dwarkesh.com/p/ada-palmer"
+        },
+        {
+          "title": "Diverting the Flood of History: Ada Palmer’s “Inventing the Renaissance” - Chicago Review of Books",
+          "author": "Kay Daly",
+          "url": "https://chireviewofbooks.com/2025/03/25/inventing-the-renaissance/"
+        },
+        {
+          "title": "Information technology and economic change: The impact of the printing press",
+          "author": "Jeremiah Dittmar",
+          "url": "https://cepr.org/voxeu/columns/information-technology-and-economic-change-impact-printing-press"
+        },
+        {
+          "title": "Why didn't electricity immediately change manufacturing?",
+          "author": "Tim Harford",
+          "url": "https://bbc.co.uk/news/business-40673694"
+        },
+        {
+          "title": "A Nobel laureate on the economics of artificial intelligence",
+          "author": "Peter Dizikes",
+          "url": "https://www.technologyreview.com/2025/02/25/1111207/a-nobel-laureate-on-the-economics-of-artificial-intelligence/"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Information technology and economic change: The impact of the printing press"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "Why didn't electricity immediately change manufacturing?"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "A Nobel laureate on the economics of artificial intelligence"
+          ]
+        }
+      ],
+      "description": "Satya Nadella reads Ada Palmer's \"Inventing the Renaissance\" for AI lessons, starting with how long printing took to pay off. In Palmer's words, golden treasures did not mean a golden time to be alive, so how do AI's benefits reach the people living now?\n\nIn this episode:\n- Shortening the lag from invention to impact\n- Outcomes over benchmarks, and authority kept with people\n- Daron Acemoglu's case for adopting AI more slowly\n\nSources: Satya Nadella (@satyanadella); Dwarkesh Patel; Kay Daly; Jeremiah Dittmar; Tim Harford; Peter Dizikes\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI and the Renaissance Shortening Invention to Impact (Satya Nadella) (2026-12-27).mp3",
+      "tags": [
+        "Microsoft",
+        "Satya Nadella"
+      ]
+    },
     {
       "id": "2026-12-27_afternoon-edition-saturday-26-december-2026",
       "title": "Trump to Sign Chip Bill, Claude Opus 5.6 Backlash | AI Weekly 27 Dec",
