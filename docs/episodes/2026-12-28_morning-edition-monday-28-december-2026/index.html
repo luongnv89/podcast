@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Desktop&#x27;s Hidden PC Check, Mistral Breach | AI Daily 28 Dec | AI Gazette Show</title>
+<meta name="description" content="Developers found an encrypted check inside Anthropic&#x27;s Claude Desktop that examines a user&#x27;s PC, and Mistral confirmed a break-in to some Vibe agent sandboxes. Bob and Alice cover the AI news of the last day.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-28_morning-edition-monday-28-december-2026/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-28_morning-edition-monday-28-december-2026/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Gazette Show">
+<meta property="og:title" content="Claude Desktop&#x27;s Hidden PC Check, Mistral Breach | AI Daily 28 Dec">
+<meta property="og:description" content="Developers found an encrypted check inside Anthropic&#x27;s Claude Desktop that examines a user&#x27;s PC, and Mistral confirmed a break-in to some Vibe agent sandboxes. Bob and Alice cover the AI news of the last day.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-28_morning-edition-monday-28-december-2026/">
+<meta property="og:image" content="https://luongnv.com/podcast/gazette/cover-3000.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-28_morning-edition-monday-28-december-2026.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Claude Desktop&#x27;s Hidden PC Check, Mistral Breach | AI Daily 28 Dec">
+<meta name="twitter:description" content="Developers found an encrypted check inside Anthropic&#x27;s Claude Desktop that examines a user&#x27;s PC, and Mistral confirmed a break-in to some Vibe agent sandboxes. Bob and Alice cover the AI news of the last day.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/gazette/cover-3000.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "Claude Desktop's Hidden PC Check, Mistral Breach | AI Daily 28 Dec",
+ "description": "Developers found an encrypted check inside Anthropic's Claude Desktop that examines a user's PC, and Mistral confirmed a break-in to some Vibe agent sandboxes. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- What the Claude Desktop file can ask, and why it's off\n- Trump lets the AI chip-export bill become law unsigned\n- Google Gemini's encryption limits, ARTEX in Singapore\n- OpenAI's full Birch and Swinnerton-Dyer claim\n\nSources: The AI Gazette (morning edition)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-28_morning-edition-monday-28-december-2026/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/gazette/cover-3000.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-28_morning-edition-monday-28-december-2026.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT7M30S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "AI Gazette Show",
+  "url": "https://luongnv.com/podcast/gazette/"
+ },
+ "datePublished": "2026-12-28T05:07:24Z",
+ "timeRequired": "PT7M30S",
+ "isBasedOn": "https://luongnv.com/news/reports/2026-12-28-morning.html"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #38BDF8; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 16px; }
+  .tags a { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.86); text-decoration: none; }
+  .tags a:hover { border-color: var(--accent); color: var(--accent); }
+  .tags a:focus-visible { border-radius: 999px; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../gazette/">AI Gazette Show</a>
+  <h1 id="title">Claude Desktop&#x27;s Hidden PC Check, Mistral Breach | AI Daily 28 Dec</h1>
+  <p class="meta"><span class="dur">8 min</span> · <time datetime="2026-12-28T05:07:24Z">2026-12-28</time> · English</p>
+  <ul class="tags" aria-label="Tags"><li><a href="../../gazette/?tag=anthropic">Anthropic</a></li><li><a href="../../gazette/?tag=mistral">Mistral</a></li><li><a href="../../gazette/?tag=security">Security</a></li><li><a href="../../gazette/?tag=ai-agents">AI Agents</a></li><li><a href="../../gazette/?tag=google">Google</a></li><li><a href="../../gazette/?tag=openai">OpenAI</a></li></ul>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-28_morning-edition-monday-28-december-2026.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Developers found an encrypted check inside Anthropic&#x27;s Claude Desktop that examines a user&#x27;s PC, and Mistral confirmed a break-in to some Vibe agent sandboxes. Bob and Alice cover the AI news of the last day.
+
+In this episode:
+- What the Claude Desktop file can ask, and why it&#x27;s off
+- Trump lets the AI chip-export bill become law unsigned
+- Google Gemini&#x27;s encryption limits, ARTEX in Singapore
+- OpenAI&#x27;s full Birch and Swinnerton-Dyer claim
+
+Sources: The AI Gazette (morning edition)
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../gazette/#2026-12-28_morning-edition-monday-28-december-2026">Listen on AI Gazette Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-28_morning-edition-monday-28-december-2026.mp3" download="Build Wiz AI Show - Claude Desktop&#x27;s Hidden PC Check, Mistral Breach AI Daily 28 Dec (2026-12-28).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="Claude Desktop&#x27;s Hidden PC Check, Mistral Breach | AI Daily 28 Dec" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Developers found an encrypted check inside Anthropic&#x27;s Claude Desktop that examines a user&#x27;s PC, and Mistral confirmed a break-in to some Vibe agent sandboxes. Bob and Alice cover the AI news of the last day.
+
+In this episode:
+- What the Claude Desktop file can ask, and why it&#x27;s off
+- Trump lets the AI chip-export bill become law unsigned
+- Google Gemini&#x27;s encryption limits, ARTEX in Singapore
+- OpenAI&#x27;s full Birch and Swinnerton-Dyer claim
+
+Sources: The AI Gazette (morning edition)
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://luongnv.com/news/reports/2026-12-28-morning.html" rel="noopener">The AI Gazette, morning edition, Monday 28 December 2026</a> by The AI Gazette</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Alice:</strong> Claude Desktop shipped with an encrypted file that examines your computer. What was it looking for?</p>
+    <p><strong>Bob:</strong> And Trump just changed his mind on the chip bill. Again.</p>
+    <p><strong>Alice:</strong> Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and this is our daily edition: the AI news of the last day, in about eight minutes.</p>
+    <p><strong>Bob:</strong> And I'm Bob. Six stories, all from this morning's edition of The AI Gazette. No new frontier model, but plenty of locks, keys and break-ins.</p>
+    <p><strong>Alice:</strong> Locks and break-ins, on a Monday. Lovely. Start with that file. What did people find?</p>
+    <p><strong>Bob:</strong> A project called LiteLoaderCC, which makes tools for modifying the app, took it apart. Run offline on Windows, the file built a report with 136 fields: hardware identifiers, security settings, open ports, user names.</p>
+    <p><strong>Alice:</strong> That's a LOT. And all of it went to Anthropic?</p>
+    <p><strong>Bob:</strong> Not shown. That's what it CAN ask. In the one server reply they captured, it asked for 26 checks. It's like a doctor's form with every possible question printed on it, and only some boxes ticked. The form is the file. The ticks come from Anthropic's server.</p>
+    <p><strong>Alice:</strong> But why check at all?</p>
+    <p><strong>Bob:</strong> Fraud, says Anthropic's Addy Osmani, who works on Claude Code. He wrote on X that it was a test on some accounts, to catch account farms and people who resell access. And here's the key point: he says it's now off.</p>
+    <p><strong>Alice:</strong> Is that official?</p>
+    <p><strong>Bob:</strong> It's his personal account. The Gazette found no formal Anthropic statement. How many accounts were tested, what was sent, how long it's kept: none of that is public.</p>
+    <p><strong>Alice:</strong> Next, an actual break-in. What happened at Mistral?</p>
+    <p><strong>Bob:</strong> Mistral confirmed that someone got into a limited number of Vibe sandboxes in November. Those are the temporary cloud workspaces where its AI agents write code.</p>
+    <p><strong>Alice:</strong> Temporary. So there's nothing in them, right?</p>
+    <p><strong>Bob:</strong> That's the trap. Think of a sandbox as a hotel room. You only stay a night, but your passport and your keys are in there with you. Here, the passport is your source code, and the keys are your API keys.</p>
+    <p><strong>Alice:</strong> Which ones were hit?</p>
+    <p><strong>Bob:</strong> Sandboxes created on the third and fourth of November. That's from an email to affected users, obtained by the site Cyberattaque. And Mistral can't establish exactly what was copied.</p>
+    <p><strong>Alice:</strong> And users heard about it when?</p>
+    <p><strong>Bob:</strong> About fifty days later. Mistral told AFP the access was contained within hours, the affected sandboxes were shut down, and the customers were told directly.</p>
+    <p><strong>Alice:</strong> That's a long time to not change your keys. Now Washington. Yesterday, in our chip bill story, we said Trump says he'll sign. And now?</p>
+    <p><strong>Bob:</strong> Now he won't. He wrote that the bill does serious damage to the relationship with China. But he won't veto it either. So the Associated Press reports it becomes law on January first anyway.</p>
+    <p><strong>Alice:</strong> Law without a signature?</p>
+    <p><strong>Bob:</strong> Exactly. It's like a parcel you refuse to sign for, and the courier leaves it on your doorstep. The parcel is the law. It arrives either way.</p>
+    <p><strong>Alice:</strong> What's inside?</p>
+    <p><strong>Bob:</strong> A ban on selling Nvidia's Blackwell chips to China, and exported chips must carry location verification or another safeguard against diversion. It also restricts chipmaking equipment. The Dutch company ASML says it could further disrupt supply chains.</p>
+    <p><strong>Alice:</strong> So it's settled.</p>
+    <p><strong>Bob:</strong> Almost. Silicon Angle notes he could still change his mind and veto it before the deadline.</p>
+    <p><strong>Alice:</strong> Story four. Google is telling Gemini to stop breaking codes?</p>
+    <p><strong>Bob:</strong> Secret codes, not your code! Google DeepMind has started rolling out safeguards on Gemini Carbon and Neon, its latest models. They're meant to stop Gemini helping to break widely used encryption.</p>
+    <p><strong>Alice:</strong> Phew. My code breaks by itself.</p>
+    <p><strong>Bob:</strong> Imagine a locksmith who'll still teach you how locks work, and fit you a better one, but won't pick your neighbour's door. Same here: security reviews, textbook study and moving to post-quantum encryption should still work, Google says.</p>
+    <p><strong>Alice:</strong> Will it refuse honest work too?</p>
+    <p><strong>Bob:</strong> Sometimes, and Google admits it. It gives no refusal rate and no test results. That makes three labs, by the way: OpenAI and Anthropic already set similar limits.</p>
+    <p><strong>Alice:</strong> Singapore had a run of data breaches. Do we know how?</p>
+    <p><strong>Bob:</strong> More than before. The police and the Cyber Security Agency say criminals used agentic attack frameworks, particularly one called ARTEX. That's as reported by CNA.</p>
+    <p><strong>Alice:</strong> What does a framework like that do?</p>
+    <p><strong>Bob:</strong> It connects AI models to hacking tools, so scanning, breaking in and pulling out data run on their own, against many targets at once. It's like one burglar who can suddenly try every door handle in the city in one night. The burglar isn't smarter. The doors were just unlocked.</p>
+    <p><strong>Alice:</strong> Unlocked how?</p>
+    <p><strong>Bob:</strong> The basics. Exposed credentials, misconfigured systems, poorly secured internet-facing apps. Police have identified some people who may be linked, but the agencies didn't say which breaches involved ARTEX, and published no technical evidence.</p>
+    <p><strong>Alice:</strong> Last one. On the AI Daily of 21 December we covered OpenAI's 896-page math proof. Don't tell me there's more.</p>
+    <p><strong>Bob:</strong> Eight more manuscripts! OpenAI now claims the FULL Birch and Swinnerton-Dyer formula, for a much wider family of objects than last week. And there are matching proofs in Lean, a language that lets a computer check each step.</p>
+    <p><strong>Alice:</strong> Eight. Over Christmas. I made a sandwich.</p>
+    <p><strong>Bob:</strong> Outsiders are checking. Andrew Sutherland of MIT listed 70 of 88 checks passed on Sunday evening. But it's like a spell checker on a contract: it can tell you every word is spelled right, not that the contract says what you meant. The Lean check covers the steps. Whether the statements match the papers is a human job.</p>
+    <p><strong>Alice:</strong> And no human review yet?</p>
+    <p><strong>Bob:</strong> No expert review published. No flaw reported either.</p>
+    <p><strong>Alice:</strong> So where should we stay careful?</p>
+    <p><strong>Bob:</strong> Three places. Nothing published links the Claude check to any account ban. At Mistral, the number of users, the attacker and the way in are all unknown. And Google's promise that few people will notice its limits is an expectation, not a measurement.</p>
+    <p><strong>Alice:</strong> Builder's Corner. One thing to do today?</p>
+    <p><strong>Bob:</strong> List every secret your cloud agents can see: passwords, API keys, tokens. Then change the ones you'd hate to lose, and give each agent its own key, with as little access as possible. If you used a Vibe sandbox in early November, start there.</p>
+    <p><strong>Alice:</strong> One agent, one key. I can do that before lunch. Today in three lines?</p>
+    <p><strong>Bob:</strong> One: agent workspaces are now targets, so treat them like production. Two: the chip bill is set to become law, signature or not. Three: outsiders are doing the checking, from Claude Desktop to OpenAI's proof.</p>
+    <p><strong>Alice:</strong> What I'll watch: does Anthropic publish a formal answer about that file?</p>
+    <p><strong>Bob:</strong> And does Trump change his mind once more before New Year's Day?</p>
+    <p><strong>Alice:</strong> Today's stories come from The AI Gazette, this morning's edition. Thanks to them for the reporting.</p>
+    <p><strong>Bob:</strong> See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-28_morning-edition-monday-28-december-2026/", "title": "Claude Desktop's Hidden PC Check, Mistral Breach | AI Daily 28 Dec", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-28_morning-edition-monday-28-december-2026", "episode_title": "Claude Desktop's Hidden PC Check, Mistral Breach | AI Daily 28 Dec", "show": "Build Wiz AI Show", "episode_language": "en", "category": "daily"}, "ep": {"id": "2026-12-28_morning-edition-monday-28-december-2026", "title": "Claude Desktop's Hidden PC Check, Mistral Breach | AI Daily 28 Dec", "summary": ["Claude Desktop shipped with an encrypted file that examines your PC; an Anthropic engineer says the anti-fraud test is now off.", "Mistral confirms a November break-in to some Vibe agent sandboxes, and Trump won't sign the chip bill but will let it become law.", "Plus Gemini's block on code-breaking, ARTEX in Singapore's breaches, and OpenAI's bigger Birch and Swinnerton-Dyer claim."], "description": "Developers found an encrypted check inside Anthropic's Claude Desktop that examines a user's PC, and Mistral confirmed a break-in to some Vibe agent sandboxes. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- What the Claude Desktop file can ask, and why it's off\n- Trump lets the AI chip-export bill become law unsigned\n- Google Gemini's encryption limits, ARTEX in Singapore\n- OpenAI's full Birch and Swinnerton-Dyer claim\n\nSources: The AI Gazette (morning edition)\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "daily", "source": {"title": "The AI Gazette, morning edition, Monday 28 December 2026", "author": "The AI Gazette", "url": "https://luongnv.com/news/reports/2026-12-28-morning.html", "kind": "article"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>

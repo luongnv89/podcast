@@ -1,0 +1,237 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.104
+<v Alice>Claude Desktop shipped with an encrypted file that examines your computer. What was it looking for?
+
+2
+00:00:06.404 --> 00:00:10.464
+<v Bob>And Trump just changed his mind on the chip bill. Again.
+
+3
+00:00:14.764 --> 00:00:26.906
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and this is our daily edition: the AI news of the last day, in about eight minutes.
+
+4
+00:00:27.206 --> 00:00:36.374
+<v Bob>And I'm Bob. Six stories, all from this morning's edition of The AI Gazette. No new frontier model, but plenty of locks, keys and break-ins.
+
+5
+00:00:36.674 --> 00:00:40.150
+<v Alice>Locks and break-ins, on a Monday. Lovely.
+
+6
+00:00:40.450 --> 00:00:43.651
+<v Alice>Start with that file. What did people find?
+
+7
+00:00:43.951 --> 00:00:59.853
+<v Bob>A project called LiteLoaderCC, which makes tools for modifying the app, took it apart. Run offline on Windows, the file built a report with 136 fields: hardware identifiers, security settings, open ports, user names.
+
+8
+00:01:00.153 --> 00:01:03.702
+<v Alice>That's a LOT. And all of it went to Anthropic?
+
+9
+00:01:04.002 --> 00:01:20.398
+<v Bob>Not shown. That's what it CAN ask. In the one server reply they captured, it asked for 26 checks. It's like a doctor's form with every possible question printed on it, and only some boxes ticked. The form is the file. The ticks come from Anthropic's server.
+
+10
+00:01:20.698 --> 00:01:22.466
+<v Alice>But why check at all?
+
+11
+00:01:22.766 --> 00:01:35.034
+<v Bob>Fraud, says Anthropic's Addy Osmani, who works on Claude Code. He wrote on X that it was a test on some accounts, to catch account farms and people who resell access. And here's the key point: he says it's now off.
+
+12
+00:01:35.334 --> 00:01:36.543
+<v Alice>Is that official?
+
+13
+00:01:36.843 --> 00:01:47.161
+<v Bob>It's his personal account. The Gazette found no formal Anthropic statement. How many accounts were tested, what was sent, how long it's kept: none of that is public.
+
+14
+00:01:47.461 --> 00:01:51.522
+<v Alice>Next, an actual break-in. What happened at Mistral?
+
+15
+00:01:51.822 --> 00:02:01.126
+<v Bob>Mistral confirmed that someone got into a limited number of Vibe sandboxes in November. Those are the temporary cloud workspaces where its AI agents write code.
+
+16
+00:02:01.426 --> 00:02:04.499
+<v Alice>Temporary. So there's nothing in them, right?
+
+17
+00:02:04.799 --> 00:02:15.710
+<v Bob>That's the trap. Think of a sandbox as a hotel room. You only stay a night, but your passport and your keys are in there with you. Here, the passport is your source code, and the keys are your API keys.
+
+18
+00:02:16.010 --> 00:02:17.559
+<v Alice>Which ones were hit?
+
+19
+00:02:17.859 --> 00:02:28.305
+<v Bob>Sandboxes created on the third and fourth of November. That's from an email to affected users, obtained by the site Cyberattaque. And Mistral can't establish exactly what was copied.
+
+20
+00:02:28.605 --> 00:02:31.122
+<v Alice>And users heard about it when?
+
+21
+00:02:31.422 --> 00:02:40.451
+<v Bob>About fifty days later. Mistral told AFP the access was contained within hours, the affected sandboxes were shut down, and the customers were told directly.
+
+22
+00:02:40.751 --> 00:02:43.570
+<v Alice>That's a long time to not change your keys.
+
+23
+00:02:43.870 --> 00:02:51.224
+<v Alice>Now Washington. Yesterday, in our chip bill story, we said Trump says he'll sign. And now?
+
+24
+00:02:51.524 --> 00:03:01.332
+<v Bob>Now he won't. He wrote that the bill does serious damage to the relationship with China. But he won't veto it either. So the Associated Press reports it becomes law on January first anyway.
+
+25
+00:03:01.632 --> 00:03:03.284
+<v Alice>Law without a signature?
+
+26
+00:03:03.584 --> 00:03:12.068
+<v Bob>Exactly. It's like a parcel you refuse to sign for, and the courier leaves it on your doorstep. The parcel is the law. It arrives either way.
+
+27
+00:03:12.368 --> 00:03:13.646
+<v Alice>What's inside?
+
+28
+00:03:13.946 --> 00:03:29.366
+<v Bob>A ban on selling Nvidia's Blackwell chips to China, and exported chips must carry location verification or another safeguard against diversion. It also restricts chipmaking equipment. The Dutch company ASML says it could further disrupt supply chains.
+
+29
+00:03:29.666 --> 00:03:31.008
+<v Alice>So it's settled.
+
+30
+00:03:31.308 --> 00:03:37.029
+<v Bob>Almost. Silicon Angle notes he could still change his mind and veto it before the deadline.
+
+31
+00:03:37.329 --> 00:03:41.982
+<v Alice>Story four. Google is telling Gemini to stop breaking codes?
+
+32
+00:03:42.282 --> 00:03:53.529
+<v Bob>Secret codes, not your code! Google DeepMind has started rolling out safeguards on Gemini Carbon and Neon, its latest models. They're meant to stop Gemini helping to break widely used encryption.
+
+33
+00:03:53.829 --> 00:03:56.868
+<v Alice>Phew. My code breaks by itself.
+
+34
+00:03:57.168 --> 00:04:10.529
+<v Bob>Imagine a locksmith who'll still teach you how locks work, and fit you a better one, but won't pick your neighbour's door. Same here: security reviews, textbook study and moving to post-quantum encryption should still work, Google says.
+
+35
+00:04:10.829 --> 00:04:13.136
+<v Alice>Will it refuse honest work too?
+
+36
+00:04:13.436 --> 00:04:23.452
+<v Bob>Sometimes, and Google admits it. It gives no refusal rate and no test results. That makes three labs, by the way: OpenAI and Anthropic already set similar limits.
+
+37
+00:04:23.752 --> 00:04:27.483
+<v Alice>Singapore had a run of data breaches. Do we know how?
+
+38
+00:04:27.783 --> 00:04:37.719
+<v Bob>More than before. The police and the Cyber Security Agency say criminals used agentic attack frameworks, particularly one called ARTEX. That's as reported by CNA.
+
+39
+00:04:38.019 --> 00:04:40.454
+<v Alice>What does a framework like that do?
+
+40
+00:04:40.754 --> 00:04:56.987
+<v Bob>It connects AI models to hacking tools, so scanning, breaking in and pulling out data run on their own, against many targets at once. It's like one burglar who can suddenly try every door handle in the city in one night. The burglar isn't smarter. The doors were just unlocked.
+
+41
+00:04:57.287 --> 00:04:58.538
+<v Alice>Unlocked how?
+
+42
+00:04:58.838 --> 00:05:13.875
+<v Bob>The basics. Exposed credentials, misconfigured systems, poorly secured internet-facing apps. Police have identified some people who may be linked, but the agencies didn't say which breaches involved ARTEX, and published no technical evidence.
+
+43
+00:05:14.175 --> 00:05:22.949
+<v Alice>Last one. On the AI Daily of 21 December we covered OpenAI's 896-page math proof. Don't tell me there's more.
+
+44
+00:05:23.249 --> 00:05:36.412
+<v Bob>Eight more manuscripts! OpenAI now claims the FULL Birch and Swinnerton-Dyer formula, for a much wider family of objects than last week. And there are matching proofs in Lean, a language that lets a computer check each step.
+
+45
+00:05:36.712 --> 00:05:40.296
+<v Alice>Eight. Over Christmas. I made a sandwich.
+
+46
+00:05:40.596 --> 00:05:59.476
+<v Bob>Outsiders are checking. Andrew Sutherland of MIT listed 70 of 88 checks passed on Sunday evening. But it's like a spell checker on a contract: it can tell you every word is spelled right, not that the contract says what you meant. The Lean check covers the steps. Whether the statements match the papers is a human job.
+
+47
+00:05:59.776 --> 00:06:01.665
+<v Alice>And no human review yet?
+
+48
+00:06:01.965 --> 00:06:05.514
+<v Bob>No expert review published. No flaw reported either.
+
+49
+00:06:05.814 --> 00:06:08.041
+<v Alice>So where should we stay careful?
+
+50
+00:06:08.341 --> 00:06:23.552
+<v Bob>Three places. Nothing published links the Claude check to any account ban. At Mistral, the number of users, the attacker and the way in are all unknown. And Google's promise that few people will notice its limits is an expectation, not a measurement.
+
+51
+00:06:23.852 --> 00:06:26.624
+<v Alice>Builder's Corner. One thing to do today?
+
+52
+00:06:26.924 --> 00:06:42.901
+<v Bob>List every secret your cloud agents can see: passwords, API keys, tokens. Then change the ones you'd hate to lose, and give each agent its own key, with as little access as possible. If you used a Vibe sandbox in early November, start there.
+
+53
+00:06:43.201 --> 00:06:47.041
+<v Alice>One agent, one key. I can do that before lunch.
+
+54
+00:06:47.341 --> 00:06:49.371
+<v Alice>Today in three lines?
+
+55
+00:06:49.671 --> 00:07:02.753
+<v Bob>One: agent workspaces are now targets, so treat them like production. Two: the chip bill is set to become law, signature or not. Three: outsiders are doing the checking, from Claude Desktop to OpenAI's proof.
+
+56
+00:07:03.053 --> 00:07:07.659
+<v Alice>What I'll watch: does Anthropic publish a formal answer about that file?
+
+57
+00:07:07.959 --> 00:07:11.288
+<v Bob>And does Trump change his mind once more before New Year's Day?
+
+58
+00:07:11.588 --> 00:07:17.309
+<v Alice>Today's stories come from The AI Gazette, this morning's edition. Thanks to them for the reporting.
+
+59
+00:07:17.609 --> 00:07:23.841
+<v Bob>See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

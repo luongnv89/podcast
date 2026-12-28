@@ -7,7 +7,7 @@
   <description>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Sun, 27 Dec 2026 04:56:15 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 05:10:36 +0000</lastBuildDate>
   <itunes:author>AI Gazette Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,27 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-28_morning-edition-monday-28-december-2026</guid>
+    <title>Claude Desktop's Hidden PC Check, Mistral Breach | AI Daily 28 Dec</title>
+    <link>https://luongnv.com/podcast/?tab=daily#2026-12-28_morning-edition-monday-28-december-2026</link>
+    <description>Claude Desktop shipped with an encrypted file that examines your PC; an Anthropic engineer says the anti-fraud test is now off.
+
+Mistral confirms a November break-in to some Vibe agent sandboxes, and Trump won't sign the chip bill but will let it become law.
+
+Plus Gemini's block on code-breaking, ARTEX in Singapore's breaches, and OpenAI's bigger Birch and Swinnerton-Dyer claim.
+
+Source: The AI Gazette, morning edition, Monday 28 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-28-morning.html)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Claude Desktop shipped with an encrypted file that examines your PC; an Anthropic engineer says the anti-fraud test is now off.</p><p>Mistral confirms a November break-in to some Vibe agent sandboxes, and Trump won't sign the chip bill but will let it become law.</p><p>Plus Gemini's block on code-breaking, ARTEX in Singapore's breaches, and OpenAI's bigger Birch and Swinnerton-Dyer claim.</p><p>Source: The AI Gazette, morning edition, Monday 28 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-28-morning.html">https://luongnv.com/news/reports/2026-12-28-morning.html</a></p><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Mon, 28 Dec 2026 05:07:24 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-28_morning-edition-monday-28-december-2026.mp3?v=e77c083d" length="7208321" type="audio/mpeg"/>
+    <itunes:duration>450</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-28_morning-edition-monday-28-december-2026/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-27_afternoon-edition-saturday-26-december-2026</guid>
     <title>Trump to Sign Chip Bill, Claude Opus 5.6 Backlash | AI Weekly 27 Dec</title>

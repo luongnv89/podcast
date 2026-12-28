@@ -24,8 +24,50 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-27T20:05:30Z",
+  "updated": "2026-12-28T05:10:36Z",
   "episodes": [
+    {
+      "id": "2026-12-28_morning-edition-monday-28-december-2026",
+      "title": "Claude Desktop's Hidden PC Check, Mistral Breach | AI Daily 28 Dec",
+      "summary": [
+        "Claude Desktop shipped with an encrypted file that examines your PC; an Anthropic engineer says the anti-fraud test is now off.",
+        "Mistral confirms a November break-in to some Vibe agent sandboxes, and Trump won't sign the chip bill but will let it become law.",
+        "Plus Gemini's block on code-breaking, ARTEX in Singapore's breaches, and OpenAI's bigger Birch and Swinnerton-Dyer claim."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-28T05:07:24Z",
+      "duration_s": 450.441,
+      "size_bytes": 7208321,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-28_morning-edition-monday-28-december-2026.mp3",
+      "audio_sha256": "e77c083d09acd440fe4939ec9da7aa0195afc40511589f7c5138a3e241152c40",
+      "transcript": "episodes/2026-12-28_morning-edition-monday-28-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Monday 28 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-28-morning.html",
+        "published": "2026-12-27T15:50:00+01:00",
+        "kind": "article"
+      },
+      "description": "Developers found an encrypted check inside Anthropic's Claude Desktop that examines a user's PC, and Mistral confirmed a break-in to some Vibe agent sandboxes. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- What the Claude Desktop file can ask, and why it's off\n- Trump lets the AI chip-export bill become law unsigned\n- Google Gemini's encryption limits, ARTEX in Singapore\n- OpenAI's full Birch and Swinnerton-Dyer claim\n\nSources: The AI Gazette (morning edition)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Claude Desktop's Hidden PC Check, Mistral Breach AI Daily 28 Dec (2026-12-28).mp3",
+      "tags": [
+        "Anthropic",
+        "Mistral",
+        "Security",
+        "AI Agents",
+        "Google",
+        "OpenAI"
+      ]
+    },
     {
       "id": "2026-12-27_a-golden-age-for-the-living",
       "title": "AI and the Renaissance: Shortening Invention to Impact (Satya Nadella)",
