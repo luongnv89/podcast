@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Agent Verification Loop: Cutting 340 Tests to 122 (Ben Holmes) | Build Wiz AI Show</title>
+<meta name="description" content="Ben Holmes explains how to fix a coding agent&#x27;s verification loop, the checks it runs on its own work. His team cut one site&#x27;s suite from 340 tests to 122. So how can fewer tests earn more trust?">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="AI Agent Verification Loop: Cutting 340 Tests to 122 (Ben Holmes)">
+<meta property="og:description" content="Ben Holmes explains how to fix a coding agent&#x27;s verification loop, the checks it runs on its own work. His team cut one site&#x27;s suite from 340 tests to 122. So how can fewer tests earn more trust?">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Agent Verification Loop: Cutting 340 Tests to 122 (Ben Holmes)">
+<meta name="twitter:description" content="Ben Holmes explains how to fix a coding agent&#x27;s verification loop, the checks it runs on its own work. His team cut one site&#x27;s suite from 340 tests to 122. So how can fewer tests earn more trust?">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "AI Agent Verification Loop: Cutting 340 Tests to 122 (Ben Holmes)",
+ "description": "Ben Holmes explains how to fix a coding agent's verification loop, the checks it runs on its own work. His team cut one site's suite from 340 tests to 122. So how can fewer tests earn more trust?\n\nIn this episode:\n- Useless tests, risky mocks and faster linting\n- QA agents before and after the merge\n- Property tests, TLA+ model checking and their limits\n\nSources: Ben Holmes (@BHolmesDev); Kent C. Dodds; Andre Hora and Romain Robbes; Zixun Wang et al.; Marc Brooker and Ankush Desai; Hillel Wayne; Anthropic\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT16M18S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/ai/"
+ },
+ "datePublished": "2026-12-29T22:05:39Z",
+ "timeRequired": "PT16M18S",
+ "isBasedOn": "https://x.com/BHolmesDev/status/2138010573598032078"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 16px; }
+  .tags a { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.86); text-decoration: none; }
+  .tags a:hover { border-color: var(--accent); color: var(--accent); }
+  .tags a:focus-visible { border-radius: 999px; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../ai/">Build Wiz AI Show</a>
+  <h1 id="title">AI Agent Verification Loop: Cutting 340 Tests to 122 (Ben Holmes)</h1>
+  <p class="meta"><span class="dur">16 min</span> · <time datetime="2026-12-29T22:05:39Z">2026-12-29</time> · English</p>
+  <ul class="tags" aria-label="Tags"><li><a href="../../ai/?tag=ai-agents">AI Agents</a></li><li><a href="../../ai/?tag=ben-holmes">Ben Holmes</a></li><li><a href="../../ai/?tag=coding-agents">Coding Agents</a></li></ul>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Ben Holmes explains how to fix a coding agent&#x27;s verification loop, the checks it runs on its own work. His team cut one site&#x27;s suite from 340 tests to 122. So how can fewer tests earn more trust?
+
+In this episode:
+- Useless tests, risky mocks and faster linting
+- QA agents before and after the merge
+- Property tests, TLA+ model checking and their limits
+
+Sources: Ben Holmes (@BHolmesDev); Kent C. Dodds; Andre Hora and Romain Robbes; Zixun Wang et al.; Marc Brooker and Ankush Desai; Hillel Wayne; Anthropic
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../ai/#2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop.mp3" download="Build Wiz AI Show - AI Agent Verification Loop Cutting 340 Tests to 122 (Ben Holmes) (2026-12-29).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="AI Agent Verification Loop: Cutting 340 Tests to 122 (Ben Holmes)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Ben Holmes explains how to fix a coding agent&#x27;s verification loop, the checks it runs on its own work. His team cut one site&#x27;s suite from 340 tests to 122. So how can fewer tests earn more trust?
+
+In this episode:
+- Useless tests, risky mocks and faster linting
+- QA agents before and after the merge
+- Property tests, TLA+ model checking and their limits
+
+Sources: Ben Holmes (@BHolmesDev); Kent C. Dodds; Andre Hora and Romain Robbes; Zixun Wang et al.; Marc Brooker and Ankush Desai; Hillel Wayne; Anthropic
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://x.com/BHolmesDev/status/2138010573598032078" rel="noopener">It&#x27;s time to fix your agent&#x27;s verification loop</a> by Ben Holmes (@BHolmesDev)</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Bob:</strong> Your coding agent reports: 141 tests, all passing. Would you hit merge?</p>
+    <p><strong>Alice:</strong> Ben Holmes and his team couldn't. So they deleted most of the tests on their marketing site.</p>
+    <p><strong>Bob:</strong> How does deleting tests help you trust the code? Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm asking the questions.</p>
+    <p><strong>Alice:</strong> And I'm Alice. Our source is "It's time to fix your agent's verification loop", an article Ben Holmes posted on X at the end of December. One note up front: the measurements are his team's own, on their own code.</p>
+    <p><strong>Bob:</strong> Start me from zero. What's a verification loop?</p>
+    <p><strong>Alice:</strong> It's what a coding agent does to check itself: write some code, run the checks, read what failed, fix it, go round again. His thesis fits in three words. Make those checks lean, fast and robust.</p>
+    <p><strong>Bob:</strong> Why fix the loop now? The agents already write the code.</p>
+    <p><strong>Alice:</strong> That's what moved the problem: the coding got automated, but a person still has to review it and hit merge, adding the change to the shared code. He calls verification the single biggest contributor to that review bottleneck.</p>
+    <p><strong>Bob:</strong> Is that just his team, or everybody?</p>
+    <p><strong>Alice:</strong> Researchers say it too. A November paper by Zixun Wang and colleagues opens with it: as agents get better at building apps, the bottleneck shifts from writing code to verifying it. Imagine a bakery that keeps adding ovens but still has a single taster: the ovens are the agents, the taster is you.</p>
+    <p><strong>Bob:</strong> But my taster has a report saying every test passed.</p>
+    <p><strong>Alice:</strong> Passed, yes, but were the tests covering the right areas? Did the agent try the feature before showing it to you? A test suite is your whole collection of automatic checks, and if you don't trust the collection, the green tick tells you very little.</p>
+    <p><strong>Bob:</strong> So a green tick nobody trusts is just decoration. Then the first word, lean: what was wrong with their tests?</p>
+    <p><strong>Alice:</strong> There were too many, and agents copy whatever testing patterns they find. On the marketing site, where non-developers were shipping changes with agents, an audit found hundreds of test files that brought little to no value. They added 2 to 3 minutes of checks to each turn of a conversation.</p>
+    <p><strong>Bob:</strong> Every single turn? I'd give up by lunch.</p>
+    <p><strong>Alice:</strong> Their designers did give up. He says they stopped using agents to try new ideas, because the loop was just too slow.</p>
+    <p><strong>Bob:</strong> So what does a useless test look like?</p>
+    <p><strong>Alice:</strong> The biggest group checked how the code was built, not what it does: the exact HTML and styling of a page. Picture a driving examiner who fails you for how you hold the wheel, even though you drove perfectly. The grip is the code's insides, and the drive is what the user gets.</p>
+    <p><strong>Bob:</strong> Is that his pet peeve, or a known trap?</p>
+    <p><strong>Alice:</strong> A known trap, and Kent Dodds has an essay on it, "Testing Implementation Details". Such tests can break when you only tidy the code, he says, and they may not fail when you really break the app. His rule: the more your tests resemble the way your software is used, the more confidence they can give you.</p>
+    <p><strong>Bob:</strong> What else went in the bin?</p>
+    <p><strong>Alice:</strong> Bad mocks: a mock is a stand-in for a real service, like a cardboard shopkeeper you rehearse your order with. They wanted a full test of the email sign-up, but had no tool set up for it. So the agent invented its own stand-ins, and those didn't mirror the real world.</p>
+    <p><strong>Bob:</strong> Maya, is that one creative agent, or a pattern?</p>
+    <p><strong>Maya:</strong> It looks like a pattern. Andre Hora and Romain Robbes, in a study on arXiv, went through over 1.2 million commits, which are saved code changes, all from 2025. Among commits that touch tests, 36 percent of those by agents added mocks, against 26 percent of the rest.</p>
+    <p><strong>Bob:</strong> And why should I care about a few extra mocks?</p>
+    <p><strong>Maya:</strong> Because, the authors write, a mock only helps if it matches the real thing, and that's hard to ensure as the real code evolves. Agents may be writing tests that are easier to generate, but less effective at validating real interactions.</p>
+    <p><strong>Bob:</strong> So you've proved the cardboard shopkeeper works. Great.</p>
+    <p><strong>Alice:</strong> Exactly, so they pruned, from 340 tests to 122. CI, the shared server that checks every change automatically, went from 102 seconds to 17.5, a near 6 times speedup. And for the design team, he says, that decided whether they'd use agents at all.</p>
+    <p><strong>Bob:</strong> He calls it pulling weeds, after Lauren Tan. We walked through her garden in our episode on Trusting AI Coding Agents: one bad pattern spreads everywhere.</p>
+    <p><strong>Alice:</strong> But weeding isn't bulldozing: for critical paths like pricing and sign-up, he wants good end-to-end tests: a script that goes through the real page the way a visitor would. Dodds picks what to test with one question: what would be really bad if it broke? His example is the checkout.</p>
+    <p><strong>Bob:</strong> Second word: fast. If the tests are trimmed, what's still slow?</p>
+    <p><strong>Alice:</strong> The linter, for one. A linter reads your code without running it and flags mistakes, a bit like a spell-checker. Agents love to run these checks on every turn, he says, so you pay for each slow second again and again.</p>
+    <p><strong>Bob:</strong> So where's the easy win?</p>
+    <p><strong>Alice:</strong> Caching: a cache keeps the results of work you've already done. It's like a cook who chops the onions once in the morning, not again for every order. The onions are the files that haven't changed, so the linter can skip them.</p>
+    <p><strong>Bob:</strong> And how much did chopped onions save them?</p>
+    <p><strong>Alice:</strong> Repeat runs went from over a minute to under 2 seconds, across their projects. For ESLint, the JavaScript linter they use, he calls it the simplest improvement you can make.</p>
+    <p><strong>Bob:</strong> Two seconds! What about the very first run, with nothing chopped?</p>
+    <p><strong>Alice:</strong> That's called a cold cache, and the gain is smaller. On their largest codebase, linting went from 1 minute 14 seconds to 50 seconds, a 33 percent cut by his count. Most rules moved to Oxlint, a faster linter, and ESLint kept the rest.</p>
+    <p><strong>Bob:</strong> Good, but not magic. And everything together?</p>
+    <p><strong>Alice:</strong> Trim the suite, cache the linter, and a 15-to-20-minute round of agent work can drop to a couple of minutes. That's his general claim, though, not a stopwatch reading.</p>
+    <p><strong>Bob:</strong> Third word, robust. So now we add checks back?</p>
+    <p><strong>Alice:</strong> Different ones, starting with a QA agent. QA is quality assurance: someone uses the product like a customer and hunts for problems. The agent gets a browser and a test account, clicks through the app, and takes screenshots and recordings for a human to review.</p>
+    <p><strong>Bob:</strong> When? Before the merge, or after it?</p>
+    <p><strong>Alice:</strong> Both. Before the merge, the agent runs a mock version, with log-ins and AI features faked, and posts its recordings on the change. After the merge, an agent tests the live staging version, a private copy of the real app, from end to end.</p>
+    <p><strong>Bob:</strong> Excuse me? Mocks were the villain five minutes ago!</p>
+    <p><strong>Alice:</strong> Fair, but Hora and Robbes note that mocks can make a test fast and repeatable, and here a full staging copy for every change was too expensive. It's like a theater: first a rehearsal with a painted set, then a dress rehearsal on the real stage. The painted set is the mock version, the dress rehearsal is staging, and opening night is your users.</p>
+    <p><strong>Bob:</strong> And if the dress rehearsal is a disaster?</p>
+    <p><strong>Alice:</strong> Then that agent can open a revert: a proposed change that undoes the bad one, before it reaches the live app.</p>
+    <p><strong>Bob:</strong> Lena, you ship products. Would that agent catch everything?</p>
+    <p><strong>Lena:</strong> No. In the GUITAR-Bench paper on arXiv, Zixun Wang and colleagues gave agents 20 web apps with 95 verified defects, and no list of what to look for. Even the strongest agent missed 27.4 percent of them.</p>
+    <p><strong>Bob:</strong> More than one bug in four, straight past the guard.</p>
+    <p><strong>Lena:</strong> And the weakest agent found only 6.3 percent. So the choice of model matters a lot. I'd ship with a QA agent, but I think of it as a second pair of eyes, not as the final signature.</p>
+    <p><strong>Bob:</strong> All these checks follow one path at a time. What about the paths nobody thought of?</p>
+    <p><strong>Alice:</strong> That's his next gap: with enough of those checks, he reckons, you may uncover 80 to 90 percent of the bad states an app can get into. That's his estimate, not a measurement. To get closer to 100, you stop listing cases and write down a rule.</p>
+    <p><strong>Bob:</strong> Give me a rule I can picture.</p>
+    <p><strong>Alice:</strong> He built a Markdown editor. Markdown is plain text with little symbols for headings and bold. His rule: convert the text to HTML, the language of web pages, then back to Markdown, and nothing may get lost.</p>
+    <p><strong>Bob:</strong> Pack the suitcase, unpack it, and every sock is still there.</p>
+    <p><strong>Alice:</strong> Yes, and a property test repacks that suitcase again and again, with random contents. It's like handing your phone to a curious toddler: they press combinations you'd never dream of, and you only watch whether it still works. The toddler is the tool making random inputs, and what you watch is your rule.</p>
+    <p><strong>Bob:</strong> So what did the toddler find in his editor?</p>
+    <p><strong>Alice:</strong> He ran 5,000 random documents, and it uncovered 8 edge cases right away. An edge case is an unusual situation that breaks things. One was deceptively simple: saving a file where a paragraph starts with a single hash sign.</p>
+    <p><strong>Bob:</strong> One hash sign! Is this a hobby trick, or do big teams do it?</p>
+    <p><strong>Alice:</strong> Big teams do. In Communications of the ACM, Marc Brooker and Ankush Desai describe the practice at Amazon Web Services. A team inside S3, its storage service, used property tests throughout development, combined with fuzzing: feeding a program streams of generated input to see what breaks.</p>
+    <p><strong>Bob:</strong> Then what if the bug is hiding in sample 10,001?</p>
+    <p><strong>Alice:</strong> He has that same nightmare, so for critical systems he turns to model checking. You describe a small model: the states your system can be in, and the actions that move it between them. A program then tries every possible sequence, within limits you set, and Brooker and Desai say this kind of work caught subtle bugs that testing would have missed.</p>
+    <p><strong>Bob:</strong> Sequences of what? I need an example.</p>
+    <p><strong>Alice:</strong> Two devices, one note: you edit it offline on your laptop and on your phone, then both sync. His rule: a sync should never silently overwrite an edit it hasn't seen, so keep both versions. A rule that must stay true in every state is called an invariant.</p>
+    <p><strong>Bob:</strong> And when both devices sync at nearly the same moment?</p>
+    <p><strong>Alice:</strong> That's a race condition: the result depends on who gets there first. Picture a family shopping list on the fridge: two people copy it, both change it, and the last copy pinned up wipes out the other's milk. The fridge is the server, and the checker tries every order of arrival.</p>
+    <p><strong>Bob:</strong> Poor milk. Did he catch a real one?</p>
+    <p><strong>Alice:</strong> He did, in a model of a real sync service he's been building, with a tool called TLA plus. Edits got lost with no conflict file, and a local save could wipe out remote edits without the user noticing. The checker explored 46,826 states to find that.</p>
+    <p><strong>Bob:</strong> He says Amazon's S3 leans on this kind of math too. True?</p>
+    <p><strong>Alice:</strong> Brooker and Desai back that up. The S3 team modeled a big change to its storage, and removed several design bugs early. But they used a language called P: Amazon had found that many engineers struggled to learn TLA plus.</p>
+    <p><strong>Bob:</strong> That's comforting, honestly. And the last step is code with a proof attached?</p>
+    <p><strong>Alice:</strong> Yes, in new languages. In Bend, he explains, you write laws, and the code must be mathematically proven to follow them for every input. But he admits writing the proofs is quite tricky, and in his opinion it's too early to migrate.</p>
+    <p><strong>Bob:</strong> He names Rattle too, from Anthropic. Is that one ready?</p>
+    <p><strong>Alice:</strong> Its own project page says no. It's a research preview, not maintained, with known holes, and Anthropic asks people not to use it in production. So watch this space, but don't move in.</p>
+    <p><strong>Bob:</strong> Pushback time. Sam, when something is proven, what do we really know?</p>
+    <p><strong>Sam:</strong> That it matches its specification, the written rules. Hillel Wayne takes this on in a 2019 essay, "Why Don't People Use Formal Methods?". Finding the right spec is one of the biggest challenges, he says, because we often don't know what we want it to be.</p>
+    <p><strong>Bob:</strong> So you can perfectly prove the wrong thing?</p>
+    <p><strong>Sam:</strong> You can. And for most of the industry, Wayne writes, fully verifying code is a waste of money. He's no enemy, mind you: when he wrote that, he ran TLA plus workshops for a living, and he says verifying designs is much easier than verifying code.</p>
+    <p><strong>Bob:</strong> And even a perfect model isn't the app itself, is it?</p>
+    <p><strong>Alice:</strong> No, and Holmes says it himself: models can drift from production code. You've checked the architect's drawing, not the house. And the checker only guards the rules you define.</p>
+    <p><strong>Bob:</strong> And if one agent writes the code and the rules? In our Claude Code Verification episode, a check was broken if the change could modify it.</p>
+    <p><strong>Alice:</strong> I think that's the biggest risk: one misunderstanding, copied into both. Holmes can imagine agents writing the proofs one day, but he keeps the laws as the piece where human judgment is needed.</p>
+    <p><strong>Bob:</strong> And deleting tests? Surely some of those were protecting something.</p>
+    <p><strong>Alice:</strong> Possibly. He reports the time saved, not whether more bugs slipped through afterwards, and this was a marketing site, not a bank. My take: delete a test because you can explain why it's useless, never just because it's slow.</p>
+    <p><strong>Bob:</strong> Last worry: an agent that can undo other people's work.</p>
+    <p><strong>Alice:</strong> In his setup it opens the revert, as a pull request, a change waiting for approval. My advice: I'd keep a person on that approval, and I'd copy his other limit, separate test accounts that control what the agent can access.</p>
+    <p><strong>Bob:</strong> Time for Builder's Corner. What's one thing to try this week?</p>
+    <p><strong>Alice:</strong> Find one function that makes a round trip: save and load, or export and import. Write one property test for it, with one rule: whatever goes in comes back unchanged. In JavaScript, a library called fast-check will invent the inputs for you.</p>
+    <p><strong>Bob:</strong> And when the toddler breaks it?</p>
+    <p><strong>Alice:</strong> Read the failing example yourself before your agent fixes anything, because sometimes the rule is what's wrong.</p>
+    <p><strong>Bob:</strong> Back to the start, then. 141 tests, all passing. Do I hit merge?</p>
+    <p><strong>Alice:</strong> Not on that line alone! Ask what those tests check. You want fewer tests that check behavior, fast enough to run on every turn, plus a few rules that machines try very hard to break.</p>
+    <p><strong>Bob:</strong> And that's how deleting tests builds trust: what's left means something.</p>
+    <p><strong>Alice:</strong> That's it. He'd start with the lowest-hanging fruit: remove some bad tests, update the linter, try one property test. The heavy math can wait for your most critical systems.</p>
+    <p><strong>Bob:</strong> What's still open for you, Alice?</p>
+    <p><strong>Alice:</strong> Whether quality held after the big weeding. We get seconds and test counts, and I'd love to see bug counts next to them.</p>
+    <p><strong>Bob:</strong> And mine: who checks the rules, once agents write those as well?</p>
+    <p><strong>Alice:</strong> Thanks to Ben Holmes for "It's time to fix your agent's verification loop". Our other sources: Kent Dodds on "Testing Implementation Details", Andre Hora and Romain Robbes, and Zixun Wang and colleagues, both on arXiv. Plus Marc Brooker and Ankush Desai in Communications of the ACM, Hillel Wayne's essay on formal methods, and Anthropic's Rattle page.</p>
+    <p><strong>Bob:</strong> And thanks to Maya, Lena and Sam. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop/", "title": "AI Agent Verification Loop: Cutting 340 Tests to 122 (Ben Holmes)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop", "episode_title": "AI Agent Verification Loop: Cutting 340 Tests to 122 (Ben Holmes)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop", "title": "AI Agent Verification Loop: Cutting 340 Tests to 122 (Ben Holmes)", "summary": ["Ben Holmes's team stopped trusting its coding agent's green tests, so it cut one site's suite from 340 tests to 122 and rebuilt its checks to be lean, fast and robust.", "Bob and Alice explain verification loops from zero: useless tests, mocks, linter caching, QA agents, property tests and model checking, each with an everyday picture.", "Guests test the ideas: a study of mocks in agent-written tests, a benchmark where the best QA agent still misses bugs, and Hillel Wayne on what a proof can't tell you."], "description": "Ben Holmes explains how to fix a coding agent's verification loop, the checks it runs on its own work. His team cut one site's suite from 340 tests to 122. So how can fewer tests earn more trust?\n\nIn this episode:\n- Useless tests, risky mocks and faster linting\n- QA agents before and after the merge\n- Property tests, TLA+ model checking and their limits\n\nSources: Ben Holmes (@BHolmesDev); Kent C. Dodds; Andre Hora and Romain Robbes; Zixun Wang et al.; Marc Brooker and Ankush Desai; Hillel Wayne; Anthropic\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "It's time to fix your agent's verification loop", "author": "Ben Holmes (@BHolmesDev)", "url": "https://x.com/BHolmesDev/status/2138010573598032078", "kind": "x"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>

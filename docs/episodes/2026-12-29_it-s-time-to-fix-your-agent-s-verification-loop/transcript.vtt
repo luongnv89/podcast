@@ -1,0 +1,409 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.848
+<v Bob>Your coding agent reports: 141 tests, all passing. Would you hit merge?
+
+2
+00:00:06.148 --> 00:00:11.358
+<v Alice>Ben Holmes and his team couldn't. So they deleted most of the tests on their marketing site.
+
+3
+00:00:11.658 --> 00:00:14.604
+<v Bob>How does deleting tests help you trust the code?
+
+4
+00:00:18.904 --> 00:00:27.361
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm asking the questions.
+
+5
+00:00:27.661 --> 00:00:41.079
+<v Alice>And I'm Alice. Our source is "It's time to fix your agent's verification loop", an article Ben Holmes posted on X at the end of December. One note up front: the measurements are his team's own, on their own code.
+
+6
+00:00:41.379 --> 00:00:44.580
+<v Bob>Start me from zero. What's a verification loop?
+
+7
+00:00:44.880 --> 00:00:58.902
+<v Alice>It's what a coding agent does to check itself: write some code, run the checks, read what failed, fix it, go round again. His thesis fits in three words. Make those checks lean, fast and robust.
+
+8
+00:00:59.202 --> 00:01:02.880
+<v Bob>Why fix the loop now? The agents already write the code.
+
+9
+00:01:03.180 --> 00:01:16.040
+<v Alice>That's what moved the problem: the coding got automated, but a person still has to review it and hit merge, adding the change to the shared code. He calls verification the single biggest contributor to that review bottleneck.
+
+10
+00:01:16.340 --> 00:01:19.205
+<v Bob>Is that just his team, or everybody?
+
+11
+00:01:19.505 --> 00:01:37.909
+<v Alice>Researchers say it too. A November paper by Zixun Wang and colleagues opens with it: as agents get better at building apps, the bottleneck shifts from writing code to verifying it. Imagine a bakery that keeps adding ovens but still has a single taster: the ovens are the agents, the taster is you.
+
+12
+00:01:38.209 --> 00:01:42.049
+<v Bob>But my taster has a report saying every test passed.
+
+13
+00:01:42.349 --> 00:01:57.015
+<v Alice>Passed, yes, but were the tests covering the right areas? Did the agent try the feature before showing it to you? A test suite is your whole collection of automatic checks, and if you don't trust the collection, the green tick tells you very little.
+
+14
+00:01:57.315 --> 00:02:04.568
+<v Bob>So a green tick nobody trusts is just decoration. Then the first word, lean: what was wrong with their tests?
+
+15
+00:02:04.868 --> 00:02:23.237
+<v Alice>There were too many, and agents copy whatever testing patterns they find. On the marketing site, where non-developers were shipping changes with agents, an audit found hundreds of test files that brought little to no value. They added 2 to 3 minutes of checks to each turn of a conversation.
+
+16
+00:02:23.537 --> 00:02:26.402
+<v Bob>Every single turn? I'd give up by lunch.
+
+17
+00:02:26.702 --> 00:02:33.909
+<v Alice>Their designers did give up. He says they stopped using agents to try new ideas, because the loop was just too slow.
+
+18
+00:02:34.209 --> 00:02:37.248
+<v Bob>So what does a useless test look like?
+
+19
+00:02:37.548 --> 00:02:54.612
+<v Alice>The biggest group checked how the code was built, not what it does: the exact HTML and styling of a page. Picture a driving examiner who fails you for how you hold the wheel, even though you drove perfectly. The grip is the code's insides, and the drive is what the user gets.
+
+20
+00:02:54.912 --> 00:02:57.904
+<v Bob>Is that his pet peeve, or a known trap?
+
+21
+00:02:58.204 --> 00:03:17.200
+<v Alice>A known trap, and Kent Dodds has an essay on it, "Testing Implementation Details". Such tests can break when you only tidy the code, he says, and they may not fail when you really break the app. His rule: the more your tests resemble the way your software is used, the more confidence they can give you.
+
+22
+00:03:17.500 --> 00:03:18.828
+<v Bob>What else went in the bin?
+
+23
+00:03:19.128 --> 00:03:36.000
+<v Alice>Bad mocks: a mock is a stand-in for a real service, like a cardboard shopkeeper you rehearse your order with. They wanted a full test of the email sign-up, but had no tool set up for it. So the agent invented its own stand-ins, and those didn't mirror the real world.
+
+24
+00:03:36.300 --> 00:03:40.105
+<v Bob>Maya, is that one creative agent, or a pattern?
+
+25
+00:03:40.405 --> 00:03:58.736
+<v Maya>It looks like a pattern. Andre Hora and Romain Robbes, in a study on arXiv, went through over 1.2 million commits, which are saved code changes, all from 2025. Among commits that touch tests, 36 percent of those by agents added mocks, against 26 percent of the rest.
+
+26
+00:03:59.036 --> 00:04:01.854
+<v Bob>And why should I care about a few extra mocks?
+
+27
+00:04:02.154 --> 00:04:16.251
+<v Maya>Because, the authors write, a mock only helps if it matches the real thing, and that's hard to ensure as the real code evolves. Agents may be writing tests that are easier to generate, but less effective at validating real interactions.
+
+28
+00:04:16.551 --> 00:04:20.101
+<v Bob>So you've proved the cardboard shopkeeper works. Great.
+
+29
+00:04:20.401 --> 00:04:40.686
+<v Alice>Exactly, so they pruned, from 340 tests to 122. CI, the shared server that checks every change automatically, went from 102 seconds to 17.5, a near 6 times speedup. And for the design team, he says, that decided whether they'd use agents at all.
+
+30
+00:04:40.986 --> 00:04:51.311
+<v Bob>He calls it pulling weeds, after Lauren Tan. We walked through her garden in our episode on Trusting AI Coding Agents: one bad pattern spreads everywhere.
+
+31
+00:04:51.611 --> 00:05:09.411
+<v Alice>But weeding isn't bulldozing: for critical paths like pricing and sign-up, he wants good end-to-end tests: a script that goes through the real page the way a visitor would. Dodds picks what to test with one question: what would be really bad if it broke? His example is the checkout.
+
+32
+00:05:09.711 --> 00:05:14.190
+<v Bob>Second word: fast. If the tests are trimmed, what's still slow?
+
+33
+00:05:14.490 --> 00:05:28.256
+<v Alice>The linter, for one. A linter reads your code without running it and flags mistakes, a bit like a spell-checker. Agents love to run these checks on every turn, he says, so you pay for each slow second again and again.
+
+34
+00:05:28.556 --> 00:05:29.937
+<v Bob>So where's the easy win?
+
+35
+00:05:30.237 --> 00:05:42.680
+<v Alice>Caching: a cache keeps the results of work you've already done. It's like a cook who chops the onions once in the morning, not again for every order. The onions are the files that haven't changed, so the linter can skip them.
+
+36
+00:05:42.980 --> 00:05:45.880
+<v Bob>And how much did chopped onions save them?
+
+37
+00:05:46.180 --> 00:05:57.032
+<v Alice>Repeat runs went from over a minute to under 2 seconds, across their projects. For ESLint, the JavaScript linter they use, he calls it the simplest improvement you can make.
+
+38
+00:05:57.332 --> 00:06:01.393
+<v Bob>Two seconds! What about the very first run, with nothing chopped?
+
+39
+00:06:01.693 --> 00:06:18.692
+<v Alice>That's called a cold cache, and the gain is smaller. On their largest codebase, linting went from 1 minute 14 seconds to 50 seconds, a 33 percent cut by his count. Most rules moved to Oxlint, a faster linter, and ESLint kept the rest.
+
+40
+00:06:18.992 --> 00:06:22.286
+<v Bob>Good, but not magic. And everything together?
+
+41
+00:06:22.586 --> 00:06:32.475
+<v Alice>Trim the suite, cache the linter, and a 15-to-20-minute round of agent work can drop to a couple of minutes. That's his general claim, though, not a stopwatch reading.
+
+42
+00:06:32.775 --> 00:06:36.104
+<v Bob>Third word, robust. So now we add checks back?
+
+43
+00:06:36.404 --> 00:06:53.270
+<v Alice>Different ones, starting with a QA agent. QA is quality assurance: someone uses the product like a customer and hunts for problems. The agent gets a browser and a test account, clicks through the app, and takes screenshots and recordings for a human to review.
+
+44
+00:06:53.570 --> 00:06:56.644
+<v Bob>When? Before the merge, or after it?
+
+45
+00:06:56.944 --> 00:07:13.212
+<v Alice>Both. Before the merge, the agent runs a mock version, with log-ins and AI features faked, and posts its recordings on the change. After the merge, an agent tests the live staging version, a private copy of the real app, from end to end.
+
+46
+00:07:13.512 --> 00:07:17.062
+<v Bob>Excuse me? Mocks were the villain five minutes ago!
+
+47
+00:07:17.362 --> 00:07:38.540
+<v Alice>Fair, but Hora and Robbes note that mocks can make a test fast and repeatable, and here a full staging copy for every change was too expensive. It's like a theater: first a rehearsal with a painted set, then a dress rehearsal on the real stage. The painted set is the mock version, the dress rehearsal is staging, and opening night is your users.
+
+48
+00:07:38.840 --> 00:07:41.329
+<v Bob>And if the dress rehearsal is a disaster?
+
+49
+00:07:41.629 --> 00:07:48.458
+<v Alice>Then that agent can open a revert: a proposed change that undoes the bad one, before it reaches the live app.
+
+50
+00:07:48.758 --> 00:07:52.563
+<v Bob>Lena, you ship products. Would that agent catch everything?
+
+51
+00:07:52.863 --> 00:08:07.819
+<v Lena>No. In the GUITAR-Bench paper on arXiv, Zixun Wang and colleagues gave agents 20 web apps with 95 verified defects, and no list of what to look for. Even the strongest agent missed 27.4 percent of them.
+
+52
+00:08:08.119 --> 00:08:11.703
+<v Bob>More than one bug in four, straight past the guard.
+
+53
+00:08:12.003 --> 00:08:23.524
+<v Lena>And the weakest agent found only 6.3 percent. So the choice of model matters a lot. I'd ship with a QA agent, but I think of it as a second pair of eyes, not as the final signature.
+
+54
+00:08:23.824 --> 00:08:28.941
+<v Bob>All these checks follow one path at a time. What about the paths nobody thought of?
+
+55
+00:08:29.241 --> 00:08:45.045
+<v Alice>That's his next gap: with enough of those checks, he reckons, you may uncover 80 to 90 percent of the bad states an app can get into. That's his estimate, not a measurement. To get closer to 100, you stop listing cases and write down a rule.
+
+56
+00:08:45.345 --> 00:08:46.909
+<v Bob>Give me a rule I can picture.
+
+57
+00:08:47.209 --> 00:09:00.801
+<v Alice>He built a Markdown editor. Markdown is plain text with little symbols for headings and bold. His rule: convert the text to HTML, the language of web pages, then back to Markdown, and nothing may get lost.
+
+58
+00:09:01.101 --> 00:09:05.371
+<v Bob>Pack the suitcase, unpack it, and every sock is still there.
+
+59
+00:09:05.671 --> 00:09:24.969
+<v Alice>Yes, and a property test repacks that suitcase again and again, with random contents. It's like handing your phone to a curious toddler: they press combinations you'd never dream of, and you only watch whether it still works. The toddler is the tool making random inputs, and what you watch is your rule.
+
+60
+00:09:25.269 --> 00:09:28.435
+<v Bob>So what did the toddler find in his editor?
+
+61
+00:09:28.735 --> 00:09:43.988
+<v Alice>He ran 5,000 random documents, and it uncovered 8 edge cases right away. An edge case is an unusual situation that breaks things. One was deceptively simple: saving a file where a paragraph starts with a single hash sign.
+
+62
+00:09:44.288 --> 00:09:49.196
+<v Bob>One hash sign! Is this a hobby trick, or do big teams do it?
+
+63
+00:09:49.496 --> 00:10:09.142
+<v Alice>Big teams do. In Communications of the ACM, Marc Brooker and Ankush Desai describe the practice at Amazon Web Services. A team inside S3, its storage service, used property tests throughout development, combined with fuzzing: feeding a program streams of generated input to see what breaks.
+
+64
+00:10:09.442 --> 00:10:13.119
+<v Bob>Then what if the bug is hiding in sample 10,001?
+
+65
+00:10:13.419 --> 00:10:33.076
+<v Alice>He has that same nightmare, so for critical systems he turns to model checking. You describe a small model: the states your system can be in, and the actions that move it between them. A program then tries every possible sequence, within limits you set, and Brooker and Desai say this kind of work caught subtle bugs that testing would have missed.
+
+66
+00:10:33.376 --> 00:10:36.275
+<v Bob>Sequences of what? I need an example.
+
+67
+00:10:36.575 --> 00:10:53.481
+<v Alice>Two devices, one note: you edit it offline on your laptop and on your phone, then both sync. His rule: a sync should never silently overwrite an edit it hasn't seen, so keep both versions. A rule that must stay true in every state is called an invariant.
+
+68
+00:10:53.781 --> 00:10:57.029
+<v Bob>And when both devices sync at nearly the same moment?
+
+69
+00:10:57.329 --> 00:11:14.537
+<v Alice>That's a race condition: the result depends on who gets there first. Picture a family shopping list on the fridge: two people copy it, both change it, and the last copy pinned up wipes out the other's milk. The fridge is the server, and the checker tries every order of arrival.
+
+70
+00:11:14.837 --> 00:11:17.273
+<v Bob>Poor milk. Did he catch a real one?
+
+71
+00:11:17.573 --> 00:11:35.189
+<v Alice>He did, in a model of a real sync service he's been building, with a tool called TLA plus. Edits got lost with no conflict file, and a local save could wipe out remote edits without the user noticing. The checker explored 46,826 states to find that.
+
+72
+00:11:35.489 --> 00:11:39.758
+<v Bob>He says Amazon's S3 leans on this kind of math too. True?
+
+73
+00:11:40.058 --> 00:11:54.591
+<v Alice>Brooker and Desai back that up. The S3 team modeled a big change to its storage, and removed several design bugs early. But they used a language called P: Amazon had found that many engineers struggled to learn TLA plus.
+
+74
+00:11:54.891 --> 00:11:59.370
+<v Bob>That's comforting, honestly. And the last step is code with a proof attached?
+
+75
+00:11:59.670 --> 00:12:15.224
+<v Alice>Yes, in new languages. In Bend, he explains, you write laws, and the code must be mathematically proven to follow them for every input. But he admits writing the proofs is quite tricky, and in his opinion it's too early to migrate.
+
+76
+00:12:15.524 --> 00:12:18.981
+<v Bob>He names Rattle too, from Anthropic. Is that one ready?
+
+77
+00:12:19.281 --> 00:12:31.550
+<v Alice>Its own project page says no. It's a research preview, not maintained, with known holes, and Anthropic asks people not to use it in production. So watch this space, but don't move in.
+
+78
+00:12:31.850 --> 00:12:36.665
+<v Bob>Pushback time. Sam, when something is proven, what do we really know?
+
+79
+00:12:36.965 --> 00:12:52.478
+<v Sam>That it matches its specification, the written rules. Hillel Wayne takes this on in a 2019 essay, "Why Don't People Use Formal Methods?". Finding the right spec is one of the biggest challenges, he says, because we often don't know what we want it to be.
+
+80
+00:12:52.778 --> 00:12:55.487
+<v Bob>So you can perfectly prove the wrong thing?
+
+81
+00:12:55.787 --> 00:13:11.617
+<v Sam>You can. And for most of the industry, Wayne writes, fully verifying code is a waste of money. He's no enemy, mind you: when he wrote that, he ran TLA plus workshops for a living, and he says verifying designs is much easier than verifying code.
+
+82
+00:13:11.917 --> 00:13:15.246
+<v Bob>And even a perfect model isn't the app itself, is it?
+
+83
+00:13:15.546 --> 00:13:25.818
+<v Alice>No, and Holmes says it himself: models can drift from production code. You've checked the architect's drawing, not the house. And the checker only guards the rules you define.
+
+84
+00:13:26.118 --> 00:13:33.964
+<v Bob>And if one agent writes the code and the rules? In our Claude Code Verification episode, a check was broken if the change could modify it.
+
+85
+00:13:34.264 --> 00:13:45.731
+<v Alice>I think that's the biggest risk: one misunderstanding, copied into both. Holmes can imagine agents writing the proofs one day, but he keeps the laws as the piece where human judgment is needed.
+
+86
+00:13:46.031 --> 00:13:49.918
+<v Bob>And deleting tests? Surely some of those were protecting something.
+
+87
+00:13:50.218 --> 00:14:03.729
+<v Alice>Possibly. He reports the time saved, not whether more bugs slipped through afterwards, and this was a marketing site, not a bank. My take: delete a test because you can explain why it's useless, never just because it's slow.
+
+88
+00:14:04.029 --> 00:14:08.043
+<v Bob>Last worry: an agent that can undo other people's work.
+
+89
+00:14:08.343 --> 00:14:22.318
+<v Alice>In his setup it opens the revert, as a pull request, a change waiting for approval. My advice: I'd keep a person on that approval, and I'd copy his other limit, separate test accounts that control what the agent can access.
+
+90
+00:14:22.618 --> 00:14:26.586
+<v Bob>Time for Builder's Corner. What's one thing to try this week?
+
+91
+00:14:26.886 --> 00:14:43.757
+<v Alice>Find one function that makes a round trip: save and load, or export and import. Write one property test for it, with one rule: whatever goes in comes back unchanged. In JavaScript, a library called fast-check will invent the inputs for you.
+
+92
+00:14:44.057 --> 00:14:45.854
+<v Bob>And when the toddler breaks it?
+
+93
+00:14:46.154 --> 00:14:52.293
+<v Alice>Read the failing example yourself before your agent fixes anything, because sometimes the rule is what's wrong.
+
+94
+00:14:52.593 --> 00:14:57.808
+<v Bob>Back to the start, then. 141 tests, all passing. Do I hit merge?
+
+95
+00:14:58.108 --> 00:15:09.703
+<v Alice>Not on that line alone! Ask what those tests check. You want fewer tests that check behavior, fast enough to run on every turn, plus a few rules that machines try very hard to break.
+
+96
+00:15:10.003 --> 00:15:14.656
+<v Bob>And that's how deleting tests builds trust: what's left means something.
+
+97
+00:15:14.956 --> 00:15:25.901
+<v Alice>That's it. He'd start with the lowest-hanging fruit: remove some bad tests, update the linter, try one property test. The heavy math can wait for your most critical systems.
+
+98
+00:15:26.201 --> 00:15:28.508
+<v Bob>What's still open for you, Alice?
+
+99
+00:15:28.808 --> 00:15:36.398
+<v Alice>Whether quality held after the big weeding. We get seconds and test counts, and I'd love to see bug counts next to them.
+
+100
+00:15:36.698 --> 00:15:40.840
+<v Bob>And mine: who checks the rules, once agents write those as well?
+
+101
+00:15:41.140 --> 00:16:04.142
+<v Alice>Thanks to Ben Holmes for "It's time to fix your agent's verification loop". Our other sources: Kent Dodds on "Testing Implementation Details", Andre Hora and Romain Robbes, and Zixun Wang and colleagues, both on arXiv. Plus Marc Brooker and Ankush Desai in Communications of the ACM, Hillel Wayne's essay on formal methods, and Anthropic's Rattle page.
+
+102
+00:16:04.442 --> 00:16:11.776
+<v Bob>And thanks to Maya, Lena and Sam. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

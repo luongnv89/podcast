@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Tue, 29 Dec 2026 19:58:44 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 22:08:58 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,34 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop</guid>
+    <title>AI Agent Verification Loop: Cutting 340 Tests to 122 (Ben Holmes)</title>
+    <link>https://luongnv.com/podcast/#2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop</link>
+    <description>Ben Holmes's team stopped trusting its coding agent's green tests, so it cut one site's suite from 340 tests to 122 and rebuilt its checks to be lean, fast and robust.
+
+Bob and Alice explain verification loops from zero: useless tests, mocks, linter caching, QA agents, property tests and model checking, each with an everyday picture.
+
+Guests test the ideas: a study of mocks in agent-written tests, a benchmark where the best QA agent still misses bugs, and Hillel Wayne on what a proof can't tell you.
+
+Sources:
+- It's time to fix your agent's verification loop, Ben Holmes (@BHolmesDev) (https://x.com/BHolmesDev/status/2138010573598032078)
+- Testing Implementation Details, Kent C. Dodds (https://kentcdodds.com/blog/testing-implementation-details)
+- Are Coding Agents Generating Over-Mocked Tests? An Empirical Study, Andre Hora and Romain Robbes (https://arxiv.org/html/2602.00409)
+- GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects, Zixun Wang et al. (https://arxiv.org/abs/2611.35635)
+- Systems Correctness Practices at Amazon Web Services, Marc Brooker and Ankush Desai (https://cacm.acm.org/practice/systems-correctness-practices-at-amazon-web-services/)
+- Why Don't People Use Formal Methods?, Hillel Wayne (https://www.hillelwayne.com/post/why-dont-people-use-formal-methods)
+- GitHub - anthropics/rattle, Anthropic (https://github.com/anthropics/rattle)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Ben Holmes's team stopped trusting its coding agent's green tests, so it cut one site's suite from 340 tests to 122 and rebuilt its checks to be lean, fast and robust.</p><p>Bob and Alice explain verification loops from zero: useless tests, mocks, linter caching, QA agents, property tests and model checking, each with an everyday picture.</p><p>Guests test the ideas: a study of mocks in agent-written tests, a benchmark where the best QA agent still misses bugs, and Hillel Wayne on what a proof can't tell you.</p><p>Sources:</p><ul><li>It's time to fix your agent's verification loop, Ben Holmes (@BHolmesDev): <a href="https://x.com/BHolmesDev/status/2138010573598032078">https://x.com/BHolmesDev/status/2138010573598032078</a></li><li>Testing Implementation Details, Kent C. Dodds: <a href="https://kentcdodds.com/blog/testing-implementation-details">https://kentcdodds.com/blog/testing-implementation-details</a></li><li>Are Coding Agents Generating Over-Mocked Tests? An Empirical Study, Andre Hora and Romain Robbes: <a href="https://arxiv.org/html/2602.00409">https://arxiv.org/html/2602.00409</a></li><li>GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects, Zixun Wang et al.: <a href="https://arxiv.org/abs/2611.35635">https://arxiv.org/abs/2611.35635</a></li><li>Systems Correctness Practices at Amazon Web Services, Marc Brooker and Ankush Desai: <a href="https://cacm.acm.org/practice/systems-correctness-practices-at-amazon-web-services/">https://cacm.acm.org/practice/systems-correctness-practices-at-amazon-web-services/</a></li><li>Why Don't People Use Formal Methods?, Hillel Wayne: <a href="https://www.hillelwayne.com/post/why-dont-people-use-formal-methods">https://www.hillelwayne.com/post/why-dont-people-use-formal-methods</a></li><li>GitHub - anthropics/rattle, Anthropic: <a href="https://github.com/anthropics/rattle">https://github.com/anthropics/rattle</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Tue, 29 Dec 2026 22:05:39 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop.mp3?v=c88eb4de" length="15655275" type="audio/mpeg"/>
+    <itunes:duration>978</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-29_15-predictions-for-ai-in-2027</guid>
     <title>AI Predictions 2027: Why Mustafa Suleyman Expects a Pause</title>
