@@ -24,8 +24,107 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-29T05:11:40Z",
+  "updated": "2026-12-29T19:58:44Z",
   "episodes": [
+    {
+      "id": "2026-12-29_15-predictions-for-ai-in-2027",
+      "title": "AI Predictions 2027: Why Mustafa Suleyman Expects a Pause",
+      "summary": [
+        "Mustafa Suleyman predicts world leaders will agree to pause AI in 2027, but only after a disaster, in his article \"15 Predictions for AI in 2027\".",
+        "Bob and Alice unpack the compute gap, self-improving AI, open models, agents that pay their own way, AI diagnosis, office tasks and a tax on tokens.",
+        "Guests bring TechCrunch on the diagnosis study, SIPRI on the US-China AI hotline and Arvind Narayanan's skeptic view; Epoch AI and Quanta Magazine fill in."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-29T19:55:28Z",
+      "duration_s": 946.123,
+      "size_bytes": 15139087,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-29_15-predictions-for-ai-in-2027.mp3",
+      "audio_sha256": "9cf88d0573113e816cbf2fa4ea6fc6b2320203222ce3adcedf6de4a12cbdd611",
+      "transcript": "episodes/2026-12-29_15-predictions-for-ai-in-2027/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "15 Predictions for AI in 2027",
+        "author": "Mustafa Suleyman (@mustafasuleyman)",
+        "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+        "published": "2026-12-29T16:02:28Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "15 Predictions for AI in 2027",
+          "author": "Mustafa Suleyman (@mustafasuleyman)",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+        },
+        {
+          "title": "How much power will frontier AI training demand in 2030?",
+          "author": "Josh You and David Owen",
+          "url": "https://epoch.ai/blog/power-demands-of-frontier-ai-training"
+        },
+        {
+          "title": "How Distillation Makes AI Models Smaller and Cheaper | Quanta Magazine",
+          "author": "Amos Zeeberg",
+          "url": "https://www.quantamagazine.org/how-distillation-makes-ai-models-smaller-and-cheaper-20250718/"
+        },
+        {
+          "title": "Microsoft’s Mustafa Suleyman says its AI outperforms doctors on hard cases as he chases ‘medical superintelligence’ | TechCrunch",
+          "author": "Rebecca Bellan",
+          "url": "https://techcrunch.com/2026/10/22/microsofts-mustafa-suleyman-says-its-ai-outperforms-doctors-on-hard-cases-as-he-chases-medical-superintelligence/"
+        },
+        {
+          "title": "Building on progress in China–USA talks on AI",
+          "author": "Dr Lora Saalman and Fei Su",
+          "url": "https://www.sipri.org/commentary/essay/2026/building-progress-china-usa-talks-ai"
+        },
+        {
+          "title": "What Happened to the China-US AI Talks?",
+          "author": "Benjamin Dubow",
+          "url": "https://thediplomat.com/2026/11/what-happened-to-the-china-us-ai-talks/"
+        },
+        {
+          "title": "What will be left for us to work on?",
+          "author": "Arvind Narayanan",
+          "url": "https://www.normaltech.ai/p/what-will-be-left-for-us-to-work"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Microsoft’s Mustafa Suleyman says its AI outperforms doctors on hard cases as he chases ‘medical superintelligence’ | TechCrunch"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "Building on progress in China–USA talks on AI"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "What will be left for us to work on?"
+          ]
+        }
+      ],
+      "description": "Mustafa Suleyman, CEO of Microsoft AI, predicts that world leaders will agree to pause AI in 2027, but only after a disaster. Bob and Alice explain his forecasts in plain words and test them against outside sources.\n\nIn this episode:\n- The compute gap and self-improving AI\n- Open models, and agents that pay their own way\n- AI diagnosis, office tasks and a tax on tokens\n\nSources: Mustafa Suleyman (@mustafasuleyman); Josh You and David Owen; Amos Zeeberg; Rebecca Bellan; Dr Lora Saalman and Fei Su; Benjamin Dubow; Arvind Narayanan\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI Predictions 2027 Why Mustafa Suleyman Expects a Pause (2026-12-29).mp3",
+      "tags": [
+        "Mustafa Suleyman",
+        "Compute",
+        "Self-Improving AI",
+        "Open Source",
+        "AI Agents",
+        "LLMs"
+      ]
+    },
     {
       "id": "2026-12-29_morning-edition-tuesday-29-december-2026",
       "title": "AI Bug Finds Flood OpenSSH, Hacker's Agents Balk | AI Daily 29 Dec",

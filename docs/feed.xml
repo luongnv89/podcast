@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Sun, 27 Dec 2026 20:05:30 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 19:58:44 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,34 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-29_15-predictions-for-ai-in-2027</guid>
+    <title>AI Predictions 2027: Why Mustafa Suleyman Expects a Pause</title>
+    <link>https://luongnv.com/podcast/#2026-12-29_15-predictions-for-ai-in-2027</link>
+    <description>Mustafa Suleyman predicts world leaders will agree to pause AI in 2027, but only after a disaster, in his article "15 Predictions for AI in 2027".
+
+Bob and Alice unpack the compute gap, self-improving AI, open models, agents that pay their own way, AI diagnosis, office tasks and a tax on tokens.
+
+Guests bring TechCrunch on the diagnosis study, SIPRI on the US-China AI hotline and Arvind Narayanan's skeptic view; Epoch AI and Quanta Magazine fill in.
+
+Sources:
+- 15 Predictions for AI in 2027, Mustafa Suleyman (@mustafasuleyman) (https://x.com/mustafasuleyman/status/2137942334503370810)
+- How much power will frontier AI training demand in 2030?, Josh You and David Owen (https://epoch.ai/blog/power-demands-of-frontier-ai-training)
+- How Distillation Makes AI Models Smaller and Cheaper | Quanta Magazine, Amos Zeeberg (https://www.quantamagazine.org/how-distillation-makes-ai-models-smaller-and-cheaper-20250718/)
+- Microsoft’s Mustafa Suleyman says its AI outperforms doctors on hard cases as he chases ‘medical superintelligence’ | TechCrunch, Rebecca Bellan (https://techcrunch.com/2026/10/22/microsofts-mustafa-suleyman-says-its-ai-outperforms-doctors-on-hard-cases-as-he-chases-medical-superintelligence/)
+- Building on progress in China–USA talks on AI, Dr Lora Saalman and Fei Su (https://www.sipri.org/commentary/essay/2026/building-progress-china-usa-talks-ai)
+- What Happened to the China-US AI Talks?, Benjamin Dubow (https://thediplomat.com/2026/11/what-happened-to-the-china-us-ai-talks/)
+- What will be left for us to work on?, Arvind Narayanan (https://www.normaltech.ai/p/what-will-be-left-for-us-to-work)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Mustafa Suleyman predicts world leaders will agree to pause AI in 2027, but only after a disaster, in his article "15 Predictions for AI in 2027".</p><p>Bob and Alice unpack the compute gap, self-improving AI, open models, agents that pay their own way, AI diagnosis, office tasks and a tax on tokens.</p><p>Guests bring TechCrunch on the diagnosis study, SIPRI on the US-China AI hotline and Arvind Narayanan's skeptic view; Epoch AI and Quanta Magazine fill in.</p><p>Sources:</p><ul><li>15 Predictions for AI in 2027, Mustafa Suleyman (@mustafasuleyman): <a href="https://x.com/mustafasuleyman/status/2137942334503370810">https://x.com/mustafasuleyman/status/2137942334503370810</a></li><li>How much power will frontier AI training demand in 2030?, Josh You and David Owen: <a href="https://epoch.ai/blog/power-demands-of-frontier-ai-training">https://epoch.ai/blog/power-demands-of-frontier-ai-training</a></li><li>How Distillation Makes AI Models Smaller and Cheaper | Quanta Magazine, Amos Zeeberg: <a href="https://www.quantamagazine.org/how-distillation-makes-ai-models-smaller-and-cheaper-20250718/">https://www.quantamagazine.org/how-distillation-makes-ai-models-smaller-and-cheaper-20250718/</a></li><li>Microsoft’s Mustafa Suleyman says its AI outperforms doctors on hard cases as he chases ‘medical superintelligence’ | TechCrunch, Rebecca Bellan: <a href="https://techcrunch.com/2026/10/22/microsofts-mustafa-suleyman-says-its-ai-outperforms-doctors-on-hard-cases-as-he-chases-medical-superintelligence/">https://techcrunch.com/2026/10/22/microsofts-mustafa-suleyman-says-its-ai-outperforms-doctors-on-hard-cases-as-he-chases-medical-superintelligence/</a></li><li>Building on progress in China–USA talks on AI, Dr Lora Saalman and Fei Su: <a href="https://www.sipri.org/commentary/essay/2026/building-progress-china-usa-talks-ai">https://www.sipri.org/commentary/essay/2026/building-progress-china-usa-talks-ai</a></li><li>What Happened to the China-US AI Talks?, Benjamin Dubow: <a href="https://thediplomat.com/2026/11/what-happened-to-the-china-us-ai-talks/">https://thediplomat.com/2026/11/what-happened-to-the-china-us-ai-talks/</a></li><li>What will be left for us to work on?, Arvind Narayanan: <a href="https://www.normaltech.ai/p/what-will-be-left-for-us-to-work">https://www.normaltech.ai/p/what-will-be-left-for-us-to-work</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Tue, 29 Dec 2026 19:55:28 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-29_15-predictions-for-ai-in-2027.mp3?v=9cf88d05" length="15139087" type="audio/mpeg"/>
+    <itunes:duration>946</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-29_15-predictions-for-ai-in-2027/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-27_a-golden-age-for-the-living</guid>
     <title>AI and the Renaissance: Shortening Invention to Impact (Satya Nadella)</title>

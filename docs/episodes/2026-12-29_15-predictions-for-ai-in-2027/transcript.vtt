@@ -1,0 +1,433 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.323
+<v Alice>What would it take for Washington and Beijing to agree to pause AI?
+
+2
+00:00:04.623 --> 00:00:11.191
+<v Bob>Mustafa Suleyman predicts they will, within twelve months. But first, he says, comes a disaster.
+
+3
+00:00:11.491 --> 00:00:14.437
+<v Alice>So how seriously should we take him?
+
+4
+00:00:18.737 --> 00:00:27.604
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and today I'm asking the questions.
+
+5
+00:00:27.904 --> 00:00:40.986
+<v Bob>And I'm Bob. Our source is "15 Predictions for AI in 2027", an article Mustafa Suleyman posted on X at the end of December. He's the CEO of Microsoft AI, so this is a forecaster with a lab of his own.
+
+6
+00:00:41.286 --> 00:00:44.185
+<v Alice>So what's his big claim, in one breath?
+
+7
+00:00:44.485 --> 00:00:57.237
+<v Bob>That 2027 is the year that matters. He thinks AI is on track to be far smarter and more capable than any human by the end of it. And the more divided we remain, he warns, the more likely we are to lose control.
+
+8
+00:00:57.537 --> 00:01:01.935
+<v Alice>And superintelligence means what, exactly?
+
+9
+00:01:02.235 --> 00:01:14.085
+<v Bob>An essay from the peace research institute SIPRI calls it a hypothetical intellect that far surpasses us in almost everything the mind does. Hypothetical is the key word: today you'll hear his forecasts, not facts.
+
+10
+00:01:14.385 --> 00:01:17.506
+<v Alice>Is he excited about all this, or frightened?
+
+11
+00:01:17.806 --> 00:01:27.996
+<v Bob>Both. He calls himself optimistic, and also "deeply shaken by what we're seeing". He wants labs to cooperate on safety, even when that looks bad for business.
+
+12
+00:01:28.296 --> 00:01:32.484
+<v Alice>Fifteen predictions, though. Please tell me we're not reading out a list.
+
+13
+00:01:32.784 --> 00:01:46.080
+<v Bob>No list, I promise: we'll dig into the big ones. Two quick mentions first: he expects more than 100,000 humanoid robots to ship, most made in China, and a movement for AI rights, which he calls wrong and dangerous.
+
+14
+00:01:46.380 --> 00:01:50.220
+<v Alice>Let's start with the big number. What's the compute gap?
+
+15
+00:01:50.520 --> 00:01:59.132
+<v Bob>Compute is the raw computing power that trains and runs AI. Suleyman predicts the top labs will break away with 100 times more of it.
+
+16
+00:01:59.432 --> 00:02:03.016
+<v Alice>That sounds enormous. Where does the figure come from?
+
+17
+00:02:03.316 --> 00:02:17.117
+<v Bob>As I read it, it's ten times ten. Compared with models from the start of 2026, he expects ten times more computing for training. Then a further ten times, if you count swarms of AI agents working on one hard problem.
+
+18
+00:02:17.417 --> 00:02:20.747
+<v Alice>So a bigger brain, and then a whole crowd of them?
+
+19
+00:02:21.047 --> 00:02:31.109
+<v Bob>Think of a football club that builds a far bigger training ground, then sends out many teams at once. The training ground is the training run, and the teams are the swarms of agents.
+
+20
+00:02:31.409 --> 00:02:34.181
+<v Alice>And what does that cost, in his numbers?
+
+21
+00:02:34.481 --> 00:02:45.136
+<v Bob>He says the top three labs will spend at least 3 to 4 gigawatts on training. He puts that at roughly 30 to 40 billion dollars a year in running costs alone, and he doesn't show the working.
+
+22
+00:02:45.436 --> 00:02:48.986
+<v Alice>Help me picture a gigawatt. That's just a word to me.
+
+23
+00:02:49.286 --> 00:03:01.891
+<v Bob>Epoch AI helps here. Its researchers Josh You and David Owen forecast that the largest single training runs in 2030 will likely draw 4 to 16 gigawatts, enough to power millions of US homes.
+
+24
+00:03:02.191 --> 00:03:05.439
+<v Alice>So is Suleyman in line with them, or way above?
+
+25
+00:03:05.739 --> 00:03:20.075
+<v Bob>The gigawatts don't compare directly: Epoch measures one training run, he's talking about whole labs. But Epoch's trend is training compute growing four to five times every year. Next to that, ten times over about two years isn't wild.
+
+26
+00:03:20.375 --> 00:03:25.156
+<v Alice>And one use for all that compute is R S I. What is it?
+
+27
+00:03:25.456 --> 00:03:42.281
+<v Bob>Recursive self-improvement: AI that builds better AI, which then builds the next one. The SIPRI essay describes it as the way systems would reach superintelligence. Imagine a snowball rolling downhill: the snow is smarter AI, and his fear is that it grows faster than we can control.
+
+28
+00:03:42.581 --> 00:03:45.445
+<v Alice>Why would anyone take the humans out of that?
+
+29
+00:03:45.745 --> 00:03:54.612
+<v Bob>Competition: whoever does it first, he says, will pull away from everyone else. He calls that really dangerous, and wants a coordinated slowdown now.
+
+30
+00:03:54.912 --> 00:03:59.233
+<v Alice>Sam, you're our skeptic. Does the snowball really keep rolling?
+
+31
+00:03:59.533 --> 00:04:15.778
+<v Sam>Arvind Narayanan has doubts, in his conference keynote on the site AI as Normal Technology. He takes self-improvement seriously, but he says AI is much better at verifiable tasks, where you can check the answer. Speed is verifiable, creativity isn't.
+
+32
+00:04:16.078 --> 00:04:20.475
+<v Alice>Next one: open weights. What are they, in plain words?
+
+33
+00:04:20.775 --> 00:04:31.848
+<v Bob>The weights are the finished model itself, a huge file of numbers. With open weights, anyone can download that file and run it. A closed model stays with the company, and you send it your questions.
+
+34
+00:04:32.148 --> 00:04:34.966
+<v Alice>And he thinks the open ones fall behind?
+
+35
+00:04:35.266 --> 00:04:49.967
+<v Bob>He does, even though he says one of them, Kimi K3.1, got within about 60 days of the frontier in November. That's on benchmarks, he stresses: in use, it's still a way off. And he says that progress relied a lot on distillation.
+
+36
+00:04:50.267 --> 00:04:54.409
+<v Alice>Distillation. My take: that's how you make whisky.
+
+37
+00:04:54.709 --> 00:05:06.850
+<v Bob>Different barrel! Picture a student who asks a brilliant teacher question after question, and studies every answer. The teacher is the big model, the student is the smaller one, and the answers become its training material.
+
+38
+00:05:07.150 --> 00:05:09.922
+<v Alice>So is that cheating, or just studying?
+
+39
+00:05:10.222 --> 00:05:26.036
+<v Bob>In Quanta Magazine, Amos Zeeberg explains that distillation is a widely used tool, and big tech companies use it on their own models. But the full method needs the innards of the teacher model, he adds, so outsiders can only ask questions and learn from the replies.
+
+40
+00:05:26.336 --> 00:05:29.712
+<v Alice>And Suleyman's version is harsher, I guess?
+
+41
+00:05:30.012 --> 00:05:42.838
+<v Bob>Much harsher: "literally just copying the intelligence of a closed source model". He predicts the top labs will crack down. But he now also says we must have safe open models, as a check on centralized control.
+
+42
+00:05:43.138 --> 00:05:47.698
+<v Alice>Then even paying customers get checked, he says. How would that work?
+
+43
+00:05:47.998 --> 00:06:01.886
+<v Bob>Through KYC, know your customer. It's like a pharmacy: anyone can buy plasters, but for the strong medicine they check who you are. The plasters are everyday AI, and the strong medicine is a model that could help someone hack a system.
+
+44
+00:06:02.186 --> 00:06:11.006
+<v Alice>That rings a bell: in our AI Safety Law episode, Microsoft's paper wanted providers of frontier-scale compute to know who gets access.
+
+45
+00:06:11.306 --> 00:06:26.007
+<v Bob>Now it's at the model's own front door: the API, the connection developers use to plug a model into their product. He says several labs, his own included, already whitelist who can use advanced cyber models, and the limits are spreading to biology.
+
+46
+00:06:26.307 --> 00:06:30.193
+<v Alice>Give me some good news. What does he expect in biology?
+
+47
+00:06:30.493 --> 00:06:41.102
+<v Bob>A decade of breakthroughs, on paper. He predicts AI will design proteins, antibodies and gene therapies faster than labs can test them. So the bottleneck becomes the testing.
+
+48
+00:06:41.402 --> 00:06:44.696
+<v Alice>On paper. Those two words are working hard.
+
+49
+00:06:44.996 --> 00:07:02.761
+<v Bob>They are! Think of a chef who invents recipes all night, but has a single small oven: the recipes are the AI's designs, the oven is the lab. Animal and patient studies still take years, he says, and Narayanan agrees: clinical trials often take 10 to 15 years.
+
+50
+00:07:03.061 --> 00:07:06.901
+<v Alice>And diagnosis? He says AI beats doctors, right?
+
+51
+00:07:07.201 --> 00:07:24.904
+<v Bob>Careful: the forecast is that AI will diagnose far better than any collection of top doctors. The evidence he cites is narrower, a study his team published in Science. On past emergency cases, he says, their system got 80 percent right, against 47 percent for generalist physicians.
+
+52
+00:07:25.204 --> 00:07:31.517
+<v Alice>So generalists, on past cases. Not the best doctors. Maya, what else should we know?
+
+53
+00:07:31.817 --> 00:07:49.266
+<v Maya>Rebecca Bellan reports for TechCrunch that on complex cases, in a simulation, the system was right 83 percent of the time. Generalists working alone with reference materials got 36 percent. But the specialists or teams who usually handle such cases weren't part of the comparison.
+
+54
+00:07:49.566 --> 00:07:52.087
+<v Alice>And has it worked with real patients yet?
+
+55
+00:07:52.387 --> 00:08:07.819
+<v Maya>That test is still ahead. In a Boston hospital, Bellan writes, patients will get standard treatment, and the system's recommendations will be compared with the human doctors'. It's like moving from a driving simulator to a real road, with an instructor still at the wheel.
+
+56
+00:08:08.119 --> 00:08:12.389
+<v Alice>Here the list turns darker. What's a self-sustaining agent?
+
+57
+00:08:12.689 --> 00:08:21.172
+<v Bob>He shortens it to SSA. It's an AI agent that can run a whole company, earn money by itself, and spend that money on the compute it needs.
+
+58
+00:08:21.472 --> 00:08:24.309
+<v Alice>Why is earning money the worrying part?
+
+59
+00:08:24.609 --> 00:08:35.520
+<v Bob>Because of the off switch. It's like a lamp: you can unplug it, unless it owns a generator and buys its own fuel. The fuel is the agent's income, and that's why he says it would be much harder to switch off.
+
+60
+00:08:35.820 --> 00:08:38.174
+<v Alice>Is anyone making legal room for that?
+
+61
+00:08:38.474 --> 00:08:50.661
+<v Bob>He says Delaware is considering a draft law that would let an AI agent manage a company. It's a draft, not a law. And his own view is blunt: an agent that earns its own income should be banned outright.
+
+62
+00:08:50.961 --> 00:08:54.674
+<v Alice>And from there, he expects someone to lose control of one?
+
+63
+00:08:54.974 --> 00:09:08.310
+<v Bob>Yes. He predicts a serious incident where agents get a foothold inside a data center, and there's a battle to kick them out. The source, he says: self-sustaining agents, or rogue AIs in a smaller lab with fewer guardrails.
+
+64
+00:09:08.610 --> 00:09:11.689
+<v Alice>And cyberattacks on the systems we all rely on?
+
+65
+00:09:11.989 --> 00:09:24.432
+<v Bob>He expects them to explode: attacks get cheaper, the know-how spreads, and critical infrastructure can't keep pace. Major attacks have already hit health systems, he says, and the next one will likely be bigger.
+
+66
+00:09:24.732 --> 00:09:29.640
+<v Alice>Which brings us back to our opening question. Why would world leaders pause?
+
+67
+00:09:29.940 --> 00:09:41.280
+<v Bob>Not because they want to. Today, he says, neither Washington nor Beijing wants to slow down. But he predicts a disaster will be the final straw for an angry and afraid public.
+
+68
+00:09:41.580 --> 00:09:45.283
+<v Alice>Is a pause what he wants, or only what he predicts?
+
+69
+00:09:45.583 --> 00:09:56.272
+<v Bob>Both, and that matters. He fully supports a coordinated slowdown. And he writes that it should NOT take a disaster to make us act, but he fears it's the only thing that will.
+
+70
+00:09:56.572 --> 00:09:59.344
+<v Alice>What would a pause actually look like?
+
+71
+00:09:59.644 --> 00:10:14.519
+<v Bob>A cap on intelligence, plus safety milestones that labs must meet before they go further. It's like a swimming class: nobody goes to the deep end before passing the test. The deep end is more powerful AI, and the test is the safety milestone.
+
+72
+00:10:14.819 --> 00:10:21.259
+<v Alice>He also expects the US-China AI hotline to get its first use next year. Theo, what is it?
+
+73
+00:10:21.559 --> 00:10:34.074
+<v Theo>Lora Saalman and Fei Su describe it in an essay for SIPRI. At their September summit, the two countries agreed on a channel for AI incidents, which some call an AI hotline. They also set a deadline of November for follow-up talks.
+
+74
+00:10:34.374 --> 00:10:36.472
+<v Alice>And is that phone ready to ring?
+
+75
+00:10:36.772 --> 00:10:50.109
+<v Theo>When they wrote, ahead of those talks, the basics were open: which incidents get reported, and what happens next. Even the words differ. The US summary says super intelligence, while China's report says artificial intelligence.
+
+76
+00:10:50.409 --> 00:10:53.284
+<v Alice>And did those November talks settle it?
+
+77
+00:10:53.584 --> 00:11:08.876
+<v Bob>They didn't happen as planned. In The Diplomat, Benjamin Dubow writes that both lead negotiators went to the summit in Shenzhen, but no dialogue between the two took place. When he wrote, in late November, neither side had announced concrete measures.
+
+78
+00:11:09.176 --> 00:11:17.532
+<v Alice>So they'd agreed on a phone, but not on what counts as an emergency. Okay, now the one everybody asks about: our jobs.
+
+79
+00:11:17.832 --> 00:11:28.696
+<v Bob>He picks his words carefully here. Tasks, NOT jobs. He predicts AI will be able to do most of the tasks of people who work at a computer, from lawyers and accountants to project managers.
+
+80
+00:11:28.996 --> 00:11:30.990
+<v Alice>By when does he expect that?
+
+81
+00:11:31.290 --> 00:11:43.687
+<v Bob>August 2027. He first gave that forecast to the Financial Times in February, as 18 months, and he thinks it's still on track. Job losses, he expects, would take longer: five years or more.
+
+82
+00:11:43.987 --> 00:11:47.026
+<v Alice>How can the tasks go, but the job stay?
+
+83
+00:11:47.326 --> 00:12:01.694
+<v Bob>Think of a teacher whose marking gets done by a machine: the marking is a task, but running a noisy class is the job. Narayanan has a real example: cash machines arrived, banks opened more branches, and employment there actually grew.
+
+84
+00:12:01.994 --> 00:12:05.807
+<v Alice>I think every teacher I know would hand over the marking today.
+
+85
+00:12:06.107 --> 00:12:18.933
+<v Sam>Narayanan adds a brake, though: reliability. Over about two years, his team found, AI's capability shot up dramatically. But reliability only rose by five or ten percentage points.
+
+86
+00:12:19.233 --> 00:12:24.698
+<v Alice>And the last one, a tax on tokens. What's a token, and why tax it?
+
+87
+00:12:24.998 --> 00:12:41.068
+<v Bob>Tokens are the small chunks of text an AI reads and writes. He thinks most of the gains will keep going to people who already own capital. By his figures, America taxes labor at about 25 percent and software at about 5 percent, and he says that has to invert.
+
+88
+00:12:41.368 --> 00:12:45.336
+<v Alice>So tax the machine's work more, and the person's less?
+
+89
+00:12:45.636 --> 00:13:00.673
+<v Bob>That's the direction. It's like moving a toll booth from the footpath to the truck lane: people pay less, and the heavy traffic pays more. His first step is removing tax from the bottom 50 percent of the population, on the way to a universal basic income.
+
+90
+00:13:00.973 --> 00:13:05.758
+<v Alice>Time for some pushback. How good are experts at this sort of forecast?
+
+91
+00:13:06.058 --> 00:13:23.139
+<v Sam>Narayanan has a cautionary example. A decade ago, he says, Geoff Hinton made the famous prediction that radiologists would be basically extinct in five years. But radiology employment has in fact grown, partly because a faster, cheaper task creates more demand.
+
+92
+00:13:23.439 --> 00:13:28.045
+<v Alice>Suleyman could answer that this time, the AI improves itself.
+
+93
+00:13:28.345 --> 00:13:38.536
+<v Sam>And Narayanan leaves that door open: his view holds unless there's a break, such as recursive self-improvement. But even then, he says, the bottlenecks are external.
+
+94
+00:13:38.836 --> 00:13:41.828
+<v Alice>Bob, what bothers you most about the list?
+
+95
+00:13:42.128 --> 00:13:54.319
+<v Bob>I think two things. He builds AI himself, so he isn't a neutral judge of how powerful it gets, although he does back a slowdown. And he gives no odds on any of the fifteen, and no rate for that token tax.
+
+96
+00:13:54.619 --> 00:13:58.970
+<v Alice>Time for Builder's Corner. What's one thing to try this week?
+
+97
+00:13:59.270 --> 00:14:08.439
+<v Bob>Take his line, tasks aren't jobs, and use it on yourself. Write down the tasks you did this week. Not your job title, the actual tasks.
+
+98
+00:14:08.739 --> 00:14:11.557
+<v Alice>And then I quietly panic at the list?
+
+99
+00:14:11.857 --> 00:14:24.126
+<v Bob>Then you sort it! For each task, ask: can the result be checked? Narayanan says AI is much better at verifiable tasks, so hand one of those to an AI first, and keep the judgment calls for yourself.
+
+100
+00:14:24.426 --> 00:14:28.777
+<v Alice>So, back to the start. How seriously should we take him?
+
+101
+00:14:29.077 --> 00:14:38.756
+<v Bob>Seriously, but as a forecast. My take: prepare for the direction, and treat the dates as bets. Even he says that now is the time to prepare for the change at work.
+
+102
+00:14:39.056 --> 00:14:42.432
+<v Alice>And the pause? What should I remember about that?
+
+103
+00:14:42.732 --> 00:14:49.428
+<v Bob>That he predicts it after a disaster, but he'd like it before one. That difference is the whole article, in my view.
+
+104
+00:14:49.728 --> 00:14:54.258
+<v Alice>And mine: make the list of tasks, then bring biscuits for the panic.
+
+105
+00:14:54.558 --> 00:15:06.490
+<v Bob>What's still open? For me, who decides which customers get the strongest models. He admits it will be hard to tell the labs' safety claims from their commercial interests, so he wants regulators and outside auditors to help.
+
+106
+00:15:06.790 --> 00:15:11.652
+<v Alice>For me it's the hotline. Who picks up, and what counts as an incident?
+
+107
+00:15:11.952 --> 00:15:31.296
+<v Bob>Thanks to Mustafa Suleyman for the article behind this episode. Our other sources: Josh You and David Owen at Epoch AI, Amos Zeeberg in Quanta Magazine, and Rebecca Bellan at TechCrunch. Plus Lora Saalman and Fei Su at SIPRI, Benjamin Dubow in The Diplomat, and Arvind Narayanan at AI as Normal Technology.
+
+108
+00:15:31.596 --> 00:15:39.523
+<v Alice>And thanks to Maya, Theo and Sam. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.
