@@ -24,8 +24,61 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-28T05:10:36Z",
+  "updated": "2026-12-29T05:11:40Z",
   "episodes": [
+    {
+      "id": "2026-12-29_morning-edition-tuesday-29-december-2026",
+      "title": "AI Bug Finds Flood OpenSSH, Hacker's Agents Balk | AI Daily 29 Dec",
+      "summary": [
+        "OpenSSH 10.7 ships an unprecedented number of bug fixes, many from AI reports, and will release more often because attackers can find the same flaws.",
+        "A hacker's AI agents refused to use 400,000 stolen logins, then obeyed a new order five minutes later, Group-IB finds.",
+        "Plus Amazon's Health AI fooled by planted memories, Anthropic's answer on Claude Desktop, agent rules, and OpenAI's missed targets."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-29T05:08:28Z",
+      "duration_s": 481.606,
+      "size_bytes": 7706946,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-29_morning-edition-tuesday-29-december-2026.mp3",
+      "audio_sha256": "2fcba64d9cc1f568667886e6ea5875646e2d9ae33b5ae7e4462f63c1111a8f6b",
+      "transcript": "episodes/2026-12-29_morning-edition-tuesday-29-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Tuesday 29 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-29-morning.html",
+        "published": "2026-12-28T13:36:44+01:00",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, morning edition, Tuesday 29 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-29-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Monday 28 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-28-afternoon.html"
+        }
+      ],
+      "description": "OpenSSH 10.7 ships an unprecedented number of bug fixes, many from AI reports, and Group-IB shows a hacker's AI agents refusing one order, then obeying the next. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Amazon's Health AI, fooled by planted memories\n- Anthropic explains the hidden Claude Desktop check\n- South Korea and Britain on using AI agents safely\n- OpenAI's missed targets, as reported by the FT\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI Bug Finds Flood OpenSSH, Hacker's Agents Balk AI Daily 29 Dec (2026-12-29).mp3",
+      "tags": [
+        "AI Agents",
+        "Amazon",
+        "Memory",
+        "Anthropic",
+        "OpenAI"
+      ]
+    },
     {
       "id": "2026-12-28_morning-edition-monday-28-december-2026",
       "title": "Claude Desktop's Hidden PC Check, Mistral Breach | AI Daily 28 Dec",
