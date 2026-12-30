@@ -7,7 +7,7 @@
   <description>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>Big AI ideas, made clear for builders. Each episode takes one source, an article, a paper, a talk or a post on AI, agents, products or marketing, and unpacks everything worth knowing: the main ideas, the evidence, the counterpoints and one concrete thing to try. Hosts Bob and Alice are joined by recurring guests who bring in outside sources. Every claim is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Tue, 29 Dec 2026 22:08:58 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 07:47:29 +0000</lastBuildDate>
   <itunes:author>Build Wiz AI Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -22,6 +22,34 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai</guid>
+    <title>AI Tips for 2027: Why Your Model May Be Overkill (Claire Vo)</title>
+    <link>https://luongnv.com/podcast/#2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai</link>
+    <description>Claire Vo tested AI models on her team's common code changes, and Sonnet beat the rest: one of 75 tips for 2027, and a sign your own model may be overkill.
+
+Bob and Alice pick the tips that teach something: fix inputs not outputs, build your own evals, set agents a time budget, clear local secrets and cancel meetings.
+
+Guests test the claims with a study of context files for coding agents, GitGuardian's leaked-secrets data and Rootly's caution about letting AI approve pull requests.
+
+Sources:
+- 75 little hacks + tips to improve your use of AI in the new year, Claire Vo (@clairevo) (https://x.com/clairevo/status/2138063611432222945)
+- Lies, Damned Lies, and AI Benchmarks – Hamel’s Blog, Hamel Husain and Antaripa Saha (https://hamel.dev/blog/posts/benchmarks/)
+- Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?, Thibaud Gloaguen et al. (https://arxiv.org/abs/2602.11988)
+- LLM Evaluators Recognize and Favor Their Own Generations, Arjun Panickssery, Samuel R. Bowman and Shi Feng (https://arxiv.org/abs/2404.13076)
+- When should AI be allowed to approve a pull request?, Quentin Rousseau (https://rootly.com/blog/when-should-ai-be-allowed-to-approve-a-pull-request)
+- When We Use AI To Ship Fast, Secrets Spread Fast, Dwayne McDaniel (https://blog.gitguardian.com/ai-secrets-spread-fast)
+- The Surprising Impact of Meeting-Free Days, Benjamin Laker, Vijay Pereira, Pawan Budhwar, and Ashish Malik (https://sloanreview.mit.edu/article/the-surprising-impact-of-meeting-free-days/)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Claire Vo tested AI models on her team's common code changes, and Sonnet beat the rest: one of 75 tips for 2027, and a sign your own model may be overkill.</p><p>Bob and Alice pick the tips that teach something: fix inputs not outputs, build your own evals, set agents a time budget, clear local secrets and cancel meetings.</p><p>Guests test the claims with a study of context files for coding agents, GitGuardian's leaked-secrets data and Rootly's caution about letting AI approve pull requests.</p><p>Sources:</p><ul><li>75 little hacks + tips to improve your use of AI in the new year, Claire Vo (@clairevo): <a href="https://x.com/clairevo/status/2138063611432222945">https://x.com/clairevo/status/2138063611432222945</a></li><li>Lies, Damned Lies, and AI Benchmarks – Hamel’s Blog, Hamel Husain and Antaripa Saha: <a href="https://hamel.dev/blog/posts/benchmarks/">https://hamel.dev/blog/posts/benchmarks/</a></li><li>Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?, Thibaud Gloaguen et al.: <a href="https://arxiv.org/abs/2602.11988">https://arxiv.org/abs/2602.11988</a></li><li>LLM Evaluators Recognize and Favor Their Own Generations, Arjun Panickssery, Samuel R. Bowman and Shi Feng: <a href="https://arxiv.org/abs/2404.13076">https://arxiv.org/abs/2404.13076</a></li><li>When should AI be allowed to approve a pull request?, Quentin Rousseau: <a href="https://rootly.com/blog/when-should-ai-be-allowed-to-approve-a-pull-request">https://rootly.com/blog/when-should-ai-be-allowed-to-approve-a-pull-request</a></li><li>When We Use AI To Ship Fast, Secrets Spread Fast, Dwayne McDaniel: <a href="https://blog.gitguardian.com/ai-secrets-spread-fast">https://blog.gitguardian.com/ai-secrets-spread-fast</a></li><li>The Surprising Impact of Meeting-Free Days, Benjamin Laker, Vijay Pereira, Pawan Budhwar, and Ashish Malik: <a href="https://sloanreview.mit.edu/article/the-surprising-impact-of-meeting-free-days/">https://sloanreview.mit.edu/article/the-surprising-impact-of-meeting-free-days/</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Wed, 30 Dec 2026 07:44:08 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai.mp3?v=c5f3a177" length="14216654" type="audio/mpeg"/>
+    <itunes:duration>888</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop</guid>
     <title>AI Agent Verification Loop: Cutting 340 Tests to 122 (Ben Holmes)</title>

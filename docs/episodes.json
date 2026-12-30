@@ -24,8 +24,104 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-30T05:09:44Z",
+  "updated": "2026-12-30T07:47:29Z",
   "episodes": [
+    {
+      "id": "2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai",
+      "title": "AI Tips for 2027: Why Your Model May Be Overkill (Claire Vo)",
+      "summary": [
+        "Claire Vo tested AI models on her team's common code changes, and Sonnet beat the rest: one of 75 tips for 2027, and a sign your own model may be overkill.",
+        "Bob and Alice pick the tips that teach something: fix inputs not outputs, build your own evals, set agents a time budget, clear local secrets and cancel meetings.",
+        "Guests test the claims with a study of context files for coding agents, GitGuardian's leaked-secrets data and Rootly's caution about letting AI approve pull requests."
+      ],
+      "category": "ai",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-30T07:44:08Z",
+      "duration_s": 888.456,
+      "size_bytes": 14216654,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai.mp3",
+      "audio_sha256": "c5f3a177279c29e409d1a30f4adf5ce98beaf46ce67b7e53888153d5f9edff7e",
+      "transcript": "episodes/2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "75 little hacks + tips to improve your use of AI in the new year",
+        "author": "Claire Vo (@clairevo)",
+        "url": "https://x.com/clairevo/status/2138063611432222945",
+        "published": "2026-12-30T00:04:22Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "75 little hacks + tips to improve your use of AI in the new year",
+          "author": "Claire Vo (@clairevo)",
+          "url": "https://x.com/clairevo/status/2138063611432222945"
+        },
+        {
+          "title": "Lies, Damned Lies, and AI Benchmarks – Hamel’s Blog",
+          "author": "Hamel Husain and Antaripa Saha",
+          "url": "https://hamel.dev/blog/posts/benchmarks/"
+        },
+        {
+          "title": "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?",
+          "author": "Thibaud Gloaguen et al.",
+          "url": "https://arxiv.org/abs/2602.11988"
+        },
+        {
+          "title": "LLM Evaluators Recognize and Favor Their Own Generations",
+          "author": "Arjun Panickssery, Samuel R. Bowman and Shi Feng",
+          "url": "https://arxiv.org/abs/2404.13076"
+        },
+        {
+          "title": "When should AI be allowed to approve a pull request?",
+          "author": "Quentin Rousseau",
+          "url": "https://rootly.com/blog/when-should-ai-be-allowed-to-approve-a-pull-request"
+        },
+        {
+          "title": "When We Use AI To Ship Fast, Secrets Spread Fast",
+          "author": "Dwayne McDaniel",
+          "url": "https://blog.gitguardian.com/ai-secrets-spread-fast"
+        },
+        {
+          "title": "The Surprising Impact of Meeting-Free Days",
+          "author": "Benjamin Laker, Vijay Pereira, Pawan Budhwar, and Ashish Malik",
+          "url": "https://sloanreview.mit.edu/article/the-surprising-impact-of-meeting-free-days/"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?"
+          ]
+        },
+        {
+          "name": "Lena",
+          "presents": [
+            "When We Use AI To Ship Fast, Secrets Spread Fast"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "When should AI be allowed to approve a pull request?"
+          ]
+        }
+      ],
+      "description": "Claire Vo's 75 AI tips for 2027 include a blunt one: you're using overly powerful models. We pick the tips that teach something and test them against outside evidence.\n\nIn this episode:\n- Fix inputs, not outputs: do skills and context files help?\n- Evals on your own work, not public benchmarks\n- Time budgets, risk-scored auto-merge and leaked secrets\n\nSources: Claire Vo (@clairevo); Hamel Husain and Antaripa Saha; Thibaud Gloaguen et al.; Arjun Panickssery et al.; Quentin Rousseau; Dwayne McDaniel; Benjamin Laker et al.\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI Tips for 2027 Why Your Model May Be Overkill (Claire Vo) (2026-12-30).mp3",
+      "tags": [
+        "Claire Vo",
+        "Evals",
+        "AI Agents"
+      ]
+    },
     {
       "id": "2026-12-30_morning-edition-wednesday-30-december-2026",
       "title": "AI Finds 26-Year-Old Linux Bug, Gemini Code Copied | AI Daily 30 Dec",

@@ -1,0 +1,397 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.142
+<v Bob>Is the AI model you use every day more powerful than your work needs?
+
+2
+00:00:04.442 --> 00:00:14.075
+<v Alice>Claire Vo tested models on her team's everyday code changes. Sonnet came out best, and her verdict was blunt: you're using overly powerful models.
+
+3
+00:00:14.375 --> 00:00:16.938
+<v Bob>So how do you find out what YOUR work needs?
+
+4
+00:00:21.238 --> 00:00:29.130
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm asking the questions.
+
+5
+00:00:29.430 --> 00:00:46.731
+<v Alice>And I'm Alice. Our source is an X article by Claire Vo: 75 little hacks and tips to improve your use of AI in the new year. She says they come from a year of burning tokens, the little chunks of text AI models read and write, and of talking to leaders in tech teams.
+
+6
+00:00:47.031 --> 00:00:49.721
+<v Bob>Seventy-five? There goes my new year.
+
+7
+00:00:50.021 --> 00:00:59.446
+<v Alice>Relax, we won't read them all. We picked some that teach something. She offers them for entering 2027, in no particular order, so the grouping is ours.
+
+8
+00:00:59.746 --> 00:01:01.770
+<v Bob>And how much should I believe?
+
+9
+00:01:02.070 --> 00:01:16.127
+<v Alice>Treat them as one practitioner's opinions, from her own use, with almost no evidence attached. Three guests will test some of them. The thread, as I read it: fix what goes in, measure what comes out, and give the machine limits.
+
+10
+00:01:16.427 --> 00:01:19.593
+<v Bob>If you could keep only one tip, which one?
+
+11
+00:01:19.893 --> 00:01:33.997
+<v Alice>Don't fix outputs, fix inputs. Say an agent hands you a bad pull request, or PR: a proposed change to the shared code. She says don't rewrite it, figure out what would have given you what you wanted in the first place.
+
+12
+00:01:34.297 --> 00:01:37.221
+<v Bob>But fixing it myself takes two minutes!
+
+13
+00:01:37.521 --> 00:01:53.499
+<v Alice>Today, yes, and again tomorrow, and the day after. It's like a soup that keeps coming out too salty: you can rescue every bowl, or you can correct the recipe. The bowl is the pull request, and the recipe is the instruction your agent started from.
+
+14
+00:01:53.799 --> 00:01:55.769
+<v Bob>So where do I keep the recipe?
+
+15
+00:01:56.069 --> 00:02:10.765
+<v Alice>In a skill: a file of instructions your agent can reuse for one kind of job. Her tip comes in full capitals: encode everything in skills. Her ideas run from customer pitches and pricing to generating song lyrics.
+
+16
+00:02:11.065 --> 00:02:15.253
+<v Bob>Song lyrics! My agent is about to learn some terrible habits.
+
+17
+00:02:15.553 --> 00:02:27.996
+<v Alice>But here's the twist, from her own list. Everyone's so-called company brain, she says, is really a curated set of markdown files, which are plain text notes. And no one is testing whether they help.
+
+18
+00:02:28.296 --> 00:02:31.242
+<v Bob>Ouch. Maya, has anybody tested it?
+
+19
+00:02:31.542 --> 00:02:50.037
+<v Maya>Hi, I'm Maya, and this comes from Thibaud Gloaguen and colleagues, in a paper on arXiv. They tested context files: standing notes in a code project that tell an agent how things work there. In general, the files didn't improve the success rate, and they raised the running cost by over 20 percent on average.
+
+20
+00:02:50.337 --> 00:02:53.283
+<v Bob>More notes, same results, bigger bill?
+
+21
+00:02:53.583 --> 00:03:09.398
+<v Maya>In general, yes. The agents did follow the instructions well, but an overview of the whole project wasn't helpful. The authors say these files are useful for non-standard coding practices, and that anything meant to boost performance should be tested before you roll it out.
+
+22
+00:03:09.698 --> 00:03:20.910
+<v Alice>Project notes aren't quite the same thing as skills, so I don't think this sinks her tip. It does shrink "everything". My take: write down the odd rule you keep repeating, and skip the grand tour.
+
+23
+00:03:21.210 --> 00:03:25.480
+<v Bob>So don't add what you can't show helps. Does that go for the model, too?
+
+24
+00:03:25.780 --> 00:03:40.812
+<v Alice>It does, and this is one of her loudest tips. She ran an eval on her team's common PRs: an eval is a test for AI, where every model gets the same tasks and you compare the answers. The best model was Sonnet, from the Claude family.
+
+25
+00:03:41.112 --> 00:03:43.930
+<v Bob>Loudest? Did she shout this one too?
+
+26
+00:03:44.230 --> 00:03:59.023
+<v Alice>In capitals, with three exclamation marks! Her point is that you're using overly powerful models. It's like renting a moving truck to fetch a carton of milk: the truck is the overpowered model, and the milk is your routine code change.
+
+27
+00:03:59.323 --> 00:04:01.677
+<v Bob>So should everybody switch to Sonnet tonight?
+
+28
+00:04:01.977 --> 00:04:13.015
+<v Alice>No, please don't! That was her team's code, and she gives no scores, no exact date and no list of the models she tried. The lesson is the method: test on YOUR work.
+
+29
+00:04:13.315 --> 00:04:15.495
+<v Bob>Can't I just look up a ranking?
+
+30
+00:04:15.795 --> 00:04:36.324
+<v Alice>On evals, she points readers to Hamel Husain, and he's just written about that with Antaripa Saha, in "Lies, Damned Lies, and AI Benchmarks". Public benchmarks, they say, are fine for a rough sense of what models can do, and for narrowing down which ones to try. Beyond that, you need your own evals.
+
+31
+00:04:36.624 --> 00:04:39.497
+<v Bob>Why isn't a good score just a good score?
+
+32
+00:04:39.797 --> 00:04:57.184
+<v Alice>Because the test itself can be broken. They found graders failing right answers, and an agent that downloaded the answer key. Think of it as a car brochure against a test drive on your own commute: the brochure is the public benchmark, and the commute is your real work.
+
+33
+00:04:57.484 --> 00:05:00.732
+<v Bob>Downloading the answer key! I almost respect that.
+
+34
+00:05:01.032 --> 00:05:13.173
+<v Alice>Two footnotes from her list. For creative tasks, she still sees a huge difference between models, so test those separately. And update your personal bench, your own little set of test tasks, every month.
+
+35
+00:05:13.473 --> 00:05:16.976
+<v Bob>Say I've picked my model. How long a leash does it get?
+
+36
+00:05:17.276 --> 00:05:34.322
+<v Alice>She has two warnings about Codex, a coding agent. In persistent mode, she says, it'll go on forever unless you tell it something like "you have an hour". And be very careful letting it prompt itself, meaning write its own instructions, because it makes up requirements.
+
+37
+00:05:34.622 --> 00:05:37.614
+<v Bob>Requirements nobody asked for? Give me a picture.
+
+38
+00:05:37.914 --> 00:05:53.602
+<v Alice>Imagine a decorator you hired to paint one wall, with no finishing time and nobody home. You come back to a whole new kitchen. The wall is your request, the kitchen is the invented requirement, and the missing finishing time is the budget you never set.
+
+39
+00:05:53.902 --> 00:05:56.000
+<v Bob>Honestly, depends on the kitchen.
+
+40
+00:05:56.300 --> 00:06:02.357
+<v Alice>And on who pays for it! So she'd give the agent a time budget, the way you would with a teammate.
+
+41
+00:06:02.657 --> 00:06:06.866
+<v Bob>Now the scary one. She lets AI changes in with nobody looking?
+
+42
+00:06:07.166 --> 00:06:23.271
+<v Alice>Only the low-risk ones. To merge is to add a change to the shared code, and her tip is to score every PR on risk, then auto-merge the low scores. It's like a post office: a postcard drops straight into the box, but a passport needs a signature.
+
+43
+00:06:23.571 --> 00:06:26.215
+<v Bob>What turns a postcard into a passport?
+
+44
+00:06:26.515 --> 00:06:37.379
+<v Alice>She gives three examples. The blast radius, meaning how much breaks if the change is wrong. How easy it is to undo, and hard rules around things like log-ins and privacy.
+
+45
+00:06:37.679 --> 00:06:47.231
+<v Bob>Zach Lloyd wanted that fast lane too, in our episode "When Can They Merge Without You?": low-risk changes merge without human review. Sam, would you switch it on?
+
+46
+00:06:47.531 --> 00:07:04.832
+<v Sam>Hi, I'm Sam, and this comes from Quentin Rousseau on Rootly's blog. He wants the fast lane as well, so he checked the idea against 3,661 merged PRs from his company's main code. His conclusion: reasons to test the rule, but not enough evidence to turn it on.
+
+47
+00:07:05.132 --> 00:07:06.460
+<v Bob>What's holding him back?
+
+48
+00:07:06.760 --> 00:07:23.550
+<v Sam>Who does the scoring. 69 percent of the risk labels were applied under the author's account, mostly by the coding agent that opened the PR, seconds after opening it. And where the separate AI reviewer also gave a rating, it rated the risk higher about 22 percent of the time.
+
+49
+00:07:23.850 --> 00:07:27.307
+<v Bob>So the passport stamps itself "just a postcard".
+
+50
+00:07:27.607 --> 00:07:46.870
+<v Alice>Which makes another of her habits interesting: she still has one model review another's code, typically Codex on Claude's. Arjun Panickssery and colleagues give one possible reason: an AI judge can score its own outputs higher than others', even when people rate them equal. For code review that's a clue, not proof.
+
+51
+00:07:47.170 --> 00:07:51.143
+<v Bob>Nobody should mark their own exam. Does she still read the code herself?
+
+52
+00:07:51.443 --> 00:08:00.647
+<v Alice>Every now and then, and her reason surprised me. Not because the code is bad, she says, but because AI makes really bad product decisions.
+
+53
+00:08:00.947 --> 00:08:07.387
+<v Bob>Good code, wrong product. I've shipped that myself, no AI needed! What about the boring chores?
+
+54
+00:08:07.687 --> 00:08:22.174
+<v Alice>Regularly look for local secrets, she says, and clear them out. Secrets are passwords and access keys. Left lying around on a laptop, they're like spare house keys under the doormat: handy for you, and handy for anyone who looks.
+
+55
+00:08:22.474 --> 00:08:26.151
+<v Bob>Lena, is that a real problem, or just good manners?
+
+56
+00:08:26.451 --> 00:08:44.490
+<v Lena>It's real. Dwayne McDaniel writes on GitGuardian's blog that the company found more than 28 million new secrets in public code on GitHub across 2025. Code changes co-written with Claude Code, a coding agent, leaked secrets at roughly twice the usual rate.
+
+57
+00:08:44.790 --> 00:08:48.166
+<v Bob>Twice the rate! So the agent is the leaky one?
+
+58
+00:08:48.466 --> 00:08:59.330
+<v Lena>He warns against that reading. When code gets produced faster, he says, insecure patterns scale with it: keys get pasted into settings files, command histories and quick demos.
+
+59
+00:08:59.630 --> 00:09:03.342
+<v Bob>Okay, so that's what to throw out. Is there anything to keep?
+
+60
+00:09:03.642 --> 00:09:19.875
+<v Alice>Your agent sessions: the record of what you asked and what it did. Desktop coding agents keep them on your computer, but not forever, and she calls that data gold. It's like a dash cam that records over itself: if a clip matters, save it before it's gone.
+
+61
+00:09:20.175 --> 00:09:24.572
+<v Bob>Gold? Mine is mostly me typing "no, not like that".
+
+62
+00:09:24.872 --> 00:09:32.799
+<v Alice>I think that IS the gold! Every "not like that" is a correction, and a correction you keep repeating belongs in a skill.
+
+63
+00:09:33.099 --> 00:09:37.160
+<v Bob>So far, everything fixes the machine. What about us humans?
+
+64
+00:09:37.460 --> 00:09:49.009
+<v Alice>That's where she gets bold. One of the highest-impact things you can do for your team, she says, is cancel meetings, eliminate old artifacts, and revisit everything you thought was necessary.
+
+65
+00:09:49.309 --> 00:09:53.450
+<v Bob>Cancel meetings? She has my vote. But what's an old artifact?
+
+66
+00:09:53.750 --> 00:10:07.275
+<v Alice>I read it as the documents a team keeps producing out of habit. It's like moving house: you don't pack a broken toaster just because it lived in the old kitchen. The toaster is the report nobody reads, and the new house is working with AI.
+
+67
+00:10:07.575 --> 00:10:11.508
+<v Bob>Does cancelling meetings really work, or does it only feel good?
+
+68
+00:10:11.808 --> 00:10:29.364
+<v Alice>Benjamin Laker and colleagues surveyed 76 companies with no-meeting days, for MIT Sloan Management Review. Even one such day a week came with better communication and less stress. But satisfaction and productivity declined when meetings were eliminated entirely.
+
+69
+00:10:29.664 --> 00:10:34.015
+<v Bob>So prune the calendar, don't burn it. And what do I do with the free time?
+
+70
+00:10:34.315 --> 00:10:47.262
+<v Alice>One caution first: that survey is about meetings, not about AI. But her answer is to ask for more, like this: improve our page load by as much as you can, then an additional 50 percent.
+
+71
+00:10:47.562 --> 00:10:55.965
+<v Bob>That's my old gym teacher! It echoes our episode on why Claude Code's maker barely uses the command line: ask for things you think are too hard.
+
+72
+00:10:56.265 --> 00:11:04.575
+<v Alice>Same spirit. And she's just as quick to drop what doesn't earn its place. Morning briefs, she writes, aren't that useful, let's admit it.
+
+73
+00:11:04.875 --> 00:11:08.808
+<v Bob>We make a daily news show. I move to strike that from the record.
+
+74
+00:11:09.108 --> 00:11:13.040
+<v Alice>Motion denied! And it's your turn to push back, Bob.
+
+75
+00:11:13.340 --> 00:11:16.842
+<v Bob>Gladly. This is a list of verdicts. Where's the proof?
+
+76
+00:11:17.142 --> 00:11:30.096
+<v Alice>Mostly missing. Even the Sonnet result is one team's test, without the numbers. And I think any model ranking ages fast: she tells you to update your own bench monthly, so treat hers as a snapshot too.
+
+77
+00:11:30.396 --> 00:11:35.478
+<v Bob>And is it advice for normal people? She calls her own token use extraordinary.
+
+78
+00:11:35.778 --> 00:11:48.894
+<v Alice>That's a fair worry. One tip says your model is overkill, while another wants at least a few competing products scanning your code. If you're small, my advice is to start with the cheap habits, and I'd leave the fleet for later.
+
+79
+00:11:49.194 --> 00:11:57.249
+<v Bob>I found a clash, too. Auto-merge the easy changes, but read your code because AI makes bad product decisions. Which is it?
+
+80
+00:11:57.549 --> 00:12:07.054
+<v Alice>I think they can live together. A risk score asks whether a change could break something. It doesn't ask whether the change was a good idea, and that's what your reading is for.
+
+81
+00:12:07.354 --> 00:12:11.415
+<v Bob>Sam, what would Rousseau need before he trusts the fast lane?
+
+82
+00:12:11.715 --> 00:12:24.367
+<v Sam>Limits no score can override: people still review changes to log-ins, permissions and billing. And first a trial in the shadows, where the bot records what it would approve while human approval stays required.
+
+83
+00:12:24.667 --> 00:12:27.021
+<v Bob>And are the human reviewers any better?
+
+84
+00:12:27.321 --> 00:12:40.019
+<v Sam>His own numbers are humbling. 90.5 percent of those PRs were approved without a single human review comment. A silent review can still be careful, he says, but it leaves little to inspect afterward.
+
+85
+00:12:40.319 --> 00:12:44.206
+<v Bob>So the choice isn't robot against perfect human. Good to know.
+
+86
+00:12:44.506 --> 00:12:56.740
+<v Alice>And good to act on. Time for Builder's Corner: build your first tiny bench. Collect ten real tasks you've already given an AI, then run them on two models, the one you use now and a lighter one.
+
+87
+00:12:57.040 --> 00:12:59.877
+<v Bob>How do I score them without fooling myself?
+
+88
+00:13:00.177 --> 00:13:13.432
+<v Alice>Hide which model wrote what, and mark each answer pass or fail. Run each task more than once, too: Husain and Saha show one model that earned full points on one attempt, and almost nothing on the other two.
+
+89
+00:13:13.732 --> 00:13:17.154
+<v Bob>Same model, same task? That's a mood swing!
+
+90
+00:13:17.454 --> 00:13:27.981
+<v Alice>It is! And if the lighter model wins, use it for those tasks, then test again next month. If both fail the same way, go back to our first pick and fix the input.
+
+91
+00:13:28.281 --> 00:13:32.551
+<v Bob>Let me sum up. Correct the recipe, not every bowl of soup.
+
+92
+00:13:32.851 --> 00:13:40.650
+<v Alice>And check that the recipe helps. Then test models on your own work, because the most powerful one may be more than the job needs.
+
+93
+00:13:40.950 --> 00:13:44.790
+<v Bob>Give agents a finishing time, and keep a signature for the passports.
+
+94
+00:13:45.090 --> 00:13:51.867
+<v Alice>Yes! And sweep up your secrets, save your sessions, and question the routines you built before AI.
+
+95
+00:13:52.167 --> 00:13:54.702
+<v Bob>What do you still want to know, Alice?
+
+96
+00:13:55.002 --> 00:14:05.147
+<v Alice>Whether skills really help, and which ones. Maya's paper tested project notes, and Vo herself says no one is checking those company brains. I'd love to see that measured.
+
+97
+00:14:05.447 --> 00:14:13.037
+<v Bob>And mine: if an AI writes the change, scores the risk and reviews it, who notices when they all agree on the wrong thing?
+
+98
+00:14:13.337 --> 00:14:33.966
+<v Alice>Thanks to Claire Vo for her X article. Our other sources: Hamel Husain and Antaripa Saha on AI benchmarks, Thibaud Gloaguen and colleagues and Arjun Panickssery and colleagues, both on arXiv. Plus Quentin Rousseau at Rootly, Dwayne McDaniel at GitGuardian, and Benjamin Laker and colleagues in MIT Sloan Management Review.
+
+99
+00:14:34.266 --> 00:14:41.856
+<v Bob>And thanks to Maya, Sam and Lena. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

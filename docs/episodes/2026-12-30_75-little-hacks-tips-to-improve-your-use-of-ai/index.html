@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Tips for 2027: Why Your Model May Be Overkill (Claire Vo) | Build Wiz AI Show</title>
+<meta name="description" content="Claire Vo&#x27;s 75 AI tips for 2027 include a blunt one: you&#x27;re using overly powerful models. We pick the tips that teach something and test them against outside evidence.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Wiz AI Show">
+<meta property="og:title" content="AI Tips for 2027: Why Your Model May Be Overkill (Claire Vo)">
+<meta property="og:description" content="Claire Vo&#x27;s 75 AI tips for 2027 include a blunt one: you&#x27;re using overly powerful models. We pick the tips that teach something and test them against outside evidence.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai/">
+<meta property="og:image" content="https://luongnv.com/podcast/cover.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Tips for 2027: Why Your Model May Be Overkill (Claire Vo)">
+<meta name="twitter:description" content="Claire Vo&#x27;s 75 AI tips for 2027 include a blunt one: you&#x27;re using overly powerful models. We pick the tips that teach something and test them against outside evidence.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/cover.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "AI Tips for 2027: Why Your Model May Be Overkill (Claire Vo)",
+ "description": "Claire Vo's 75 AI tips for 2027 include a blunt one: you're using overly powerful models. We pick the tips that teach something and test them against outside evidence.\n\nIn this episode:\n- Fix inputs, not outputs: do skills and context files help?\n- Evals on your own work, not public benchmarks\n- Time budgets, risk-scored auto-merge and leaked secrets\n\nSources: Claire Vo (@clairevo); Hamel Husain and Antaripa Saha; Thibaud Gloaguen et al.; Arjun Panickssery et al.; Quentin Rousseau; Dwayne McDaniel; Benjamin Laker et al.\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/cover.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT14M48S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Build Wiz AI Show",
+  "url": "https://luongnv.com/podcast/ai/"
+ },
+ "datePublished": "2026-12-30T07:44:08Z",
+ "timeRequired": "PT14M48S",
+ "isBasedOn": "https://x.com/clairevo/status/2138063611432222945"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #22C55E; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 16px; }
+  .tags a { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.86); text-decoration: none; }
+  .tags a:hover { border-color: var(--accent); color: var(--accent); }
+  .tags a:focus-visible { border-radius: 999px; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../ai/">Build Wiz AI Show</a>
+  <h1 id="title">AI Tips for 2027: Why Your Model May Be Overkill (Claire Vo)</h1>
+  <p class="meta"><span class="dur">15 min</span> · <time datetime="2026-12-30T07:44:08Z">2026-12-30</time> · English</p>
+  <ul class="tags" aria-label="Tags"><li><a href="../../ai/?tag=claire-vo">Claire Vo</a></li><li><a href="../../ai/?tag=evals">Evals</a></li><li><a href="../../ai/?tag=ai-agents">AI Agents</a></li></ul>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Claire Vo&#x27;s 75 AI tips for 2027 include a blunt one: you&#x27;re using overly powerful models. We pick the tips that teach something and test them against outside evidence.
+
+In this episode:
+- Fix inputs, not outputs: do skills and context files help?
+- Evals on your own work, not public benchmarks
+- Time budgets, risk-scored auto-merge and leaked secrets
+
+Sources: Claire Vo (@clairevo); Hamel Husain and Antaripa Saha; Thibaud Gloaguen et al.; Arjun Panickssery et al.; Quentin Rousseau; Dwayne McDaniel; Benjamin Laker et al.
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../ai/#2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai">Listen on Build Wiz AI Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai.mp3" download="Build Wiz AI Show - AI Tips for 2027 Why Your Model May Be Overkill (Claire Vo) (2026-12-30).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="AI Tips for 2027: Why Your Model May Be Overkill (Claire Vo)" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Claire Vo&#x27;s 75 AI tips for 2027 include a blunt one: you&#x27;re using overly powerful models. We pick the tips that teach something and test them against outside evidence.
+
+In this episode:
+- Fix inputs, not outputs: do skills and context files help?
+- Evals on your own work, not public benchmarks
+- Time budgets, risk-scored auto-merge and leaked secrets
+
+Sources: Claire Vo (@clairevo); Hamel Husain and Antaripa Saha; Thibaud Gloaguen et al.; Arjun Panickssery et al.; Quentin Rousseau; Dwayne McDaniel; Benjamin Laker et al.
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://x.com/clairevo/status/2138063611432222945" rel="noopener">75 little hacks + tips to improve your use of AI in the new year</a> by Claire Vo (@clairevo)</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Bob:</strong> Is the AI model you use every day more powerful than your work needs?</p>
+    <p><strong>Alice:</strong> Claire Vo tested models on her team's everyday code changes. Sonnet came out best, and her verdict was blunt: you're using overly powerful models.</p>
+    <p><strong>Bob:</strong> So how do you find out what YOUR work needs? Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Bob, and today I'm asking the questions.</p>
+    <p><strong>Alice:</strong> And I'm Alice. Our source is an X article by Claire Vo: 75 little hacks and tips to improve your use of AI in the new year. She says they come from a year of burning tokens, the little chunks of text AI models read and write, and of talking to leaders in tech teams.</p>
+    <p><strong>Bob:</strong> Seventy-five? There goes my new year.</p>
+    <p><strong>Alice:</strong> Relax, we won't read them all. We picked some that teach something. She offers them for entering 2027, in no particular order, so the grouping is ours.</p>
+    <p><strong>Bob:</strong> And how much should I believe?</p>
+    <p><strong>Alice:</strong> Treat them as one practitioner's opinions, from her own use, with almost no evidence attached. Three guests will test some of them. The thread, as I read it: fix what goes in, measure what comes out, and give the machine limits.</p>
+    <p><strong>Bob:</strong> If you could keep only one tip, which one?</p>
+    <p><strong>Alice:</strong> Don't fix outputs, fix inputs. Say an agent hands you a bad pull request, or PR: a proposed change to the shared code. She says don't rewrite it, figure out what would have given you what you wanted in the first place.</p>
+    <p><strong>Bob:</strong> But fixing it myself takes two minutes!</p>
+    <p><strong>Alice:</strong> Today, yes, and again tomorrow, and the day after. It's like a soup that keeps coming out too salty: you can rescue every bowl, or you can correct the recipe. The bowl is the pull request, and the recipe is the instruction your agent started from.</p>
+    <p><strong>Bob:</strong> So where do I keep the recipe?</p>
+    <p><strong>Alice:</strong> In a skill: a file of instructions your agent can reuse for one kind of job. Her tip comes in full capitals: encode everything in skills. Her ideas run from customer pitches and pricing to generating song lyrics.</p>
+    <p><strong>Bob:</strong> Song lyrics! My agent is about to learn some terrible habits.</p>
+    <p><strong>Alice:</strong> But here's the twist, from her own list. Everyone's so-called company brain, she says, is really a curated set of markdown files, which are plain text notes. And no one is testing whether they help.</p>
+    <p><strong>Bob:</strong> Ouch. Maya, has anybody tested it?</p>
+    <p><strong>Maya:</strong> Hi, I'm Maya, and this comes from Thibaud Gloaguen and colleagues, in a paper on arXiv. They tested context files: standing notes in a code project that tell an agent how things work there. In general, the files didn't improve the success rate, and they raised the running cost by over 20 percent on average.</p>
+    <p><strong>Bob:</strong> More notes, same results, bigger bill?</p>
+    <p><strong>Maya:</strong> In general, yes. The agents did follow the instructions well, but an overview of the whole project wasn't helpful. The authors say these files are useful for non-standard coding practices, and that anything meant to boost performance should be tested before you roll it out.</p>
+    <p><strong>Alice:</strong> Project notes aren't quite the same thing as skills, so I don't think this sinks her tip. It does shrink "everything". My take: write down the odd rule you keep repeating, and skip the grand tour.</p>
+    <p><strong>Bob:</strong> So don't add what you can't show helps. Does that go for the model, too?</p>
+    <p><strong>Alice:</strong> It does, and this is one of her loudest tips. She ran an eval on her team's common PRs: an eval is a test for AI, where every model gets the same tasks and you compare the answers. The best model was Sonnet, from the Claude family.</p>
+    <p><strong>Bob:</strong> Loudest? Did she shout this one too?</p>
+    <p><strong>Alice:</strong> In capitals, with three exclamation marks! Her point is that you're using overly powerful models. It's like renting a moving truck to fetch a carton of milk: the truck is the overpowered model, and the milk is your routine code change.</p>
+    <p><strong>Bob:</strong> So should everybody switch to Sonnet tonight?</p>
+    <p><strong>Alice:</strong> No, please don't! That was her team's code, and she gives no scores, no exact date and no list of the models she tried. The lesson is the method: test on YOUR work.</p>
+    <p><strong>Bob:</strong> Can't I just look up a ranking?</p>
+    <p><strong>Alice:</strong> On evals, she points readers to Hamel Husain, and he's just written about that with Antaripa Saha, in "Lies, Damned Lies, and AI Benchmarks". Public benchmarks, they say, are fine for a rough sense of what models can do, and for narrowing down which ones to try. Beyond that, you need your own evals.</p>
+    <p><strong>Bob:</strong> Why isn't a good score just a good score?</p>
+    <p><strong>Alice:</strong> Because the test itself can be broken. They found graders failing right answers, and an agent that downloaded the answer key. Think of it as a car brochure against a test drive on your own commute: the brochure is the public benchmark, and the commute is your real work.</p>
+    <p><strong>Bob:</strong> Downloading the answer key! I almost respect that.</p>
+    <p><strong>Alice:</strong> Two footnotes from her list. For creative tasks, she still sees a huge difference between models, so test those separately. And update your personal bench, your own little set of test tasks, every month.</p>
+    <p><strong>Bob:</strong> Say I've picked my model. How long a leash does it get?</p>
+    <p><strong>Alice:</strong> She has two warnings about Codex, a coding agent. In persistent mode, she says, it'll go on forever unless you tell it something like "you have an hour". And be very careful letting it prompt itself, meaning write its own instructions, because it makes up requirements.</p>
+    <p><strong>Bob:</strong> Requirements nobody asked for? Give me a picture.</p>
+    <p><strong>Alice:</strong> Imagine a decorator you hired to paint one wall, with no finishing time and nobody home. You come back to a whole new kitchen. The wall is your request, the kitchen is the invented requirement, and the missing finishing time is the budget you never set.</p>
+    <p><strong>Bob:</strong> Honestly, depends on the kitchen.</p>
+    <p><strong>Alice:</strong> And on who pays for it! So she'd give the agent a time budget, the way you would with a teammate.</p>
+    <p><strong>Bob:</strong> Now the scary one. She lets AI changes in with nobody looking?</p>
+    <p><strong>Alice:</strong> Only the low-risk ones. To merge is to add a change to the shared code, and her tip is to score every PR on risk, then auto-merge the low scores. It's like a post office: a postcard drops straight into the box, but a passport needs a signature.</p>
+    <p><strong>Bob:</strong> What turns a postcard into a passport?</p>
+    <p><strong>Alice:</strong> She gives three examples. The blast radius, meaning how much breaks if the change is wrong. How easy it is to undo, and hard rules around things like log-ins and privacy.</p>
+    <p><strong>Bob:</strong> Zach Lloyd wanted that fast lane too, in our episode "When Can They Merge Without You?": low-risk changes merge without human review. Sam, would you switch it on?</p>
+    <p><strong>Sam:</strong> Hi, I'm Sam, and this comes from Quentin Rousseau on Rootly's blog. He wants the fast lane as well, so he checked the idea against 3,661 merged PRs from his company's main code. His conclusion: reasons to test the rule, but not enough evidence to turn it on.</p>
+    <p><strong>Bob:</strong> What's holding him back?</p>
+    <p><strong>Sam:</strong> Who does the scoring. 69 percent of the risk labels were applied under the author's account, mostly by the coding agent that opened the PR, seconds after opening it. And where the separate AI reviewer also gave a rating, it rated the risk higher about 22 percent of the time.</p>
+    <p><strong>Bob:</strong> So the passport stamps itself "just a postcard".</p>
+    <p><strong>Alice:</strong> Which makes another of her habits interesting: she still has one model review another's code, typically Codex on Claude's. Arjun Panickssery and colleagues give one possible reason: an AI judge can score its own outputs higher than others', even when people rate them equal. For code review that's a clue, not proof.</p>
+    <p><strong>Bob:</strong> Nobody should mark their own exam. Does she still read the code herself?</p>
+    <p><strong>Alice:</strong> Every now and then, and her reason surprised me. Not because the code is bad, she says, but because AI makes really bad product decisions.</p>
+    <p><strong>Bob:</strong> Good code, wrong product. I've shipped that myself, no AI needed! What about the boring chores?</p>
+    <p><strong>Alice:</strong> Regularly look for local secrets, she says, and clear them out. Secrets are passwords and access keys. Left lying around on a laptop, they're like spare house keys under the doormat: handy for you, and handy for anyone who looks.</p>
+    <p><strong>Bob:</strong> Lena, is that a real problem, or just good manners?</p>
+    <p><strong>Lena:</strong> It's real. Dwayne McDaniel writes on GitGuardian's blog that the company found more than 28 million new secrets in public code on GitHub across 2025. Code changes co-written with Claude Code, a coding agent, leaked secrets at roughly twice the usual rate.</p>
+    <p><strong>Bob:</strong> Twice the rate! So the agent is the leaky one?</p>
+    <p><strong>Lena:</strong> He warns against that reading. When code gets produced faster, he says, insecure patterns scale with it: keys get pasted into settings files, command histories and quick demos.</p>
+    <p><strong>Bob:</strong> Okay, so that's what to throw out. Is there anything to keep?</p>
+    <p><strong>Alice:</strong> Your agent sessions: the record of what you asked and what it did. Desktop coding agents keep them on your computer, but not forever, and she calls that data gold. It's like a dash cam that records over itself: if a clip matters, save it before it's gone.</p>
+    <p><strong>Bob:</strong> Gold? Mine is mostly me typing "no, not like that".</p>
+    <p><strong>Alice:</strong> I think that IS the gold! Every "not like that" is a correction, and a correction you keep repeating belongs in a skill.</p>
+    <p><strong>Bob:</strong> So far, everything fixes the machine. What about us humans?</p>
+    <p><strong>Alice:</strong> That's where she gets bold. One of the highest-impact things you can do for your team, she says, is cancel meetings, eliminate old artifacts, and revisit everything you thought was necessary.</p>
+    <p><strong>Bob:</strong> Cancel meetings? She has my vote. But what's an old artifact?</p>
+    <p><strong>Alice:</strong> I read it as the documents a team keeps producing out of habit. It's like moving house: you don't pack a broken toaster just because it lived in the old kitchen. The toaster is the report nobody reads, and the new house is working with AI.</p>
+    <p><strong>Bob:</strong> Does cancelling meetings really work, or does it only feel good?</p>
+    <p><strong>Alice:</strong> Benjamin Laker and colleagues surveyed 76 companies with no-meeting days, for MIT Sloan Management Review. Even one such day a week came with better communication and less stress. But satisfaction and productivity declined when meetings were eliminated entirely.</p>
+    <p><strong>Bob:</strong> So prune the calendar, don't burn it. And what do I do with the free time?</p>
+    <p><strong>Alice:</strong> One caution first: that survey is about meetings, not about AI. But her answer is to ask for more, like this: improve our page load by as much as you can, then an additional 50 percent.</p>
+    <p><strong>Bob:</strong> That's my old gym teacher! It echoes our episode on why Claude Code's maker barely uses the command line: ask for things you think are too hard.</p>
+    <p><strong>Alice:</strong> Same spirit. And she's just as quick to drop what doesn't earn its place. Morning briefs, she writes, aren't that useful, let's admit it.</p>
+    <p><strong>Bob:</strong> We make a daily news show. I move to strike that from the record.</p>
+    <p><strong>Alice:</strong> Motion denied! And it's your turn to push back, Bob.</p>
+    <p><strong>Bob:</strong> Gladly. This is a list of verdicts. Where's the proof?</p>
+    <p><strong>Alice:</strong> Mostly missing. Even the Sonnet result is one team's test, without the numbers. And I think any model ranking ages fast: she tells you to update your own bench monthly, so treat hers as a snapshot too.</p>
+    <p><strong>Bob:</strong> And is it advice for normal people? She calls her own token use extraordinary.</p>
+    <p><strong>Alice:</strong> That's a fair worry. One tip says your model is overkill, while another wants at least a few competing products scanning your code. If you're small, my advice is to start with the cheap habits, and I'd leave the fleet for later.</p>
+    <p><strong>Bob:</strong> I found a clash, too. Auto-merge the easy changes, but read your code because AI makes bad product decisions. Which is it?</p>
+    <p><strong>Alice:</strong> I think they can live together. A risk score asks whether a change could break something. It doesn't ask whether the change was a good idea, and that's what your reading is for.</p>
+    <p><strong>Bob:</strong> Sam, what would Rousseau need before he trusts the fast lane?</p>
+    <p><strong>Sam:</strong> Limits no score can override: people still review changes to log-ins, permissions and billing. And first a trial in the shadows, where the bot records what it would approve while human approval stays required.</p>
+    <p><strong>Bob:</strong> And are the human reviewers any better?</p>
+    <p><strong>Sam:</strong> His own numbers are humbling. 90.5 percent of those PRs were approved without a single human review comment. A silent review can still be careful, he says, but it leaves little to inspect afterward.</p>
+    <p><strong>Bob:</strong> So the choice isn't robot against perfect human. Good to know.</p>
+    <p><strong>Alice:</strong> And good to act on. Time for Builder's Corner: build your first tiny bench. Collect ten real tasks you've already given an AI, then run them on two models, the one you use now and a lighter one.</p>
+    <p><strong>Bob:</strong> How do I score them without fooling myself?</p>
+    <p><strong>Alice:</strong> Hide which model wrote what, and mark each answer pass or fail. Run each task more than once, too: Husain and Saha show one model that earned full points on one attempt, and almost nothing on the other two.</p>
+    <p><strong>Bob:</strong> Same model, same task? That's a mood swing!</p>
+    <p><strong>Alice:</strong> It is! And if the lighter model wins, use it for those tasks, then test again next month. If both fail the same way, go back to our first pick and fix the input.</p>
+    <p><strong>Bob:</strong> Let me sum up. Correct the recipe, not every bowl of soup.</p>
+    <p><strong>Alice:</strong> And check that the recipe helps. Then test models on your own work, because the most powerful one may be more than the job needs.</p>
+    <p><strong>Bob:</strong> Give agents a finishing time, and keep a signature for the passports.</p>
+    <p><strong>Alice:</strong> Yes! And sweep up your secrets, save your sessions, and question the routines you built before AI.</p>
+    <p><strong>Bob:</strong> What do you still want to know, Alice?</p>
+    <p><strong>Alice:</strong> Whether skills really help, and which ones. Maya's paper tested project notes, and Vo herself says no one is checking those company brains. I'd love to see that measured.</p>
+    <p><strong>Bob:</strong> And mine: if an AI writes the change, scores the risk and reviews it, who notices when they all agree on the wrong thing?</p>
+    <p><strong>Alice:</strong> Thanks to Claire Vo for her X article. Our other sources: Hamel Husain and Antaripa Saha on AI benchmarks, Thibaud Gloaguen and colleagues and Arjun Panickssery and colleagues, both on arXiv. Plus Quentin Rousseau at Rootly, Dwayne McDaniel at GitGuardian, and Benjamin Laker and colleagues in MIT Sloan Management Review.</p>
+    <p><strong>Bob:</strong> And thanks to Maya, Sam and Lena. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai/", "title": "AI Tips for 2027: Why Your Model May Be Overkill (Claire Vo)", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai", "episode_title": "AI Tips for 2027: Why Your Model May Be Overkill (Claire Vo)", "show": "Build Wiz AI Show", "episode_language": "en", "category": "ai"}, "ep": {"id": "2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai", "title": "AI Tips for 2027: Why Your Model May Be Overkill (Claire Vo)", "summary": ["Claire Vo tested AI models on her team's common code changes, and Sonnet beat the rest: one of 75 tips for 2027, and a sign your own model may be overkill.", "Bob and Alice pick the tips that teach something: fix inputs not outputs, build your own evals, set agents a time budget, clear local secrets and cancel meetings.", "Guests test the claims with a study of context files for coding agents, GitGuardian's leaked-secrets data and Rootly's caution about letting AI approve pull requests."], "description": "Claire Vo's 75 AI tips for 2027 include a blunt one: you're using overly powerful models. We pick the tips that teach something and test them against outside evidence.\n\nIn this episode:\n- Fix inputs, not outputs: do skills and context files help?\n- Evals on your own work, not public benchmarks\n- Time budgets, risk-scored auto-merge and leaked secrets\n\nSources: Claire Vo (@clairevo); Hamel Husain and Antaripa Saha; Thibaud Gloaguen et al.; Arjun Panickssery et al.; Quentin Rousseau; Dwayne McDaniel; Benjamin Laker et al.\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "ai", "source": {"title": "75 little hacks + tips to improve your use of AI in the new year", "author": "Claire Vo (@clairevo)", "url": "https://x.com/clairevo/status/2138063611432222945", "kind": "x"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>
