@@ -24,8 +24,59 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-29T22:08:58Z",
+  "updated": "2026-12-30T05:09:44Z",
   "episodes": [
+    {
+      "id": "2026-12-30_morning-edition-wednesday-30-december-2026",
+      "title": "AI Finds 26-Year-Old Linux Bug, Gemini Code Copied | AI Daily 30 Dec",
+      "summary": [
+        "AI agents found a 26-year-old Linux bug that can hand over full control of a machine; the fix has been out since 8 December.",
+        "Google says an intruder copied code from two Gemini 4 models over Christmas, and hasn't said whether the weights went too.",
+        "Plus MiniCPM-o 5.5, a model you can interrupt, South Korea's hang-up rule for AI callers, and five AI chiefs called to Congress."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-30T05:06:31Z",
+      "duration_s": 437.733,
+      "size_bytes": 7004777,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-30_morning-edition-wednesday-30-december-2026.mp3",
+      "audio_sha256": "ac151df453c9dccf330d87362d7c9f6a10ca9c94026c9d3b351f49ae6b4a18a9",
+      "transcript": "episodes/2026-12-30_morning-edition-wednesday-30-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Wednesday 30 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-30-morning.html",
+        "published": "2026-12-29T16:14:30+01:00",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, morning edition, Wednesday 30 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-30-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Tuesday 29 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-29-afternoon.html"
+        }
+      ],
+      "description": "Security firm Wakefield says its AI agents found a 26-year-old bug in Linux's glibc library that gives full control of a machine, and Google says an intruder copied Gemini 4 code. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- OpenBMB's MiniCPM-o 5.5, a model you can interrupt\n- South Korea lets staff hang up on AI agents\n- Musk, Altman and three more AI chiefs due in Congress\n- A UI-TARS hole to check today\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI Finds 26-Year-Old Linux Bug, Gemini Code Copied AI Daily 30 Dec (2026-12-30).mp3",
+      "tags": [
+        "Google",
+        "AI Agents",
+        "AI Policy"
+      ]
+    },
     {
       "id": "2026-12-29_it-s-time-to-fix-your-agent-s-verification-loop",
       "title": "AI Agent Verification Loop: Cutting 340 Tests to 122 (Ben Holmes)",

@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Finds 26-Year-Old Linux Bug, Gemini Code Copied | AI Daily 30 Dec | AI Gazette Show</title>
+<meta name="description" content="Security firm Wakefield says its AI agents found a 26-year-old bug in Linux&#x27;s glibc library that gives full control of a machine, and Google says an intruder copied Gemini 4 code. Bob and Alice cover the AI news of the last day.">
+<link rel="canonical" href="https://luongnv.com/podcast/episodes/2026-12-30_morning-edition-wednesday-30-december-2026/">
+<link rel="alternate" hreflang="en" href="https://luongnv.com/podcast/episodes/2026-12-30_morning-edition-wednesday-30-december-2026/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Gazette Show">
+<meta property="og:title" content="AI Finds 26-Year-Old Linux Bug, Gemini Code Copied | AI Daily 30 Dec">
+<meta property="og:description" content="Security firm Wakefield says its AI agents found a 26-year-old bug in Linux&#x27;s glibc library that gives full control of a machine, and Google says an intruder copied Gemini 4 code. Bob and Alice cover the AI news of the last day.">
+<meta property="og:url" content="https://luongnv.com/podcast/episodes/2026-12-30_morning-edition-wednesday-30-december-2026/">
+<meta property="og:image" content="https://luongnv.com/podcast/gazette/cover-3000.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:audio" content="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-30_morning-edition-wednesday-30-december-2026.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Finds 26-Year-Old Linux Bug, Gemini Code Copied | AI Daily 30 Dec">
+<meta name="twitter:description" content="Security firm Wakefield says its AI agents found a 26-year-old bug in Linux&#x27;s glibc library that gives full control of a machine, and Google says an intruder copied Gemini 4 code. Bob and Alice cover the AI news of the last day.">
+<meta name="twitter:image" content="https://luongnv.com/podcast/gazette/cover-3000.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "name": "AI Finds 26-Year-Old Linux Bug, Gemini Code Copied | AI Daily 30 Dec",
+ "description": "Security firm Wakefield says its AI agents found a 26-year-old bug in Linux's glibc library that gives full control of a machine, and Google says an intruder copied Gemini 4 code. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- OpenBMB's MiniCPM-o 5.5, a model you can interrupt\n- South Korea lets staff hang up on AI agents\n- Musk, Altman and three more AI chiefs due in Congress\n- A UI-TARS hole to check today\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+ "url": "https://luongnv.com/podcast/episodes/2026-12-30_morning-edition-wednesday-30-december-2026/",
+ "inLanguage": "en",
+ "image": "https://luongnv.com/podcast/gazette/cover-3000.jpg",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "contentUrl": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-30_morning-edition-wednesday-30-december-2026.mp3",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT7M18S"
+ },
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "AI Gazette Show",
+  "url": "https://luongnv.com/podcast/gazette/"
+ },
+ "datePublished": "2026-12-30T05:06:31Z",
+ "timeRequired": "PT7M18S",
+ "isBasedOn": "https://luongnv.com/news/reports/2026-12-30-morning.html"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZV5YX8YPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZV5YX8YPT');
+</script>
+<style>
+  :root { --accent: #38BDF8; color-scheme: dark; }
+  body { margin: 0; background: #000; color: #fff; font: 400 16px/1.6 "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 48px; }
+  a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .show { font-weight: 700; text-decoration: none; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; letter-spacing: -0.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+  .meta { color: rgba(255,255,255,.72); font-size: 14px; margin: 0 0 16px; }
+  .meta .dur { color: var(--accent); font-weight: 600; }
+  audio { width: 100%; margin: 4px 0 16px; }
+  .desc { white-space: pre-line; color: rgba(255,255,255,.86); margin: 0 0 18px; overflow-wrap: anywhere; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .btn:hover { border-color: #fff; color: #fff; }
+  button.btn { background: transparent; color: #fff; font-family: inherit; line-height: inherit; cursor: pointer; }
+  .btn.is-done { border-color: var(--accent); color: var(--accent); }
+  .btn[hidden] { display: none; }
+  .langs, .credit { font-size: 14px; color: rgba(255,255,255,.72); margin: 0 0 8px; overflow-wrap: anywhere; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 16px; }
+  .tags a { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.86); text-decoration: none; }
+  .tags a:hover { border-color: var(--accent); color: var(--accent); }
+  .tags a:focus-visible { border-radius: 999px; }
+  footer { font-size: 13px; color: rgba(255,255,255,.62); border-top: 1px solid rgba(255,255,255,.12); margin-top: 28px; padding-top: 14px; }
+  .transcript { border-top: 1px solid rgba(255,255,255,.12); margin: 18px 0 0; padding-top: 10px; }
+  .transcript summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+  .transcript p { color: rgba(255,255,255,.86); margin: 10px 0 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <a class="show" href="../../gazette/">AI Gazette Show</a>
+  <h1 id="title">AI Finds 26-Year-Old Linux Bug, Gemini Code Copied | AI Daily 30 Dec</h1>
+  <p class="meta"><span class="dur">7 min</span> · <time datetime="2026-12-30T05:06:31Z">2026-12-30</time> · English</p>
+  <ul class="tags" aria-label="Tags"><li><a href="../../gazette/?tag=google">Google</a></li><li><a href="../../gazette/?tag=ai-agents">AI Agents</a></li><li><a href="../../gazette/?tag=ai-policy">AI Policy</a></li></ul>
+  <audio controls preload="none" src="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-30_morning-edition-wednesday-30-december-2026.mp3" aria-labelledby="title"></audio>
+  <p class="desc" id="description">Security firm Wakefield says its AI agents found a 26-year-old bug in Linux&#x27;s glibc library that gives full control of a machine, and Google says an intruder copied Gemini 4 code. Bob and Alice cover the AI news of the last day.
+
+In this episode:
+- OpenBMB&#x27;s MiniCPM-o 5.5, a model you can interrupt
+- South Korea lets staff hang up on AI agents
+- Musk, Altman and three more AI chiefs due in Congress
+- A UI-TARS hole to check today
+
+Sources: The AI Gazette (morning and afternoon editions)
+Big AI ideas, made clear for builders. luongnv.com/podcast</p>
+  <p class="actions">
+    <a class="btn" href="../../gazette/#2026-12-30_morning-edition-wednesday-30-december-2026">Listen on AI Gazette Show</a>
+    <a class="btn" href="https://luongnv.com/buildwiz-ai-show-media-2/2026-12-30_morning-edition-wednesday-30-december-2026.mp3" download="Build Wiz AI Show - AI Finds 26-Year-Old Linux Bug, Gemini Code Copied AI Daily 30 Dec (2026-12-30).mp3">Download MP3</a>
+    <a class="btn" href="transcript.vtt">Transcript</a>
+    <button class="btn" type="button" id="share" hidden><span aria-live="polite">Share</span></button>
+    <button class="btn" type="button" data-copy="title" data-text="AI Finds 26-Year-Old Linux Bug, Gemini Code Copied | AI Daily 30 Dec" data-done="Copied" hidden><span aria-live="polite">Copy title</span></button>
+    <button class="btn" type="button" data-copy="description" data-text="Security firm Wakefield says its AI agents found a 26-year-old bug in Linux&#x27;s glibc library that gives full control of a machine, and Google says an intruder copied Gemini 4 code. Bob and Alice cover the AI news of the last day.
+
+In this episode:
+- OpenBMB&#x27;s MiniCPM-o 5.5, a model you can interrupt
+- South Korea lets staff hang up on AI agents
+- Musk, Altman and three more AI chiefs due in Congress
+- A UI-TARS hole to check today
+
+Sources: The AI Gazette (morning and afternoon editions)
+Big AI ideas, made clear for builders. luongnv.com/podcast" data-done="Copied" hidden><span aria-live="polite">Copy description</span></button>
+  </p>
+  <p class="credit">Based on <a href="https://luongnv.com/news/reports/2026-12-30-morning.html" rel="noopener">The AI Gazette, morning edition, Wednesday 30 December 2026</a> by The AI Gazette</p>
+  <details class="transcript" id="transcript">
+    <summary>Transcript</summary>
+    <p><strong>Alice:</strong> AI agents asked Linux for an error message in German. They ended up with the keys to the whole machine!</p>
+    <p><strong>Bob:</strong> And the hole they used is 26 years old. So is your machine still open?</p>
+    <p><strong>Alice:</strong> Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and this is our daily edition: the AI news of the last day, in about eight minutes.</p>
+    <p><strong>Bob:</strong> And I'm Bob, with five stories from The AI Gazette, this morning's edition and yesterday afternoon's, plus a warning in Builder's Corner. A lot of doors were left open this week.</p>
+    <p><strong>Alice:</strong> Then let's try the first handle. Who found this Linux bug?</p>
+    <p><strong>Bob:</strong> A security firm called Wakefield, using AI agents. The flaw sits in glibc, the basic library almost every program on most Linux systems uses. It dates from the year 2000!</p>
+    <p><strong>Alice:</strong> And the German error message? Please explain that one.</p>
+    <p><strong>Bob:</strong> The agents were testing how glibc handles languages, and they saw their own text leak into the reply. That leak was the crack in the wall. From there, Wakefield says, a working attack cost a couple of cents of computing.</p>
+    <p><strong>Alice:</strong> Cents! Can someone do this to my server from the internet?</p>
+    <p><strong>Bob:</strong> Not on its own. It's like an old skeleton key that still opens the manager's office: you have to be inside the building first. Inside means already running programs on the machine, and the manager's office is full administrator control.</p>
+    <p><strong>Alice:</strong> Yesterday on AI Daily, we said OpenSSH will ship fixes more often, because AI digs up so many bugs. Same story here?</p>
+    <p><strong>Bob:</strong> Same story, with better news: the fix has been out since the eighth of December. It's a normal system update. But Ubuntu's older releases, 20.04 and before, are still marked vulnerable.</p>
+    <p><strong>Alice:</strong> Next door, please. What happened at Google over Christmas?</p>
+    <p><strong>Bob:</strong> Someone broke into a cloud testing environment on the twenty-fourth and twenty-fifth of December. They copied code from versions of two models, Gemini 4 Hydrogen and Gemini 4 Carbon. The way in, Google says, was a vulnerability involving an employee credential.</p>
+    <p><strong>Alice:</strong> When they say code, do they mean the models themselves?</p>
+    <p><strong>Bob:</strong> That's the big question, and Google hasn't said. Imagine a bakery telling you someone photocopied pages from its kitchen, without saying if the secret recipe was among them. The pages are the code, and the secret recipe is the weights: what the model learned in training.</p>
+    <p><strong>Alice:</strong> What about the data of the people who use Gemini?</p>
+    <p><strong>Bob:</strong> Google says it sees no signs of access to customer, user or training data, and no tampering with the models. It has blocked the access, and it's working with law enforcement. Its parent, Alphabet, also reported the break-in to the US markets regulator.</p>
+    <p><strong>Alice:</strong> Okay, something to play with! I heard there's a model that listens while it talks?</p>
+    <p><strong>Bob:</strong> Yes! It's MiniCPM-o 5.5, from the Chinese lab OpenBMB, with open weights under the permissive Apache licence. It takes in live sound and video while it speaks, so you can interrupt it.</p>
+    <p><strong>Alice:</strong> Finally, a machine I can talk over.</p>
+    <p><strong>Bob:</strong> You'll love it. It's like moving from a walkie-talkie to a phone call: nobody has to say "over" before the other one speaks. And OpenBMB says it can call software tools too, without pausing the conversation.</p>
+    <p><strong>Alice:</strong> But don't I need a room full of graphics cards to run it?</p>
+    <p><strong>Bob:</strong> An iPad, says OpenBMB! A new loading method plus compression cuts memory use from about 42 gigabytes to under eight, enough for an M4 iPad. And a desktop app can chat with you while it hands longer jobs to Codex or Claude Code.</p>
+    <p><strong>Alice:</strong> So agents can talk now. What if one phones the town hall and won't stop?</p>
+    <p><strong>Bob:</strong> In South Korea, staff may hang up. New government guidelines for public offices came out today. Staff can end the call if the agent doesn't say it's an AI, if it's abusive, or if it keeps calling.</p>
+    <p><strong>Alice:</strong> An abusive robot, on hold with the tax office. What a time to be alive.</p>
+    <p><strong>Bob:</strong> Think of it as house rules for a door-to-door salesperson: say who you are, don't keep ringing the bell, and leave when you're asked. Developers get the same request: announce the AI, and end the call when staff refuse it.</p>
+    <p><strong>Alice:</strong> Is this really happening so often that it needs rules?</p>
+    <p><strong>Bob:</strong> The interior ministry says weekly users of the main personal agents went from about 23,000 in October to about 1.17 million in December. In two months! One exception, though: if an agent reports an emergency, staff should take the report.</p>
+    <p><strong>Alice:</strong> Last story, and it's the big one for the industry. Who's going to Washington?</p>
+    <p><strong>Bob:</strong> The heads of SpaceX, Meta, OpenAI, Anthropic and Google: Musk, Zuckerberg, Altman, Amodei and Pichai. They're due before a House committee on the ninth of February. The Herald Business, citing Bloomberg, reports that all five agreed to come without a subpoena.</p>
+    <p><strong>Alice:</strong> What does the committee want from them?</p>
+    <p><strong>Bob:</strong> Its incoming chair, Democrat Frank Pallone, promises "strong, enforceable guardrails" for AI. It's like a town council calling in the restaurant owners before it writes the kitchen rules. The hearing is the invitation, and the rules are a law that doesn't exist yet.</p>
+    <p><strong>Alice:</strong> And could it become a law?</p>
+    <p><strong>Bob:</strong> That's uncertain. Democrats take control of both chambers on Sunday, but President Trump favours light rules and could veto any bill.</p>
+    <p><strong>Alice:</strong> Time for some doubt. Which of these claims should I hold loosely?</p>
+    <p><strong>Bob:</strong> Start with Linux. The glibc project confirms the flaw, but the agents' role, the tiny cost and the claim that most systems are still exposed all come from Wakefield, which gives no count.</p>
+    <p><strong>Alice:</strong> And that talking model on an iPad?</p>
+    <p><strong>Bob:</strong> All the scores and memory figures are OpenBMB's own. As for Google, the limits on the damage are its own findings, and the investigation is still open.</p>
+    <p><strong>Alice:</strong> Builder's Corner. What do I check before my next coffee?</p>
+    <p><strong>Bob:</strong> Two things. First, update your Linux machines. Second, if you ever installed UI-TARS, ByteDance's tools for agents that operate a computer, look at how you started the server.</p>
+    <p><strong>Alice:</strong> Why that one? What's wrong with it?</p>
+    <p><strong>Bob:</strong> Pluto Security says anyone who can reach the server can run commands on it, with no password. ByteDance fixed the code in July, but the package you install never got the fix. Pluto's advice: run it without the port or host options, or remove it.</p>
+    <p><strong>Alice:</strong> Give me the day in three lines.</p>
+    <p><strong>Bob:</strong> One: AI finds old bugs fast, but a fix only helps once you install it. Two: Google lost some Gemini code, and we don't know if the weights went too. Three: agents now meet people who never asked for them, so make yours say it's an AI.</p>
+    <p><strong>Alice:</strong> What I'll watch: will Google tell us what the word code covers?</p>
+    <p><strong>Bob:</strong> And I'm curious about Seoul, which plans to review the legal status of agents next year. Will other countries write phone manners for machines?</p>
+    <p><strong>Alice:</strong> Today's stories come from The AI Gazette, this morning's edition and yesterday afternoon's. Thanks to them for the reporting.</p>
+    <p><strong>Bob:</strong> See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.</p>
+  </details>
+  <footer>AI-voiced episode made with DropCast. Voices are synthetic; each episode credits its source.</footer>
+</main>
+<script src="../../share.js?v=202611130200"></script>
+<script>
+(() => {
+  const S = {"url": "https://luongnv.com/podcast/episodes/2026-12-30_morning-edition-wednesday-30-december-2026/", "title": "AI Finds 26-Year-Old Linux Bug, Gemini Code Copied | AI Daily 30 Dec", "label": "Share", "copied": "Link copied", "failed": "Copy failed", "lang": "en", "params": {"episode_id": "2026-12-30_morning-edition-wednesday-30-december-2026", "episode_title": "AI Finds 26-Year-Old Linux Bug, Gemini Code Copied | AI Daily 30 Dec", "show": "Build Wiz AI Show", "episode_language": "en", "category": "daily"}, "ep": {"id": "2026-12-30_morning-edition-wednesday-30-december-2026", "title": "AI Finds 26-Year-Old Linux Bug, Gemini Code Copied | AI Daily 30 Dec", "summary": ["AI agents found a 26-year-old Linux bug that can hand over full control of a machine; the fix has been out since 8 December.", "Google says an intruder copied code from two Gemini 4 models over Christmas, and hasn't said whether the weights went too.", "Plus MiniCPM-o 5.5, a model you can interrupt, South Korea's hang-up rule for AI callers, and five AI chiefs called to Congress."], "description": "Security firm Wakefield says its AI agents found a 26-year-old bug in Linux's glibc library that gives full control of a machine, and Google says an intruder copied Gemini 4 code. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- OpenBMB's MiniCPM-o 5.5, a model you can interrupt\n- South Korea lets staff hang up on AI agents\n- Musk, Altman and three more AI chiefs due in Congress\n- A UI-TARS hole to check today\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast", "format": "podcast-2host", "show": "Build Wiz AI Show", "language": "en", "category": "daily", "source": {"title": "The AI Gazette, morning edition, Wednesday 30 December 2026", "author": "The AI Gazette", "url": "https://luongnv.com/news/reports/2026-12-30-morning.html", "kind": "article"}}};
+  const btn = document.getElementById("share");
+  const label = btn.querySelector("span");
+  const track = (method) => {
+    try { if (typeof window.gtag === "function") window.gtag("event", "episode_share", Object.assign({}, S.params, { method })); } catch (e) { /* never breaks the page */ }
+  };
+  const copy = async (text) => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
+    } catch (e) { /* fall back */ }
+    const back = document.activeElement || btn;
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.readOnly = true; ta.tabIndex = -1; ta.setAttribute("aria-hidden", "true");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.append(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (back && typeof back.focus === "function") back.focus({ preventScroll: true });
+    return ok;
+  };
+  const more = async (b, l, rest) => {
+    if (b._busy) return;
+    b._busy = true;
+    try {
+      const data = { title: S.title, url: S.url };
+      if (typeof navigator.share === "function" && (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+        try { await navigator.share(data); track("share_sheet"); return; }
+        catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      const ok = await copy(S.url);
+      l.textContent = ok ? S.copied : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) track("copy");
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    } finally {
+      b._busy = false;
+    }
+  };
+  // Copy title / Copy description (podcast #50): the exact text from the button's data-text,
+  // the button's own words while it shows the result, as on the list pages.
+  document.querySelectorAll("button[data-copy]").forEach((b) => {
+    const l = b.querySelector("span");
+    const rest = l.textContent;
+    b.addEventListener("click", async () => {
+      const ok = await copy(b.getAttribute("data-text") || "");
+      l.textContent = ok ? b.getAttribute("data-done") : S.failed;
+      b.classList.toggle("is-done", ok);
+      if (ok) { try { if (typeof window.gtag === "function") window.gtag("event", b.getAttribute("data-copy") + "_copy", S.params); } catch (e) { /* never breaks the page */ } }
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { l.textContent = rest; b.classList.remove("is-done"); }, 1800);
+    });
+    b.hidden = false;
+  });
+  btn.addEventListener("click", () => {
+    const P = window.PodcastShare;
+    if (P && typeof P.toggle === "function") P.toggle({ ep: S.ep, url: S.url, lang: S.lang, button: btn, after: btn.parentNode, track, copy, more });
+    else return more(btn, label, S.label);
+  });
+  btn.hidden = false;
+})();
+</script>
+</body>
+</html>
