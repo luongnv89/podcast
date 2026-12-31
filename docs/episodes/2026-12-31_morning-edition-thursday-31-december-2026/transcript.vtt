@@ -1,0 +1,233 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.721
+<v Alice>Two of the internet's most-used encryption methods just got an end date. It's one year from tonight!
+
+2
+00:00:06.021 --> 00:00:11.695
+<v Bob>And one reason for the rush is what AI labs found. So is your data in danger tonight?
+
+3
+00:00:15.995 --> 00:00:27.881
+<v Alice>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. I'm Alice, and this is our daily edition: the AI news of the last day, in about eight minutes.
+
+4
+00:00:28.181 --> 00:00:38.151
+<v Bob>And I'm Bob, with six stories from The AI Gazette, this morning's edition and yesterday afternoon's. It's the last day of the year, and nobody in AI is resting.
+
+5
+00:00:38.451 --> 00:00:43.311
+<v Alice>So, that end date. Who set it, and for what exactly?
+
+6
+00:00:43.611 --> 00:00:56.344
+<v Bob>NIST, the US standards agency. It marked two methods as deprecated: P-256 and Ed two five five one nine. Computers use this family to prove who they are and to agree on secret keys.
+
+7
+00:00:56.644 --> 00:01:00.577
+<v Alice>Deprecated sounds scary. Do I have to rip them out today?
+
+8
+00:01:00.877 --> 00:01:13.018
+<v Bob>No. It's like a car model losing its safety approval: yours still drives, but the dealer can't sell you a new one after the deadline. Still usable, at a risk, and no approval for new keys after 2027.
+
+9
+00:01:13.318 --> 00:01:16.009
+<v Alice>And what was the plan before this week?
+
+10
+00:01:16.309 --> 00:01:28.450
+<v Bob>The end of 2035! That's eight years, gone. NIST gives two reasons: progress towards a quantum computer that could break these methods, and advances recently disclosed by leading US AI labs.
+
+11
+00:01:28.750 --> 00:01:30.895
+<v Alice>Has anyone actually broken them?
+
+12
+00:01:31.195 --> 00:01:43.208
+<v Bob>Nobody has published an attack that does. And the dates bind US federal systems: for everyone else, they're guidance. NIST wants everybody on its three post-quantum standards, and says it remains confident in them.
+
+13
+00:01:43.508 --> 00:01:48.370
+<v Alice>Next: Elon Musk is answering a newspaper report. What does it say?
+
+14
+00:01:48.670 --> 00:02:00.265
+<v Bob>The New York Times reports that SpaceX engineers used Anthropic's Claude for more than a year to improve Grok, SpaceX's own chatbot. The report cites current and former employees, without naming them.
+
+15
+00:02:00.565 --> 00:02:04.022
+<v Alice>How do you improve one chatbot with another one?
+
+16
+00:02:04.322 --> 00:02:15.232
+<v Bob>It's called distillation. It's like a student who learns by copying a classmate's answers instead of doing the reading. The classmate is Claude, and Anthropic's terms forbid it for rival models.
+
+17
+00:02:15.532 --> 00:02:17.505
+<v Alice>And what's Musk's side of it?
+
+18
+00:02:17.805 --> 00:02:30.968
+<v Bob>He says he cut Anthropic off himself, in a dispute over tainted data, and restored access within days. He didn't deny that Claude's answers were used, but he called the number microscopic next to everything Grok trains on.
+
+19
+00:02:31.268 --> 00:02:34.048
+<v Alice>Don't those two companies do business together?
+
+20
+00:02:34.348 --> 00:02:44.237
+<v Bob>Big business. SpaceX has a deal worth up to 120.5 billion dollars to rent computing power to Anthropic. So they're rivals, and they're landlord and tenant.
+
+21
+00:02:44.537 --> 00:02:50.339
+<v Alice>Yesterday on AI Daily, we said someone copied Gemini code from Google. Is there more?
+
+22
+00:02:50.639 --> 00:03:02.873
+<v Bob>There is. Reuters reports that Anthropic faced similar break-in attempts, and stopped them. One person familiar with the matter says nothing was stolen: no source code, no customer data, no models.
+
+23
+00:03:03.173 --> 00:03:05.741
+<v Alice>So their defences simply worked better?
+
+24
+00:03:06.041 --> 00:03:19.429
+<v Bob>Their chief executive, Dario Amodei, doesn't put it that way. He wrote that who falls prey "can involve a lot of luck". Imagine a burglar trying every door on the street: a good lock helps, but so does which door gets tried first.
+
+25
+00:03:19.729 --> 00:03:21.720
+<v Alice>Did he say what happens next?
+
+26
+00:03:22.020 --> 00:03:33.139
+<v Bob>Security will be Anthropic's top priority in the new year, he says, and some of its best model builders have already moved over. Google, meanwhile, still won't say if the thief took the model weights.
+
+27
+00:03:33.439 --> 00:03:36.130
+<v Alice>Okay, give me something I can download!
+
+28
+00:03:36.430 --> 00:03:48.536
+<v Bob>Here you go: Xing Flash, from China Telecom. It's a free model for coding and long agent tasks, under the Apache licence, so commercial use is fine. And it takes in about a million tokens at once.
+
+29
+00:03:48.836 --> 00:03:51.526
+<v Alice>A phone company makes coding models now?
+
+30
+00:03:51.826 --> 00:04:03.201
+<v Bob>It does, and the interesting part is the hardware. The company says it trained on 8,192 Huawei chips, with Huawei's own software, and designed the model around that chip.
+
+31
+00:04:03.501 --> 00:04:06.319
+<v Alice>Why does designing around the chip matter?
+
+32
+00:04:06.619 --> 00:04:18.679
+<v Bob>It's like writing a recipe for the oven you own, instead of the one in the cookbook. The oven is the Huawei chip. And the timing counts: a US ban on selling Nvidia's Blackwell chips to China becomes law tomorrow.
+
+33
+00:04:18.979 --> 00:04:21.215
+<v Alice>Will it run on my laptop, then?
+
+34
+00:04:21.515 --> 00:04:26.730
+<v Bob>Only if your laptop hides about eight graphics cards, with 80 gigabytes of memory each.
+
+35
+00:04:27.030 --> 00:04:30.661
+<v Alice>What about Alibaba? They released something too, right?
+
+36
+00:04:30.961 --> 00:04:40.676
+<v Bob>Two families. Qwen Audio can listen while it speaks, and you can add or cancel coding tasks by voice while it works. Qwen Image makes and edits pictures.
+
+37
+00:04:40.976 --> 00:04:45.036
+<v Alice>My edited pictures always turn to mush after a few rounds.
+
+38
+00:04:45.336 --> 00:04:56.858
+<v Bob>That's like a photocopy of a photocopy: each round loses a little. The Qwen team says its model keeps the details through more than 100 edits in a row. That's their claim, shown in their own demos.
+
+39
+00:04:57.158 --> 00:05:03.633
+<v Alice>Last story, the big one for the industry. Why is the US central bank talking about AI?
+
+40
+00:05:03.933 --> 00:05:15.180
+<v Bob>Because building data centres is pushing up prices. Federal Reserve officials generally agreed on that at their December meeting, and the minutes just came out. Almost all of them expect more rate rises.
+
+41
+00:05:15.480 --> 00:05:18.809
+<v Alice>How does a server hall make my loan more expensive?
+
+42
+00:05:19.109 --> 00:05:34.722
+<v Bob>It's like one giant wedding booking every caterer in town: everyone else's dinner gets pricier too. The wedding is the building boom. Higher rates are meant to cool prices, and a couple of officials said they've already made firms rethink some speculative AI projects.
+
+43
+00:05:35.022 --> 00:05:37.632
+<v Alice>And is that permanent, according to them?
+
+44
+00:05:37.932 --> 00:05:46.880
+<v Bob>Fed staff expect the effect to mostly fade over the next couple of years. The minutes also blame tariffs and energy, and they give no figure for AI's share.
+
+45
+00:05:47.180 --> 00:05:50.683
+<v Alice>Time for some doubt. What should I hold loosely today?
+
+46
+00:05:50.983 --> 00:06:04.146
+<v Bob>The Grok story: the Gazette couldn't read the Times article, which is paywalled, and the Times is suing SpaceX's AI unit over copyright. The Anthropic attempts rest on one unnamed source, plus Amodei's own words.
+
+47
+00:06:04.446 --> 00:06:06.591
+<v Alice>And that Huawei training story?
+
+48
+00:06:06.891 --> 00:06:14.818
+<v Bob>That's China Telecom's own claim, like most of its scores. The model also trails its two rivals on some tests, including general knowledge.
+
+49
+00:06:15.118 --> 00:06:18.795
+<v Alice>Builder's Corner. What do I try before the fireworks?
+
+50
+00:06:19.095 --> 00:06:31.798
+<v Bob>If an AI judge scores your AI's writing in a loop, put a human at the end. Researchers had Claude rewrite 50 essays, sixteen times each. Five Claude judges preferred the last version almost every time.
+
+51
+00:06:32.098 --> 00:06:35.044
+<v Alice>And the humans? Please say they agreed.
+
+52
+00:06:35.344 --> 00:06:50.064
+<v Bob>They picked the rewrite in 8 percent of judgments. Readers called the rewrites confusing and verbose! It's a preprint about one older model, but the test is easy to copy: show someone the first draft and the last, and don't say which is which.
+
+53
+00:06:50.364 --> 00:06:53.054
+<v Alice>Give me the day in three lines.
+
+54
+00:06:53.354 --> 00:07:06.563
+<v Bob>One: the move to post-quantum encryption just got a lot closer, so find out where you use the old methods. Two: AI rivals lean on each other more than they admit. Three: the AI building boom is now an interest-rate question.
+
+55
+00:07:06.863 --> 00:07:11.607
+<v Alice>What I'll watch: were the Google and Anthropic break-ins the same attacker?
+
+56
+00:07:11.907 --> 00:07:17.507
+<v Bob>And I wonder who outside the US government will follow those encryption dates, now that they're so close.
+
+57
+00:07:17.807 --> 00:07:26.674
+<v Alice>Today's stories come from The AI Gazette, this morning's edition and yesterday afternoon's. Thanks to them for the reporting, and happy New Year's Eve.
+
+58
+00:07:26.974 --> 00:07:32.602
+<v Bob>See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

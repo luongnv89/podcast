@@ -24,8 +24,62 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-30T07:47:29Z",
+  "updated": "2026-12-31T05:10:36Z",
   "episodes": [
+    {
+      "id": "2026-12-31_morning-edition-thursday-31-december-2026",
+      "title": "NIST Drops P-256 After 2027, Musk on Grok and Claude | AI Daily 31 Dec",
+      "summary": [
+        "The US will stop approving two of the internet's most-used encryption methods after 2027, eight years early, partly because of what AI labs found.",
+        "Elon Musk answers a New York Times report that SpaceX engineers used Anthropic's Claude to improve Grok.",
+        "Plus Anthropic's near miss, a free coding model trained on Huawei chips, new Qwen voice and image models, and AI's effect on prices."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2026-12-31T05:07:25Z",
+      "duration_s": 459.202,
+      "size_bytes": 7348341,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2026-12-31_morning-edition-thursday-31-december-2026.mp3",
+      "audio_sha256": "b5d07cd2da7a90eba0d4da2d1baebc38149ffae9e5361fcffc9dcd9be159d783",
+      "transcript": "episodes/2026-12-31_morning-edition-thursday-31-december-2026/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Thursday 31 December 2026",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2026-12-31-morning.html",
+        "published": "2026-12-30",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, morning edition, Thursday 31 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-31-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Wednesday 30 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-30-afternoon.html"
+        }
+      ],
+      "description": "The US standards agency NIST will stop approving the encryption methods P-256 and Ed25519 after 2027, eight years early, and Elon Musk answers a report that SpaceX used Anthropic's Claude to improve Grok. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Break-in attempts at Anthropic, as reported by Reuters\n- China Telecom's free coding model, trained on Huawei chips\n- Alibaba's new Qwen voice and image models\n- Why the Fed links AI data centres to prices\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - NIST Drops P-256 After 2027, Musk on Grok and Claude AI Daily 31 Dec (2026-12-31).mp3",
+      "tags": [
+        "xAI",
+        "Anthropic",
+        "Cryptography",
+        "Elon Musk",
+        "Compute",
+        "Alibaba"
+      ]
+    },
     {
       "id": "2026-12-30_75-little-hacks-tips-to-improve-your-use-of-ai",
       "title": "AI Tips for 2027: Why Your Model May Be Overkill (Claire Vo)",
