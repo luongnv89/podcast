@@ -24,8 +24,103 @@
       "page": "stories/"
     }
   ],
-  "updated": "2027-01-01T05:10:15Z",
+  "updated": "2027-01-01T07:42:55Z",
   "episodes": [
+    {
+      "id": "2027-01-01_how-to-build-a-personal-brand-as-an-introvert",
+      "title": "Personal Brand for Introverts: No Face or Video Needed (Dan Koe)",
+      "summary": [
+        "Dan Koe, who calls himself incredibly introverted, says you already have a personal brand, and that you can build it by writing, with no face or video needed.",
+        "Bob and Alice unpack brand as memory, his four questions, and one made-up idea about leftovers turned through all seven of his angles, then a first post.",
+        "Guests bring research on repetition and belief, a 2026 survey of what creators earn, and the case that a personal brand can become a trap."
+      ],
+      "category": "marketing",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2027-01-01T07:39:36Z",
+      "duration_s": 901.731,
+      "size_bytes": 14428982,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2027-01-01_how-to-build-a-personal-brand-as-an-introvert.mp3",
+      "audio_sha256": "9eeab5c5c3ad2e51c810018fbdd8b1b1ba54582924da6997cbfbca14023eae56",
+      "transcript": "episodes/2027-01-01_how-to-build-a-personal-brand-as-an-introvert/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "How to build a personal brand as an introvert",
+        "author": "Dan Koe (@thedankoe)",
+        "url": "https://x.com/thedankoe/status/2138661934849540135",
+        "published": "2026-12-31T15:41:54Z",
+        "kind": "x"
+      },
+      "sources": [
+        {
+          "title": "How to build a personal brand as an introvert",
+          "author": "Dan Koe (@thedankoe)",
+          "url": "https://x.com/thedankoe/status/2138661934849540135"
+        },
+        {
+          "title": "Conceptualizing, Measuring, and Managing Customer-based Brand Equity",
+          "author": "Kevin Keller",
+          "url": "https://www.gsb.stanford.edu/faculty-research/working-papers/conceptualizing-measuring-managing-customer-based-brand-equity"
+        },
+        {
+          "title": "Are You Shy, Introverted, Both, or Neither?",
+          "author": "Susan Cain",
+          "url": "https://www.psychologytoday.com/us/blog/quiet-the-power-introverts/201107/are-you-shy-introverted-both-or-neither-and-why-does-it"
+        },
+        {
+          "title": "Happiness hinges on personality, so initiatives to improve well-being need to be tailor-made",
+          "author": "Jessie Sun, Luke Smillie and Rowan Jacques-Hamilton",
+          "url": "https://theconversation.com/happiness-hinges-on-personality-so-initiatives-to-improve-well-being-need-to-be-tailor-made-102341"
+        },
+        {
+          "title": "The effects of repetition frequency on the illusory truth effect",
+          "author": "Aumyo Hassan and Sarah J Barber",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8116821/"
+        },
+        {
+          "title": "Don't fall into the personal brand trap",
+          "author": "Kevin Dickinson",
+          "url": "https://bigthink.com/the-learning-curve/personal-brand-trap"
+        },
+        {
+          "title": "Creator Earnings Report 2026: Income & Brand Deals",
+          "author": "NeoReach",
+          "url": "https://neoreach.com/reports/creator-earnings-report-2026"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Maya",
+          "presents": [
+            "The effects of repetition frequency on the illusory truth effect"
+          ]
+        },
+        {
+          "name": "Sam",
+          "presents": [
+            "Don't fall into the personal brand trap"
+          ]
+        },
+        {
+          "name": "Theo",
+          "presents": [
+            "Creator Earnings Report 2026: Income & Brand Deals"
+          ]
+        }
+      ],
+      "description": "Dan Koe says introverts can build a personal brand by writing, with no face or video needed. You already have a brand: it's what people think of when they hear your name.\n\nIn this episode:\n- Four questions to find your ideas\n- One silly idea, seven angles\n- A first post: three drafts, three checks\n- Repetition, creator income and the brand trap\n\nSources: Dan Koe (@thedankoe); Kevin Keller; Susan Cain; Jessie Sun, Luke Smillie and Rowan Jacques-Hamilton; Aumyo Hassan and Sarah J Barber; Kevin Dickinson; NeoReach\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Personal Brand for Introverts No Face or Video Needed (Dan Koe) (2027-01-01).mp3",
+      "tags": [
+        "Dan Koe",
+        "Video"
+      ]
+    },
     {
       "id": "2027-01-01_morning-edition-friday-1-january-2027",
       "title": "Claude Shared Chat Titles, ChatGPT App Sent Code | AI Daily 1 Jan",
