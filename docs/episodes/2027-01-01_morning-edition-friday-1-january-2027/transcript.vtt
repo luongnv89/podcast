@@ -1,0 +1,209 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.968
+<v Bob>Claude sent the titles of your chats to an outside company. For two and a half years!
+
+2
+00:00:05.268 --> 00:00:13.241
+<v Alice>And OpenAI's Mac app sent out unfinished code, even with data collection switched off. So what else are your apps sending?
+
+3
+00:00:17.541 --> 00:00:28.788
+<v Bob>Welcome to Build Wiz AI Show. Big AI ideas, made clear for builders. Happy New Year! I'm Bob, and this is our daily edition: the AI news of the last day, in about eight minutes.
+
+4
+00:00:29.088 --> 00:00:43.783
+<v Alice>And I'm Alice, with six stories from The AI Gazette, this morning's edition and yesterday afternoon's. Two privacy failures, two giant models, one emergency, and some brand new laws. So much for a quiet holiday.
+
+5
+00:00:44.083 --> 00:00:46.948
+<v Bob>Start with Claude. What exactly went out?
+
+6
+00:00:47.248 --> 00:01:04.113
+<v Alice>The titles of chats, projects and artifacts. Anthropic says it sent them unintentionally to Sift, a company that spots fake accounts. On the web and in the desktop app, it ran from June 2024 to December 2026, on all plans.
+
+7
+00:01:04.413 --> 00:01:07.633
+<v Bob>Only titles, though. Is that so bad?
+
+8
+00:01:07.933 --> 00:01:21.444
+<v Alice>It can be. Think of it as the subject line on a sealed envelope: nobody opens the letter, but everyone who handles it knows what it's about. The envelope is your chat, and a title can repeat your own words exactly.
+
+9
+00:01:21.744 --> 00:01:23.328
+<v Bob>How did anybody find out?
+
+10
+00:01:23.628 --> 00:01:38.343
+<v Alice>A researcher, David Bellamy, published files from his own Mac. One request carried the title of a chat about a health complaint. And Anthropic says Sift may also have collected some phones' locations, if the owner let the Claude app see them.
+
+11
+00:01:38.643 --> 00:01:40.823
+<v Bob>And what does Anthropic say now?
+
+12
+00:01:41.123 --> 00:01:54.414
+<v Alice>"We shouldn't have sent it." The two companies are working to delete the data, and Anthropic promised an audit of all its suppliers. Your part: update the phone app, refresh open tabs, and restart the desktop app.
+
+13
+00:01:54.714 --> 00:01:59.111
+<v Bob>Now OpenAI, on the very same evening. What did its app do?
+
+14
+00:01:59.411 --> 00:02:16.451
+<v Alice>Security firm Mooth turned off model training and usage tracking in ChatGPT's Mac app. It opened a test project and typed one word: hi. Seconds later, the app sent OpenAI all three changed files. One held made-up passwords!
+
+15
+00:02:16.751 --> 00:02:19.918
+<v Bob>But the switch was off. What's the point of the switch?
+
+16
+00:02:20.218 --> 00:02:36.242
+<v Alice>Imagine a light switch that turns off every lamp in the house except one, because somebody wired that lamp separately. That lamp is this feature. Tibo Sottiaux, who leads OpenAI's Codex, confirmed the code "missed the relevant checks".
+
+17
+00:02:36.542 --> 00:02:38.814
+<v Bob>So who's affected by this one?
+
+18
+00:02:39.114 --> 00:02:52.962
+<v Alice>Mooth says Free, Plus, Pro and most Team accounts were exposed, and OpenAI says it goes back to June. The separate command-line tool wasn't. OpenAI has switched the feature off, and says the data was stored but never used.
+
+19
+00:02:53.262 --> 00:02:55.925
+<v Bob>Can I find out if my files were in there?
+
+20
+00:02:56.225 --> 00:03:00.831
+<v Alice>No. OpenAI says it can't tell people which files it received.
+
+21
+00:03:01.131 --> 00:03:06.724
+<v Bob>Okay, models! Musk was bragging about Grok 5 without any numbers. Do we have them now?
+
+22
+00:03:07.024 --> 00:03:24.662
+<v Alice>We do. Grok 5 scores 60 on the Artificial Analysis index, up from 34 for Grok 4.7. Big jump! But Claude Opus 5.6 has 65 and GPT-6.3 Astra has 61, and that's on SpaceX's own chart.
+
+23
+00:03:24.962 --> 00:03:26.472
+<v Bob>So where does it win?
+
+24
+00:03:26.772 --> 00:03:40.236
+<v Alice>On TeslaBench, which is SpaceX's and Tesla's own engineering test. It's like a cook winning the contest held in his own kitchen: maybe he's great, but you'd like another judge. The kitchen here is an in-house benchmark.
+
+25
+00:03:40.536 --> 00:03:43.308
+<v Bob>I'd win every contest in my kitchen.
+
+26
+00:03:43.608 --> 00:03:54.600
+<v Alice>Developers will pay 2 dollars per million input tokens and 6 for output, and half that during the test period. Most people still have to apply, and there's no date for a general release.
+
+27
+00:03:54.900 --> 00:03:58.867
+<v Bob>And the second giant? I heard four people built it. Four!
+
+28
+00:03:59.167 --> 00:04:10.333
+<v Alice>That's what River AI says. River-1-Base is a huge model, it took about 60 days, and the main training run cost about 7.5 million dollars. And you can download it.
+
+29
+00:04:10.633 --> 00:04:13.928
+<v Bob>How can something that huge be that cheap?
+
+30
+00:04:14.228 --> 00:04:26.241
+<v Alice>It's like a giant library where you pull only a few books for each question, instead of reading every shelf. The books are parts of the model: it uses only about 2 percent of itself for each word or piece of a word.
+
+31
+00:04:26.541 --> 00:04:28.930
+<v Bob>Great, I'll put it on my laptop tonight.
+
+32
+00:04:29.230 --> 00:04:39.225
+<v Alice>Clear some space first: the files take up 5.3 terabytes! And it's not a chatbot. It's raw material that other developers must train further.
+
+33
+00:04:39.525 --> 00:04:50.185
+<v Bob>On to something more serious. On AI Daily of 12 December, we reported that Maryland had declared a state of emergency over AI-driven cyber incidents. Now there's another state?
+
+34
+00:04:50.485 --> 00:05:05.200
+<v Alice>Virginia, the fifth in a month. Hackers hit its social services department on Christmas Eve and Christmas Day, including CommonHelp, the website where people claim benefits. Governor Abigail Spanberger declared a 45-day emergency.
+
+35
+00:05:05.500 --> 00:05:08.063
+<v Bob>What does an emergency change in practice?
+
+36
+00:05:08.363 --> 00:05:27.150
+<v Alice>It's like a hospital calling in every nurse and skipping the paperwork. Here, the nurses are the National Guard, now on active duty, with up to 12 million dollars and freedom from the usual contract rules. The order blames AI for faster attacks, but it doesn't say how AI was used in these ones.
+
+37
+00:05:27.450 --> 00:05:31.638
+<v Bob>Last one: new year, new laws. What starts today?
+
+38
+00:05:31.938 --> 00:05:47.997
+<v Alice>In California, big social networks and search engines must look for hidden origin tags in pictures, video and sound. If a tag says AI made it, they have to show you. Think of it as a food label: the shop can't hide what the maker printed on the packet.
+
+39
+00:05:48.297 --> 00:05:50.585
+<v Bob>And if the packet has no label?
+
+40
+00:05:50.885 --> 00:06:07.424
+<v Alice>Then you know nothing. Here's the key point: no tag does NOT mean the picture is real. And in New York, developers of the most powerful models must now report a critical safety incident within 72 hours. California allows 15 days.
+
+41
+00:06:07.724 --> 00:06:11.355
+<v Bob>Let me push back. How much of this should I hold loosely?
+
+42
+00:06:11.655 --> 00:06:25.166
+<v Alice>Quite a bit. Both privacy stories rest partly on the companies' own word, and neither says how many people are affected. River's speed, cost and scores are its own claims, and its main comparison uses a private test set.
+
+43
+00:06:25.466 --> 00:06:26.996
+<v Bob>And the New York law?
+
+44
+00:06:27.296 --> 00:06:39.739
+<v Alice>It counts few events as incidents: most must involve injury, death or a catastrophe. One professor who backs it as a first step still calls it "transparency theater to a large extent".
+
+45
+00:06:40.039 --> 00:06:43.368
+<v Bob>Builder's Corner. What do I do with my own code this morning?
+
+46
+00:06:43.668 --> 00:07:01.434
+<v Alice>Open your project and look at your Git ignore list. OpenAI's app sent uncommitted changes, plus new files that Git hadn't been told to ignore. So put every file with a secret on that list. And if you used that app with a real password in an uncommitted file, I'd change the password.
+
+47
+00:07:01.734 --> 00:07:08.720
+<v Bob>And copy Mooth's trick: a dummy project, fake passwords, type hi, and watch what leaves your machine.
+
+48
+00:07:09.020 --> 00:07:27.424
+<v Alice>So, the day in three lines. One: a privacy switch is a promise, and outsiders had to check it, twice. Two: Grok 5 is a real jump, but it still trails Claude and GPT. Three: from today, AI rules in two big states are law, not promises.
+
+49
+00:07:27.724 --> 00:07:34.327
+<v Bob>What I'll watch: will Anthropic's audit find other suppliers getting more than they need? There's no date for the results.
+
+50
+00:07:34.627 --> 00:07:39.744
+<v Alice>And I wonder what other developers will build on River's model, once they've trained it further.
+
+51
+00:07:40.044 --> 00:07:48.993
+<v Bob>Today's stories come from The AI Gazette, this morning's edition and yesterday afternoon's. Thanks to them for the reporting, and happy New Year from both of us.
+
+52
+00:07:49.293 --> 00:07:56.418
+<v Alice>See you tomorrow morning. That's all for today on Build Wiz AI Show. Thanks for listening, and see you next time.

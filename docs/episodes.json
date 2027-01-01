@@ -24,8 +24,60 @@
       "page": "stories/"
     }
   ],
-  "updated": "2026-12-31T05:10:36Z",
+  "updated": "2027-01-01T05:10:15Z",
   "episodes": [
+    {
+      "id": "2027-01-01_morning-edition-friday-1-january-2027",
+      "title": "Claude Shared Chat Titles, ChatGPT App Sent Code | AI Daily 1 Jan",
+      "summary": [
+        "Claude sent the titles of people's chats to an outside fraud-detection firm for two and a half years, Anthropic admits.",
+        "ChatGPT's Mac app sent OpenAI unfinished code even with data collection switched off, a security firm found, and OpenAI confirmed it.",
+        "Plus Grok 5's scores, a giant free model built by four people, Virginia's cyber emergency and the AI rules that start today."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2027-01-01T05:07:03Z",
+      "duration_s": 483.018,
+      "size_bytes": 7729515,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2027-01-01_morning-edition-friday-1-january-2027.mp3",
+      "audio_sha256": "25691b7d6066a10ae4af5490ecf141385a91464b2c5f91786c4ec312f7abe6d5",
+      "transcript": "episodes/2027-01-01_morning-edition-friday-1-january-2027/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Friday 1 January 2027",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2027-01-01-morning.html",
+        "published": "2026-12-31T21:43:42+01:00",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, morning edition, Friday 1 January 2027",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2027-01-01-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Thursday 31 December 2026",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2026-12-31-afternoon.html"
+        }
+      ],
+      "description": "Anthropic admits Claude sent chat titles to the fraud-detection firm Sift for two and a half years, and OpenAI confirms ChatGPT's Mac app sent it programmers' unfinished code. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- Grok 5's scores against Claude Opus 5.6 and GPT-6.3 Astra\n- River-1-Base, a giant free model built by four people\n- Virginia's cyber emergency\n- New AI rules in California and New York\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - Claude Shared Chat Titles, ChatGPT App Sent Code AI Daily 1 Jan (2027-01-01).mp3",
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "xAI",
+        "Security"
+      ]
+    },
     {
       "id": "2026-12-31_morning-edition-thursday-31-december-2026",
       "title": "NIST Drops P-256 After 2027, Musk on Grok and Claude | AI Daily 31 Dec",

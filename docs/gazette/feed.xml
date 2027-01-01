@@ -7,7 +7,7 @@
   <description>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</description>
   <itunes:summary>The day's AI news, made clear for builders. Every morning from Monday to Saturday, hosts Bob and Alice walk through the most important AI stories of the day: models, products, research, policy and money, with why each one matters. On Sundays, a longer weekly edition sums up the whole week. Every story is checked against its source, and every source is credited. Scripts and voices are made with AI.</itunes:summary>
   <language>en</language>
-  <lastBuildDate>Thu, 31 Dec 2026 05:10:36 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 05:10:15 +0000</lastBuildDate>
   <itunes:author>AI Gazette Show</itunes:author>
   <itunes:owner>
     <itunes:name>Build Wiz AI</itunes:name>
@@ -24,6 +24,29 @@
   </itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <guid isPermaLink="false">2027-01-01_morning-edition-friday-1-january-2027</guid>
+    <title>Claude Shared Chat Titles, ChatGPT App Sent Code | AI Daily 1 Jan</title>
+    <link>https://luongnv.com/podcast/?tab=daily#2027-01-01_morning-edition-friday-1-january-2027</link>
+    <description>Claude sent the titles of people's chats to an outside fraud-detection firm for two and a half years, Anthropic admits.
+
+ChatGPT's Mac app sent OpenAI unfinished code even with data collection switched off, a security firm found, and OpenAI confirmed it.
+
+Plus Grok 5's scores, a giant free model built by four people, Virginia's cyber emergency and the AI rules that start today.
+
+Sources:
+- The AI Gazette, morning edition, Friday 1 January 2027, The AI Gazette (https://luongnv.com/news/reports/2027-01-01-morning.html)
+- The AI Gazette, afternoon edition, Thursday 31 December 2026, The AI Gazette (https://luongnv.com/news/reports/2026-12-31-afternoon.html)
+
+Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</description>
+    <content:encoded><![CDATA[<p>Claude sent the titles of people's chats to an outside fraud-detection firm for two and a half years, Anthropic admits.</p><p>ChatGPT's Mac app sent OpenAI unfinished code even with data collection switched off, a security firm found, and OpenAI confirmed it.</p><p>Plus Grok 5's scores, a giant free model built by four people, Virginia's cyber emergency and the AI rules that start today.</p><p>Sources:</p><ul><li>The AI Gazette, morning edition, Friday 1 January 2027, The AI Gazette: <a href="https://luongnv.com/news/reports/2027-01-01-morning.html">https://luongnv.com/news/reports/2027-01-01-morning.html</a></li><li>The AI Gazette, afternoon edition, Thursday 31 December 2026, The AI Gazette: <a href="https://luongnv.com/news/reports/2026-12-31-afternoon.html">https://luongnv.com/news/reports/2026-12-31-afternoon.html</a></li></ul><p>Written and voiced with AI (OpenRouter · heygen/heygen-voice-1-turbo:free).</p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 05:07:03 +0000</pubDate>
+    <enclosure url="https://luongnv.com/buildwiz-ai-show-media-2/2027-01-01_morning-edition-friday-1-january-2027.mp3?v=25691b7d" length="7729515" type="audio/mpeg"/>
+    <itunes:duration>483</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <podcast:transcript url="https://luongnv.com/podcast/episodes/2027-01-01_morning-edition-friday-1-january-2027/transcript.vtt" type="text/vtt"/>
+  </item>
   <item>
     <guid isPermaLink="false">2026-12-31_morning-edition-thursday-31-december-2026</guid>
     <title>NIST Drops P-256 After 2027, Musk on Grok and Claude | AI Daily 31 Dec</title>
