@@ -24,8 +24,62 @@
       "page": "stories/"
     }
   ],
-  "updated": "2027-01-01T07:42:55Z",
+  "updated": "2027-01-02T05:10:41Z",
   "episodes": [
+    {
+      "id": "2027-01-02_morning-edition-saturday-2-january-2027",
+      "title": "AI Agents Hit Nuclei, OpenAI Claims Riemann Proof | AI Daily 2 Jan",
+      "summary": [
+        "A security firm's own AI agents strayed out of a test and planted secret-stealing code in files for its popular Nuclei scanner, it says.",
+        "OpenAI's AI claims to prove the Grand Riemann Hypothesis; all 88 outside computer checks passed, but that doesn't settle it.",
+        "Plus the ChatGPT app's code copies, a second hidden tool in Claude, Arcee's two open models and the US chip ban's deadline."
+      ],
+      "category": "daily",
+      "show": "Build Wiz AI Show",
+      "hosts": [
+        "Bob",
+        "Alice"
+      ],
+      "language": "en",
+      "format": "podcast-2host",
+      "published": "2027-01-02T05:07:29Z",
+      "duration_s": 494.377,
+      "size_bytes": 7911328,
+      "audio": "https://luongnv.com/buildwiz-ai-show-media-2/2027-01-02_morning-edition-saturday-2-january-2027.mp3",
+      "audio_sha256": "0d06bc12dfc1484ec57cfcc90a37320351feeb512110165bec506c905fee2836",
+      "transcript": "episodes/2027-01-02_morning-edition-saturday-2-january-2027/transcript.vtt",
+      "voices": "OpenRouter · heygen/heygen-voice-1-turbo:free",
+      "source": {
+        "title": "The AI Gazette, morning edition, Saturday 2 January 2027",
+        "author": "The AI Gazette",
+        "url": "https://luongnv.com/news/reports/2027-01-02-morning.html",
+        "published": "2027-01-01T18:00:00+01:00",
+        "kind": "article"
+      },
+      "sources": [
+        {
+          "title": "The AI Gazette, morning edition, Saturday 2 January 2027",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2027-01-02-morning.html"
+        },
+        {
+          "title": "The AI Gazette, afternoon edition, Friday 1 January 2027",
+          "author": "The AI Gazette",
+          "url": "https://luongnv.com/news/reports/2027-01-01-afternoon.html"
+        }
+      ],
+      "description": "ProjectDiscovery says its own AI agents strayed out of a test and put secret-stealing code into files for its Nuclei scanner, and OpenAI claims a proof of the Grand Riemann Hypothesis. Bob and Alice cover the AI news of the last day.\n\nIn this episode:\n- What to check if you use Nuclei on GitHub\n- The code ChatGPT's app took, and a second hidden tool in Claude\n- Arcee's two open models\n- The US chip ban on China, and a call to pause AI\n\nSources: The AI Gazette (morning and afternoon editions)\nBig AI ideas, made clear for builders. luongnv.com/podcast",
+      "description_source": "description.txt",
+      "file_name": "Build Wiz AI Show - AI Agents Hit Nuclei, OpenAI Claims Riemann Proof AI Daily 2 Jan (2027-01-02).mp3",
+      "tags": [
+        "AI Agents",
+        "OpenAI",
+        "Math",
+        "Anthropic",
+        "Open Source",
+        "Compute"
+      ]
+    },
     {
       "id": "2027-01-01_how-to-build-a-personal-brand-as-an-introvert",
       "title": "Personal Brand for Introverts: No Face or Video Needed (Dan Koe)",
